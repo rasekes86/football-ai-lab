@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 101 · **Finalizadas:** 53 · **Pendientes:** 48
+**Registradas:** 102 · **Finalizadas:** 53 · **Pendientes:** 49
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -107,6 +107,7 @@
 | Aston Villa – Everton | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 58.4% | 2.10 | Pendiente | — |
 | Liverpool – Sunderland | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 73.2% | 1.53 | Pendiente | — |
 | Brentford – Arsenal | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 57.9% | 2.02 | Pendiente | — |
+| SC Paderborn 07 – Schalke 04 | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 71.5% | 1.53 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
