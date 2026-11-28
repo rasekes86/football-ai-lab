@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 102 · **Finalizadas:** 53 · **Pendientes:** 49
+**Registradas:** 102 · **Finalizadas:** 56 · **Pendientes:** 46
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -58,11 +58,11 @@
 | Werder Bremen – Borussia Mönchengladbach | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 69.6% | 1.67 | Fallada | -1.000 |
 | Venezia – Bologna | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 56.3% | 1.88 | Acertada | 0.875 |
 | Brest – Paris FC | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 53.0% | 2.02 | Acertada | 1.025 |
-| Real Betis – Rayo Vallecano | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 69.2% | 1.61 | Pendiente | — |
+| Real Betis – Rayo Vallecano | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 69.2% | 1.61 | Acertada | 0.615 |
 | Leeds United – Coventry City | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 53.4% | 2.10 | Pendiente | — |
 | Hamburg SV – Bayern Munich | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 52.4% | 2.10 | Pendiente | — |
 | Mainz – 1. FC Union Berlin | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 70.6% | 1.61 | Pendiente | — |
-| Frosinone – Parma | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 73.3% | 1.80 | Pendiente | — |
+| Frosinone – Parma | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 73.3% | 1.80 | Acertada | 0.800 |
 | Elche – Atlético Madrid | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 72.5% | 1.57 | Pendiente | — |
 | Ipswich Town – Aston Villa | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 65.3% | 1.61 | Pendiente | — |
 | VfB Stuttgart – Eintracht Frankfurt | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 55.2% | 2.20 | Pendiente | — |
@@ -89,7 +89,7 @@
 | AJ Auxerre – Marseille | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 78.4% | 1.57 | Pendiente | — |
 | Leganés – CD Sabadell | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 70.0% | 1.53 | Acertada | 0.533 |
 | Lyon – AS Monaco | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.7% | 1.98 | Pendiente | — |
-| Las Palmas – FC Andorra | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.5% | 2.00 | Pendiente | — |
+| Las Palmas – FC Andorra | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.5% | 2.00 | Fallada | -1.000 |
 | Toulouse – Stade Rennais | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 69.7% | 1.67 | Pendiente | — |
 | Lecce – Atalanta | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 78.8% | 1.53 | Pendiente | — |
 | Espanyol – Getafe | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 71.8% | 1.53 | Pendiente | — |

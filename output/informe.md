@@ -1,15 +1,14 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-11-28T13:30:24.267494+00:00
+**UTC:** 2026-11-28T16:10:29.047120+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 127
-**Descartados por insuficiencia de datos:** 4
-**Históricos evaluados:** 64
-**Brier 1X2 medio:** 0.2077
+**Próximos partidos con pronóstico:** 118
+**Descartados por insuficiencia de datos:** 3
+**Históricos evaluados:** 67
+**Brier 1X2 medio:** 0.2073
 
 | Liga | Fecha UTC | Partido | Local | Empate | Visitante |
 |---|---|---|---:|---:|---:|
-| LaLiga | 2026-11-28T15:15 | Málaga - Athletic Club | 37.5% | 24.9% | 37.6% |
 | LaLiga | 2026-11-28T17:30 | Elche - Atlético Madrid | 27.6% | 25.2% | 47.2% |
 | LaLiga | 2026-11-28T20:00 | Real Madrid - Alavés | 71.6% | 18.6% | 9.8% |
 | LaLiga | 2026-11-29T13:00 | Valencia - Osasuna | 45.7% | 26.2% | 28.1% |
@@ -29,8 +28,6 @@
 | LaLiga | 2026-12-07T20:00 | Sevilla - Málaga | 49.0% | 26.6% | 24.4% |
 | LaLiga | 2026-12-09T19:00 | Rayo Vallecano - Athletic Club | 48.3% | 25.9% | 25.9% |
 | LaLiga | 2026-12-11T20:00 | Elche - Sevilla | 42.9% | 24.3% | 32.9% |
-| Segunda División | 2026-11-28T15:15 | Albacete - Tenerife | 49.7% | 24.7% | 25.6% |
-| Segunda División | 2026-11-28T15:15 | Eldense - Girona | 31.9% | 24.8% | 43.3% |
 | Segunda División | 2026-11-28T17:30 | Eibar - Burgos | 43.0% | 26.3% | 30.7% |
 | Segunda División | 2026-11-28T20:00 | Real Valladolid - Real Sociedad II | 43.5% | 24.8% | 31.7% |
 | Segunda División | 2026-11-29T13:00 | Granada - Ceuta | 58.1% | 22.6% | 19.2% |
@@ -53,8 +50,6 @@
 | Segunda División | 2026-12-09T20:00 | FC Andorra - Mallorca | 36.3% | 28.2% | 35.5% |
 | Segunda División | 2026-12-09T20:00 | Granada - Tenerife | 56.5% | 23.9% | 19.6% |
 | Segunda División | 2026-12-11T19:30 | Almería - Albacete | 58.9% | 22.4% | 18.8% |
-| Premier League | 2026-11-28T15:00 | Leeds United - Coventry City | 54.4% | 25.5% | 20.1% |
-| Premier League | 2026-11-28T15:00 | Manchester United - Brentford | 50.2% | 23.8% | 26.0% |
 | Premier League | 2026-11-28T17:30 | Ipswich Town - Aston Villa | 20.4% | 23.9% | 55.7% |
 | Premier League | 2026-11-29T12:00 | Everton - Liverpool | 35.2% | 25.4% | 39.4% |
 | Premier League | 2026-11-29T14:05 | Brighton & Hove Albion - Newcastle United | 55.4% | 25.2% | 19.4% |
@@ -82,9 +77,6 @@
 | Premier League | 2026-12-06T14:00 | Everton - Fulham | 45.9% | 27.6% | 26.4% |
 | Premier League | 2026-12-06T14:00 | Newcastle United - Sunderland | 49.2% | 24.8% | 26.0% |
 | Premier League | 2026-12-06T16:30 | Tottenham Hotspur - Arsenal | 18.8% | 26.0% | 55.2% |
-| Bundesliga | 2026-11-28T14:30 | Hamburg SV - Bayern Munich | 14.1% | 18.8% | 67.1% |
-| Bundesliga | 2026-11-28T14:30 | Mainz - 1. FC Union Berlin | 45.7% | 24.8% | 29.5% |
-| Bundesliga | 2026-11-28T14:30 | SC Paderborn 07 - Schalke 04 | 45.4% | 24.9% | 29.7% |
 | Bundesliga | 2026-11-28T17:30 | VfB Stuttgart - Eintracht Frankfurt | 51.2% | 22.2% | 26.6% |
 | Bundesliga | 2026-11-29T14:30 | SC Freiburg - RB Leipzig | 47.4% | 22.2% | 30.4% |
 | Bundesliga | 2026-11-29T16:30 | TSG Hoffenheim - FC Augsburg | 53.7% | 21.2% | 25.1% |
@@ -98,7 +90,6 @@
 | Bundesliga | 2026-12-05T17:30 | Eintracht Frankfurt - Werder Bremen | 47.2% | 23.4% | 29.4% |
 | Bundesliga | 2026-12-06T14:30 | Schalke 04 - Borussia Dortmund | 22.2% | 26.7% | 51.1% |
 | Bundesliga | 2026-12-11T19:30 | Hamburg SV - Schalke 04 | 43.9% | 24.9% | 31.2% |
-| Serie A | 2026-11-28T14:00 | Frosinone - Parma | 49.0% | 24.0% | 27.0% |
 | Serie A | 2026-11-28T17:00 | Torino - Lazio | 25.6% | 25.2% | 49.2% |
 | Serie A | 2026-11-28T19:45 | Internazionale - Genoa | 68.5% | 19.1% | 12.5% |
 | Serie A | 2026-11-29T11:30 | Udinese - Fiorentina | 35.9% | 25.1% | 39.0% |
@@ -160,23 +151,22 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 ## Cuotas externas
 
-Mercados comparados: **2** / 127. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **3** / 118. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
 
 Pronósticos archivados: **193**
-Resultados reales verificados: **64**
+Resultados reales verificados: **67**
 Sin resultado en la fuente: **0**
 Excluidos por calidad/temporalidad: **0**
 Este apartado no incluye los backtests retrospectivos.
-Brier prospectivo: **0.2077**; log loss: **1.03313**. Acierto del favorito: **48.4%**.
+Brier prospectivo: **0.20729**; log loss: **1.03219**. Acierto del favorito: **49.3%**.
 
 ## Encuentros descartados
 
 - Deportivo - Barcelona: historial insuficiente o nombre desconocido
 - Racing Santander - Deportivo: historial insuficiente o nombre desconocido
-- FC Cologne - SV Elversberg: historial insuficiente o nombre desconocido
 - SV Elversberg - VfB Stuttgart: historial insuficiente o nombre desconocido
 
 ## Selector de mercados · probabilidades experimentales
@@ -191,13 +181,13 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **101**; finalizadas: **53**; pendientes: **48**.
+Selecciones archivadas: **102**; finalizadas: **56**; pendientes: **46**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
-Seguimiento real del Top 3: **577** selecciones archivadas antes del partido; **192** resueltas.
+Seguimiento real del Top 3: **577** selecciones archivadas antes del partido; **201** resueltas.
 Informe completo de cada encuentro: output/informes_partidos.md.
 Líneas de córners/tiros/tarjetas aprobadas en backtest: **35**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
-Seguimiento futuro por mercados (FASE 4): 6868 líneas congeladas, 2172 evaluadas, independiente del Top 3.
+Seguimiento futuro por mercados (FASE 4): 6868 líneas congeladas, 2304 evaluadas, independiente del Top 3.
 Cuotas justas = valores matemáticos, NO precios ofrecidos.
 Tiros y goleadores individuales no disponibles.
 Ranking de valor vacío sin cuotas reales verificadas por mercado.

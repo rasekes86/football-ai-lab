@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-11-28T13:30:24.267494+00:00",
+  "timestamp_utc": "2026-11-28T16:10:29.047120+00:00",
   "fuente": "sports-skills / Machina Sports",
   "estado": "PARCIAL",
   "clasificaciones": {
@@ -93,7 +93,7 @@
           "nombre": "Real Betis",
           "posicion": 4,
           "puntos": 27,
-          "jugados": 13
+          "jugados": 14
         },
         {
           "nombre": "Real Sociedad",
@@ -232,15 +232,15 @@
           "jugados": 12
         },
         {
-          "nombre": "Juventus",
+          "nombre": "Frosinone",
           "posicion": 6,
-          "puntos": 21,
-          "jugados": 12
+          "puntos": 23,
+          "jugados": 13
         },
         {
-          "nombre": "Frosinone",
+          "nombre": "Juventus",
           "posicion": 7,
-          "puntos": 20,
+          "puntos": 21,
           "jugados": 12
         },
         {
@@ -358,9 +358,9 @@
     },
     {
       "equipo": "Brentford",
-      "bajas_reportadas": 7,
+      "bajas_reportadas": 6,
       "estados": {
-        "injured": 6,
+        "injured": 5,
         "suspended": 1
       }
     },
@@ -384,11 +384,11 @@
     },
     {
       "equipo": "Coventry City",
-      "bajas_reportadas": 14,
+      "bajas_reportadas": 13,
       "estados": {
         "unavailable": 7,
         "injured": 5,
-        "doubtful": 2
+        "doubtful": 1
       }
     },
     {
@@ -459,11 +459,10 @@
     },
     {
       "equipo": "Man Utd",
-      "bajas_reportadas": 9,
+      "bajas_reportadas": 8,
       "estados": {
         "injured": 4,
-        "unavailable": 4,
-        "doubtful": 1
+        "unavailable": 4
       }
     },
     {
