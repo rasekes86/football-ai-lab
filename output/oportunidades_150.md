@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 99 · **Finalizadas:** 49 · **Pendientes:** 50
+**Registradas:** 101 · **Finalizadas:** 53 · **Pendientes:** 48
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -55,9 +55,9 @@
 | Borussia Mönchengladbach – Borussia Dortmund | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 61.0% | 1.73 | Acertada | 0.727 |
 | Paris FC – Angers | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 71.3% | 1.53 | Fallada | -1.000 |
 | Chelsea – Leeds United | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 52.4% | 1.98 | Acertada | 0.975 |
-| Werder Bremen – Borussia Mönchengladbach | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 69.6% | 1.67 | Pendiente | — |
-| Venezia – Bologna | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 56.3% | 1.88 | Pendiente | — |
-| Brest – Paris FC | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 53.0% | 2.02 | Pendiente | — |
+| Werder Bremen – Borussia Mönchengladbach | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 69.6% | 1.67 | Fallada | -1.000 |
+| Venezia – Bologna | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 56.3% | 1.88 | Acertada | 0.875 |
+| Brest – Paris FC | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 53.0% | 2.02 | Acertada | 1.025 |
 | Real Betis – Rayo Vallecano | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 69.2% | 1.61 | Pendiente | — |
 | Leeds United – Coventry City | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 53.4% | 2.10 | Pendiente | — |
 | Hamburg SV – Bayern Munich | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 52.4% | 2.10 | Pendiente | — |
@@ -87,7 +87,7 @@
 | Manchester United – Brentford | Manchester United gana (OFRECIDA_API_REGISTRADA) | 50.2% | 2.10 | Pendiente | — |
 | Como – Juventus | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 62.6% | 2.00 | Pendiente | — |
 | AJ Auxerre – Marseille | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 78.4% | 1.57 | Pendiente | — |
-| Leganés – CD Sabadell | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 70.0% | 1.53 | Pendiente | — |
+| Leganés – CD Sabadell | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 70.0% | 1.53 | Acertada | 0.533 |
 | Lyon – AS Monaco | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.7% | 1.98 | Pendiente | — |
 | Las Palmas – FC Andorra | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.5% | 2.00 | Pendiente | — |
 | Toulouse – Stade Rennais | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 69.7% | 1.67 | Pendiente | — |
@@ -105,6 +105,8 @@
 | Barcelona – Atlético Madrid | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 59.7% | 2.10 | Pendiente | — |
 | AFC Bournemouth – Brighton & Hove Albion | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.9% | 2.10 | Pendiente | — |
 | Aston Villa – Everton | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 58.4% | 2.10 | Pendiente | — |
+| Liverpool – Sunderland | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 73.2% | 1.53 | Pendiente | — |
+| Brentford – Arsenal | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 57.9% | 2.02 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
