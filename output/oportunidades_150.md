@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 103 · **Finalizadas:** 56 · **Pendientes:** 47
+**Registradas:** 104 · **Finalizadas:** 56 · **Pendientes:** 48
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -109,6 +109,7 @@
 | Brentford – Arsenal | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 57.9% | 2.02 | Pendiente | — |
 | SC Paderborn 07 – Schalke 04 | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 71.5% | 1.53 | Pendiente | — |
 | Tottenham Hotspur – Fulham | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 58.8% | 2.00 | Pendiente | — |
+| Manchester City – Leeds United | Manchester City gana (OFRECIDA_API_REGISTRADA) | 63.7% | 1.65 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
