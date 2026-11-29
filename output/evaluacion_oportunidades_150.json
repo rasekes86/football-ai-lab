@@ -1,1 +1,1057 @@
-{"version":"value-watchlist-0.9","generado_utc":"2026-11-29T13:45:35.726071+00:00","registradas":104,"finalizadas":72,"pendientes":32,"resultados_no_disponibles":0,"estadisticas_no_disponibles":0,"excluidas":0,"verificacion":{"resultados_verificados":72,"resultados_pendientes_o_sin_dato":32,"cuotas_api_observadas_antes_del_partido":97,"cuotas_indicativas_no_acreditadas":5,"cuotas_api_sin_prueba_temporal":2,"nota":"El marcador y la liquidación pueden estar verificados aunque la cuota sea una referencia no acreditada. Terminar el partido no demuestra retroactivamente el precio ofrecido."},"global":{"registradas":104,"evaluadas":72,"aciertos":35,"acierto_pct":48.61,"brier_medio":0.272396,"retorno_simulado_unidad":-8.699,"roi_simulado_pct":-12.08,"advertencia":"Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."},"por_tipo_cuota":{"INDICATIVA_NO_VERIFICADA":{"registradas":5,"evaluadas":5,"aciertos":3,"acierto_pct":60.0,"brier_medio":0.238804,"retorno_simulado_unidad":0.75,"roi_simulado_pct":15.0,"advertencia":"Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."},"OFRECIDA_API_REGISTRADA":{"registradas":99,"evaluadas":67,"aciertos":32,"acierto_pct":47.76,"brier_medio":0.274903,"retorno_simulado_unidad":-9.449,"roi_simulado_pct":-14.1,"advertencia":"Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."}},"por_mercado":{"Total goles":{"registradas":90,"evaluadas":61,"aciertos":28,"acierto_pct":45.9,"brier_medio":0.283424,"retorno_simulado_unidad":-10.21,"roi_simulado_pct":-16.74,"advertencia":"Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."},"Doble oportunidad":{"registradas":2,"evaluadas":2,"aciertos":0,"acierto_pct":0.0,"brier_medio":0.312433,"retorno_simulado_unidad":-2.0,"roi_simulado_pct":-100.0,"advertencia":"Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."},"Ambos marcan":{"registradas":9,"evaluadas":8,"aciertos":7,"acierto_pct":87.5,"brier_medio":0.180845,"retorno_simulado_unidad":4.511,"roi_simulado_pct":56.39,"advertencia":"Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."},"1X2":{"registradas":3,"evaluadas":1,"aciertos":0,"acierto_pct":0.0,"brier_medio":0.252064,"retorno_simulado_unidad":-1.0,"roi_simulado_pct":-100.0,"advertencia":"Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."}},"por_liga":{"Segunda División":{"registradas":22,"evaluadas":18,"aciertos":7,"acierto_pct":38.89,"brier_medio":0.238996,"retorno_simulado_unidad":-5.767,"roi_simulado_pct":-32.04,"advertencia":"Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."},"LaLiga":{"registradas":15,"evaluadas":11,"aciertos":7,"acierto_pct":63.64,"brier_medio":0.274158,"retorno_simulado_unidad":2.174,"roi_simulado_pct":19.76,"advertencia":"Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."},"Premier League":{"registradas":23,"evaluadas":9,"aciertos":3,"acierto_pct":33.33,"brier_medio":0.312667,"retorno_simulado_unidad":-3.158,"roi_simulado_pct":-35.09,"advertencia":"Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."},"Bundesliga":{"registradas":12,"evaluadas":10,"aciertos":4,"acierto_pct":40.0,"brier_medio":0.326619,"retorno_simulado_unidad":-2.649,"roi_simulado_pct":-26.49,"advertencia":"Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."},"Serie A":{"registradas":16,"evaluadas":11,"aciertos":5,"acierto_pct":45.45,"brier_medio":0.305715,"retorno_simulado_unidad":-2.077,"roi_simulado_pct":-18.88,"advertencia":"Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."},"Ligue 1":{"registradas":16,"evaluadas":13,"aciertos":9,"acierto_pct":69.23,"brier_medio":0.219369,"retorno_simulado_unidad":2.778,"roi_simulado_pct":21.37,"advertencia":"Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."}},"nota":"Las referencias sin fecha ni oferta contrastada se liquidan solo como escenario hipotético; jamás como rentabilidad o cuota real. Las selecciones quedan congeladas antes del encuentro.","seleccion_automatica":{"estado":"EVALUADO","comparaciones_recibidas":54,"partidos_con_comparaciones":4,"partidos_con_opcion_valida":0,"nuevas_automaticas":0,"partidos_ya_archivados":104,"partidos_con_adicional_archivada":104,"abstenciones_sin_opcion_valida":5,"partidos_no_evaluados_sin_api":89,"abstenciones_ya_archivadas":30,"sin_cuota_real_no_se_inventa":true,"por_liga":{"LaLiga":{"partidos_futuros":19,"partidos_con_comparaciones":1,"comparaciones_recibidas":13,"opciones_validas":0,"archivadas_automaticas":0,"ya_archivadas":4,"sin_opcion_valida":1,"no_evaluados_sin_api":14},"Segunda División":{"partidos_futuros":23,"partidos_con_comparaciones":1,"comparaciones_recibidas":13,"opciones_validas":0,"archivadas_automaticas":0,"ya_archivadas":3,"sin_opcion_valida":1,"no_evaluados_sin_api":19},"Premier League":{"partidos_futuros":29,"partidos_con_comparaciones":1,"comparaciones_recibidas":13,"opciones_validas":0,"archivadas_automaticas":0,"ya_archivadas":13,"sin_opcion_valida":2,"no_evaluados_sin_api":14},"Bundesliga":{"partidos_futuros":16,"partidos_con_comparaciones":1,"comparaciones_recibidas":15,"opciones_validas":0,"archivadas_automaticas":0,"ya_archivadas":2,"sin_opcion_valida":1,"no_evaluados_sin_api":13},"Serie A":{"partidos_futuros":19,"partidos_con_comparaciones":0,"comparaciones_recibidas":0,"opciones_validas":0,"archivadas_automaticas":0,"ya_archivadas":5,"sin_opcion_valida":0,"no_evaluados_sin_api":14},"Ligue 1":{"partidos_futuros":18,"partidos_con_comparaciones":0,"comparaciones_recibidas":0,"opciones_validas":0,"archivadas_automaticas":0,"ya_archivadas":3,"sin_opcion_valida":0,"no_evaluados_sin_api":15}},"por_partido":{"SP1|202611291730|celta|villarreal":"NO_SUPERA_FILTROS","SP1|202611292000|sociedad|sevilla":"ARCHIVADA_INMUTABLE","SP1|202611302000|espanyol|getafe":"ARCHIVADA_INMUTABLE","SP1|202612021800|sociedad|real madrid":"ARCHIVADA_INMUTABLE","SP1|202612022030|barcelona|ath madrid":"ARCHIVADA_INMUTABLE","SP1|202612042000|alaves|espanyol":"SIN_CONSULTAR","SP1|202612051515|vallecano|levante":"SIN_CONSULTAR","SP1|202612051730|villarreal|sociedad":"SIN_CONSULTAR","SP1|202612052000|barcelona|celta":"SIN_CONSULTAR","SP1|202612061300|osasuna|elche":"SIN_CONSULTAR","SP1|202612061515|ath bilbao|real madrid":"SIN_CONSULTAR","SP1|202612061730|getafe|valencia":"SIN_CONSULTAR","SP1|202612062000|ath madrid|betis":"SIN_CONSULTAR","SP1|202612072000|sevilla|malaga":"SIN_CONSULTAR","SP1|202612091900|vallecano|ath bilbao":"SIN_CONSULTAR","SP1|202612112000|elche|sevilla":"SIN_CONSULTAR","SP1|202612121300|levante|alaves":"SIN_CONSULTAR","SP1|202612121515|villarreal|vallecano":"SIN_CONSULTAR","SP1|202612121730|malaga|barcelona":"SIN_CONSULTAR","SP2|202611291515|mallorca|castellon":"ARCHIVADA_INMUTABLE","SP2|202611291730|cadiz|cordoba":"NO_SUPERA_FILTROS","SP2|202611292000|almeria|sp gijon":"ARCHIVADA_INMUTABLE","SP2|202611301930|oviedo|celta b":"ARCHIVADA_INMUTABLE","SP2|202612051300|sociedad b|leganes":"SIN_CONSULTAR","SP2|202612051515|sabadell|eibar":"SIN_CONSULTAR","SP2|202612051730|andorra|oviedo":"SIN_CONSULTAR","SP2|202612052000|tenerife|eldense":"SIN_CONSULTAR","SP2|202612061300|celta b|mallorca":"SIN_CONSULTAR","SP2|202612061515|castellon|almeria":"SIN_CONSULTAR","SP2|202612061730|ceuta|albacete":"SIN_CONSULTAR","SP2|202612061730|sp gijon|granada":"SIN_CONSULTAR","SP2|202612062000|girona|valladolid":"SIN_CONSULTAR","SP2|202612071515|burgos|cadiz":"SIN_CONSULTAR","SP2|202612071730|cordoba|las palmas":"SIN_CONSULTAR","SP2|202612092000|castellon|eibar":"SIN_CONSULTAR","SP2|202612092000|andorra|mallorca":"SIN_CONSULTAR","SP2|202612092000|granada|tenerife":"SIN_CONSULTAR","SP2|202612111930|almeria|albacete":"SIN_CONSULTAR","SP2|202612121300|leganes|ceuta":"SIN_CONSULTAR","SP2|202612121515|cadiz|sabadell":"SIN_CONSULTAR","SP2|202612121730|oviedo|sociedad b":"SIN_CONSULTAR","SP2|202612122000|las palmas|celta b":"SIN_CONSULTAR","E0|202611291405|brighton|newcastle":"ARCHIVADA_INMUTABLE","E0|202611291405|crystal palace|hull":"ARCHIVADA_INMUTABLE","E0|202611291405|fulham|bournemouth":"ARCHIVADA_INMUTABLE","E0|202611291405|sunderland|tottenham":"ARCHIVADA_INMUTABLE","E0|202611291630|arsenal|man city":"ARCHIVADA_INMUTABLE","E0|202612012000|coventry|ipswich":"ARCHIVADA_INMUTABLE","E0|202612021930|chelsea|crystal palace":"ARCHIVADA_INMUTABLE","E0|202612021930|hull|nott m forest":"SIN_CUOTAS_COMPATIBLES","E0|202612021930|liverpool|sunderland":"ARCHIVADA_INMUTABLE","E0|202612021930|man city|leeds":"ARCHIVADA_INMUTABLE","E0|202612022015|bournemouth|brighton":"ARCHIVADA_INMUTABLE","E0|202612022015|aston villa|everton":"ARCHIVADA_INMUTABLE","E0|202612022015|brentford|arsenal":"ARCHIVADA_INMUTABLE","E0|202612022015|newcastle|man united":"NO_SUPERA_FILTROS","E0|202612032000|tottenham|fulham":"ARCHIVADA_INMUTABLE","E0|202612051230|chelsea|liverpool":"SIN_CONSULTAR","E0|202612051500|bournemouth|hull":"SIN_CONSULTAR","E0|202612051500|aston villa|crystal palace":"SIN_CONSULTAR","E0|202612051500|leeds|ipswich":"SIN_CONSULTAR","E0|202612051500|man united|coventry":"SIN_CONSULTAR","E0|202612051730|nott m forest|brighton":"SIN_CONSULTAR","E0|202612052000|brentford|man city":"SIN_CONSULTAR","E0|202612061400|everton|fulham":"SIN_CONSULTAR","E0|202612061400|newcastle|sunderland":"SIN_CONSULTAR","E0|202612061630|tottenham|arsenal":"SIN_CONSULTAR","E0|202612121500|fulham|brentford":"SIN_CONSULTAR","E0|202612121500|ipswich|newcastle":"SIN_CONSULTAR","E0|202612121500|liverpool|leeds":"SIN_CONSULTAR","E0|202612121730|man city|chelsea":"SIN_CONSULTAR","D1|202611291430|freiburg|leipzig":"NO_SUPERA_FILTROS","D1|202611291630|hoffenheim|augsburg":"ARCHIVADA_INMUTABLE","D1|202611291830|dortmund|leverkusen":"ARCHIVADA_INMUTABLE","D1|202612041930|bayern munich|paderborn":"SIN_CONSULTAR","D1|202612051430|union berlin|hamburg":"SIN_CONSULTAR","D1|202612051430|leverkusen|m gladbach":"SIN_CONSULTAR","D1|202612051430|augsburg|fc koln":"SIN_CONSULTAR","D1|202612051430|leipzig|mainz":"SIN_CONSULTAR","D1|202612051430|freiburg|hoffenheim":"SIN_CONSULTAR","D1|202612051730|ein frankfurt|werder bremen":"SIN_CONSULTAR","D1|202612061430|schalke 04|dortmund":"SIN_CONSULTAR","D1|202612111930|hamburg|schalke 04":"SIN_CONSULTAR","D1|202612121430|dortmund|augsburg":"SIN_CONSULTAR","D1|202612121430|fc koln|leipzig":"SIN_CONSULTAR","D1|202612121430|stuttgart|union berlin":"SIN_CONSULTAR","D1|202612121730|m gladbach|ein frankfurt":"SIN_CONSULTAR","I1|202611291400|sassuolo|napoli":"ARCHIVADA_INMUTABLE","I1|202611291700|roma|monza":"ARCHIVADA_INMUTABLE","I1|202611291945|como|juventus":"ARCHIVADA_INMUTABLE","I1|202611301730|lecce|atalanta":"ARCHIVADA_INMUTABLE","I1|202611301945|cagliari|milan":"ARCHIVADA_INMUTABLE","I1|202612041945|bologna|roma":"SIN_CONSULTAR","I1|202612051400|monza|como":"SIN_CONSULTAR","I1|202612051700|frosinone|inter":"SIN_CONSULTAR","I1|202612051945|napoli|lecce":"SIN_CONSULTAR","I1|202612061130|genoa|torino":"SIN_CONSULTAR","I1|202612061400|lazio|atalanta":"SIN_CONSULTAR","I1|202612061700|juventus|udinese":"SIN_CONSULTAR","I1|202612061945|milan|parma":"SIN_CONSULTAR","I1|202612071730|venezia|sassuolo":"SIN_CONSULTAR","I1|202612071945|fiorentina|cagliari":"SIN_CONSULTAR","I1|202612111945|udinese|frosinone":"SIN_CONSULTAR","I1|202612121400|cagliari|venezia":"SIN_CONSULTAR","I1|202612121700|lecce|sassuolo":"SIN_CONSULTAR","I1|202612121945|como|bologna":"SIN_CONSULTAR","F1|202611291400|auxerre|marseille":"ARCHIVADA_INMUTABLE","F1|202611291615|toulouse|rennes":"ARCHIVADA_INMUTABLE","F1|202611291945|lyon|monaco":"ARCHIVADA_INMUTABLE","F1|202612041945|toulouse|paris sg":"SIN_CONSULTAR","F1|202612051615|lille|auxerre":"SIN_CONSULTAR","F1|202612051945|monaco|angers":"SIN_CONSULTAR","F1|202612051945|lens|le havre":"SIN_CONSULTAR","F1|202612051945|paris fc|le mans":"SIN_CONSULTAR","F1|202612051945|strasbourg|lorient":"SIN_CONSULTAR","F1|202612061400|troyes|lyon":"SIN_CONSULTAR","F1|202612061615|rennes|brest":"SIN_CONSULTAR","F1|202612061945|marseille|nice":"SIN_CONSULTAR","F1|202612111945|auxerre|toulouse":"SIN_CONSULTAR","F1|202612121615|paris sg|paris fc":"SIN_CONSULTAR","F1|202612121945|angers|strasbourg":"SIN_CONSULTAR","F1|202612121945|brest|troyes":"SIN_CONSULTAR","F1|202612121945|le havre|le mans":"SIN_CONSULTAR","F1|202612121945|nice|lens":"SIN_CONSULTAR"},"por_estado_adicional":{"NO_SUPERA_FILTROS":4,"ARCHIVADA_INMUTABLE":30,"SIN_CONSULTAR":89,"SIN_CUOTAS_COMPATIBLES":1},"por_partido_detalle":{"SP1|202611291730|celta|villarreal":{"estado":"NO_SUPERA_FILTROS","ultima_consulta_utc":"2026-11-29T13:44:11.964713+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":13},"SP1|202611292000|sociedad|sevilla":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-25T01:04:23.738148+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"SP1|202611302000|espanyol|getafe":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-25T21:58:35.535537+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"SP1|202612021800|sociedad|real madrid":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-27T19:39:32.585583+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"SP1|202612022030|barcelona|ath madrid":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-28T02:57:17.120237+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"SP1|202612042000|alaves|espanyol":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP1|202612051515|vallecano|levante":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP1|202612051730|villarreal|sociedad":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP1|202612052000|barcelona|celta":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP1|202612061300|osasuna|elche":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP1|202612061515|ath bilbao|real madrid":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP1|202612061730|getafe|valencia":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP1|202612062000|ath madrid|betis":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP1|202612072000|sevilla|malaga":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP1|202612091900|vallecano|ath bilbao":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP1|202612112000|elche|sevilla":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP1|202612121300|levante|alaves":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP1|202612121515|villarreal|vallecano":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP1|202612121730|malaga|barcelona":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP2|202611291515|mallorca|castellon":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-24T15:16:26.194964+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"SP2|202611291730|cadiz|cordoba":{"estado":"NO_SUPERA_FILTROS","ultima_consulta_utc":"2026-11-29T13:44:21.563032+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":13},"SP2|202611292000|almeria|sp gijon":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-25T01:04:39.690810+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"SP2|202611301930|oviedo|celta b":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-26T14:20:46.014064+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"SP2|202612051300|sociedad b|leganes":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP2|202612051515|sabadell|eibar":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP2|202612051730|andorra|oviedo":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP2|202612052000|tenerife|eldense":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP2|202612061300|celta b|mallorca":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP2|202612061515|castellon|almeria":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP2|202612061730|ceuta|albacete":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP2|202612061730|sp gijon|granada":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP2|202612062000|girona|valladolid":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP2|202612071515|burgos|cadiz":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP2|202612071730|cordoba|las palmas":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP2|202612092000|castellon|eibar":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP2|202612092000|andorra|mallorca":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP2|202612092000|granada|tenerife":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP2|202612111930|almeria|albacete":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP2|202612121300|leganes|ceuta":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP2|202612121515|cadiz|sabadell":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP2|202612121730|oviedo|sociedad b":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"SP2|202612122000|las palmas|celta b":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"E0|202611291405|brighton|newcastle":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-24T15:14:08.961396+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"E0|202611291405|crystal palace|hull":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-24T15:16:13.442465+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"E0|202611291405|fulham|bournemouth":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-24T15:16:29.447799+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"E0|202611291405|sunderland|tottenham":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-24T18:54:40.133801+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"E0|202611291630|arsenal|man city":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-24T18:54:56.120077+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"E0|202612012000|coventry|ipswich":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-26T23:17:48.969349+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"E0|202612021930|chelsea|crystal palace":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-27T19:39:16.575779+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"E0|202612021930|hull|nott m forest":{"estado":"SIN_CUOTAS_COMPATIBLES","ultima_consulta_utc":"2026-11-29T13:44:08.747454+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"E0|202612021930|liverpool|sunderland":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-28T13:31:40.508282+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"E0|202612021930|man city|leeds":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-29T03:16:00.486136+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"E0|202612022015|bournemouth|brighton":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-28T02:57:39.785518+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"E0|202612022015|aston villa|everton":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-28T02:57:20.315773+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"E0|202612022015|brentford|arsenal":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-28T13:31:59.641100+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"E0|202612022015|newcastle|man united":{"estado":"NO_SUPERA_FILTROS","ultima_consulta_utc":"2026-11-29T13:44:15.188969+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":13},"E0|202612032000|tottenham|fulham":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-28T21:52:54.384171+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"E0|202612051230|chelsea|liverpool":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"E0|202612051500|bournemouth|hull":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"E0|202612051500|aston villa|crystal palace":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"E0|202612051500|leeds|ipswich":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"E0|202612051500|man united|coventry":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"E0|202612051730|nott m forest|brighton":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"E0|202612052000|brentford|man city":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"E0|202612061400|everton|fulham":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"E0|202612061400|newcastle|sunderland":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"E0|202612061630|tottenham|arsenal":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"E0|202612121500|fulham|brentford":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"E0|202612121500|ipswich|newcastle":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"E0|202612121500|liverpool|leeds":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"E0|202612121730|man city|chelsea":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"D1|202611291430|freiburg|leipzig":{"estado":"NO_SUPERA_FILTROS","ultima_consulta_utc":"2026-11-29T13:44:18.376340+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":15},"D1|202611291630|hoffenheim|augsburg":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-26T14:20:52.377443+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"D1|202611291830|dortmund|leverkusen":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-24T18:54:59.136552+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"D1|202612041930|bayern munich|paderborn":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"D1|202612051430|union berlin|hamburg":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"D1|202612051430|leverkusen|m gladbach":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"D1|202612051430|augsburg|fc koln":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"D1|202612051430|leipzig|mainz":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"D1|202612051430|freiburg|hoffenheim":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"D1|202612051730|ein frankfurt|werder bremen":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"D1|202612061430|schalke 04|dortmund":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"D1|202612111930|hamburg|schalke 04":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"D1|202612121430|dortmund|augsburg":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"D1|202612121430|fc koln|leipzig":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"D1|202612121430|stuttgart|union berlin":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"D1|202612121730|m gladbach|ein frankfurt":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"I1|202611291400|sassuolo|napoli":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-24T15:16:19.847685+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"I1|202611291700|roma|monza":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-24T18:54:46.345086+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"I1|202611291945|como|juventus":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-25T01:04:33.381974+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"I1|202611301730|lecce|atalanta":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-25T17:59:21.694486+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"I1|202611301945|cagliari|milan":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-25T21:58:42.216540+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"I1|202612041945|bologna|roma":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"I1|202612051400|monza|como":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"I1|202612051700|frosinone|inter":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"I1|202612051945|napoli|lecce":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"I1|202612061130|genoa|torino":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"I1|202612061400|lazio|atalanta":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"I1|202612061700|juventus|udinese":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"I1|202612061945|milan|parma":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"I1|202612071730|venezia|sassuolo":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"I1|202612071945|fiorentina|cagliari":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"I1|202612111945|udinese|frosinone":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"I1|202612121400|cagliari|venezia":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"I1|202612121700|lecce|sassuolo":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"I1|202612121945|como|bologna":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"F1|202611291400|auxerre|marseille":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-25T01:04:36.547476+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"F1|202611291615|toulouse|rennes":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-25T14:53:15.666579+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"F1|202611291945|lyon|monaco":{"estado":"ARCHIVADA_INMUTABLE","ultima_consulta_utc":"2026-11-25T11:43:01.736744+00:00","partido_consultado":true,"comparaciones_ultima_ejecucion":0},"F1|202612041945|toulouse|paris sg":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"F1|202612051615|lille|auxerre":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"F1|202612051945|monaco|angers":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"F1|202612051945|lens|le havre":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"F1|202612051945|paris fc|le mans":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"F1|202612051945|strasbourg|lorient":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"F1|202612061400|troyes|lyon":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"F1|202612061615|rennes|brest":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"F1|202612061945|marseille|nice":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"F1|202612111945|auxerre|toulouse":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"F1|202612121615|paris sg|paris fc":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"F1|202612121945|angers|strasbourg":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"F1|202612121945|brest|troyes":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"F1|202612121945|le havre|le mans":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0},"F1|202612121945|nice|lens":{"estado":"SIN_CONSULTAR","ultima_consulta_utc":null,"partido_consultado":false,"comparaciones_ultima_ejecucion":0}},"reglas":{"maximo_por_partido":1,"cuota_decimal_estrictamente_mayor_que":1.5,"probabilidad_minima":0.5,"ev_teorico_estrictamente_mayor_que":0.03,"antiguedad_maxima_horas":6,"top3_original":"Archivo inmutable; si la adicional repite mercado y seleccion, se excluye del Top 3 activo (2+1)","historico":"Primera adicional valida archivada antes del inicio; inmutable salvo revisión excepcional del usuario antes del encuentro","orden_seleccion":"Mayor probabilidad del modelo entre cuotas verificadas >1,50 y EV>3%, con calidad mínima","calibracion":"NO_CALIBRADA: muestra prospectiva insuficiente; no confundir probabilidad estimada con acierto probado"},"advertencia":"La ordenación prioriza probabilidad estimada, no calibrada prospectivamente. El valor esperado usa probabilidades experimentales no calibradas. Las cuotas son observaciones prepartido, no ofertas ejecutadas. No existe ventaja economica demostrada."}}
+{
+  "version": "value-watchlist-0.9",
+  "generado_utc": "2026-11-29T16:15:57.238282+00:00",
+  "registradas": 104,
+  "finalizadas": 80,
+  "pendientes": 24,
+  "resultados_no_disponibles": 0,
+  "estadisticas_no_disponibles": 0,
+  "excluidas": 0,
+  "verificacion": {
+    "resultados_verificados": 80,
+    "resultados_pendientes_o_sin_dato": 24,
+    "cuotas_api_observadas_antes_del_partido": 97,
+    "cuotas_indicativas_no_acreditadas": 5,
+    "cuotas_api_sin_prueba_temporal": 2,
+    "nota": "El marcador y la liquidación pueden estar verificados aunque la cuota sea una referencia no acreditada. Terminar el partido no demuestra retroactivamente el precio ofrecido."
+  },
+  "global": {
+    "registradas": 104,
+    "evaluadas": 80,
+    "aciertos": 41,
+    "acierto_pct": 51.25,
+    "brier_medio": 0.259949,
+    "retorno_simulado_unidad": -6.673,
+    "roi_simulado_pct": -8.34,
+    "advertencia": "Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."
+  },
+  "por_tipo_cuota": {
+    "INDICATIVA_NO_VERIFICADA": {
+      "registradas": 5,
+      "evaluadas": 5,
+      "aciertos": 3,
+      "acierto_pct": 60.0,
+      "brier_medio": 0.238804,
+      "retorno_simulado_unidad": 0.75,
+      "roi_simulado_pct": 15.0,
+      "advertencia": "Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."
+    },
+    "OFRECIDA_API_REGISTRADA": {
+      "registradas": 99,
+      "evaluadas": 75,
+      "aciertos": 38,
+      "acierto_pct": 50.67,
+      "brier_medio": 0.261358,
+      "retorno_simulado_unidad": -7.423,
+      "roi_simulado_pct": -9.9,
+      "advertencia": "Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."
+    }
+  },
+  "por_mercado": {
+    "Total goles": {
+      "registradas": 90,
+      "evaluadas": 68,
+      "aciertos": 33,
+      "acierto_pct": 48.53,
+      "brier_medio": 0.269529,
+      "retorno_simulado_unidad": -8.851,
+      "roi_simulado_pct": -13.02,
+      "advertencia": "Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."
+    },
+    "Doble oportunidad": {
+      "registradas": 2,
+      "evaluadas": 2,
+      "aciertos": 0,
+      "acierto_pct": 0.0,
+      "brier_medio": 0.312433,
+      "retorno_simulado_unidad": -2.0,
+      "roi_simulado_pct": -100.0,
+      "advertencia": "Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."
+    },
+    "Ambos marcan": {
+      "registradas": 9,
+      "evaluadas": 9,
+      "aciertos": 8,
+      "acierto_pct": 88.89,
+      "brier_medio": 0.176776,
+      "retorno_simulado_unidad": 5.178,
+      "roi_simulado_pct": 57.53,
+      "advertencia": "Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."
+    },
+    "1X2": {
+      "registradas": 3,
+      "evaluadas": 1,
+      "aciertos": 0,
+      "acierto_pct": 0.0,
+      "brier_medio": 0.252064,
+      "retorno_simulado_unidad": -1.0,
+      "roi_simulado_pct": -100.0,
+      "advertencia": "Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."
+    }
+  },
+  "por_liga": {
+    "Segunda División": {
+      "registradas": 22,
+      "evaluadas": 19,
+      "aciertos": 7,
+      "acierto_pct": 36.84,
+      "brier_medio": 0.239654,
+      "retorno_simulado_unidad": -6.767,
+      "roi_simulado_pct": -35.62,
+      "advertencia": "Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."
+    },
+    "LaLiga": {
+      "registradas": 15,
+      "evaluadas": 11,
+      "aciertos": 7,
+      "acierto_pct": 63.64,
+      "brier_medio": 0.274158,
+      "retorno_simulado_unidad": 2.174,
+      "roi_simulado_pct": 19.76,
+      "advertencia": "Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."
+    },
+    "Premier League": {
+      "registradas": 23,
+      "evaluadas": 14,
+      "aciertos": 7,
+      "acierto_pct": 50.0,
+      "brier_medio": 0.257602,
+      "retorno_simulado_unidad": -1.318,
+      "roi_simulado_pct": -9.41,
+      "advertencia": "Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."
+    },
+    "Bundesliga": {
+      "registradas": 12,
+      "evaluadas": 10,
+      "aciertos": 4,
+      "acierto_pct": 40.0,
+      "brier_medio": 0.326619,
+      "retorno_simulado_unidad": -2.649,
+      "roi_simulado_pct": -26.49,
+      "advertencia": "Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."
+    },
+    "Serie A": {
+      "registradas": 16,
+      "evaluadas": 12,
+      "aciertos": 6,
+      "acierto_pct": 50.0,
+      "brier_medio": 0.287955,
+      "retorno_simulado_unidad": -1.462,
+      "roi_simulado_pct": -12.18,
+      "advertencia": "Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."
+    },
+    "Ligue 1": {
+      "registradas": 16,
+      "evaluadas": 14,
+      "aciertos": 10,
+      "acierto_pct": 71.43,
+      "brier_medio": 0.207048,
+      "retorno_simulado_unidad": 3.349,
+      "roi_simulado_pct": 23.92,
+      "advertencia": "Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."
+    }
+  },
+  "nota": "Las referencias sin fecha ni oferta contrastada se liquidan solo como escenario hipotético; jamás como rentabilidad o cuota real. Las selecciones quedan congeladas antes del encuentro.",
+  "seleccion_automatica": {
+    "estado": "EVALUADO",
+    "comparaciones_recibidas": 39,
+    "partidos_con_comparaciones": 3,
+    "partidos_con_opcion_valida": 0,
+    "nuevas_automaticas": 0,
+    "partidos_ya_archivados": 104,
+    "partidos_con_adicional_archivada": 104,
+    "abstenciones_sin_opcion_valida": 4,
+    "partidos_no_evaluados_sin_api": 89,
+    "abstenciones_ya_archivadas": 22,
+    "sin_cuota_real_no_se_inventa": true,
+    "por_liga": {
+      "LaLiga": {
+        "partidos_futuros": 19,
+        "partidos_con_comparaciones": 1,
+        "comparaciones_recibidas": 13,
+        "opciones_validas": 0,
+        "archivadas_automaticas": 0,
+        "ya_archivadas": 4,
+        "sin_opcion_valida": 1,
+        "no_evaluados_sin_api": 14
+      },
+      "Segunda División": {
+        "partidos_futuros": 22,
+        "partidos_con_comparaciones": 1,
+        "comparaciones_recibidas": 13,
+        "opciones_validas": 0,
+        "archivadas_automaticas": 0,
+        "ya_archivadas": 2,
+        "sin_opcion_valida": 1,
+        "no_evaluados_sin_api": 19
+      },
+      "Premier League": {
+        "partidos_futuros": 25,
+        "partidos_con_comparaciones": 1,
+        "comparaciones_recibidas": 13,
+        "opciones_validas": 0,
+        "archivadas_automaticas": 0,
+        "ya_archivadas": 9,
+        "sin_opcion_valida": 2,
+        "no_evaluados_sin_api": 14
+      },
+      "Bundesliga": {
+        "partidos_futuros": 15,
+        "partidos_con_comparaciones": 0,
+        "comparaciones_recibidas": 0,
+        "opciones_validas": 0,
+        "archivadas_automaticas": 0,
+        "ya_archivadas": 2,
+        "sin_opcion_valida": 0,
+        "no_evaluados_sin_api": 13
+      },
+      "Serie A": {
+        "partidos_futuros": 18,
+        "partidos_con_comparaciones": 0,
+        "comparaciones_recibidas": 0,
+        "opciones_validas": 0,
+        "archivadas_automaticas": 0,
+        "ya_archivadas": 4,
+        "sin_opcion_valida": 0,
+        "no_evaluados_sin_api": 14
+      },
+      "Ligue 1": {
+        "partidos_futuros": 16,
+        "partidos_con_comparaciones": 0,
+        "comparaciones_recibidas": 0,
+        "opciones_validas": 0,
+        "archivadas_automaticas": 0,
+        "ya_archivadas": 1,
+        "sin_opcion_valida": 0,
+        "no_evaluados_sin_api": 15
+      }
+    },
+    "por_partido": {
+      "SP1|202611291730|celta|villarreal": "NO_SUPERA_FILTROS",
+      "SP1|202611292000|sociedad|sevilla": "ARCHIVADA_INMUTABLE",
+      "SP1|202611302000|espanyol|getafe": "ARCHIVADA_INMUTABLE",
+      "SP1|202612021800|sociedad|real madrid": "ARCHIVADA_INMUTABLE",
+      "SP1|202612022030|barcelona|ath madrid": "ARCHIVADA_INMUTABLE",
+      "SP1|202612042000|alaves|espanyol": "SIN_CONSULTAR",
+      "SP1|202612051515|vallecano|levante": "SIN_CONSULTAR",
+      "SP1|202612051730|villarreal|sociedad": "SIN_CONSULTAR",
+      "SP1|202612052000|barcelona|celta": "SIN_CONSULTAR",
+      "SP1|202612061300|osasuna|elche": "SIN_CONSULTAR",
+      "SP1|202612061515|ath bilbao|real madrid": "SIN_CONSULTAR",
+      "SP1|202612061730|getafe|valencia": "SIN_CONSULTAR",
+      "SP1|202612062000|ath madrid|betis": "SIN_CONSULTAR",
+      "SP1|202612072000|sevilla|malaga": "SIN_CONSULTAR",
+      "SP1|202612091900|vallecano|ath bilbao": "SIN_CONSULTAR",
+      "SP1|202612112000|elche|sevilla": "SIN_CONSULTAR",
+      "SP1|202612121300|levante|alaves": "SIN_CONSULTAR",
+      "SP1|202612121515|villarreal|vallecano": "SIN_CONSULTAR",
+      "SP1|202612121730|malaga|barcelona": "SIN_CONSULTAR",
+      "SP2|202611291730|cadiz|cordoba": "NO_SUPERA_FILTROS",
+      "SP2|202611292000|almeria|sp gijon": "ARCHIVADA_INMUTABLE",
+      "SP2|202611301930|oviedo|celta b": "ARCHIVADA_INMUTABLE",
+      "SP2|202612051300|sociedad b|leganes": "SIN_CONSULTAR",
+      "SP2|202612051515|sabadell|eibar": "SIN_CONSULTAR",
+      "SP2|202612051730|andorra|oviedo": "SIN_CONSULTAR",
+      "SP2|202612052000|tenerife|eldense": "SIN_CONSULTAR",
+      "SP2|202612061300|celta b|mallorca": "SIN_CONSULTAR",
+      "SP2|202612061515|castellon|almeria": "SIN_CONSULTAR",
+      "SP2|202612061730|ceuta|albacete": "SIN_CONSULTAR",
+      "SP2|202612061730|sp gijon|granada": "SIN_CONSULTAR",
+      "SP2|202612062000|girona|valladolid": "SIN_CONSULTAR",
+      "SP2|202612071515|burgos|cadiz": "SIN_CONSULTAR",
+      "SP2|202612071730|cordoba|las palmas": "SIN_CONSULTAR",
+      "SP2|202612092000|castellon|eibar": "SIN_CONSULTAR",
+      "SP2|202612092000|andorra|mallorca": "SIN_CONSULTAR",
+      "SP2|202612092000|granada|tenerife": "SIN_CONSULTAR",
+      "SP2|202612111930|almeria|albacete": "SIN_CONSULTAR",
+      "SP2|202612121300|leganes|ceuta": "SIN_CONSULTAR",
+      "SP2|202612121515|cadiz|sabadell": "SIN_CONSULTAR",
+      "SP2|202612121730|oviedo|sociedad b": "SIN_CONSULTAR",
+      "SP2|202612122000|las palmas|celta b": "SIN_CONSULTAR",
+      "E0|202611291630|arsenal|man city": "ARCHIVADA_INMUTABLE",
+      "E0|202612012000|coventry|ipswich": "ARCHIVADA_INMUTABLE",
+      "E0|202612021930|chelsea|crystal palace": "ARCHIVADA_INMUTABLE",
+      "E0|202612021930|hull|nott m forest": "SIN_CUOTAS_COMPATIBLES",
+      "E0|202612021930|liverpool|sunderland": "ARCHIVADA_INMUTABLE",
+      "E0|202612021930|man city|leeds": "ARCHIVADA_INMUTABLE",
+      "E0|202612022015|bournemouth|brighton": "ARCHIVADA_INMUTABLE",
+      "E0|202612022015|aston villa|everton": "ARCHIVADA_INMUTABLE",
+      "E0|202612022015|brentford|arsenal": "ARCHIVADA_INMUTABLE",
+      "E0|202612022015|newcastle|man united": "NO_SUPERA_FILTROS",
+      "E0|202612032000|tottenham|fulham": "ARCHIVADA_INMUTABLE",
+      "E0|202612051230|chelsea|liverpool": "SIN_CONSULTAR",
+      "E0|202612051500|bournemouth|hull": "SIN_CONSULTAR",
+      "E0|202612051500|aston villa|crystal palace": "SIN_CONSULTAR",
+      "E0|202612051500|leeds|ipswich": "SIN_CONSULTAR",
+      "E0|202612051500|man united|coventry": "SIN_CONSULTAR",
+      "E0|202612051730|nott m forest|brighton": "SIN_CONSULTAR",
+      "E0|202612052000|brentford|man city": "SIN_CONSULTAR",
+      "E0|202612061400|everton|fulham": "SIN_CONSULTAR",
+      "E0|202612061400|newcastle|sunderland": "SIN_CONSULTAR",
+      "E0|202612061630|tottenham|arsenal": "SIN_CONSULTAR",
+      "E0|202612121500|fulham|brentford": "SIN_CONSULTAR",
+      "E0|202612121500|ipswich|newcastle": "SIN_CONSULTAR",
+      "E0|202612121500|liverpool|leeds": "SIN_CONSULTAR",
+      "E0|202612121730|man city|chelsea": "SIN_CONSULTAR",
+      "D1|202611291630|hoffenheim|augsburg": "ARCHIVADA_INMUTABLE",
+      "D1|202611291830|dortmund|leverkusen": "ARCHIVADA_INMUTABLE",
+      "D1|202612041930|bayern munich|paderborn": "SIN_CONSULTAR",
+      "D1|202612051430|union berlin|hamburg": "SIN_CONSULTAR",
+      "D1|202612051430|leverkusen|m gladbach": "SIN_CONSULTAR",
+      "D1|202612051430|augsburg|fc koln": "SIN_CONSULTAR",
+      "D1|202612051430|leipzig|mainz": "SIN_CONSULTAR",
+      "D1|202612051430|freiburg|hoffenheim": "SIN_CONSULTAR",
+      "D1|202612051730|ein frankfurt|werder bremen": "SIN_CONSULTAR",
+      "D1|202612061430|schalke 04|dortmund": "SIN_CONSULTAR",
+      "D1|202612111930|hamburg|schalke 04": "SIN_CONSULTAR",
+      "D1|202612121430|dortmund|augsburg": "SIN_CONSULTAR",
+      "D1|202612121430|fc koln|leipzig": "SIN_CONSULTAR",
+      "D1|202612121430|stuttgart|union berlin": "SIN_CONSULTAR",
+      "D1|202612121730|m gladbach|ein frankfurt": "SIN_CONSULTAR",
+      "I1|202611291700|roma|monza": "ARCHIVADA_INMUTABLE",
+      "I1|202611291945|como|juventus": "ARCHIVADA_INMUTABLE",
+      "I1|202611301730|lecce|atalanta": "ARCHIVADA_INMUTABLE",
+      "I1|202611301945|cagliari|milan": "ARCHIVADA_INMUTABLE",
+      "I1|202612041945|bologna|roma": "SIN_CONSULTAR",
+      "I1|202612051400|monza|como": "SIN_CONSULTAR",
+      "I1|202612051700|frosinone|inter": "SIN_CONSULTAR",
+      "I1|202612051945|napoli|lecce": "SIN_CONSULTAR",
+      "I1|202612061130|genoa|torino": "SIN_CONSULTAR",
+      "I1|202612061400|lazio|atalanta": "SIN_CONSULTAR",
+      "I1|202612061700|juventus|udinese": "SIN_CONSULTAR",
+      "I1|202612061945|milan|parma": "SIN_CONSULTAR",
+      "I1|202612071730|venezia|sassuolo": "SIN_CONSULTAR",
+      "I1|202612071945|fiorentina|cagliari": "SIN_CONSULTAR",
+      "I1|202612111945|udinese|frosinone": "SIN_CONSULTAR",
+      "I1|202612121400|cagliari|venezia": "SIN_CONSULTAR",
+      "I1|202612121700|lecce|sassuolo": "SIN_CONSULTAR",
+      "I1|202612121945|como|bologna": "SIN_CONSULTAR",
+      "F1|202611291945|lyon|monaco": "ARCHIVADA_INMUTABLE",
+      "F1|202612041945|toulouse|paris sg": "SIN_CONSULTAR",
+      "F1|202612051615|lille|auxerre": "SIN_CONSULTAR",
+      "F1|202612051945|monaco|angers": "SIN_CONSULTAR",
+      "F1|202612051945|lens|le havre": "SIN_CONSULTAR",
+      "F1|202612051945|paris fc|le mans": "SIN_CONSULTAR",
+      "F1|202612051945|strasbourg|lorient": "SIN_CONSULTAR",
+      "F1|202612061400|troyes|lyon": "SIN_CONSULTAR",
+      "F1|202612061615|rennes|brest": "SIN_CONSULTAR",
+      "F1|202612061945|marseille|nice": "SIN_CONSULTAR",
+      "F1|202612111945|auxerre|toulouse": "SIN_CONSULTAR",
+      "F1|202612121615|paris sg|paris fc": "SIN_CONSULTAR",
+      "F1|202612121945|angers|strasbourg": "SIN_CONSULTAR",
+      "F1|202612121945|brest|troyes": "SIN_CONSULTAR",
+      "F1|202612121945|le havre|le mans": "SIN_CONSULTAR",
+      "F1|202612121945|nice|lens": "SIN_CONSULTAR"
+    },
+    "por_estado_adicional": {
+      "NO_SUPERA_FILTROS": 3,
+      "ARCHIVADA_INMUTABLE": 22,
+      "SIN_CONSULTAR": 89,
+      "SIN_CUOTAS_COMPATIBLES": 1
+    },
+    "por_partido_detalle": {
+      "SP1|202611291730|celta|villarreal": {
+        "estado": "NO_SUPERA_FILTROS",
+        "ultima_consulta_utc": "2026-11-29T13:44:11.964713+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 13
+      },
+      "SP1|202611292000|sociedad|sevilla": {
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-11-25T01:04:23.738148+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP1|202611302000|espanyol|getafe": {
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-11-25T21:58:35.535537+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP1|202612021800|sociedad|real madrid": {
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-11-27T19:39:32.585583+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP1|202612022030|barcelona|ath madrid": {
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-11-28T02:57:17.120237+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP1|202612042000|alaves|espanyol": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP1|202612051515|vallecano|levante": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP1|202612051730|villarreal|sociedad": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP1|202612052000|barcelona|celta": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP1|202612061300|osasuna|elche": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP1|202612061515|ath bilbao|real madrid": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP1|202612061730|getafe|valencia": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP1|202612062000|ath madrid|betis": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP1|202612072000|sevilla|malaga": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP1|202612091900|vallecano|ath bilbao": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP1|202612112000|elche|sevilla": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP1|202612121300|levante|alaves": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP1|202612121515|villarreal|vallecano": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP1|202612121730|malaga|barcelona": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP2|202611291730|cadiz|cordoba": {
+        "estado": "NO_SUPERA_FILTROS",
+        "ultima_consulta_utc": "2026-11-29T13:44:21.563032+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 13
+      },
+      "SP2|202611292000|almeria|sp gijon": {
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-11-25T01:04:39.690810+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP2|202611301930|oviedo|celta b": {
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-11-26T14:20:46.014064+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP2|202612051300|sociedad b|leganes": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP2|202612051515|sabadell|eibar": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP2|202612051730|andorra|oviedo": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP2|202612052000|tenerife|eldense": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP2|202612061300|celta b|mallorca": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP2|202612061515|castellon|almeria": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP2|202612061730|ceuta|albacete": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP2|202612061730|sp gijon|granada": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP2|202612062000|girona|valladolid": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP2|202612071515|burgos|cadiz": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP2|202612071730|cordoba|las palmas": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP2|202612092000|castellon|eibar": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP2|202612092000|andorra|mallorca": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP2|202612092000|granada|tenerife": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP2|202612111930|almeria|albacete": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP2|202612121300|leganes|ceuta": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP2|202612121515|cadiz|sabadell": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP2|202612121730|oviedo|sociedad b": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "SP2|202612122000|las palmas|celta b": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202611291630|arsenal|man city": {
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-11-24T18:54:56.120077+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612012000|coventry|ipswich": {
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-11-26T23:17:48.969349+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612021930|chelsea|crystal palace": {
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-11-27T19:39:16.575779+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612021930|hull|nott m forest": {
+        "estado": "SIN_CUOTAS_COMPATIBLES",
+        "ultima_consulta_utc": "2026-11-29T13:44:08.747454+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612021930|liverpool|sunderland": {
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-11-28T13:31:40.508282+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612021930|man city|leeds": {
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-11-29T03:16:00.486136+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612022015|bournemouth|brighton": {
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-11-28T02:57:39.785518+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612022015|aston villa|everton": {
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-11-28T02:57:20.315773+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612022015|brentford|arsenal": {
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-11-28T13:31:59.641100+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612022015|newcastle|man united": {
+        "estado": "NO_SUPERA_FILTROS",
+        "ultima_consulta_utc": "2026-11-29T13:44:15.188969+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 13
+      },
+      "E0|202612032000|tottenham|fulham": {
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-11-28T21:52:54.384171+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612051230|chelsea|liverpool": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612051500|bournemouth|hull": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612051500|aston villa|crystal palace": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612051500|leeds|ipswich": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612051500|man united|coventry": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612051730|nott m forest|brighton": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612052000|brentford|man city": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612061400|everton|fulham": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612061400|newcastle|sunderland": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612061630|tottenham|arsenal": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612121500|fulham|brentford": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612121500|ipswich|newcastle": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612121500|liverpool|leeds": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "E0|202612121730|man city|chelsea": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "D1|202611291630|hoffenheim|augsburg": {
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-11-26T14:20:52.377443+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "D1|202611291830|dortmund|leverkusen": {
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-11-24T18:54:59.136552+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "D1|202612041930|bayern munich|paderborn": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "D1|202612051430|union berlin|hamburg": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "D1|202612051430|leverkusen|m gladbach": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "D1|202612051430|augsburg|fc koln": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "D1|202612051430|leipzig|mainz": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "D1|202612051430|freiburg|hoffenheim": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "D1|202612051730|ein frankfurt|werder bremen": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "D1|202612061430|schalke 04|dortmund": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "D1|202612111930|hamburg|schalke 04": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "D1|202612121430|dortmund|augsburg": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "D1|202612121430|fc koln|leipzig": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "D1|202612121430|stuttgart|union berlin": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "D1|202612121730|m gladbach|ein frankfurt": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "I1|202611291700|roma|monza": {
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-11-24T18:54:46.345086+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "I1|202611291945|como|juventus": {
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-11-25T01:04:33.381974+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "I1|202611301730|lecce|atalanta": {
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-11-25T17:59:21.694486+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "I1|202611301945|cagliari|milan": {
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-11-25T21:58:42.216540+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "I1|202612041945|bologna|roma": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "I1|202612051400|monza|como": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "I1|202612051700|frosinone|inter": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "I1|202612051945|napoli|lecce": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "I1|202612061130|genoa|torino": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "I1|202612061400|lazio|atalanta": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "I1|202612061700|juventus|udinese": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "I1|202612061945|milan|parma": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "I1|202612071730|venezia|sassuolo": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "I1|202612071945|fiorentina|cagliari": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "I1|202612111945|udinese|frosinone": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "I1|202612121400|cagliari|venezia": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "I1|202612121700|lecce|sassuolo": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "I1|202612121945|como|bologna": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "F1|202611291945|lyon|monaco": {
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-11-25T11:43:01.736744+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "F1|202612041945|toulouse|paris sg": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "F1|202612051615|lille|auxerre": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "F1|202612051945|monaco|angers": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "F1|202612051945|lens|le havre": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "F1|202612051945|paris fc|le mans": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "F1|202612051945|strasbourg|lorient": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "F1|202612061400|troyes|lyon": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "F1|202612061615|rennes|brest": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "F1|202612061945|marseille|nice": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "F1|202612111945|auxerre|toulouse": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "F1|202612121615|paris sg|paris fc": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "F1|202612121945|angers|strasbourg": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "F1|202612121945|brest|troyes": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "F1|202612121945|le havre|le mans": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      },
+      "F1|202612121945|nice|lens": {
+        "estado": "SIN_CONSULTAR",
+        "ultima_consulta_utc": null,
+        "partido_consultado": false,
+        "comparaciones_ultima_ejecucion": 0
+      }
+    },
+    "reglas": {
+      "maximo_por_partido": 1,
+      "cuota_decimal_estrictamente_mayor_que": 1.5,
+      "probabilidad_minima": 0.5,
+      "ev_teorico_estrictamente_mayor_que": 0.03,
+      "antiguedad_maxima_horas": 6,
+      "top3_original": "Archivo inmutable; si la adicional repite mercado y seleccion, se excluye del Top 3 activo (2+1)",
+      "historico": "Primera adicional valida archivada antes del inicio; inmutable salvo revisión excepcional del usuario antes del encuentro",
+      "orden_seleccion": "Mayor probabilidad del modelo entre cuotas verificadas >1,50 y EV>3%, con calidad mínima",
+      "calibracion": "NO_CALIBRADA: muestra prospectiva insuficiente; no confundir probabilidad estimada con acierto probado"
+    },
+    "advertencia": "La ordenación prioriza probabilidad estimada, no calibrada prospectivamente. El valor esperado usa probabilidades experimentales no calibradas. Las cuotas son observaciones prepartido, no ofertas ejecutadas. No existe ventaja economica demostrada."
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-11-29T13:42:45.205633+00:00",
+  "timestamp_utc": "2026-11-29T16:15:57.238282+00:00",
   "fuente": "sports-skills / Machina Sports",
   "estado": "PARCIAL",
   "clasificaciones": {
@@ -16,7 +16,7 @@
           "nombre": "Brighton & Hove Albion",
           "posicion": 2,
           "puntos": 22,
-          "jugados": 11
+          "jugados": 12
         },
         {
           "nombre": "Manchester City",
@@ -27,44 +27,44 @@
         {
           "nombre": "Liverpool",
           "posicion": 4,
-          "puntos": 21,
-          "jugados": 11
-        },
-        {
-          "nombre": "Brentford",
-          "posicion": 5,
-          "puntos": 20,
+          "puntos": 22,
           "jugados": 12
         },
         {
-          "nombre": "Leeds United",
+          "nombre": "AFC Bournemouth",
+          "posicion": 5,
+          "puntos": 21,
+          "jugados": 12
+        },
+        {
+          "nombre": "Brentford",
           "posicion": 6,
           "puntos": 20,
           "jugados": 12
         },
         {
-          "nombre": "AFC Bournemouth",
+          "nombre": "Leeds United",
           "posicion": 7,
-          "puntos": 18,
-          "jugados": 11
+          "puntos": 20,
+          "jugados": 12
         },
         {
-          "nombre": "Chelsea",
+          "nombre": "Tottenham Hotspur",
           "posicion": 8,
-          "puntos": 16,
+          "puntos": 18,
+          "jugados": 12
+        },
+        {
+          "nombre": "Hull City",
+          "posicion": 9,
+          "puntos": 17,
           "jugados": 12
         },
         {
           "nombre": "Everton",
-          "posicion": 9,
-          "puntos": 16,
-          "jugados": 11
-        },
-        {
-          "nombre": "Tottenham Hotspur",
           "posicion": 10,
-          "puntos": 15,
-          "jugados": 11
+          "puntos": 17,
+          "jugados": 12
         }
       ]
     },
@@ -126,10 +126,10 @@
           "jugados": 13
         },
         {
-          "nombre": "Villarreal",
+          "nombre": "Osasuna",
           "posicion": 10,
-          "puntos": 15,
-          "jugados": 13
+          "puntos": 16,
+          "jugados": 14
         }
       ]
     },
@@ -244,16 +244,16 @@
           "jugados": 12
         },
         {
-          "nombre": "Bologna",
+          "nombre": "Napoli",
           "posicion": 8,
           "puntos": 19,
           "jugados": 13
         },
         {
-          "nombre": "Napoli",
+          "nombre": "Bologna",
           "posicion": 9,
-          "puntos": 18,
-          "jugados": 12
+          "puntos": 19,
+          "jugados": 13
         },
         {
           "nombre": "Cagliari",
@@ -279,34 +279,34 @@
           "jugados": 12
         },
         {
-          "nombre": "Brest",
+          "nombre": "Marseille",
           "posicion": 3,
           "puntos": 21,
           "jugados": 12
         },
         {
-          "nombre": "Lille",
+          "nombre": "Brest",
           "posicion": 4,
           "puntos": 21,
           "jugados": 12
         },
         {
-          "nombre": "Lyon",
+          "nombre": "Lille",
           "posicion": 5,
+          "puntos": 21,
+          "jugados": 12
+        },
+        {
+          "nombre": "Lyon",
+          "posicion": 6,
           "puntos": 20,
           "jugados": 11
         },
         {
           "nombre": "Nice",
-          "posicion": 6,
+          "posicion": 7,
           "puntos": 20,
           "jugados": 12
-        },
-        {
-          "nombre": "Marseille",
-          "posicion": 7,
-          "puntos": 18,
-          "jugados": 11
         },
         {
           "nombre": "Lens",
@@ -332,9 +332,8 @@
   "bajas_premier": [
     {
       "equipo": "Arsenal",
-      "bajas_reportadas": 8,
+      "bajas_reportadas": 7,
       "estados": {
-        "doubtful": 1,
         "injured": 2,
         "unavailable": 5
       }
@@ -367,12 +366,12 @@
     },
     {
       "equipo": "Brighton",
-      "bajas_reportadas": 12,
+      "bajas_reportadas": 15,
       "estados": {
+        "suspended": 2,
+        "doubtful": 3,
         "unavailable": 5,
-        "suspended": 1,
-        "injured": 5,
-        "doubtful": 1
+        "injured": 5
       }
     },
     {
@@ -471,10 +470,11 @@
     },
     {
       "equipo": "Newcastle",
-      "bajas_reportadas": 6,
+      "bajas_reportadas": 8,
       "estados": {
         "injured": 2,
-        "unavailable": 4
+        "unavailable": 4,
+        "doubtful": 2
       }
     },
     {
@@ -496,11 +496,12 @@
     },
     {
       "equipo": "Sunderland",
-      "bajas_reportadas": 11,
+      "bajas_reportadas": 12,
       "estados": {
         "not_in_squad": 1,
         "unavailable": 5,
-        "injured": 5
+        "injured": 5,
+        "suspended": 1
       }
     }
   ],

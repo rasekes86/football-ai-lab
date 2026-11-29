@@ -17,7 +17,7 @@
 - Días desde el último partido liguero registrado: 8
 - Medias recientes: Tiros 12,0, a puerta 3,8, córners 3,0, amarillas 1,4
 
-**Villarreal:** posición 10 · 15 puntos.
+**Villarreal:** clasificación no disponible en datos recuperados.
 - Últimos partidos: 2V · 1E · 2D; secuencia: D · V · D · V · E
 - Días desde el último partido liguero registrado: 7
 - Medias recientes: Tiros 15,8, a puerta 4,6, córners 7,0, amarillas 3,2
@@ -343,7 +343,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Villarreal:** posición 10 · 15 puntos.
+**Villarreal:** clasificación no disponible en datos recuperados.
 - Últimos partidos: 2V · 1E · 2D; secuencia: D · V · D · V · E
 - Días desde el último partido liguero registrado: 13
 - Medias recientes: Tiros 15,8, a puerta 4,6, córners 7,0, amarillas 3,2
@@ -439,7 +439,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Osasuna:** clasificación no disponible en datos recuperados.
+**Osasuna:** posición 10 · 16 puntos.
 - Últimos partidos: 2V · 1E · 2D; secuencia: V · E · D · D · V
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 13,8, a puerta 3,6, córners 4,6, amarillas 3,0
@@ -810,7 +810,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Villarreal:** posición 10 · 15 puntos.
+**Villarreal:** clasificación no disponible en datos recuperados.
 - Últimos partidos: 2V · 1E · 2D; secuencia: D · V · D · V · E
 - Días desde el último partido liguero registrado: 20
 - Medias recientes: Tiros 15,8, a puerta 4,6, córners 7,0, amarillas 3,2
@@ -878,50 +878,6 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost para este encuentro: sin predicción reciente y verificada
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Mallorca – Castellón
-
-**Segunda División · 2026-11-29T15:15:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 38.6% | 25.7% | 35.7% | 44.4% |
-
-### Forma, descanso y estadísticas
-
-**Mallorca:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 4E · 0D; secuencia: E · E · V · E · E
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 15,0, a puerta 4,6, córners 6,8, amarillas 2,8
-
-**Castellón:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 4V · 1E · 0D; secuencia: V · V · E · V · V
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 12,0, a puerta 4,2, córners 5,4, amarillas 2,6
-
-### Enfrentamientos previos
-- No disponibles en el histórico consultado
-
-### Tres selecciones del modelo (experimentales)
-1. **Mallorca +1,5** (Hándicap 2 vías (medio gol)): 86.7% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Mallorca: menos de 2,5 goles** (Goles equipo): 85.7% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 3,5 goles** (Total goles): 76.8% · cuota justa 1.30; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 47.4% / 25.9% / 26.7%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1932,191 +1888,6 @@
 
 ---
 
-## Brighton & Hove Albion – Newcastle United
-
-**Premier League · 2026-11-29T14:05:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 55.4% | 25.2% | 19.4% | 46.8% |
-
-### Forma, descanso y estadísticas
-
-**Brighton & Hove Albion:** posición 2 · 22 puntos.
-- Últimos partidos: 3V · 0E · 2D; secuencia: D · V · V · D · V
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 15,2, a puerta 5,4, córners 4,6, amarillas 3,0
-
-**Newcastle United:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 2E · 2D; secuencia: E · E · D · V · D
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 12,8, a puerta 2,6, córners 4,2, amarillas 4,2
-
-### Enfrentamientos previos
-- 2026-05-02: Newcastle 3-1 Brighton
-- 2025-10-18: Brighton 2-1 Newcastle
-- 2025-05-04: Brighton 1-1 Newcastle
-- 2024-10-19: Newcastle 0-1 Brighton
-- 2024-05-11: Newcastle 1-1 Brighton
-
-### Tres selecciones del modelo (experimentales)
-1. **Newcastle United +2,5** (Hándicap 2 vías (medio gol)): 85.2% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Brighton & Hove Albion: más de 0,5 goles** (Goles equipo): 82.1% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Newcastle United: menos de 1,5 goles** (Goles equipo): 79.9% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 66.6% / 20.6% / 12.8%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-11-29T13:43:47+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Crystal Palace – Hull City
-
-**Premier League · 2026-11-29T14:05:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 34.9% | 27.9% | 37.2% | 43.8% |
-
-### Forma, descanso y estadísticas
-
-**Crystal Palace:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 0E · 5D; secuencia: D · D · D · D · D
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 11,4, a puerta 3,6, córners 4,4, amarillas 1,8
-
-**Hull City:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 2E · 2D; secuencia: V · D · E · E · D
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 8,8, a puerta 2,4, córners 4,0, amarillas 2,0
-
-### Enfrentamientos previos
-- No disponibles en el histórico consultado
-
-### Tres selecciones del modelo (experimentales)
-1. **Hull City: menos de 2,5 goles** (Goles equipo): 86.8% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Hull City +1,5** (Hándicap 2 vías (medio gol)): 85.8% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 3,5 goles** (Total goles): 77.3% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 34.9% / 26.3% / 38.8%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Fulham – AFC Bournemouth
-
-**Premier League · 2026-11-29T14:05:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 41.7% | 24.9% | 33.4% | 62.1% |
-
-### Forma, descanso y estadísticas
-
-**Fulham:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 3E · 0D; secuencia: E · E · E · V · V
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 12,0, a puerta 4,6, córners 6,4, amarillas 2,0
-
-**AFC Bournemouth:** posición 7 · 18 puntos.
-- Últimos partidos: 5V · 0E · 0D; secuencia: V · V · V · V · V
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 16,8, a puerta 5,2, córners 5,2, amarillas 2,0
-
-### Enfrentamientos previos
-- 2026-05-09: Fulham 0-1 Bournemouth
-- 2025-10-03: Bournemouth 3-1 Fulham
-- 2025-04-14: Bournemouth 1-0 Fulham
-- 2024-12-29: Fulham 2-2 Bournemouth
-- 2024-02-10: Fulham 3-1 Bournemouth
-
-### Tres selecciones del modelo (experimentales)
-1. **Fulham +1,5** (Hándicap 2 vías (medio gol)): 85.6% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Más de 1,5 goles** (Total goles): 83.0% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Fulham: más de 0,5 goles** (Goles equipo): 82.8% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 33.2% / 27.6% / 39.2%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Sunderland – Tottenham Hotspur
-
-**Premier League · 2026-11-29T14:05:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 39.9% | 29.6% | 30.6% | 35.3% |
-
-### Forma, descanso y estadísticas
-
-**Sunderland:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 2E · 2D; secuencia: E · V · D · E · D
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 10,2, a puerta 1,8, córners 3,0, amarillas 2,4
-
-**Tottenham Hotspur:** posición 10 · 15 puntos.
-- Últimos partidos: 4V · 0E · 1D; secuencia: V · D · V · V · V
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 18,0, a puerta 6,2, córners 8,2, amarillas 2,2
-
-### Enfrentamientos previos
-- 2026-04-12: Sunderland 1-0 Tottenham
-- 2026-01-04: Tottenham 1-1 Sunderland
-
-### Tres selecciones del modelo (experimentales)
-1. **Tottenham Hotspur +1,5** (Hándicap 2 vías (medio gol)): 84.7% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 83.7% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 77.2% · cuota justa 1.29; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 19.8% / 21.7% / 58.5%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Arsenal – Manchester City
 
 **Premier League · 2026-11-29T16:30:00+00:00 · modelo poisson70-elo30-0.2**
@@ -2153,7 +1924,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 49.5% / 31.5% / 19.0%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-11-29T16:16:28+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -2221,7 +1992,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Chelsea:** posición 8 · 16 puntos.
+**Chelsea:** clasificación no disponible en datos recuperados.
 - Últimos partidos: 2V · 0E · 3D; secuencia: D · D · V · D · V
 - Días desde el último partido liguero registrado: 11
 - Medias recientes: Tiros 13,6, a puerta 5,6, córners 4,8, amarillas 2,8
@@ -2269,7 +2040,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Hull City:** clasificación no disponible en datos recuperados.
+**Hull City:** posición 9 · 17 puntos.
 - Últimos partidos: 1V · 2E · 2D; secuencia: V · D · E · E · D
 - Días desde el último partido liguero registrado: 10
 - Medias recientes: Tiros 8,8, a puerta 2,4, córners 4,0, amarillas 2,0
@@ -2313,7 +2084,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Liverpool:** posición 4 · 21 puntos.
+**Liverpool:** posición 4 · 22 puntos.
 - Últimos partidos: 4V · 0E · 1D; secuencia: V · V · D · V · V
 - Días desde el último partido liguero registrado: 10
 - Medias recientes: Tiros 19,8, a puerta 5,6, córners 8,4, amarillas 2,4
@@ -2363,7 +2134,7 @@
 - Días desde el último partido liguero registrado: 11
 - Medias recientes: Tiros 16,4, a puerta 5,2, córners 6,4, amarillas 1,6
 
-**Leeds United:** posición 6 · 20 puntos.
+**Leeds United:** posición 7 · 20 puntos.
 - Últimos partidos: 2V · 2E · 1D; secuencia: V · V · D · E · E
 - Días desde el último partido liguero registrado: 11
 - Medias recientes: Tiros 14,0, a puerta 4,4, córners 3,8, amarillas 2,0
@@ -2403,7 +2174,7 @@
 
 ### Forma, descanso y estadísticas
 
-**AFC Bournemouth:** posición 7 · 18 puntos.
+**AFC Bournemouth:** posición 5 · 21 puntos.
 - Últimos partidos: 5V · 0E · 0D; secuencia: V · V · V · V · V
 - Días desde el último partido liguero registrado: 11
 - Medias recientes: Tiros 16,8, a puerta 5,2, córners 5,2, amarillas 2,0
@@ -2456,7 +2227,7 @@
 - Días desde el último partido liguero registrado: 11
 - Medias recientes: Tiros 14,0, a puerta 4,2, córners 4,8, amarillas 2,0
 
-**Everton:** posición 9 · 16 puntos.
+**Everton:** posición 10 · 17 puntos.
 - Últimos partidos: 2V · 0E · 3D; secuencia: D · V · V · D · D
 - Días desde el último partido liguero registrado: 9
 - Medias recientes: Tiros 9,8, a puerta 4,4, córners 3,6, amarillas 2,0
@@ -2499,7 +2270,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Brentford:** posición 5 · 20 puntos.
+**Brentford:** posición 6 · 20 puntos.
 - Últimos partidos: 2V · 1E · 2D; secuencia: V · D · V · E · D
 - Días desde el último partido liguero registrado: 9
 - Medias recientes: Tiros 11,4, a puerta 3,2, córners 4,2, amarillas 1,6
@@ -2595,7 +2366,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Tottenham Hotspur:** posición 10 · 15 puntos.
+**Tottenham Hotspur:** posición 8 · 18 puntos.
 - Últimos partidos: 4V · 0E · 1D; secuencia: V · D · V · V · V
 - Días desde el último partido liguero registrado: 12
 - Medias recientes: Tiros 18,0, a puerta 6,2, córners 8,2, amarillas 2,2
@@ -2643,12 +2414,12 @@
 
 ### Forma, descanso y estadísticas
 
-**Chelsea:** posición 8 · 16 puntos.
+**Chelsea:** clasificación no disponible en datos recuperados.
 - Últimos partidos: 2V · 0E · 3D; secuencia: D · D · V · D · V
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 13,6, a puerta 5,6, córners 4,8, amarillas 2,8
 
-**Liverpool:** posición 4 · 21 puntos.
+**Liverpool:** posición 4 · 22 puntos.
 - Últimos partidos: 4V · 0E · 1D; secuencia: V · V · D · V · V
 - Días desde el último partido liguero registrado: 13
 - Medias recientes: Tiros 19,8, a puerta 5,6, córners 8,4, amarillas 2,4
@@ -2691,12 +2462,12 @@
 
 ### Forma, descanso y estadísticas
 
-**AFC Bournemouth:** posición 7 · 18 puntos.
+**AFC Bournemouth:** posición 5 · 21 puntos.
 - Últimos partidos: 5V · 0E · 0D; secuencia: V · V · V · V · V
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 16,8, a puerta 5,2, córners 5,2, amarillas 2,0
 
-**Hull City:** clasificación no disponible en datos recuperados.
+**Hull City:** posición 9 · 17 puntos.
 - Últimos partidos: 1V · 2E · 2D; secuencia: V · D · E · E · D
 - Días desde el último partido liguero registrado: 13
 - Medias recientes: Tiros 8,8, a puerta 2,4, córners 4,0, amarillas 2,0
@@ -2783,7 +2554,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Leeds United:** posición 6 · 20 puntos.
+**Leeds United:** posición 7 · 20 puntos.
 - Últimos partidos: 2V · 2E · 1D; secuencia: V · V · D · E · E
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 14,0, a puerta 4,4, córners 3,8, amarillas 2,0
@@ -2919,7 +2690,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Brentford:** posición 5 · 20 puntos.
+**Brentford:** posición 6 · 20 puntos.
 - Últimos partidos: 2V · 1E · 2D; secuencia: V · D · V · E · D
 - Días desde el último partido liguero registrado: 12
 - Medias recientes: Tiros 11,4, a puerta 3,2, córners 4,2, amarillas 1,6
@@ -2967,7 +2738,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Everton:** posición 9 · 16 puntos.
+**Everton:** posición 10 · 17 puntos.
 - Últimos partidos: 2V · 0E · 3D; secuencia: D · V · V · D · D
 - Días desde el último partido liguero registrado: 13
 - Medias recientes: Tiros 9,8, a puerta 4,4, córners 3,6, amarillas 2,0
@@ -3060,7 +2831,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Tottenham Hotspur:** posición 10 · 15 puntos.
+**Tottenham Hotspur:** posición 8 · 18 puntos.
 - Últimos partidos: 4V · 0E · 1D; secuencia: V · D · V · V · V
 - Días desde el último partido liguero registrado: 15
 - Medias recientes: Tiros 18,0, a puerta 6,2, córners 8,2, amarillas 2,2
@@ -3113,7 +2884,7 @@
 - Días desde el último partido liguero registrado: 21
 - Medias recientes: Tiros 12,0, a puerta 4,6, córners 6,4, amarillas 2,0
 
-**Brentford:** posición 5 · 20 puntos.
+**Brentford:** posición 6 · 20 puntos.
 - Últimos partidos: 2V · 1E · 2D; secuencia: V · D · V · E · D
 - Días desde el último partido liguero registrado: 19
 - Medias recientes: Tiros 11,4, a puerta 3,2, córners 4,2, amarillas 1,6
@@ -3201,12 +2972,12 @@
 
 ### Forma, descanso y estadísticas
 
-**Liverpool:** posición 4 · 21 puntos.
+**Liverpool:** posición 4 · 22 puntos.
 - Últimos partidos: 4V · 0E · 1D; secuencia: V · V · D · V · V
 - Días desde el último partido liguero registrado: 20
 - Medias recientes: Tiros 19,8, a puerta 5,6, córners 8,4, amarillas 2,4
 
-**Leeds United:** posición 6 · 20 puntos.
+**Leeds United:** posición 7 · 20 puntos.
 - Últimos partidos: 2V · 2E · 1D; secuencia: V · V · D · E · E
 - Días desde el último partido liguero registrado: 21
 - Medias recientes: Tiros 14,0, a puerta 4,4, córners 3,8, amarillas 2,0
@@ -3251,7 +3022,7 @@
 - Días desde el último partido liguero registrado: 21
 - Medias recientes: Tiros 16,4, a puerta 5,2, córners 6,4, amarillas 1,6
 
-**Chelsea:** posición 8 · 16 puntos.
+**Chelsea:** clasificación no disponible en datos recuperados.
 - Últimos partidos: 2V · 0E · 3D; secuencia: D · D · V · D · V
 - Días desde el último partido liguero registrado: 21
 - Medias recientes: Tiros 13,6, a puerta 5,6, córners 4,8, amarillas 2,8
@@ -3270,54 +3041,6 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost para este encuentro: sin predicción reciente y verificada
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## SC Freiburg – RB Leipzig
-
-**Bundesliga · 2026-11-29T14:30:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 47.4% | 22.2% | 30.4% | 67.3% |
-
-### Forma, descanso y estadísticas
-
-**SC Freiburg:** posición 3 · 22 puntos.
-- Últimos partidos: 3V · 0E · 2D; secuencia: V · V · V · D · D
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 13,2, a puerta 3,6, córners 3,6, amarillas 2,4
-
-**RB Leipzig:** posición 4 · 21 puntos.
-- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · V · V · D
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 18,4, a puerta 7,4, córners 4,8, amarillas 0,8
-
-### Enfrentamientos previos
-- 2026-05-16: Freiburg 4-1 RB Leipzig
-- 2026-01-14: RB Leipzig 2-0 Freiburg
-- 2025-03-08: Freiburg 0-0 RB Leipzig
-- 2024-10-26: RB Leipzig 3-1 Freiburg
-- 2024-04-06: Freiburg 1-4 RB Leipzig
-
-### Tres selecciones del modelo (experimentales)
-1. **SC Freiburg: más de 0,5 goles** (Goles equipo): 86.7% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Más de 1,5 goles** (Total goles): 86.1% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **RB Leipzig +2,5** (Hándicap 2 vías (medio gol)): 85.7% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 42.3% / 19.7% / 38.0%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3366,7 +3089,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 50.8% / 22.9% / 26.4%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-11-29T16:16:17+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -4033,53 +3756,6 @@
 
 ---
 
-## Sassuolo – Napoli
-
-**Serie A · 2026-11-29T14:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 25.3% | 23.3% | 51.4% | 52.7% |
-
-### Forma, descanso y estadísticas
-
-**Sassuolo:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 0E · 5D; secuencia: D · D · D · D · D
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 10,8, a puerta 2,2, córners 3,4, amarillas 1,6
-
-**Napoli:** posición 9 · 18 puntos.
-- Últimos partidos: 2V · 2E · 1D; secuencia: V · E · D · V · E
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 15,2, a puerta 6,6, córners 4,4, amarillas 1,8
-
-### Enfrentamientos previos
-- 2026-01-17: Napoli 1-0 Sassuolo
-- 2025-08-23: Sassuolo 0-2 Napoli
-- 2024-02-28: Sassuolo 1-6 Napoli
-- 2023-08-27: Napoli 2-0 Sassuolo
-
-### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 85.0% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Napoli: más de 0,5 goles** (Goles equipo): 81.0% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **12: gana uno de los dos** (Doble oportunidad): 76.7% · cuota justa 1.30; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 26.3% / 25.1% / 48.6%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-11-29T13:43:47+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## AS Roma – Monza
 
 **Serie A · 2026-11-29T17:00:00+00:00 · modelo poisson70-elo30-0.2**
@@ -4115,7 +3791,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 83.3% / 10.0% / 6.7%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-11-29T16:16:35+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -4282,7 +3958,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Bologna:** posición 8 · 19 puntos.
+**Bologna:** posición 9 · 19 puntos.
 - Últimos partidos: 4V · 1E · 0D; secuencia: E · V · V · V · V
 - Días desde el último partido liguero registrado: 12
 - Medias recientes: Tiros 16,0, a puerta 5,8, córners 7,4, amarillas 2,0
@@ -4420,7 +4096,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Napoli:** posición 9 · 18 puntos.
+**Napoli:** posición 8 · 19 puntos.
 - Últimos partidos: 2V · 2E · 1D; secuencia: V · E · D · V · E
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 15,2, a puerta 6,6, córners 4,4, amarillas 1,8
@@ -4893,7 +4569,7 @@
 - Días desde el último partido liguero registrado: 21
 - Medias recientes: Tiros 13,2, a puerta 4,4, córners 5,0, amarillas 0,6
 
-**Bologna:** posición 8 · 19 puntos.
+**Bologna:** posición 9 · 19 puntos.
 - Últimos partidos: 4V · 1E · 0D; secuencia: E · V · V · V · V
 - Días desde el último partido liguero registrado: 20
 - Medias recientes: Tiros 16,0, a puerta 5,8, córners 7,4, amarillas 2,0
@@ -4923,101 +4599,6 @@
 
 ---
 
-## AJ Auxerre – Marseille
-
-**Ligue 1 · 2026-11-29T14:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 31.6% | 26.9% | 41.5% | 42.4% |
-
-### Forma, descanso y estadísticas
-
-**AJ Auxerre:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 2E · 2D; secuencia: E · D · D · E · V
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 9,0, a puerta 3,4, córners 2,4, amarillas 2,2
-
-**Marseille:** posición 7 · 18 puntos.
-- Últimos partidos: 4V · 0E · 1D; secuencia: D · V · V · V · V
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 14,4, a puerta 5,2, córners 4,2, amarillas 1,8
-
-### Enfrentamientos previos
-- 2026-03-13: Marseille 1-0 Auxerre
-- 2025-11-01: Auxerre 0-1 Marseille
-- 2025-02-22: Auxerre 3-0 Marseille
-- 2024-11-08: Marseille 1-3 Auxerre
-
-### Tres selecciones del modelo (experimentales)
-1. **Marseille: menos de 2,5 goles** (Goles equipo): 86.1% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **AJ Auxerre +1,5** (Hándicap 2 vías (medio gol)): 81.7% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 3,5 goles** (Total goles): 78.4% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 23.7% / 20.8% / 55.5%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-11-29T13:43:33+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Toulouse – Stade Rennais
-
-**Ligue 1 · 2026-11-29T16:15:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 43.6% | 22.8% | 33.6% | 69.7% |
-
-### Forma, descanso y estadísticas
-
-**Toulouse:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · D · E · V
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 10,6, a puerta 5,0, córners 4,2, amarillas 2,6
-
-**Stade Rennais:** posición 10 · 17 puntos.
-- Últimos partidos: 1V · 1E · 3D; secuencia: E · D · D · V · D
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 14,6, a puerta 5,2, córners 5,0, amarillas 2,0
-
-### Enfrentamientos previos
-- 2026-02-28: Rennes 1-0 Toulouse
-- 2025-10-29: Toulouse 2-2 Rennes
-- 2025-05-03: Toulouse 2-1 Rennes
-- 2024-11-10: Rennes 0-2 Toulouse
-- 2024-04-13: Rennes 1-2 Toulouse
-
-### Tres selecciones del modelo (experimentales)
-1. **Toulouse: más de 0,5 goles** (Goles equipo): 85.9% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Toulouse +1,5** (Hándicap 2 vías (medio gol)): 84.0% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Stade Rennais: más de 0,5 goles** (Goles equipo): 80.6% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 32.7% / 27.1% / 40.1%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Lyon – AS Monaco
 
 **Ligue 1 · 2026-11-29T19:45:00+00:00 · modelo poisson70-elo30-0.2**
@@ -5030,7 +4611,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Lyon:** posición 5 · 20 puntos.
+**Lyon:** posición 6 · 20 puntos.
 - Últimos partidos: 3V · 0E · 2D; secuencia: V · D · V · D · V
 - Días desde el último partido liguero registrado: 8
 - Medias recientes: Tiros 11,4, a puerta 4,4, córners 4,8, amarillas 0,8
@@ -5126,7 +4707,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Lille:** posición 4 · 21 puntos.
+**Lille:** posición 5 · 21 puntos.
 - Últimos partidos: 2V · 2E · 1D; secuencia: D · V · V · E · E
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 11,8, a puerta 4,4, córners 5,0, amarillas 1,6
@@ -5364,7 +4945,7 @@
 - Días desde el último partido liguero registrado: 16
 - Medias recientes: Tiros 12,2, a puerta 4,6, córners 4,0, amarillas 2,0
 
-**Lyon:** posición 5 · 20 puntos.
+**Lyon:** posición 6 · 20 puntos.
 - Últimos partidos: 3V · 0E · 2D; secuencia: V · D · V · D · V
 - Días desde el último partido liguero registrado: 15
 - Medias recientes: Tiros 11,4, a puerta 4,4, córners 4,8, amarillas 0,8
@@ -5408,7 +4989,7 @@
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 14,6, a puerta 5,2, córners 5,0, amarillas 2,0
 
-**Brest:** posición 3 · 21 puntos.
+**Brest:** posición 4 · 21 puntos.
 - Últimos partidos: 3V · 1E · 1D; secuencia: V · V · V · D · E
 - Días desde el último partido liguero registrado: 15
 - Medias recientes: Tiros 12,4, a puerta 4,2, córners 1,8, amarillas 1,6
@@ -5451,12 +5032,12 @@
 
 ### Forma, descanso y estadísticas
 
-**Marseille:** posición 7 · 18 puntos.
+**Marseille:** posición 3 · 21 puntos.
 - Últimos partidos: 4V · 0E · 1D; secuencia: D · V · V · V · V
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 14,4, a puerta 5,2, córners 4,2, amarillas 1,8
 
-**Nice:** posición 6 · 20 puntos.
+**Nice:** posición 7 · 20 puntos.
 - Últimos partidos: 3V · 0E · 2D; secuencia: D · V · V · V · D
 - Días desde el último partido liguero registrado: 15
 - Medias recientes: Tiros 11,6, a puerta 5,2, córners 5,0, amarillas 3,2
@@ -5638,7 +5219,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Brest:** posición 3 · 21 puntos.
+**Brest:** posición 4 · 21 puntos.
 - Últimos partidos: 3V · 1E · 1D; secuencia: V · V · V · D · E
 - Días desde el último partido liguero registrado: 21
 - Medias recientes: Tiros 12,4, a puerta 4,2, córners 1,8, amarillas 1,6
@@ -5726,7 +5307,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Nice:** posición 6 · 20 puntos.
+**Nice:** posición 7 · 20 puntos.
 - Últimos partidos: 3V · 0E · 2D; secuencia: D · V · V · V · D
 - Días desde el último partido liguero registrado: 21
 - Medias recientes: Tiros 11,6, a puerta 5,2, córners 5,0, amarillas 3,2
