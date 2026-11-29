@@ -1,39 +1,25 @@
 {
   "version": 1,
-  "comprobado_utc": "2026-11-29T13:34:22.809220+00:00",
-  "estado": "INCIDENCIAS",
-  "incidencias": [
-    {
-      "codigo": "CUOTAS_SIN_ACTUALIZAR",
-      "severidad": "ALTA",
-      "descripcion": "Hay partidos próximos, pero el refresco de cuotas lleva más de 9 horas sin actualizarse."
-    },
-    {
-      "codigo": "LIQUIDACION_MATINAL_PENDIENTE",
-      "severidad": "MEDIA",
-      "descripcion": "21 partidos llevan más de 10 horas sin liquidar; revisar la ronda postpartido nocturna de GitHub Actions."
-    }
-  ],
+  "comprobado_utc": "2026-11-29T13:44:47.108447+00:00",
+  "estado": "CORRECTO",
+  "incidencias": [],
   "detalle": {
-    "analisis_utc": "2026-11-28T16:10:29.047120+00:00",
+    "analisis_utc": "2026-11-29T13:42:45.205633+00:00",
     "partidos_proximos": 35,
-    "cuotas_utc": "2026-11-29T03:15:37.527461+00:00",
-    "consultas_utc": "2026-11-29T03:16:00.486492+00:00",
+    "cuotas_utc": "2026-11-29T13:42:45.205633+00:00",
+    "consultas_utc": "2026-11-29T13:44:21.563288+00:00",
     "errores_calendario_ultima_ronda": 0,
     "errores_totales_proveedor_ultima_ronda": 0,
     "racha_calendario": 0,
     "racha_proveedor": 0,
-    "partidos_sin_liquidar_10h": 21,
+    "partidos_sin_liquidar_10h": 0,
     "partidos_sin_liquidar_48h": 0
   },
-  "ultima_captura_revisada": "2026-11-29T03:15:37.527461+00:00",
+  "ultima_captura_revisada": "2026-11-29T13:42:45.205633+00:00",
   "racha_calendario": 0,
   "racha_proveedor": 0,
   "fallos_workflow": {},
-  "notificadas": [
-    "CUOTAS_SIN_ACTUALIZAR",
-    "LIQUIDACION_MATINAL_PENDIENTE"
-  ],
-  "ultima_entrega_utc": "2026-11-29T13:34:22.809220+00:00",
+  "notificadas": [],
+  "ultima_entrega_utc": "2026-11-29T13:44:47.108447+00:00",
   "envio": "ENTREGADO"
 }
