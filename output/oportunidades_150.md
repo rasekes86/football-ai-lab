@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 112 · **Finalizadas:** 90 · **Pendientes:** 22
+**Registradas:** 113 · **Finalizadas:** 90 · **Pendientes:** 23
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -118,6 +118,7 @@
 | FC Augsburg – FC Cologne | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 66.2% | 1.73 | Pendiente | — |
 | SC Freiburg – TSG Hoffenheim | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 72.2% | 1.53 | Pendiente | — |
 | Monza – Como | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 71.1% | 1.67 | Pendiente | — |
+| Bayer Leverkusen – Borussia Mönchengladbach | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 55.6% | 2.00 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
