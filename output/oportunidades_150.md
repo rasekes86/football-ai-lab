@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 113 · **Finalizadas:** 90 · **Pendientes:** 23
+**Registradas:** 119 · **Finalizadas:** 91 · **Pendientes:** 28
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -91,7 +91,7 @@
 | Lyon – AS Monaco | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.7% | 1.98 | Acertada | 0.975 |
 | Las Palmas – FC Andorra | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.5% | 2.00 | Fallada | -1.000 |
 | Toulouse – Stade Rennais | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 69.7% | 1.67 | Acertada | 0.667 |
-| Lecce – Atalanta | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 78.8% | 1.53 | Pendiente | — |
+| Lecce – Atalanta | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 78.8% | 1.53 | Acertada | 0.533 |
 | Espanyol – Getafe | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 71.8% | 1.53 | Pendiente | — |
 | Eibar – Burgos | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.0% | 1.73 | Fallada | -1.000 |
 | Cagliari – AC Milan | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 65.2% | 1.98 | Pendiente | — |
@@ -119,6 +119,12 @@
 | SC Freiburg – TSG Hoffenheim | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 72.2% | 1.53 | Pendiente | — |
 | Monza – Como | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 71.1% | 1.67 | Pendiente | — |
 | Bayer Leverkusen – Borussia Mönchengladbach | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 55.6% | 2.00 | Pendiente | — |
+| Villarreal – Real Sociedad | Menos de 10,5 córners totales (OFRECIDA_API_REGISTRADA) | 57.1% | 1.93 | Pendiente | — |
+| Barcelona – Celta Vigo | Menos de 4,5 goles (OFRECIDA_API_REGISTRADA) | 85.0% | 1.67 | Pendiente | — |
+| Brentford – Manchester City | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 68.8% | 1.61 | Pendiente | — |
+| Eintracht Frankfurt – Werder Bremen | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 62.4% | 1.73 | Pendiente | — |
+| Frosinone – Internazionale | Menos de 4,5 goles (OFRECIDA_API_REGISTRADA) | 72.0% | 1.53 | Pendiente | — |
+| Lille – AJ Auxerre | Menos de 9,5 córners totales (OFRECIDA_API_REGISTRADA) | 52.9% | 1.98 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.

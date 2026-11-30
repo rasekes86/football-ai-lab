@@ -1,16 +1,16 @@
 {
   "version": "postmatch-stats-1.0",
-  "calculado_utc": "2026-11-30T16:03:56.279082+00:00",
+  "calculado_utc": "2026-11-30T20:14:37.039470+00:00",
   "auditoria": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-11-30T16:03:56.279082+00:00",
+    "calculado_utc": "2026-11-30T20:14:37.039470+00:00",
     "objetivos_conteo": 34,
     "completos": 34,
     "incompletos": 0,
-    "scoreboards_consultados": 6,
-    "summaries_consultados": 13,
-    "campos_recuperados": 26,
-    "campos_recuperados_cache": 196,
+    "scoreboards_consultados": 1,
+    "summaries_consultados": 1,
+    "campos_recuperados": 12,
+    "campos_recuperados_cache": 222,
     "conflictos_marcador": 0,
     "fallos_fuente": 0,
     "objetivos_detalle": [
@@ -469,8 +469,8 @@
       "ESTADISTICAS_INCOMPLETAS": 0
     },
     "exploracion": {
-      "objetivos_conteo": 90,
-      "completos": 90,
+      "objetivos_conteo": 91,
+      "completos": 91,
       "incompletos": 0,
       "objetivos_detalle": [
         {
@@ -1906,11 +1906,27 @@
           "motivo": "COMPLETO",
           "marcador_verificado": true,
           "marcador": "3-1"
+        },
+        {
+          "liga_codigo": "I1",
+          "fecha": "2026-11-30",
+          "local_normalizado": "lecce",
+          "visitante_normalizado": "atalanta",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "1-2"
         }
       ]
     },
-    "partidos_con_faltas": 111,
-    "objetivos_faltas": 111,
+    "partidos_con_faltas": 112,
+    "objetivos_faltas": 112,
     "limites": {
       "scoreboards": 24,
       "summaries": 32
@@ -4673,6 +4689,31 @@
         "away_yellow": 3,
         "away_red": 0,
         "away_fouls": 20
+      }
+    },
+    {
+      "liga_codigo": "I1",
+      "fecha": "2026-11-30",
+      "local": "Lecce",
+      "visitante": "Atalanta",
+      "goles_local": 1,
+      "goles_visitante": 2,
+      "event_id": "401875095",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875095",
+      "verificado_utc": "2026-11-30T20:14:37.039470+00:00",
+      "estadisticas": {
+        "home_shots": 20,
+        "home_on_target": 8,
+        "home_corners": 10,
+        "home_yellow": 3,
+        "home_red": 0,
+        "home_fouls": 13,
+        "away_shots": 8,
+        "away_on_target": 4,
+        "away_corners": 2,
+        "away_yellow": 1,
+        "away_red": 0,
+        "away_fouls": 10
       }
     }
   ]
