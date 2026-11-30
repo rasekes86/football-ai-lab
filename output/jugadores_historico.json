@@ -1,8 +1,3548 @@
 {
   "version": "players-source-0.8",
-  "actualizado_utc": "2026-11-29T16:15:57.238282+00:00",
+  "actualizado_utc": "2026-11-30T16:03:56.279082+00:00",
   "estado": "CON_HISTORICO_PARCIAL",
   "registros": [
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "324954",
+      "jugador": "Tai Abed",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "388809",
+      "jugador": "Daniel Martín",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "276578",
+      "jugador": "Stanko Juric",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "364090",
+      "jugador": "Robin Van Duiven",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "324949",
+      "jugador": "Pablo Tomeo",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "236070",
+      "jugador": "Ryotaro Ito",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "271345",
+      "jugador": "Kaj de Rooij",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "168363",
+      "jugador": "Carlos Clerc",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "331411",
+      "jugador": "Luis Rodriguez",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "332089",
+      "jugador": "Ramón Martínez",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "353477",
+      "jugador": "Yeray Cabanzón",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "335235",
+      "jugador": "Juan Latasa",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "347431",
+      "jugador": "Álvaro Aceves",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "347433",
+      "jugador": "David Torres",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "273291",
+      "jugador": "Miguel Rubio",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "318125",
+      "jugador": "Thiago Ojeda",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "367677",
+      "jugador": "Iván Garriel",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "206473",
+      "jugador": "Iván Alejo",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "367679",
+      "jugador": "Víctor Fernández",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 3.0,
+        "totalShots": 6.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "276450",
+      "jugador": "Julien Ponceau",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "353854",
+      "jugador": "Daniel Pérez",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "371617",
+      "jugador": "Adrián Arnun",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Valladolid",
+      "jugador_id": "363540",
+      "jugador": "Victor Barberà",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 3.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Sociedad II",
+      "jugador_id": "368327",
+      "jugador": "Aitor Fraga",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Sociedad II",
+      "jugador_id": "411583",
+      "jugador": "Iker Calderon",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Sociedad II",
+      "jugador_id": "396607",
+      "jugador": "Luken Beitia",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Sociedad II",
+      "jugador_id": "396608",
+      "jugador": "Jon Balda",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 3.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Sociedad II",
+      "jugador_id": "406386",
+      "jugador": "Jon Garro",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Sociedad II",
+      "jugador_id": "410486",
+      "jugador": "Ibai Aguirre",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Sociedad II",
+      "jugador_id": "406396",
+      "jugador": "Tomás Carbonell",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Sociedad II",
+      "jugador_id": "406390",
+      "jugador": "Lander Astiazarán",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 2.0,
+        "totalShots": 4.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Sociedad II",
+      "jugador_id": "387496",
+      "jugador": "Daniel Díaz",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Sociedad II",
+      "jugador_id": "406384",
+      "jugador": "Javier Soroeta",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 4.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Sociedad II",
+      "jugador_id": "406389",
+      "jugador": "Gorka Gorosabel",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Sociedad II",
+      "jugador_id": "360178",
+      "jugador": "Kazunari Kita",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Sociedad II",
+      "jugador_id": "3133680",
+      "jugador": "Daniel Galilea Tellaeche",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Sociedad II",
+      "jugador_id": "415441",
+      "jugador": "Unax Larrañaga",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Sociedad II",
+      "jugador_id": "406377",
+      "jugador": "Unax Agote",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Sociedad II",
+      "jugador_id": "378292",
+      "jugador": "Sydney Osazuwa",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Sociedad II",
+      "jugador_id": "411582",
+      "jugador": "Joan Oleaga",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Sociedad II",
+      "jugador_id": "396610",
+      "jugador": "Arkaitz Mariezkurrena",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Sociedad II",
+      "jugador_id": "418089",
+      "jugador": "Andrews Adjabeng",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Sociedad II",
+      "jugador_id": "406380",
+      "jugador": "Iker Ropero",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401883100",
+      "liga": "SP2",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Valladolid",
+      "visitante": "Real Sociedad II",
+      "equipo": "Real Sociedad II",
+      "jugador_id": "406385",
+      "jugador": "Jon Eceizabarrena",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "134283",
+      "jugador": "Thibaut Courtois",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "356000",
+      "jugador": "Dean Huijsen",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "251634",
+      "jugador": "Ibrahima Konaté",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "259910",
+      "jugador": "Marc Cucurella",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "235818",
+      "jugador": "Federico Valverde",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 3.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "291281",
+      "jugador": "Jude Bellingham",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 1.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 5.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "265919",
+      "jugador": "Aurélien Tchouaméni",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "310452",
+      "jugador": "Arda Güler",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "231388",
+      "jugador": "Kylian Mbappé",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 4.0,
+        "totalShots": 5.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "252107",
+      "jugador": "Vinícius Júnior",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 4.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "246532",
+      "jugador": "Brahim Díaz",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "285150",
+      "jugador": "Eduardo Camavinga",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "350351",
+      "jugador": "Sergio Mestre",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "217475",
+      "jugador": "Ferland Mendy",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "199833",
+      "jugador": "Bernardo Silva",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "310637",
+      "jugador": "Álvaro Carreras",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "402479",
+      "jugador": "Yan Diomande",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "257237",
+      "jugador": "Andriy Lunin",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "409019",
+      "jugador": "Thiago Pitarch",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "380286",
+      "jugador": "Carlos Espí",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 4.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "228402",
+      "jugador": "Éder Militão",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "169438",
+      "jugador": "Antonio Rüdiger",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Real Madrid",
+      "jugador_id": "213248",
+      "jugador": "Denzel Dumfries",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Alavés",
+      "jugador_id": "200910",
+      "jugador": "Antonio Sivera",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Alavés",
+      "jugador_id": "149306",
+      "jugador": "Ville Koski",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Alavés",
+      "jugador_id": "176312",
+      "jugador": "Jonny",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Alavés",
+      "jugador_id": "262491",
+      "jugador": "Nahuel Tenaglia",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Alavés",
+      "jugador_id": "345991",
+      "jugador": "Abde Rebbach",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Alavés",
+      "jugador_id": "374621",
+      "jugador": "Ángel Pérez",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Alavés",
+      "jugador_id": "265997",
+      "jugador": "Antonio Blanco",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Alavés",
+      "jugador_id": "163068",
+      "jugador": "Denis Suárez",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Alavés",
+      "jugador_id": "106326",
+      "jugador": "Pablo Ibáñez",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 4.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Alavés",
+      "jugador_id": "198832",
+      "jugador": "Mariano Díaz",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Alavés",
+      "jugador_id": "181757",
+      "jugador": "Toni Martínez",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 3.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Alavés",
+      "jugador_id": "233802",
+      "jugador": "Carles Aleñá",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Alavés",
+      "jugador_id": "318084",
+      "jugador": "Nicolás Valentini",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Alavés",
+      "jugador_id": "415276",
+      "jugador": "Xanet Oláiz",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Alavés",
+      "jugador_id": "373796",
+      "jugador": "Rúben Montero",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Alavés",
+      "jugador_id": "207236",
+      "jugador": "Lucas Boyé",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Alavés",
+      "jugador_id": "367996",
+      "jugador": "Selu Diallo",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Alavés",
+      "jugador_id": "83494",
+      "jugador": "Miguel Rodríguez",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Alavés",
+      "jugador_id": "150374",
+      "jugador": "Adrián Rodríguez",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Alavés",
+      "jugador_id": "382532",
+      "jugador": "Youssef Lekhedim",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Alavés",
+      "jugador_id": "379231",
+      "jugador": "Aitor Mañas",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401882789",
+      "liga": "SP1",
+      "fecha_utc": "2026-11-28T20:00:00+00:00",
+      "local": "Real Madrid",
+      "visitante": "Alavés",
+      "equipo": "Alavés",
+      "jugador_id": "260256",
+      "jugador": "Ander Guevara",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Le Havre AC",
+      "jugador_id": "255780",
+      "jugador": "Arnaud Bodart",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Le Havre AC",
+      "jugador_id": "246847",
+      "jugador": "Ahmed Touba",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Le Havre AC",
+      "jugador_id": "258270",
+      "jugador": "Ayumu Seko",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Le Havre AC",
+      "jugador_id": "3132216",
+      "jugador": "Djibril Ouziad",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Le Havre AC",
+      "jugador_id": "329755",
+      "jugador": "Elias Jelert",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Le Havre AC",
+      "jugador_id": "340583",
+      "jugador": "Junior Mwanga",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Le Havre AC",
+      "jugador_id": "319285",
+      "jugador": "Amir Richardson",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Le Havre AC",
+      "jugador_id": "231366",
+      "jugador": "Mbwana Samatta",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 1.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Le Havre AC",
+      "jugador_id": "3140852",
+      "jugador": "Hakim Dongopandji",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Le Havre AC",
+      "jugador_id": "325043",
+      "jugador": "Kaito Mizuta",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 3.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Le Havre AC",
+      "jugador_id": "243514",
+      "jugador": "Josh Maja",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Le Havre AC",
+      "jugador_id": "399434",
+      "jugador": "Sota Nakamura",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Le Havre AC",
+      "jugador_id": "190293",
+      "jugador": "Gauthier Gallon",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Le Havre AC",
+      "jugador_id": "408085",
+      "jugador": "Mouhamed N'Diaye",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Le Havre AC",
+      "jugador_id": "291982",
+      "jugador": "Rassoul Ndiaye",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Le Havre AC",
+      "jugador_id": "401045",
+      "jugador": "Rayan Fofana",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Le Havre AC",
+      "jugador_id": "371557",
+      "jugador": "Ismail Bouneb",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Le Havre AC",
+      "jugador_id": "138563",
+      "jugador": "Vincent Sasso",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Le Havre AC",
+      "jugador_id": "371558",
+      "jugador": "Joan Tincres",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Le Havre AC",
+      "jugador_id": "388879",
+      "jugador": "Guy Zohouri",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Strasbourg",
+      "jugador_id": "304256",
+      "jugador": "Filip Jørgensen",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Strasbourg",
+      "jugador_id": "224074",
+      "jugador": "Karim Coulibaly",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Strasbourg",
+      "jugador_id": "305935",
+      "jugador": "Ismael Doukoure",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Strasbourg",
+      "jugador_id": "335877",
+      "jugador": "Mateo Del Blanco",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 3.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Strasbourg",
+      "jugador_id": "359934",
+      "jugador": "Lucas Høgsberg",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Strasbourg",
+      "jugador_id": "303787",
+      "jugador": "Sebastian Nanasi",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 4.0,
+        "totalShots": 6.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Strasbourg",
+      "jugador_id": "353378",
+      "jugador": "Pape Diop",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 4.0,
+        "totalShots": 5.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Strasbourg",
+      "jugador_id": "378491",
+      "jugador": "Samir El Mourabet",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Strasbourg",
+      "jugador_id": "362794",
+      "jugador": "Conrad Harder",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 2.0,
+        "totalShots": 4.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Strasbourg",
+      "jugador_id": "348301",
+      "jugador": "Martial Godo",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 3.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Strasbourg",
+      "jugador_id": "379012",
+      "jugador": "Gessime Yassine",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Strasbourg",
+      "jugador_id": "3117410",
+      "jugador": "Jacobo Ortega Conde",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Strasbourg",
+      "jugador_id": "380238",
+      "jugador": "Benjamin Brantlind",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Strasbourg",
+      "jugador_id": "331082",
+      "jugador": "Omari Kellyman",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Strasbourg",
+      "jugador_id": "418506",
+      "jugador": "Tyrese Noubissie",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Strasbourg",
+      "jugador_id": "368325",
+      "jugador": "Diogo Sousa",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Strasbourg",
+      "jugador_id": "290230",
+      "jugador": "Giovanni Reyna",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Strasbourg",
+      "jugador_id": "371973",
+      "jugador": "Milosz Piekutowski",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Strasbourg",
+      "jugador_id": "418786",
+      "jugador": "Yoann Becker",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401876391",
+      "liga": "F1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Le Havre AC",
+      "visitante": "Strasbourg",
+      "equipo": "Strasbourg",
+      "jugador_id": "350501",
+      "jugador": "Samuel Amo-Ameyaw",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 2.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "181836",
+      "jugador": "Ivan Provedel",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "214562",
+      "jugador": "Manuel Akanji",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "271769",
+      "jugador": "Carlos Augusto",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "266660",
+      "jugador": "Yann Bisseck",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "190257",
+      "jugador": "Curtis Jones",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "204441",
+      "jugador": "Nicolò Barella",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "341494",
+      "jugador": "Petar Sucic",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "194748",
+      "jugador": "Federico Dimarco",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "319167",
+      "jugador": "Andy Diouf",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "219713",
+      "jugador": "Lautaro Martínez",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "217331",
+      "jugador": "Marcus Thuram",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 2.0,
+        "totalShots": 4.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "400734",
+      "jugador": "Alain Taho",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "286369",
+      "jugador": "Luis Henrique",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "177782",
+      "jugador": "Piotr Zielinski",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "147625",
+      "jugador": "Henrikh Mkhitaryan",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "362674",
+      "jugador": "Pio Esposito",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "215378",
+      "jugador": "Benjamin Pavard",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "181322",
+      "jugador": "Raffaele Di Gennaro",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "403808",
+      "jugador": "Leonardo Bovio",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "157974",
+      "jugador": "John Stones",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "402778",
+      "jugador": "Matteo Lavelli",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "240109",
+      "jugador": "Aleksandar Stankovic",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Internazionale",
+      "jugador_id": "267711",
+      "jugador": "Djed Spence",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "205653",
+      "jugador": "Justin Bijlow",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "350205",
+      "jugador": "Sebastian Otoa",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "259975",
+      "jugador": "Johan Vásquez",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "364761",
+      "jugador": "Alessandro Marcandalli",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "257058",
+      "jugador": "Hamed Traoré",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "418840",
+      "jugador": "Samuel Wiafe",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "306935",
+      "jugador": "Mario Mitaj",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "212476",
+      "jugador": "Kingsley Ehizibue",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "275444",
+      "jugador": "Milutin Osmajic",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 2.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "324256",
+      "jugador": "Mikael Ellertsson",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "261054",
+      "jugador": "Junior Messias",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "358445",
+      "jugador": "Alexsandro Amorim",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "419268",
+      "jugador": "Mamedi Doucouré",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "386505",
+      "jugador": "David Puczka",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "329489",
+      "jugador": "Elias Havel",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "403234",
+      "jugador": "Vitinha",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "222446",
+      "jugador": "Djibril Sow",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "406191",
+      "jugador": "Ethan Meichtry",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "341773",
+      "jugador": "Franz Stolz",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "270884",
+      "jugador": "Morten Frendrup",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "177862",
+      "jugador": "Stefano Sabelli",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "130036",
+      "jugador": "Stephan El Shaarawy",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "279786",
+      "jugador": "Cody Drameh",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "389431",
+      "jugador": "Lorenzo Venturino",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401874977",
+      "liga": "I1",
+      "fecha_utc": "2026-11-28T19:45:00+00:00",
+      "local": "Internazionale",
+      "visitante": "Genoa",
+      "equipo": "Genoa",
+      "jugador_id": "210391",
+      "jugador": "Daniele Sommariva",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
     {
       "event_id": "401882791",
       "liga": "SP1",
@@ -93104,10 +96644,10 @@
       "fuente": "ESPN summary público no oficial"
     }
   ],
-  "eventos_consultados": 2,
-  "eventos_con_jugadores": 2,
+  "eventos_consultados": 4,
+  "eventos_con_jugadores": 4,
   "errores": [],
   "advertencia": "Datos individuales de encuentros ya finalizados; no son pronósticos ni alineaciones confirmadas para partidos futuros.",
-  "partidos_archivados": 108,
-  "jugadores_con_algun_dato": 4655
+  "partidos_archivados": 112,
+  "jugadores_con_algun_dato": 4832
 }

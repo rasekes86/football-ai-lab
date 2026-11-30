@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 106 · **Finalizadas:** 80 · **Pendientes:** 26
+**Registradas:** 112 · **Finalizadas:** 90 · **Pendientes:** 22
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -72,32 +72,32 @@
 | Brighton & Hove Albion – Newcastle United | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 74.8% | 1.57 | Acertada | 0.571 |
 | Udinese – Fiorentina | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.3% | 2.10 | Acertada | 1.100 |
 | Le Mans – Lille | Sí (OFRECIDA_API_REGISTRADA) | 56.2% | 1.91 | Acertada | 0.909 |
-| Mallorca – Castellón | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 55.6% | 2.08 | Pendiente | — |
+| Mallorca – Castellón | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 55.6% | 2.08 | Acertada | 1.075 |
 | Crystal Palace – Hull City | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 56.2% | 2.10 | Fallada | -1.000 |
 | Fulham – AFC Bournemouth | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 62.1% | 1.73 | Acertada | 0.727 |
 | Sassuolo – Napoli | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 69.6% | 1.61 | Acertada | 0.615 |
 | Nice – Troyes | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 57.0% | 2.20 | Fallada | -1.000 |
 | Sunderland – Tottenham Hotspur | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 64.7% | 1.88 | Acertada | 0.875 |
-| Arsenal – Manchester City | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 56.0% | 2.10 | Pendiente | — |
-| Borussia Dortmund – Bayer Leverkusen | Borussia Dortmund gana (OFRECIDA_API_REGISTRADA) | 57.8% | 2.05 | Pendiente | — |
-| AS Roma – Monza | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 60.2% | 1.98 | Pendiente | — |
+| Arsenal – Manchester City | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 56.0% | 2.10 | Fallada | -1.000 |
+| Borussia Dortmund – Bayer Leverkusen | Borussia Dortmund gana (OFRECIDA_API_REGISTRADA) | 57.8% | 2.05 | Fallada | -1.000 |
+| AS Roma – Monza | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 60.2% | 1.98 | Fallada | -1.000 |
 | Paris Saint-Germain – Lorient | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 73.3% | 1.73 | Acertada | 0.727 |
-| Real Sociedad – Sevilla | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 68.0% | 1.80 | Pendiente | — |
-| Almería – Sporting Gijón | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 66.3% | 1.75 | Pendiente | — |
+| Real Sociedad – Sevilla | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 68.0% | 1.80 | Acertada | 0.800 |
+| Almería – Sporting Gijón | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 66.3% | 1.75 | Fallada | -1.000 |
 | Manchester United – Brentford | Manchester United gana (OFRECIDA_API_REGISTRADA) | 50.2% | 2.10 | Fallada | -1.000 |
-| Como – Juventus | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 62.6% | 2.00 | Pendiente | — |
+| Como – Juventus | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 62.6% | 2.00 | Fallada | -1.000 |
 | AJ Auxerre – Marseille | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 78.4% | 1.57 | Acertada | 0.571 |
 | Leganés – CD Sabadell | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 70.0% | 1.53 | Acertada | 0.533 |
-| Lyon – AS Monaco | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.7% | 1.98 | Pendiente | — |
+| Lyon – AS Monaco | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.7% | 1.98 | Acertada | 0.975 |
 | Las Palmas – FC Andorra | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.5% | 2.00 | Fallada | -1.000 |
-| Toulouse – Stade Rennais | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 69.7% | 1.67 | Pendiente | — |
+| Toulouse – Stade Rennais | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 69.7% | 1.67 | Acertada | 0.667 |
 | Lecce – Atalanta | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 78.8% | 1.53 | Pendiente | — |
 | Espanyol – Getafe | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 71.8% | 1.53 | Pendiente | — |
 | Eibar – Burgos | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.0% | 1.73 | Fallada | -1.000 |
 | Cagliari – AC Milan | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 65.2% | 1.98 | Pendiente | — |
 | Real Valladolid – Real Sociedad II | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 50.5% | 2.20 | Fallada | -1.000 |
 | Real Oviedo – RC Celta Fortuna | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 52.1% | 2.15 | Pendiente | — |
-| TSG Hoffenheim – FC Augsburg | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 51.3% | 2.10 | Pendiente | — |
+| TSG Hoffenheim – FC Augsburg | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 51.3% | 2.10 | Fallada | -1.000 |
 | Everton – Liverpool | Sí (OFRECIDA_API_REGISTRADA) | 62.0% | 1.67 | Acertada | 0.667 |
 | Coventry City – Ipswich Town | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 68.9% | 1.67 | Pendiente | — |
 | Real Sociedad – Real Madrid | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 59.9% | 2.00 | Pendiente | — |
@@ -112,6 +112,12 @@
 | Manchester City – Leeds United | Manchester City gana (OFRECIDA_API_REGISTRADA) | 63.7% | 1.65 | Pendiente | — |
 | Bologna – AS Roma | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 73.5% | 1.57 | Pendiente | — |
 | Toulouse – Paris Saint-Germain | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 60.5% | 1.73 | Pendiente | — |
+| Rayo Vallecano – Levante | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 62.6% | 2.10 | Pendiente | — |
+| AFC Bournemouth – Hull City | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 77.0% | 1.53 | Pendiente | — |
+| Aston Villa – Crystal Palace | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 71.4% | 1.57 | Pendiente | — |
+| FC Augsburg – FC Cologne | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 66.2% | 1.73 | Pendiente | — |
+| SC Freiburg – TSG Hoffenheim | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 72.2% | 1.53 | Pendiente | — |
+| Monza – Como | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 71.1% | 1.67 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.

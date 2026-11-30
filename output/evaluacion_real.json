@@ -1,42 +1,42 @@
 {
   "version": "prospectivo-0.5",
-  "calculado_utc": "2026-11-29T16:15:57.238282+00:00",
+  "calculado_utc": "2026-11-30T16:03:56.279082+00:00",
   "proporcion": "1X2 prepartido archivado; Brier dividido entre 3",
-  "registrados": 216,
-  "finalizados_validos": 98,
-  "pendientes": 118,
+  "registrados": 239,
+  "finalizados_validos": 111,
+  "pendientes": 128,
   "sin_resultado": 0,
   "excluidos": 0,
   "global": {
-    "muestra": 98,
-    "brier_medio": 0.20751,
-    "logloss_medio": 1.03611,
-    "acierto_favorito_pct": 51.0,
-    "ece": 0.03452,
+    "muestra": 111,
+    "brier_medio": 0.20868,
+    "logloss_medio": 1.04005,
+    "acierto_favorito_pct": 50.5,
+    "ece": 0.02033,
     "calibracion": [
       {
         "intervalo": "0-20%",
-        "observaciones": 27,
-        "probabilidad_media": 0.1562,
-        "frecuencia_observada": 0.2222
+        "observaciones": 29,
+        "probabilidad_media": 0.153,
+        "frecuencia_observada": 0.2069
       },
       {
         "intervalo": "20-40%",
-        "observaciones": 181,
-        "probabilidad_media": 0.2746,
-        "frecuencia_observada": 0.2541
+        "observaciones": 206,
+        "probabilidad_media": 0.273,
+        "frecuencia_observada": 0.2621
       },
       {
         "intervalo": "40-60%",
-        "observaciones": 72,
-        "probabilidad_media": 0.4821,
-        "frecuencia_observada": 0.5278
+        "observaciones": 83,
+        "probabilidad_media": 0.4841,
+        "frecuencia_observada": 0.506
       },
       {
         "intervalo": "60-80%",
-        "observaciones": 13,
-        "probabilidad_media": 0.6587,
-        "frecuencia_observada": 0.6154
+        "observaciones": 14,
+        "probabilidad_media": 0.6675,
+        "frecuencia_observada": 0.6429
       },
       {
         "intervalo": "80-100%",
@@ -48,11 +48,11 @@
   },
   "por_liga": {
     "LaLiga": {
-      "muestra": 13,
-      "brier_medio": 0.22884,
-      "logloss_medio": 1.15536,
-      "acierto_favorito_pct": 46.2,
-      "ece": 0.09172,
+      "muestra": 15,
+      "brier_medio": 0.22892,
+      "logloss_medio": 1.14865,
+      "acierto_favorito_pct": 46.7,
+      "ece": 0.10092,
       "calibracion": [
         {
           "intervalo": "0-20%",
@@ -62,15 +62,15 @@
         },
         {
           "intervalo": "20-40%",
-          "observaciones": 22,
-          "probabilidad_media": 0.2856,
-          "frecuencia_observada": 0.3182
+          "observaciones": 27,
+          "probabilidad_media": 0.2889,
+          "frecuencia_observada": 0.3333
         },
         {
           "intervalo": "40-60%",
-          "observaciones": 9,
-          "probabilidad_media": 0.4851,
-          "frecuencia_observada": 0.3333
+          "observaciones": 10,
+          "probabilidad_media": 0.4848,
+          "frecuencia_observada": 0.3
         },
         {
           "intervalo": "60-80%",
@@ -81,11 +81,11 @@
       ]
     },
     "Premier League": {
-      "muestra": 19,
-      "brier_medio": 0.2343,
-      "logloss_medio": 1.13875,
-      "acierto_favorito_pct": 36.8,
-      "ece": 0.04941,
+      "muestra": 20,
+      "brier_medio": 0.2366,
+      "logloss_medio": 1.14759,
+      "acierto_favorito_pct": 35.0,
+      "ece": 0.06368,
       "calibracion": [
         {
           "intervalo": "0-20%",
@@ -95,15 +95,15 @@
         },
         {
           "intervalo": "20-40%",
-          "observaciones": 40,
-          "probabilidad_media": 0.2818,
-          "frecuencia_observada": 0.3
+          "observaciones": 42,
+          "probabilidad_media": 0.2802,
+          "frecuencia_observada": 0.3095
         },
         {
           "intervalo": "40-60%",
-          "observaciones": 14,
-          "probabilidad_media": 0.4829,
-          "frecuencia_observada": 0.4286
+          "observaciones": 15,
+          "probabilidad_media": 0.4842,
+          "frecuencia_observada": 0.4
         },
         {
           "intervalo": "60-80%",
@@ -114,11 +114,11 @@
       ]
     },
     "Bundesliga": {
-      "muestra": 11,
-      "brier_medio": 0.22736,
-      "logloss_medio": 1.10124,
-      "acierto_favorito_pct": 54.5,
-      "ece": 0.22186,
+      "muestra": 14,
+      "brier_medio": 0.24624,
+      "logloss_medio": 1.18398,
+      "acierto_favorito_pct": 42.9,
+      "ece": 0.09735,
       "calibracion": [
         {
           "intervalo": "0-20%",
@@ -128,15 +128,15 @@
         },
         {
           "intervalo": "20-40%",
-          "observaciones": 19,
-          "probabilidad_media": 0.2727,
-          "frecuencia_observada": 0.1579
+          "observaciones": 25,
+          "probabilidad_media": 0.2626,
+          "frecuencia_observada": 0.24
         },
         {
           "intervalo": "40-60%",
-          "observaciones": 8,
-          "probabilidad_media": 0.4773,
-          "frecuencia_observada": 0.75
+          "observaciones": 11,
+          "probabilidad_media": 0.4941,
+          "frecuencia_observada": 0.5455
         },
         {
           "intervalo": "60-80%",
@@ -153,44 +153,44 @@
       ]
     },
     "Serie A": {
-      "muestra": 16,
-      "brier_medio": 0.16507,
-      "logloss_medio": 0.86027,
-      "acierto_favorito_pct": 56.2,
-      "ece": 0.09197,
+      "muestra": 18,
+      "brier_medio": 0.15606,
+      "logloss_medio": 0.82083,
+      "acierto_favorito_pct": 61.1,
+      "ece": 0.0723,
       "calibracion": [
         {
           "intervalo": "0-20%",
-          "observaciones": 8,
-          "probabilidad_media": 0.1601,
+          "observaciones": 10,
+          "probabilidad_media": 0.15,
           "frecuencia_observada": 0.0
         },
         {
           "intervalo": "20-40%",
-          "observaciones": 25,
-          "probabilidad_media": 0.261,
-          "frecuencia_observada": 0.28
+          "observaciones": 27,
+          "probabilidad_media": 0.2615,
+          "frecuencia_observada": 0.2593
         },
         {
           "intervalo": "40-60%",
-          "observaciones": 10,
-          "probabilidad_media": 0.4926,
-          "frecuencia_observada": 0.4
+          "observaciones": 11,
+          "probabilidad_media": 0.4902,
+          "frecuencia_observada": 0.4545
         },
         {
           "intervalo": "60-80%",
-          "observaciones": 5,
-          "probabilidad_media": 0.6533,
+          "observaciones": 6,
+          "probabilidad_media": 0.6746,
           "frecuencia_observada": 1.0
         }
       ]
     },
     "Ligue 1": {
-      "muestra": 16,
-      "brier_medio": 0.21162,
-      "logloss_medio": 1.05601,
-      "acierto_favorito_pct": 56.2,
-      "ece": 0.07708,
+      "muestra": 18,
+      "brier_medio": 0.21438,
+      "logloss_medio": 1.06536,
+      "acierto_favorito_pct": 55.6,
+      "ece": 0.07037,
       "calibracion": [
         {
           "intervalo": "0-20%",
@@ -200,15 +200,15 @@
         },
         {
           "intervalo": "20-40%",
-          "observaciones": 27,
-          "probabilidad_media": 0.2573,
-          "frecuencia_observada": 0.2222
+          "observaciones": 31,
+          "probabilidad_media": 0.258,
+          "frecuencia_observada": 0.2258
         },
         {
           "intervalo": "40-60%",
-          "observaciones": 13,
-          "probabilidad_media": 0.4849,
-          "frecuencia_observada": 0.6154
+          "observaciones": 15,
+          "probabilidad_media": 0.4836,
+          "frecuencia_observada": 0.6
         },
         {
           "intervalo": "60-80%",
@@ -219,11 +219,11 @@
       ]
     },
     "Segunda División": {
-      "muestra": 23,
-      "brier_medio": 0.19048,
-      "logloss_medio": 0.96124,
-      "acierto_favorito_pct": 56.5,
-      "ece": 0.08153,
+      "muestra": 26,
+      "brier_medio": 0.18777,
+      "logloss_medio": 0.95141,
+      "acierto_favorito_pct": 57.7,
+      "ece": 0.08611,
       "calibracion": [
         {
           "intervalo": "0-20%",
@@ -233,15 +233,15 @@
         },
         {
           "intervalo": "20-40%",
-          "observaciones": 48,
-          "probabilidad_media": 0.2811,
-          "frecuencia_observada": 0.2292
+          "observaciones": 54,
+          "probabilidad_media": 0.2785,
+          "frecuencia_observada": 0.2222
         },
         {
           "intervalo": "40-60%",
-          "observaciones": 18,
-          "probabilidad_media": 0.4741,
-          "frecuencia_observada": 0.6111
+          "observaciones": 21,
+          "probabilidad_media": 0.4756,
+          "frecuencia_observada": 0.619
         },
         {
           "intervalo": "60-80%",
@@ -275,35 +275,35 @@
       ]
     },
     "poisson70-elo30-0.2": {
-      "muestra": 97,
-      "brier_medio": 0.20707,
-      "logloss_medio": 1.03433,
-      "acierto_favorito_pct": 51.5,
-      "ece": 0.03782,
+      "muestra": 110,
+      "brier_medio": 0.2083,
+      "logloss_medio": 1.03852,
+      "acierto_favorito_pct": 50.9,
+      "ece": 0.0231,
       "calibracion": [
         {
           "intervalo": "0-20%",
-          "observaciones": 27,
-          "probabilidad_media": 0.1562,
-          "frecuencia_observada": 0.2222
+          "observaciones": 29,
+          "probabilidad_media": 0.153,
+          "frecuencia_observada": 0.2069
         },
         {
           "intervalo": "20-40%",
-          "observaciones": 179,
-          "probabilidad_media": 0.2745,
-          "frecuencia_observada": 0.2514
+          "observaciones": 204,
+          "probabilidad_media": 0.2728,
+          "frecuencia_observada": 0.2598
         },
         {
           "intervalo": "40-60%",
-          "observaciones": 71,
-          "probabilidad_media": 0.4828,
-          "frecuencia_observada": 0.5352
+          "observaciones": 82,
+          "probabilidad_media": 0.4848,
+          "frecuencia_observada": 0.5122
         },
         {
           "intervalo": "60-80%",
-          "observaciones": 13,
-          "probabilidad_media": 0.6587,
-          "frecuencia_observada": 0.6154
+          "observaciones": 14,
+          "probabilidad_media": 0.6675,
+          "frecuencia_observada": 0.6429
         },
         {
           "intervalo": "80-100%",
