@@ -1,16 +1,16 @@
 {
   "version": "postmatch-breakdown-1.0",
-  "calculado_utc": "2026-12-01T18:17:51.774609+00:00",
+  "calculado_utc": "2026-12-01T23:02:24.778108+00:00",
   "auditoria_estadisticas": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-01T18:17:51.774609+00:00",
+    "calculado_utc": "2026-12-01T23:02:24.778108+00:00",
     "objetivos_conteo": 35,
     "completos": 35,
     "incompletos": 0,
-    "scoreboards_consultados": 3,
-    "summaries_consultados": 3,
-    "campos_recuperados": 6,
-    "campos_recuperados_cache": 224,
+    "scoreboards_consultados": 1,
+    "summaries_consultados": 1,
+    "campos_recuperados": 12,
+    "campos_recuperados_cache": 230,
     "conflictos_marcador": 0,
     "fallos_fuente": 0,
     "objetivos_detalle": [
@@ -1970,8 +1970,8 @@
         }
       ]
     },
-    "partidos_con_faltas": 115,
-    "objetivos_faltas": 115,
+    "partidos_con_faltas": 116,
+    "objetivos_faltas": 116,
     "limites": {
       "scoreboards": 24,
       "summaries": 32
@@ -14060,43 +14060,104 @@
       "local": "Coventry City",
       "visitante": "Ipswich Town",
       "fecha_utc": "2026-12-01T20:00:00+00:00",
-      "marcador": null,
-      "fuente_marcador": "",
-      "estadisticas": {},
+      "marcador": "2-0",
+      "fuente_marcador": "ESPN resultado final",
+      "estadisticas": {
+        "shots": {
+          "nombre": "Tiros totales",
+          "local": 21,
+          "visitante": 13,
+          "total": 34,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879221"
+          ]
+        },
+        "on_target": {
+          "nombre": "Tiros a puerta",
+          "local": 8,
+          "visitante": 2,
+          "total": 10,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879221"
+          ]
+        },
+        "corners": {
+          "nombre": "Córners",
+          "local": 4,
+          "visitante": 7,
+          "total": 11,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879221"
+          ]
+        },
+        "yellow": {
+          "nombre": "Tarjetas amarillas",
+          "local": 0,
+          "visitante": 2,
+          "total": 2,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879221"
+          ]
+        },
+        "red": {
+          "nombre": "Tarjetas rojas",
+          "local": 0,
+          "visitante": 0,
+          "total": 0,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879221"
+          ]
+        },
+        "fouls": {
+          "nombre": "Faltas cometidas",
+          "local": 8,
+          "visitante": 13,
+          "total": 21,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879221"
+          ]
+        }
+      },
       "selecciones": [
         {
           "clave": "E0|202612012000|coventry|ipswich|Hándicap 2 vías (medio gol)|Coventry City +1,5",
           "mercado": "Hándicap 2 vías (medio gol)",
           "seleccion": "Coventry City +1,5",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "1",
+          "valor_real": "2",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "ACIERTO: marcador final 2-0; resultado observado 2."
         },
         {
           "clave": "E0|202612012000|coventry|ipswich|Total goles|Más de 1,5 goles",
           "mercado": "Total goles",
           "seleccion": "Más de 1,5 goles",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "1",
+          "valor_real": "2",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "ACIERTO: marcador final 2-0; resultado observado 2."
         },
         {
           "clave": "E0|202612012000|coventry|ipswich|Goles equipo|Coventry City: más de 0,5 goles",
           "mercado": "Goles equipo",
           "seleccion": "Coventry City: más de 0,5 goles",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "1",
+          "valor_real": "2",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "ACIERTO: marcador final 2-0; resultado observado 2."
         }
       ],
-      "evaluadas": 0,
-      "aciertos": 0
+      "evaluadas": 3,
+      "aciertos": 3
     },
     {
       "id": "SP1|202612021800|sociedad|real madrid",
@@ -19500,6 +19561,226 @@
           "clave": "SP2|202612132000|valladolid|tenerife|Tiros totales|Más de 19,5 tiros totales",
           "mercado": "Tiros totales",
           "seleccion": "Más de 19,5 tiros totales",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "I1|202612141730|atalanta|genoa",
+      "liga": "Serie A",
+      "local": "Atalanta",
+      "visitante": "Genoa",
+      "fecha_utc": "2026-12-14T17:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "I1|202612141730|atalanta|genoa|Goles equipo|Atalanta: menos de 2,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Atalanta: menos de 2,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202612141730|atalanta|genoa|Total goles|Menos de 3,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Menos de 3,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202612141730|atalanta|genoa|Doble oportunidad|1X: Atalanta o empate",
+          "mercado": "Doble oportunidad",
+          "seleccion": "1X: Atalanta o empate",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "SP2|202612141930|eldense|andorra",
+      "liga": "Segunda División",
+      "local": "Eldense",
+      "visitante": "FC Andorra",
+      "fecha_utc": "2026-12-14T19:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "SP2|202612141930|eldense|andorra|Tiros totales|Más de 19,5 tiros totales",
+          "mercado": "Tiros totales",
+          "seleccion": "Más de 19,5 tiros totales",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "SP2|202612141930|eldense|andorra|Hándicap 2 vías (medio gol)|FC Andorra +1,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "FC Andorra +1,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "SP2|202612141930|eldense|andorra|Goles equipo|Eldense: menos de 2,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Eldense: menos de 2,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "I1|202612141945|juventus|monza",
+      "liga": "Serie A",
+      "local": "Juventus",
+      "visitante": "Monza",
+      "fecha_utc": "2026-12-14T19:45:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "I1|202612141945|juventus|monza|Total goles|Más de 1,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Más de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202612141945|juventus|monza|Goles equipo|Monza: menos de 1,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Monza: menos de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202612141945|juventus|monza|Doble oportunidad|12: gana uno de los dos",
+          "mercado": "Doble oportunidad",
+          "seleccion": "12: gana uno de los dos",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202612142000|hull|tottenham",
+      "liga": "Premier League",
+      "local": "Hull City",
+      "visitante": "Tottenham Hotspur",
+      "fecha_utc": "2026-12-14T20:00:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202612142000|hull|tottenham|Goles equipo|Hull City: menos de 2,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Hull City: menos de 2,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612142000|hull|tottenham|Hándicap 2 vías (medio gol)|Tottenham Hotspur +1,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Tottenham Hotspur +1,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612142000|hull|tottenham|Total goles|Menos de 3,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Menos de 3,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "SP1|202612142000|espanyol|celta",
+      "liga": "LaLiga",
+      "local": "Espanyol",
+      "visitante": "Celta Vigo",
+      "fecha_utc": "2026-12-14T20:00:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "SP1|202612142000|espanyol|celta|Total goles|Más de 0,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "SP1|202612142000|espanyol|celta|Tarjetas amarillas totales|Más de 2,5 tarjetas amarillas totales",
+          "mercado": "Tarjetas amarillas totales",
+          "seleccion": "Más de 2,5 tarjetas amarillas totales",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "SP1|202612142000|espanyol|celta|Tiros a puerta totales|Más de 5,5 tiros a puerta totales",
+          "mercado": "Tiros a puerta totales",
+          "seleccion": "Más de 5,5 tiros a puerta totales",
           "estado": "PENDIENTE",
           "resultado": "",
           "valor_real": "",

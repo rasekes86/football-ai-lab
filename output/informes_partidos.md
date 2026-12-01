@@ -8,7 +8,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 23.5% | 22.5% | 54.0% | 63.2% |
+| 23.4% | 22.5% | 54.1% | 63.4% |
 
 ### Forma, descanso y estadísticas
 
@@ -30,13 +30,13 @@
 - 2024-09-14: Sociedad 0-2 Real Madrid
 
 ### Tres selecciones del modelo (experimentales)
-1. **Real Madrid: más de 0,5 goles** (Goles equipo): 86.2% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Real Madrid: más de 0,5 goles** (Goles equipo): 86.3% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Real Sociedad: menos de 2,5 goles** (Goles equipo): 86.1% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **Más de 19,5 tiros totales** (Tiros totales): 85.9% · cuota justa 1.17; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 36.2% / 19.5% / 44.3%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-11-30T19:33:00+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-01T23:01:53+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -56,7 +56,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 62.5% | 20.5% | 17.0% | 64.1% |
+| 62.6% | 20.5% | 17.0% | 64.2% |
 
 ### Forma, descanso y estadísticas
 
@@ -79,7 +79,7 @@
 
 ### Tres selecciones del modelo (experimentales)
 1. **Más de 19,5 tiros totales** (Tiros totales): 85.9% · cuota justa 1.17; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Más de 1,5 goles** (Total goles): 84.2% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Más de 1,5 goles** (Total goles): 84.3% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **1X: Barcelona o empate** (Doble oportunidad): 83.0% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
@@ -104,7 +104,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 43.7% | 25.8% | 30.5% | 46.8% |
+| 43.8% | 25.8% | 30.4% | 47.0% |
 
 ### Forma, descanso y estadísticas
 
@@ -114,9 +114,9 @@
 - Medias recientes: Tiros 12,6, a puerta 3,8, córners 4,6, amarillas 3,0
 
 **Espanyol:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: V · E · V · D · D
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 8,6, a puerta 2,6, córners 4,4, amarillas 2,8
+- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · E · V · D
+- Días desde el último partido liguero registrado: 4
+- Medias recientes: Tiros 9,0, a puerta 2,8, córners 4,4, amarillas 2,8
 
 ### Enfrentamientos previos
 - 2026-01-30: Espanol 1-2 Alaves
@@ -125,9 +125,9 @@
 - 2024-09-14: Espanol 3-2 Alaves
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 19,5 tiros totales** (Tiros totales): 84.1% · cuota justa 1.19; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Alavés: menos de 2,5 goles** (Goles equipo): 83.7% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Espanyol +1,5** (Hándicap 2 vías (medio gol)): 80.2% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 86.7% · cuota justa 1.15; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+2. **Más de 19,5 tiros totales** (Tiros totales): 84.1% · cuota justa 1.19; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+3. **Alavés: menos de 2,5 goles** (Goles equipo): 83.6% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 51.0% / 26.6% / 22.4%. No sustituye al modelo principal.
@@ -151,7 +151,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 50.0% | 26.6% | 23.4% | 37.4% |
+| 50.0% | 26.6% | 23.4% | 37.5% |
 
 ### Forma, descanso y estadísticas
 
@@ -171,8 +171,8 @@
 
 ### Tres selecciones del modelo (experimentales)
 1. **Rayo Vallecano: menos de 2,5 goles** (Goles equipo): 83.8% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 82.2% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Levante: menos de 1,5 goles** (Goles equipo): 80.6% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 82.6% · cuota justa 1.21; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+3. **Menos de 3,5 goles** (Total goles): 82.1% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 48.9% / 25.3% / 25.7%. No sustituye al modelo principal.
@@ -196,7 +196,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 58.3% | 20.9% | 20.7% | 67.9% |
+| 58.3% | 20.9% | 20.8% | 68.1% |
 
 ### Forma, descanso y estadísticas
 
@@ -218,7 +218,7 @@
 - 2024-02-23: Sociedad 1-3 Villarreal
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 1,5 goles** (Total goles): 86.4% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Más de 1,5 goles** (Total goles): 86.5% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Más de 6,5 tiros a puerta totales** (Tiros a puerta totales): 84.5% · cuota justa 1.18; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 3. **Más de 21,5 tiros totales** (Tiros totales): 81.5% · cuota justa 1.23; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
@@ -244,7 +244,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 66.5% | 21.4% | 12.1% | 52.7% |
+| 66.5% | 21.4% | 12.1% | 52.8% |
 
 ### Forma, descanso y estadísticas
 
@@ -266,9 +266,9 @@
 - 2024-02-17: Celta 1-2 Barcelona
 
 ### Tres selecciones del modelo (experimentales)
-1. **Barcelona: más de 0,5 goles** (Goles equipo): 86.6% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 4,5 goles** (Total goles): 85.0% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Celta Vigo: menos de 1,5 goles** (Goles equipo): 81.8% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Barcelona: más de 0,5 goles** (Goles equipo): 86.6% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 4,5 goles** (Total goles): 84.9% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Celta Vigo: menos de 1,5 goles** (Goles equipo): 81.7% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 80.8% / 8.9% / 10.2%. No sustituye al modelo principal.
@@ -292,7 +292,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 47.2% | 24.8% | 28.0% | 50.2% |
+| 47.2% | 24.8% | 28.0% | 50.4% |
 
 ### Forma, descanso y estadísticas
 
@@ -311,9 +311,9 @@
 - 2025-09-25: Osasuna 1-1 Elche
 
 ### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 86.5% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Menos de 4,5 goles** (Total goles): 86.4% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 85.5% · cuota justa 1.17; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-3. **Más de 19,5 tiros totales** (Tiros totales): 80.6% · cuota justa 1.24; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 85.3% · cuota justa 1.17; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 40.6% / 26.9% / 32.5%. No sustituye al modelo principal.
@@ -337,7 +337,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 24.7% | 26.4% | 48.9% | 41.2% |
+| 24.6% | 26.3% | 49.0% | 41.4% |
 
 ### Forma, descanso y estadísticas
 
@@ -360,8 +360,8 @@
 
 ### Tres selecciones del modelo (experimentales)
 1. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 86.9% · cuota justa 1.15; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Real Madrid: menos de 2,5 goles** (Goles equipo): 83.8% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 19,5 tiros totales** (Tiros totales): 82.3% · cuota justa 1.21; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+2. **Real Madrid: menos de 2,5 goles** (Goles equipo): 83.7% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 83.3% · cuota justa 1.20; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 29.8% / 22.8% / 47.3%. No sustituye al modelo principal.
@@ -385,14 +385,14 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 40.4% | 29.2% | 30.4% | 30.3% |
+| 40.4% | 29.2% | 30.4% | 30.4% |
 
 ### Forma, descanso y estadísticas
 
 **Getafe:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: D · D · V · D · E
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 10,0, a puerta 2,4, córners 4,0, amarillas 3,0
+- Últimos partidos: 1V · 1E · 3D; secuencia: E · D · D · V · D
+- Días desde el último partido liguero registrado: 6
+- Medias recientes: Tiros 9,8, a puerta 2,2, córners 3,0, amarillas 2,4
 
 **Valencia:** clasificación no disponible en datos recuperados.
 - Últimos partidos: 2V · 1E · 2D; secuencia: E · V · D · V · D
@@ -407,9 +407,9 @@
 - 2024-03-09: Valencia 1-0 Getafe
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 0,5 goles** (Total goles): 85.4% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Menos de 3,5 goles** (Total goles): 87.0% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Valencia +1,5** (Hándicap 2 vías (medio gol)): 84.0% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 79.1% · cuota justa 1.26; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 81.4% · cuota justa 1.23; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 42.1% / 29.4% / 28.5%. No sustituye al modelo principal.
@@ -433,7 +433,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 53.7% | 23.6% | 22.8% | 53.0% |
+| 53.7% | 23.6% | 22.8% | 53.2% |
 
 ### Forma, descanso y estadísticas
 
@@ -455,8 +455,8 @@
 - 2024-03-03: Ath Madrid 2-1 Betis
 
 ### Tres selecciones del modelo (experimentales)
-1. **Real Betis +2,5** (Hándicap 2 vías (medio gol)): 86.0% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 4,5 goles** (Total goles): 84.8% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Real Betis +2,5** (Hándicap 2 vías (medio gol)): 85.9% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 4,5 goles** (Total goles): 84.7% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **Atlético Madrid: más de 0,5 goles** (Goles equipo): 83.1% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
@@ -481,7 +481,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 49.6% | 26.6% | 23.8% | 38.5% |
+| 49.6% | 26.6% | 23.7% | 38.5% |
 
 ### Forma, descanso y estadísticas
 
@@ -525,7 +525,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 48.8% | 25.2% | 26.0% | 45.4% |
+| 48.8% | 25.2% | 26.0% | 45.6% |
 
 ### Forma, descanso y estadísticas
 
@@ -547,9 +547,9 @@
 - 2024-05-25: Vallecano 0-1 Ath Bilbao
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 19,5 tiros totales** (Tiros totales): 86.8% · cuota justa 1.15; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+1. **Más de 19,5 tiros totales** (Tiros totales): 86.9% · cuota justa 1.15; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 2. **Más de 6,5 tiros a puerta totales** (Tiros a puerta totales): 81.2% · cuota justa 1.23; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-3. **Rayo Vallecano: menos de 2,5 goles** (Goles equipo): 80.0% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Rayo Vallecano: menos de 2,5 goles** (Goles equipo): 79.9% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 39.6% / 28.2% / 32.2%. No sustituye al modelo principal.
@@ -573,7 +573,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 40.8% | 24.0% | 35.2% | 59.4% |
+| 40.8% | 24.0% | 35.2% | 59.6% |
 
 ### Forma, descanso y estadísticas
 
@@ -592,9 +592,9 @@
 - 2025-09-12: Sevilla 2-2 Elche
 
 ### Tres selecciones del modelo (experimentales)
-1. **Elche +1,5** (Hándicap 2 vías (medio gol)): 83.4% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Sevilla: menos de 2,5 goles** (Goles equipo): 81.5% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 1,5 goles** (Total goles): 81.2% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 84.1% · cuota justa 1.19; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+2. **Elche +1,5** (Hándicap 2 vías (medio gol)): 83.3% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Sevilla: menos de 2,5 goles** (Goles equipo): 81.4% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 29.2% / 32.1% / 38.8%. No sustituye al modelo principal.
@@ -618,7 +618,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 43.3% | 24.2% | 32.4% | 56.5% |
+| 43.3% | 24.2% | 32.5% | 56.7% |
 
 ### Forma, descanso y estadísticas
 
@@ -639,7 +639,7 @@
 ### Tres selecciones del modelo (experimentales)
 1. **Levante +1,5** (Hándicap 2 vías (medio gol)): 86.2% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 86.0% · cuota justa 1.16; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-3. **Alavés: menos de 2,5 goles** (Goles equipo): 85.0% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Alavés: menos de 2,5 goles** (Goles equipo): 84.9% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 46.6% / 26.8% / 26.7%. No sustituye al modelo principal.
@@ -663,7 +663,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 63.0% | 20.6% | 16.4% | 57.2% |
+| 63.0% | 20.6% | 16.4% | 57.3% |
 
 ### Forma, descanso y estadísticas
 
@@ -685,9 +685,9 @@
 - 2024-04-28: Villarreal 3-0 Vallecano
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 19,5 tiros totales** (Tiros totales): 85.6% · cuota justa 1.17; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+1. **Más de 19,5 tiros totales** (Tiros totales): 85.7% · cuota justa 1.17; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 2. **1X: Villarreal o empate** (Doble oportunidad): 83.6% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-3. **Menos de 4,5 goles** (Total goles): 81.9% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 82.4% · cuota justa 1.21; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 51.6% / 24.1% / 24.3%. No sustituye al modelo principal.
@@ -711,7 +711,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 11.6% | 16.8% | 71.7% | 81.6% |
+| 11.5% | 16.7% | 71.7% | 81.7% |
 
 ### Forma, descanso y estadísticas
 
@@ -730,8 +730,8 @@
 
 ### Tres selecciones del modelo (experimentales)
 1. **Málaga: menos de 2,5 goles** (Goles equipo): 86.6% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **12: gana uno de los dos** (Doble oportunidad): 83.2% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-3. **Barcelona: más de 1,5 goles** (Goles equipo): 82.2% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **12: gana uno de los dos** (Doble oportunidad): 83.3% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+3. **Barcelona: más de 1,5 goles** (Goles equipo): 82.3% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 10.0% / 12.7% / 77.3%. No sustituye al modelo principal.
@@ -755,7 +755,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 61.0% | 22.8% | 16.2% | 50.1% |
+| 61.0% | 22.8% | 16.2% | 50.3% |
 
 ### Forma, descanso y estadísticas
 
@@ -777,7 +777,7 @@
 - 2024-01-28: Ath Madrid 2-0 Valencia
 
 ### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 86.6% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Menos de 4,5 goles** (Total goles): 86.5% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 86.3% · cuota justa 1.16; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 3. **Atlético Madrid: más de 0,5 goles** (Goles equipo): 84.3% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
@@ -803,7 +803,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 52.4% | 24.7% | 22.8% | 45.6% |
+| 53.7% | 24.7% | 21.6% | 43.8% |
 
 ### Forma, descanso y estadísticas
 
@@ -813,9 +813,9 @@
 - Medias recientes: Tiros 19,8, a puerta 5,4, córners 6,6, amarillas 2,0
 
 **Getafe:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: D · D · V · D · E
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 10,0, a puerta 2,4, córners 4,0, amarillas 3,0
+- Últimos partidos: 1V · 1E · 3D; secuencia: E · D · D · V · D
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 9,8, a puerta 2,2, córners 3,0, amarillas 2,4
 
 ### Enfrentamientos previos
 - 2026-04-22: Sociedad 0-1 Getafe
@@ -825,9 +825,9 @@
 - 2024-04-21: Getafe 1-1 Sociedad
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 83.6% · cuota justa 1.20; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Real Sociedad: más de 0,5 goles** (Goles equipo): 80.0% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 19,5 tiros totales** (Tiros totales): 78.4% · cuota justa 1.28; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+1. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 87.0% · cuota justa 1.15; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+2. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 83.6% · cuota justa 1.20; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+3. **Getafe: menos de 1,5 goles** (Goles equipo): 80.3% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 65.7% / 17.9% / 16.5%. No sustituye al modelo principal.
@@ -851,7 +851,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 73.2% | 17.8% | 9.1% | 63.4% |
+| 73.2% | 17.7% | 9.1% | 63.5% |
 
 ### Forma, descanso y estadísticas
 
@@ -874,11 +874,58 @@
 
 ### Tres selecciones del modelo (experimentales)
 1. **Más de 6,5 tiros a puerta totales** (Tiros a puerta totales): 84.4% · cuota justa 1.19; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Más de 1,5 goles** (Total goles): 83.7% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Osasuna: menos de 1,5 goles** (Goles equipo): 83.2% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Más de 1,5 goles** (Total goles): 83.8% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Osasuna: menos de 1,5 goles** (Goles equipo): 83.1% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 82.0% / 10.0% / 8.0%. No sustituye al modelo principal.
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Espanyol – Celta Vigo
+
+**LaLiga · 2026-12-14T20:00:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 31.9% | 29.2% | 38.9% | 30.0% |
+
+### Forma, descanso y estadísticas
+
+**Espanyol:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · E · V · D
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 9,0, a puerta 2,8, córners 4,4, amarillas 2,8
+
+**Celta Vigo:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 0V · 2E · 3D; secuencia: D · D · E · D · E
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 13,0, a puerta 3,8, córners 3,6, amarillas 1,4
+
+### Enfrentamientos previos
+- 2026-02-14: Espanol 2-2 Celta
+- 2025-11-30: Celta 0-1 Espanol
+- 2025-04-12: Celta 0-2 Espanol
+- 2024-11-30: Espanol 3-1 Celta
+
+### Tres selecciones del modelo (experimentales)
+1. **Más de 0,5 goles** (Total goles): 85.2% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 84.6% · cuota justa 1.18; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+3. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 84.4% · cuota justa 1.18; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -899,7 +946,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 41.0% | 25.4% | 33.6% | 45.2% |
+| 41.0% | 25.5% | 33.5% | 45.2% |
 
 ### Forma, descanso y estadísticas
 
@@ -918,9 +965,9 @@
 - 2025-11-08: Sociedad B 2-1 Leganes
 
 ### Tres selecciones del modelo (experimentales)
-1. **Real Sociedad II +1,5** (Hándicap 2 vías (medio gol)): 87.0% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Más de 19,5 tiros totales** (Tiros totales): 85.0% · cuota justa 1.18; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-3. **Real Sociedad II: menos de 2,5 goles** (Goles equipo): 84.9% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Más de 19,5 tiros totales** (Tiros totales): 85.0% · cuota justa 1.18; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+2. **Real Sociedad II: menos de 2,5 goles** (Goles equipo): 84.9% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Leganés +1,5** (Hándicap 2 vías (medio gol)): 81.2% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 37.6% / 27.2% / 35.2%. No sustituye al modelo principal.
@@ -944,7 +991,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 40.6% | 28.0% | 31.4% | 31.7% |
+| 40.5% | 28.1% | 31.4% | 31.7% |
 
 ### Forma, descanso y estadísticas
 
@@ -988,7 +1035,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 33.1% | 24.5% | 42.4% | 50.7% |
+| 33.2% | 24.6% | 42.2% | 50.7% |
 
 ### Forma, descanso y estadísticas
 
@@ -998,18 +1045,18 @@
 - Medias recientes: Tiros 16,0, a puerta 6,2, córners 5,6, amarillas 3,4
 
 **Real Oviedo:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: D · D · V · D · E
-- Días desde el último partido liguero registrado: 13
-- Medias recientes: Tiros 15,2, a puerta 5,2, córners 5,6, amarillas 3,8
+- Últimos partidos: 1V · 1E · 3D; secuencia: E · D · D · V · D
+- Días desde el último partido liguero registrado: 5
+- Medias recientes: Tiros 13,0, a puerta 4,6, córners 4,6, amarillas 3,4
 
 ### Enfrentamientos previos
 - 2024-05-26: Oviedo 3-0 Andorra
 - 2023-09-18: Andorra 1-0 Oviedo
 
 ### Tres selecciones del modelo (experimentales)
-1. **FC Andorra: menos de 2,5 goles** (Goles equipo): 86.5% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **FC Andorra: menos de 2,5 goles** (Goles equipo): 86.4% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Menos de 4,5 goles** (Total goles): 86.3% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Real Oviedo +1,5** (Hándicap 2 vías (medio gol)): 85.7% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Real Oviedo +1,5** (Hándicap 2 vías (medio gol)): 85.6% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 46.2% / 21.9% / 32.0%. No sustituye al modelo principal.
@@ -1033,7 +1080,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 47.9% | 27.7% | 24.4% | 29.4% |
+| 47.8% | 27.8% | 24.4% | 29.4% |
 
 ### Forma, descanso y estadísticas
 
@@ -1056,7 +1103,7 @@
 ### Tres selecciones del modelo (experimentales)
 1. **Eldense: menos de 1,5 goles** (Goles equipo): 85.3% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Más de 0,5 goles** (Total goles): 84.9% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Eldense +1,5** (Hándicap 2 vías (medio gol)): 77.8% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Eldense +1,5** (Hándicap 2 vías (medio gol)): 77.7% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 32.2% / 28.3% / 39.5%. No sustituye al modelo principal.
@@ -1080,14 +1127,14 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 38.7% | 26.9% | 34.4% | 37.6% |
+| 38.8% | 27.0% | 34.2% | 37.6% |
 
 ### Forma, descanso y estadísticas
 
 **RC Celta Fortuna:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 2E · 3D; secuencia: E · D · D · E · D
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 10,4, a puerta 4,0, córners 3,2, amarillas 3,4
+- Últimos partidos: 0V · 3E · 2D; secuencia: E · E · D · D · E
+- Días desde el último partido liguero registrado: 6
+- Medias recientes: Tiros 13,6, a puerta 5,4, córners 4,6, amarillas 3,2
 
 **Mallorca:** clasificación no disponible en datos recuperados.
 - Últimos partidos: 1V · 4E · 0D; secuencia: E · E · E · V · E
@@ -1124,7 +1171,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 51.0% | 22.3% | 26.8% | 59.2% |
+| 51.0% | 22.4% | 26.7% | 59.2% |
 
 ### Forma, descanso y estadísticas
 
@@ -1171,7 +1218,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 35.8% | 26.6% | 37.6% | 39.4% |
+| 35.8% | 26.7% | 37.5% | 39.3% |
 
 ### Forma, descanso y estadísticas
 
@@ -1190,9 +1237,9 @@
 - 2025-10-12: Albacete 0-0 Ceuta
 
 ### Tres selecciones del modelo (experimentales)
-1. **Albacete +1,5** (Hándicap 2 vías (medio gol)): 86.1% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Albacete +1,5** (Hándicap 2 vías (medio gol)): 86.0% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Menos de 3,5 goles** (Total goles): 80.7% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 21,5 tiros totales** (Tiros totales): 78.7% · cuota justa 1.27; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+3. **Más de 21,5 tiros totales** (Tiros totales): 78.8% · cuota justa 1.27; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 30.6% / 26.8% / 42.7%. No sustituye al modelo principal.
@@ -1216,7 +1263,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 42.5% | 26.1% | 31.4% | 41.1% |
+| 42.5% | 26.1% | 31.3% | 41.1% |
 
 ### Forma, descanso y estadísticas
 
@@ -1238,7 +1285,7 @@
 
 ### Tres selecciones del modelo (experimentales)
 1. **Sporting Gijón: menos de 2,5 goles** (Goles equipo): 85.8% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Más de 19,5 tiros totales** (Tiros totales): 83.6% · cuota justa 1.20; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+2. **Más de 19,5 tiros totales** (Tiros totales): 83.7% · cuota justa 1.20; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 3. **Granada +1,5** (Hándicap 2 vías (medio gol)): 80.6% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
@@ -1263,7 +1310,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 58.1% | 21.5% | 20.4% | 55.4% |
+| 58.1% | 21.6% | 20.3% | 55.4% |
 
 ### Forma, descanso y estadísticas
 
@@ -1307,7 +1354,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 55.2% | 26.4% | 18.3% | 33.0% |
+| 55.2% | 26.5% | 18.3% | 33.0% |
 
 ### Forma, descanso y estadísticas
 
@@ -1330,7 +1377,7 @@
 ### Tres selecciones del modelo (experimentales)
 1. **Más de 0,5 goles** (Total goles): 86.8% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Cádiz: menos de 1,5 goles** (Goles equipo): 85.0% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Burgos: menos de 2,5 goles** (Goles equipo): 84.8% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Burgos: menos de 2,5 goles** (Goles equipo): 84.7% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 52.6% / 26.7% / 20.7%. No sustituye al modelo principal.
@@ -1354,7 +1401,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 41.8% | 24.1% | 34.1% | 53.1% |
+| 41.8% | 24.2% | 34.0% | 53.1% |
 
 ### Forma, descanso y estadísticas
 
@@ -1374,7 +1421,7 @@
 
 ### Tres selecciones del modelo (experimentales)
 1. **Las Palmas: menos de 2,5 goles** (Goles equipo): 85.6% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Córdoba +1,5** (Hándicap 2 vías (medio gol)): 85.5% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Córdoba +1,5** (Hándicap 2 vías (medio gol)): 85.6% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **Menos de 4,5 goles** (Total goles): 84.7% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
@@ -1399,7 +1446,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 53.2% | 24.0% | 22.8% | 45.7% |
+| 53.1% | 24.1% | 22.8% | 45.7% |
 
 ### Forma, descanso y estadísticas
 
@@ -1420,9 +1467,9 @@
 - 2024-08-17: Eibar 1-0 Castellon
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 19,5 tiros totales** (Tiros totales): 83.6% · cuota justa 1.20; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+1. **Más de 19,5 tiros totales** (Tiros totales): 83.7% · cuota justa 1.20; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 2. **Castellón: más de 0,5 goles** (Goles equipo): 79.9% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Eibar: menos de 1,5 goles** (Goles equipo): 77.3% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Eibar: menos de 1,5 goles** (Goles equipo): 77.4% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 58.0% / 20.5% / 21.5%. No sustituye al modelo principal.
@@ -1446,7 +1493,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 36.1% | 28.1% | 35.8% | 32.4% |
+| 36.1% | 28.2% | 35.7% | 32.4% |
 
 ### Forma, descanso y estadísticas
 
@@ -1490,7 +1537,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 60.2% | 22.3% | 17.5% | 46.7% |
+| 60.2% | 22.3% | 17.4% | 46.7% |
 
 ### Forma, descanso y estadísticas
 
@@ -1510,7 +1557,7 @@
 
 ### Tres selecciones del modelo (experimentales)
 1. **Granada: más de 0,5 goles** (Goles equipo): 83.5% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Tenerife: menos de 1,5 goles** (Goles equipo): 82.9% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Tenerife: menos de 1,5 goles** (Goles equipo): 83.0% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **Tenerife +2,5** (Hándicap 2 vías (medio gol)): 82.8% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
@@ -1535,7 +1582,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 58.3% | 22.9% | 18.8% | 49.5% |
+| 58.3% | 22.9% | 18.8% | 49.6% |
 
 ### Forma, descanso y estadísticas
 
@@ -1582,7 +1629,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 51.3% | 24.1% | 24.6% | 47.5% |
+| 51.3% | 24.2% | 24.5% | 47.5% |
 
 ### Forma, descanso y estadísticas
 
@@ -1603,7 +1650,7 @@
 ### Tres selecciones del modelo (experimentales)
 1. **Más de 19,5 tiros totales** (Tiros totales): 83.9% · cuota justa 1.19; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 2. **Leganés: más de 0,5 goles** (Goles equipo): 79.7% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **12: gana uno de los dos** (Doble oportunidad): 75.9% · cuota justa 1.32; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+3. **12: gana uno de los dos** (Doble oportunidad): 75.8% · cuota justa 1.32; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 51.9% / 26.3% / 21.8%. No sustituye al modelo principal.
@@ -1627,7 +1674,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 34.8% | 28.6% | 36.6% | 30.5% |
+| 34.7% | 28.7% | 36.6% | 30.5% |
 
 ### Forma, descanso y estadísticas
 
@@ -1671,14 +1718,14 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 52.9% | 24.3% | 22.8% | 47.1% |
+| 52.2% | 24.6% | 23.2% | 46.4% |
 
 ### Forma, descanso y estadísticas
 
 **Real Oviedo:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: D · D · V · D · E
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 15,2, a puerta 5,2, córners 5,6, amarillas 3,8
+- Últimos partidos: 1V · 1E · 3D; secuencia: E · D · D · V · D
+- Días desde el último partido liguero registrado: 12
+- Medias recientes: Tiros 13,0, a puerta 4,6, córners 4,6, amarillas 3,4
 
 **Real Sociedad II:** clasificación no disponible en datos recuperados.
 - Últimos partidos: 1V · 2E · 2D; secuencia: D · D · E · E · V
@@ -1689,9 +1736,9 @@
 - No disponibles en el histórico consultado
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 21,5 tiros totales** (Tiros totales): 83.0% · cuota justa 1.21; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Real Oviedo: menos de 2,5 goles** (Goles equipo): 79.4% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **1X: Real Oviedo o empate** (Doble oportunidad): 77.2% · cuota justa 1.29; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+1. **Más de 21,5 tiros totales** (Tiros totales): 82.8% · cuota justa 1.21; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+2. **Real Oviedo: menos de 2,5 goles** (Goles equipo): 80.2% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **1X: Real Oviedo o empate** (Doble oportunidad): 76.8% · cuota justa 1.30; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 60.2% / 22.5% / 17.2%. No sustituye al modelo principal.
@@ -1715,7 +1762,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 60.5% | 22.3% | 17.1% | 46.8% |
+| 59.9% | 22.3% | 17.8% | 48.5% |
 
 ### Forma, descanso y estadísticas
 
@@ -1725,17 +1772,17 @@
 - Medias recientes: Tiros 12,0, a puerta 5,8, córners 4,8, amarillas 2,6
 
 **RC Celta Fortuna:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 2E · 3D; secuencia: E · D · D · E · D
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 10,4, a puerta 4,0, córners 3,2, amarillas 3,4
+- Últimos partidos: 0V · 3E · 2D; secuencia: E · E · D · D · E
+- Días desde el último partido liguero registrado: 12
+- Medias recientes: Tiros 13,6, a puerta 5,4, córners 4,6, amarillas 3,2
 
 ### Enfrentamientos previos
 - No disponibles en el histórico consultado
 
 ### Tres selecciones del modelo (experimentales)
-1. **Las Palmas: más de 0,5 goles** (Goles equipo): 83.4% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **RC Celta Fortuna +2,5** (Hándicap 2 vías (medio gol)): 83.0% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **RC Celta Fortuna: menos de 1,5 goles** (Goles equipo): 82.6% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Las Palmas: más de 0,5 goles** (Goles equipo): 83.7% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **RC Celta Fortuna +2,5** (Hándicap 2 vías (medio gol)): 83.1% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **RC Celta Fortuna: menos de 1,5 goles** (Goles equipo): 81.0% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 57.0% / 24.9% / 18.1%. No sustituye al modelo principal.
@@ -1759,7 +1806,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 51.1% | 24.2% | 24.8% | 48.2% |
+| 51.1% | 24.2% | 24.7% | 48.3% |
 
 ### Forma, descanso y estadísticas
 
@@ -1781,7 +1828,7 @@
 - 2024-05-26: Sp Gijon 1-0 Eibar
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 19,5 tiros totales** (Tiros totales): 81.6% · cuota justa 1.23; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+1. **Más de 19,5 tiros totales** (Tiros totales): 81.7% · cuota justa 1.22; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 2. **Eibar: más de 0,5 goles** (Goles equipo): 79.4% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **12: gana uno de los dos** (Doble oportunidad): 75.8% · cuota justa 1.32; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 
@@ -1807,7 +1854,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 45.1% | 25.0% | 30.0% | 46.8% |
+| 45.0% | 25.1% | 29.9% | 46.8% |
 
 ### Forma, descanso y estadísticas
 
@@ -1851,7 +1898,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 31.5% | 25.7% | 42.8% | 43.0% |
+| 31.5% | 25.8% | 42.7% | 43.0% |
 
 ### Forma, descanso y estadísticas
 
@@ -1872,7 +1919,7 @@
 - 2024-11-10: Cordoba 2-2 Castellon
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 19,5 tiros totales** (Tiros totales): 86.7% · cuota justa 1.15; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+1. **Más de 19,5 tiros totales** (Tiros totales): 86.8% · cuota justa 1.15; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 2. **Castellón: menos de 2,5 goles** (Goles equipo): 84.9% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **Córdoba +1,5** (Hándicap 2 vías (medio gol)): 80.1% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
@@ -1898,7 +1945,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 46.4% | 25.8% | 27.8% | 39.4% |
+| 46.4% | 25.9% | 27.7% | 39.4% |
 
 ### Forma, descanso y estadísticas
 
@@ -1942,7 +1989,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 53.5% | 23.6% | 22.9% | 47.1% |
+| 53.5% | 23.7% | 22.8% | 47.1% |
 
 ### Forma, descanso y estadísticas
 
@@ -1961,9 +2008,9 @@
 - 2023-11-04: Valladolid 2-0 Tenerife
 
 ### Tres selecciones del modelo (experimentales)
-1. **Tenerife +2,5** (Hándicap 2 vías (medio gol)): 86.9% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Real Valladolid: más de 0,5 goles** (Goles equipo): 81.0% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 19,5 tiros totales** (Tiros totales): 77.5% · cuota justa 1.29; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+1. **Tenerife +2,5** (Hándicap 2 vías (medio gol)): 86.8% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Real Valladolid: más de 0,5 goles** (Goles equipo): 81.0% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Más de 19,5 tiros totales** (Tiros totales): 77.6% · cuota justa 1.29; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 62.7% / 22.6% / 14.7%. No sustituye al modelo principal.
@@ -1979,39 +2026,40 @@
 
 ---
 
-## Coventry City – Ipswich Town
+## Eldense – FC Andorra
 
-**Premier League · 2026-12-01T20:00:00+00:00 · modelo poisson70-elo30-0.2**
+**Segunda División · 2026-12-14T19:30:00+00:00 · modelo poisson70-elo30-0.2**
 
 ### Probabilidades del modelo principal
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 50.2% | 23.7% | 26.0% | 68.8% |
+| 39.5% | 23.4% | 37.0% | 59.1% |
 
 ### Forma, descanso y estadísticas
 
-**Coventry City:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 0E · 3D; secuencia: D · V · D · V · D
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 11,8, a puerta 4,0, córners 3,4, amarillas 1,0
+**Eldense:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 2V · 0E · 3D; secuencia: V · D · V · D · D
+- Días desde el último partido liguero registrado: 16
+- Medias recientes: Tiros 13,6, a puerta 5,4, córners 3,2, amarillas 3,8
 
-**Ipswich Town:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 3E · 2D; secuencia: E · D · D · E · E
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 11,4, a puerta 3,2, córners 3,0, amarillas 1,8
+**FC Andorra:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · D · E · D
+- Días desde el último partido liguero registrado: 16
+- Medias recientes: Tiros 16,0, a puerta 6,2, córners 5,6, amarillas 3,4
 
 ### Enfrentamientos previos
-- No disponibles en el histórico consultado
+- 2024-04-06: Eldense 0-2 Andorra
+- 2023-11-12: Andorra 1-3 Eldense
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 1,5 goles** (Total goles): 86.9% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Ipswich Town +2,5** (Hándicap 2 vías (medio gol)): 85.5% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Ipswich Town: menos de 2,5 goles** (Goles equipo): 81.2% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Más de 19,5 tiros totales** (Tiros totales): 84.4% · cuota justa 1.19; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+2. **FC Andorra +1,5** (Hándicap 2 vías (medio gol)): 82.8% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Eldense: menos de 2,5 goles** (Goles equipo): 81.1% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 39.6% / 34.4% / 26.0%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-11-30T20:01:16+00:00)
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -2059,7 +2107,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 60.3% / 23.8% / 15.8%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-11-30T19:33:40+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-01T22:44:50+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -3329,6 +3377,50 @@
 
 ---
 
+## Hull City – Tottenham Hotspur
+
+**Premier League · 2026-12-14T20:00:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 42.8% | 28.2% | 29.0% | 42.1% |
+
+### Forma, descanso y estadísticas
+
+**Hull City:** posición 9 · 17 puntos.
+- Últimos partidos: 2V · 2E · 1D; secuencia: V · V · D · E · E
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 10,0, a puerta 3,4, córners 4,6, amarillas 2,4
+
+**Tottenham Hotspur:** posición 8 · 18 puntos.
+- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · D · V · V
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 16,8, a puerta 6,0, córners 8,4, amarillas 2,4
+
+### Enfrentamientos previos
+- No disponibles en el histórico consultado
+
+### Tres selecciones del modelo (experimentales)
+1. **Hull City: menos de 2,5 goles** (Goles equipo): 85.7% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Tottenham Hotspur +1,5** (Hándicap 2 vías (medio gol)): 80.9% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 3,5 goles** (Total goles): 78.6% · cuota justa 1.27; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
 ## Bayern Munich – SC Paderborn 07
 
 **Bundesliga · 2026-12-04T19:30:00+00:00 · modelo poisson70-elo30-0.2**
@@ -4088,7 +4180,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 23.8% | 23.3% | 53.0% | 48.4% |
+| 23.8% | 23.3% | 53.0% | 48.5% |
 
 ### Forma, descanso y estadísticas
 
@@ -4110,9 +4202,9 @@
 - 2024-04-22: Roma 1-3 Bologna
 
 ### Tres selecciones del modelo (experimentales)
-1. **Bologna +2,5** (Hándicap 2 vías (medio gol)): 86.6% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Bologna +2,5** (Hándicap 2 vías (medio gol)): 86.6% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **AS Roma: más de 0,5 goles** (Goles equipo): 81.5% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Bologna: menos de 1,5 goles** (Goles equipo): 76.4% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Bologna: menos de 1,5 goles** (Goles equipo): 76.3% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 16.8% / 19.1% / 64.1%. No sustituye al modelo principal.
@@ -4136,7 +4228,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 14.7% | 21.2% | 64.1% | 51.0% |
+| 14.7% | 21.1% | 64.1% | 51.1% |
 
 ### Forma, descanso y estadísticas
 
@@ -4145,7 +4237,7 @@
 - Días desde el último partido liguero registrado: 6
 - Medias recientes: Tiros 13,6, a puerta 4,8, córners 3,6, amarillas 2,2
 
-**Como:** posición 4 · 29 puntos.
+**Como:** posición 5 · 29 puntos.
 - Últimos partidos: 4V · 0E · 1D; secuencia: V · V · D · V · V
 - Días desde el último partido liguero registrado: 6
 - Medias recientes: Tiros 14,0, a puerta 4,8, córners 6,0, amarillas 0,6
@@ -4155,8 +4247,8 @@
 - 2024-11-30: Como 1-1 Monza
 
 ### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 86.1% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Como: más de 0,5 goles** (Goles equipo): 85.5% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Menos de 4,5 goles** (Total goles): 86.0% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Como: más de 0,5 goles** (Goles equipo): 85.6% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **X2: empate o Como** (Doble oportunidad): 85.3% · cuota justa 1.17; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
@@ -4181,7 +4273,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 25.1% | 21.4% | 53.5% | 68.4% |
+| 25.1% | 21.4% | 53.5% | 68.5% |
 
 ### Forma, descanso y estadísticas
 
@@ -4200,8 +4292,8 @@
 - 2023-11-12: Inter 2-0 Frosinone
 
 ### Tres selecciones del modelo (experimentales)
-1. **Internazionale: más de 0,5 goles** (Goles equipo): 86.9% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Más de 1,5 goles** (Total goles): 86.7% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Internazionale: más de 0,5 goles** (Goles equipo): 87.0% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Más de 1,5 goles** (Total goles): 86.8% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **Frosinone +2,5** (Hándicap 2 vías (medio gol)): 85.8% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
@@ -4226,7 +4318,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 61.8% | 22.5% | 15.7% | 47.1% |
+| 62.0% | 22.5% | 15.5% | 47.2% |
 
 ### Forma, descanso y estadísticas
 
@@ -4236,9 +4328,9 @@
 - Medias recientes: Tiros 16,4, a puerta 6,4, córners 6,0, amarillas 1,8
 
 **Lecce:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 1E · 4D; secuencia: D · E · D · D · D
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 13,0, a puerta 4,0, córners 4,4, amarillas 2,2
+- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · E · D · D
+- Días desde el último partido liguero registrado: 5
+- Medias recientes: Tiros 13,8, a puerta 4,8, córners 5,4, amarillas 2,6
 
 ### Enfrentamientos previos
 - 2026-03-14: Napoli 2-1 Lecce
@@ -4248,9 +4340,9 @@
 - 2024-05-26: Napoli 0-0 Lecce
 
 ### Tres selecciones del modelo (experimentales)
-1. **1X: Napoli o empate** (Doble oportunidad): 84.3% · cuota justa 1.19; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-2. **Napoli: más de 0,5 goles** (Goles equipo): 82.8% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Lecce: menos de 1,5 goles** (Goles equipo): 81.0% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **1X: Napoli o empate** (Doble oportunidad): 84.5% · cuota justa 1.18; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+2. **Napoli: más de 0,5 goles** (Goles equipo): 82.9% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Lecce: menos de 1,5 goles** (Goles equipo): 81.0% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 63.8% / 20.1% / 16.1%. No sustituye al modelo principal.
@@ -4274,7 +4366,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 44.2% | 25.0% | 30.9% | 46.6% |
+| 44.2% | 24.9% | 30.8% | 46.7% |
 
 ### Forma, descanso y estadísticas
 
@@ -4296,9 +4388,9 @@
 - 2024-01-13: Genoa 0-0 Torino
 
 ### Tres selecciones del modelo (experimentales)
-1. **Genoa: menos de 2,5 goles** (Goles equipo): 83.5% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Genoa: menos de 2,5 goles** (Goles equipo): 83.4% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Torino +1,5** (Hándicap 2 vías (medio gol)): 79.8% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 3,5 goles** (Total goles): 74.9% · cuota justa 1.33; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 3,5 goles** (Total goles): 74.9% · cuota justa 1.34; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 41.5% / 28.7% / 29.9%. No sustituye al modelo principal.
@@ -4322,7 +4414,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 44.1% | 24.2% | 31.6% | 51.8% |
+| 43.8% | 24.5% | 31.8% | 50.4% |
 
 ### Forma, descanso y estadísticas
 
@@ -4332,9 +4424,9 @@
 - Medias recientes: Tiros 14,4, a puerta 5,6, córners 5,2, amarillas 0,8
 
 **Atalanta:** posición 10 · 18 puntos.
-- Últimos partidos: 1V · 3E · 1D; secuencia: E · V · D · E · E
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 14,4, a puerta 7,4, córners 5,0, amarillas 1,4
+- Últimos partidos: 2V · 2E · 1D; secuencia: V · E · V · D · E
+- Días desde el último partido liguero registrado: 6
+- Medias recientes: Tiros 11,6, a puerta 6,4, córners 3,8, amarillas 1,4
 
 ### Enfrentamientos previos
 - 2026-02-14: Lazio 0-2 Atalanta
@@ -4344,9 +4436,9 @@
 - 2024-02-04: Atalanta 3-1 Lazio
 
 ### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 85.6% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Atalanta: menos de 2,5 goles** (Goles equipo): 85.4% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Lazio +1,5** (Hándicap 2 vías (medio gol)): 84.7% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Menos de 4,5 goles** (Total goles): 86.4% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Atalanta: menos de 2,5 goles** (Goles equipo): 86.0% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Lazio +1,5** (Hándicap 2 vías (medio gol)): 85.0% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 56.0% / 29.6% / 14.4%. No sustituye al modelo principal.
@@ -4370,7 +4462,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 58.8% | 22.1% | 19.1% | 54.7% |
+| 58.8% | 22.1% | 19.1% | 54.8% |
 
 ### Forma, descanso y estadísticas
 
@@ -4392,9 +4484,9 @@
 - 2024-02-12: Juventus 0-1 Udinese
 
 ### Tres selecciones del modelo (experimentales)
-1. **Juventus: más de 0,5 goles** (Goles equipo): 84.4% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Udinese +2,5** (Hándicap 2 vías (medio gol)): 84.4% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 4,5 goles** (Total goles): 83.7% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Juventus: más de 0,5 goles** (Goles equipo): 84.5% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Udinese +2,5** (Hándicap 2 vías (medio gol)): 84.3% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 4,5 goles** (Total goles): 83.6% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 59.9% / 23.5% / 16.5%. No sustituye al modelo principal.
@@ -4418,14 +4510,14 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 58.5% | 24.3% | 17.2% | 41.0% |
+| 58.7% | 24.2% | 17.1% | 41.1% |
 
 ### Forma, descanso y estadísticas
 
-**AC Milan:** posición 5 · 27 puntos.
-- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · V · D · V
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 10,4, a puerta 4,8, córners 2,2, amarillas 1,8
+**AC Milan:** posición 4 · 30 puntos.
+- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · V · V · D
+- Días desde el último partido liguero registrado: 6
+- Medias recientes: Tiros 9,4, a puerta 4,2, córners 2,8, amarillas 1,6
 
 **Parma:** clasificación no disponible en datos recuperados.
 - Últimos partidos: 1V · 1E · 3D; secuencia: D · D · D · V · E
@@ -4439,7 +4531,7 @@
 - 2024-08-24: Parma 2-1 Milan
 
 ### Tres selecciones del modelo (experimentales)
-1. **1X: AC Milan o empate** (Doble oportunidad): 82.8% · cuota justa 1.21; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+1. **1X: AC Milan o empate** (Doble oportunidad): 82.9% · cuota justa 1.21; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 2. **Parma: menos de 1,5 goles** (Goles equipo): 81.9% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **AC Milan: menos de 2,5 goles** (Goles equipo): 79.5% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
@@ -4465,7 +4557,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 36.6% | 26.7% | 36.7% | 38.2% |
+| 36.6% | 26.7% | 36.7% | 38.3% |
 
 ### Forma, descanso y estadísticas
 
@@ -4484,7 +4576,7 @@
 
 ### Tres selecciones del modelo (experimentales)
 1. **Sassuolo +1,5** (Hándicap 2 vías (medio gol)): 86.5% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 81.6% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 3,5 goles** (Total goles): 81.5% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 73.9% · cuota justa 1.35; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
@@ -4509,7 +4601,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 43.3% | 25.2% | 31.5% | 45.1% |
+| 43.5% | 25.2% | 31.2% | 45.2% |
 
 ### Forma, descanso y estadísticas
 
@@ -4519,9 +4611,9 @@
 - Medias recientes: Tiros 15,0, a puerta 5,4, córners 5,4, amarillas 2,0
 
 **Cagliari:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 0E · 4D; secuencia: D · V · D · D · D
-- Días desde el último partido liguero registrado: 16
-- Medias recientes: Tiros 10,4, a puerta 3,4, córners 3,4, amarillas 1,8
+- Últimos partidos: 1V · 0E · 4D; secuencia: D · D · V · D · D
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 12,2, a puerta 3,8, córners 3,6, amarillas 1,6
 
 ### Enfrentamientos previos
 - 2026-01-24: Fiorentina 1-2 Cagliari
@@ -4531,9 +4623,9 @@
 - 2024-05-23: Cagliari 2-3 Fiorentina
 
 ### Tres selecciones del modelo (experimentales)
-1. **Fiorentina: menos de 2,5 goles** (Goles equipo): 84.5% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Fiorentina: menos de 2,5 goles** (Goles equipo): 84.4% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Cagliari +1,5** (Hándicap 2 vías (medio gol)): 80.5% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 3,5 goles** (Total goles): 76.2% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 3,5 goles** (Total goles): 76.1% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 44.8% / 25.4% / 29.7%. No sustituye al modelo principal.
@@ -4557,7 +4649,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 41.8% | 25.3% | 32.8% | 44.7% |
+| 41.9% | 25.3% | 32.8% | 44.8% |
 
 ### Forma, descanso y estadísticas
 
@@ -4576,9 +4668,9 @@
 - 2023-09-02: Udinese 0-0 Frosinone
 
 ### Tres selecciones del modelo (experimentales)
-1. **Udinese: menos de 2,5 goles** (Goles equipo): 84.8% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Udinese: menos de 2,5 goles** (Goles equipo): 84.7% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Frosinone +1,5** (Hándicap 2 vías (medio gol)): 80.8% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 3,5 goles** (Total goles): 76.5% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 3,5 goles** (Total goles): 76.4% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 20.6% / 14.3% / 65.1%. No sustituye al modelo principal.
@@ -4602,14 +4694,14 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 54.8% | 24.7% | 20.5% | 39.4% |
+| 52.1% | 25.7% | 22.2% | 37.0% |
 
 ### Forma, descanso y estadísticas
 
 **Cagliari:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 0E · 4D; secuencia: D · V · D · D · D
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 10,4, a puerta 3,4, córners 3,4, amarillas 1,8
+- Últimos partidos: 1V · 0E · 4D; secuencia: D · D · V · D · D
+- Días desde el último partido liguero registrado: 12
+- Medias recientes: Tiros 12,2, a puerta 3,8, córners 3,6, amarillas 1,6
 
 **Venezia:** clasificación no disponible en datos recuperados.
 - Últimos partidos: 1V · 1E · 3D; secuencia: E · D · V · D · D
@@ -4621,9 +4713,9 @@
 - 2024-12-22: Venezia 2-1 Cagliari
 
 ### Tres selecciones del modelo (experimentales)
-1. **Venezia: menos de 1,5 goles** (Goles equipo): 82.4% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Cagliari: menos de 2,5 goles** (Goles equipo): 80.8% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 3,5 goles** (Total goles): 80.7% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Cagliari: menos de 2,5 goles** (Goles equipo): 83.5% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 3,5 goles** (Total goles): 82.5% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Venezia: menos de 1,5 goles** (Goles equipo): 81.6% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 43.7% / 31.6% / 24.7%. No sustituye al modelo principal.
@@ -4647,14 +4739,14 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 33.7% | 26.4% | 39.8% | 38.5% |
+| 32.8% | 26.0% | 41.2% | 40.0% |
 
 ### Forma, descanso y estadísticas
 
 **Lecce:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 1E · 4D; secuencia: D · E · D · D · D
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 13,0, a puerta 4,0, córners 4,4, amarillas 2,2
+- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · E · D · D
+- Días desde el último partido liguero registrado: 12
+- Medias recientes: Tiros 13,8, a puerta 4,8, córners 5,4, amarillas 2,6
 
 **Sassuolo:** clasificación no disponible en datos recuperados.
 - Últimos partidos: 0V · 1E · 4D; secuencia: E · D · D · D · D
@@ -4668,9 +4760,9 @@
 - 2023-10-06: Lecce 1-1 Sassuolo
 
 ### Tres selecciones del modelo (experimentales)
-1. **Sassuolo: menos de 2,5 goles** (Goles equipo): 87.0% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 81.3% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Lecce +1,5** (Hándicap 2 vías (medio gol)): 81.3% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Sassuolo: menos de 2,5 goles** (Goles equipo): 85.7% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 3,5 goles** (Total goles): 80.2% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Lecce +1,5** (Hándicap 2 vías (medio gol)): 80.0% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 49.7% / 26.4% / 24.0%. No sustituye al modelo principal.
@@ -4694,11 +4786,11 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 50.3% | 25.2% | 24.6% | 42.5% |
+| 50.3% | 25.1% | 24.6% | 42.6% |
 
 ### Forma, descanso y estadísticas
 
-**Como:** posición 4 · 29 puntos.
+**Como:** posición 5 · 29 puntos.
 - Últimos partidos: 4V · 0E · 1D; secuencia: V · V · D · V · V
 - Días desde el último partido liguero registrado: 13
 - Medias recientes: Tiros 14,0, a puerta 4,8, córners 6,0, amarillas 0,6
@@ -4716,8 +4808,8 @@
 
 ### Tres selecciones del modelo (experimentales)
 1. **Como: menos de 2,5 goles** (Goles equipo): 82.6% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 78.3% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Bologna +1,5** (Hándicap 2 vías (medio gol)): 76.4% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 3,5 goles** (Total goles): 78.2% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Bologna +1,5** (Hándicap 2 vías (medio gol)): 76.3% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 55.9% / 27.0% / 17.1%. No sustituye al modelo principal.
@@ -4741,7 +4833,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 33.2% | 23.5% | 43.3% | 54.8% |
+| 33.2% | 23.5% | 43.3% | 54.9% |
 
 ### Forma, descanso y estadísticas
 
@@ -4764,7 +4856,7 @@
 
 ### Tres selecciones del modelo (experimentales)
 1. **Lazio: menos de 2,5 goles** (Goles equipo): 86.4% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 4,5 goles** (Total goles): 83.6% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 4,5 goles** (Total goles): 83.5% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **AS Roma: más de 0,5 goles** (Goles equipo): 80.0% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
@@ -4789,7 +4881,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 74.4% | 16.5% | 9.1% | 67.8% |
+| 74.5% | 16.4% | 9.1% | 67.9% |
 
 ### Forma, descanso y estadísticas
 
@@ -4811,8 +4903,8 @@
 - 2024-04-28: Inter 2-0 Torino
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 1,5 goles** (Total goles): 86.3% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **12: gana uno de los dos** (Doble oportunidad): 83.5% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+1. **Más de 1,5 goles** (Total goles): 86.4% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **12: gana uno de los dos** (Doble oportunidad): 83.6% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 3. **Torino: menos de 1,5 goles** (Goles equipo): 80.1% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
@@ -4837,7 +4929,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 34.4% | 25.3% | 40.2% | 44.5% |
+| 34.4% | 25.3% | 40.2% | 44.6% |
 
 ### Forma, descanso y estadísticas
 
@@ -4860,7 +4952,7 @@
 ### Tres selecciones del modelo (experimentales)
 1. **Fiorentina: menos de 2,5 goles** (Goles equipo): 84.8% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Parma +1,5** (Hándicap 2 vías (medio gol)): 80.7% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 3,5 goles** (Total goles): 76.7% · cuota justa 1.30; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 3,5 goles** (Total goles): 76.6% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 27.6% / 24.2% / 48.2%. No sustituye al modelo principal.
@@ -4884,7 +4976,7 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 36.7% | 26.3% | 37.1% | 40.2% |
+| 36.8% | 26.4% | 36.8% | 39.6% |
 
 ### Forma, descanso y estadísticas
 
@@ -4893,10 +4985,10 @@
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 16,4, a puerta 6,4, córners 6,0, amarillas 1,8
 
-**AC Milan:** posición 5 · 27 puntos.
-- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · V · D · V
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 10,4, a puerta 4,8, córners 2,2, amarillas 1,8
+**AC Milan:** posición 4 · 30 puntos.
+- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · V · V · D
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 9,4, a puerta 4,2, córners 2,8, amarillas 1,6
 
 ### Enfrentamientos previos
 - 2026-04-06: Napoli 1-0 Milan
@@ -4906,12 +4998,107 @@
 - 2024-02-11: Milan 1-0 Napoli
 
 ### Tres selecciones del modelo (experimentales)
-1. **AC Milan +1,5** (Hándicap 2 vías (medio gol)): 86.7% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 80.1% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **AC Milan +1,5** (Hándicap 2 vías (medio gol)): 86.4% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 3,5 goles** (Total goles): 80.6% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **Napoli: menos de 1,5 goles** (Goles equipo): 69.9% · cuota justa 1.43; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 37.8% / 25.2% / 37.1%. No sustituye al modelo principal.
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Atalanta – Genoa
+
+**Serie A · 2026-12-14T17:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 51.4% | 24.6% | 24.0% | 45.0% |
+
+### Forma, descanso y estadísticas
+
+**Atalanta:** posición 10 · 18 puntos.
+- Últimos partidos: 2V · 2E · 1D; secuencia: V · E · V · D · E
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 11,6, a puerta 6,4, córners 3,8, amarillas 1,4
+
+**Genoa:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 3V · 0E · 2D; secuencia: D · V · D · V · V
+- Días desde el último partido liguero registrado: 16
+- Medias recientes: Tiros 13,2, a puerta 3,6, córners 4,4, amarillas 0,8
+
+### Enfrentamientos previos
+- 2026-05-02: Atalanta 0-0 Genoa
+- 2025-12-21: Genoa 0-1 Atalanta
+- 2025-05-17: Genoa 2-3 Atalanta
+- 2024-10-05: Atalanta 5-1 Genoa
+- 2024-02-11: Genoa 1-4 Atalanta
+
+### Tres selecciones del modelo (experimentales)
+1. **Atalanta: menos de 2,5 goles** (Goles equipo): 80.7% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 3,5 goles** (Total goles): 76.3% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **1X: Atalanta o empate** (Doble oportunidad): 76.0% · cuota justa 1.32; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Juventus – Monza
+
+**Serie A · 2026-12-14T19:45:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 74.5% | 16.6% | 8.8% | 63.9% |
+
+### Forma, descanso y estadísticas
+
+**Juventus:** posición 7 · 21 puntos.
+- Últimos partidos: 2V · 1E · 2D; secuencia: D · V · E · V · D
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 14,2, a puerta 4,6, córners 8,4, amarillas 1,4
+
+**Monza:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 0E · 4D; secuencia: D · V · D · D · D
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 13,6, a puerta 4,8, córners 3,6, amarillas 2,2
+
+### Enfrentamientos previos
+- 2025-04-27: Juventus 2-0 Monza
+- 2024-12-22: Monza 1-2 Juventus
+- 2024-05-25: Juventus 2-0 Monza
+- 2023-12-01: Monza 1-2 Juventus
+
+### Tres selecciones del modelo (experimentales)
+1. **Más de 1,5 goles** (Total goles): 84.0% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Monza: menos de 1,5 goles** (Goles equipo): 83.5% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **12: gana uno de los dos** (Doble oportunidad): 83.4% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar

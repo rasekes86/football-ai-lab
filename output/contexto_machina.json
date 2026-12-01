@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-11-30T20:14:37.039470+00:00",
+  "timestamp_utc": "2026-12-01T23:02:24.778108+00:00",
   "fuente": "sports-skills / Machina Sports",
   "estado": "PARCIAL",
   "clasificaciones": {
@@ -220,16 +220,16 @@
           "jugados": 13
         },
         {
-          "nombre": "Como",
+          "nombre": "AC Milan",
           "posicion": 4,
-          "puntos": 29,
+          "puntos": 30,
           "jugados": 13
         },
         {
-          "nombre": "AC Milan",
+          "nombre": "Como",
           "posicion": 5,
-          "puntos": 27,
-          "jugados": 12
+          "puntos": 29,
+          "jugados": 13
         },
         {
           "nombre": "Frosinone",
@@ -361,8 +361,8 @@
       "equipo": "Brentford",
       "bajas_reportadas": 8,
       "estados": {
-        "injured": 5,
-        "doubtful": 2,
+        "injured": 6,
+        "doubtful": 1,
         "suspended": 1
       }
     },
@@ -371,17 +371,17 @@
       "bajas_reportadas": 15,
       "estados": {
         "suspended": 1,
-        "doubtful": 5,
+        "injured": 6,
         "unavailable": 5,
-        "injured": 4
+        "doubtful": 3
       }
     },
     {
       "equipo": "Chelsea",
-      "bajas_reportadas": 12,
+      "bajas_reportadas": 13,
       "estados": {
         "unavailable": 7,
-        "injured": 5
+        "injured": 6
       }
     },
     {
@@ -399,13 +399,15 @@
       "estados": {
         "not_in_squad": 1,
         "unavailable": 7,
-        "injured": 3
+        "injured": 2,
+        "doubtful": 1
       }
     },
     {
       "equipo": "Everton",
-      "bajas_reportadas": 4,
+      "bajas_reportadas": 5,
       "estados": {
+        "injured": 1,
         "suspended": 1,
         "unavailable": 3
       }
@@ -420,11 +422,11 @@
     },
     {
       "equipo": "Hull City",
-      "bajas_reportadas": 17,
+      "bajas_reportadas": 16,
       "estados": {
         "injured": 5,
         "unavailable": 9,
-        "doubtful": 3
+        "doubtful": 2
       }
     },
     {
@@ -448,8 +450,7 @@
       "bajas_reportadas": 11,
       "estados": {
         "unavailable": 5,
-        "injured": 5,
-        "doubtful": 1
+        "injured": 6
       }
     },
     {
@@ -474,9 +475,9 @@
       "equipo": "Newcastle",
       "bajas_reportadas": 8,
       "estados": {
-        "injured": 2,
+        "injured": 3,
         "unavailable": 4,
-        "doubtful": 2
+        "doubtful": 1
       }
     },
     {

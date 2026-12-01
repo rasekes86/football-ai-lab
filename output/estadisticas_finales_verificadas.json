@@ -1,16 +1,16 @@
 {
   "version": "postmatch-stats-1.0",
-  "calculado_utc": "2026-12-01T18:17:51.774609+00:00",
+  "calculado_utc": "2026-12-01T23:02:24.778108+00:00",
   "auditoria": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-01T18:17:51.774609+00:00",
+    "calculado_utc": "2026-12-01T23:02:24.778108+00:00",
     "objetivos_conteo": 35,
     "completos": 35,
     "incompletos": 0,
-    "scoreboards_consultados": 3,
-    "summaries_consultados": 3,
-    "campos_recuperados": 6,
-    "campos_recuperados_cache": 224,
+    "scoreboards_consultados": 1,
+    "summaries_consultados": 1,
+    "campos_recuperados": 12,
+    "campos_recuperados_cache": 230,
     "conflictos_marcador": 0,
     "fallos_fuente": 0,
     "objetivos_detalle": [
@@ -1970,8 +1970,8 @@
         }
       ]
     },
-    "partidos_con_faltas": 115,
-    "objetivos_faltas": 115,
+    "partidos_con_faltas": 116,
+    "objetivos_faltas": 116,
     "limites": {
       "scoreboards": 24,
       "summaries": 32
@@ -4834,6 +4834,31 @@
         "away_yellow": 2,
         "away_red": 0,
         "away_fouls": 10
+      }
+    },
+    {
+      "liga_codigo": "E0",
+      "fecha": "2026-12-01",
+      "local": "Coventry City",
+      "visitante": "Ipswich Town",
+      "goles_local": 2,
+      "goles_visitante": 0,
+      "event_id": "401879221",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879221",
+      "verificado_utc": "2026-12-01T23:02:24.778108+00:00",
+      "estadisticas": {
+        "home_shots": 21,
+        "home_on_target": 8,
+        "home_corners": 4,
+        "home_yellow": 0,
+        "home_red": 0,
+        "home_fouls": 8,
+        "away_shots": 13,
+        "away_on_target": 2,
+        "away_corners": 7,
+        "away_yellow": 2,
+        "away_red": 0,
+        "away_fouls": 13
       }
     }
   ]
