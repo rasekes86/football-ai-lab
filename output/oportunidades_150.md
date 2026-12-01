@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 122 · **Finalizadas:** 91 · **Pendientes:** 31
+**Registradas:** 122 · **Finalizadas:** 94 · **Pendientes:** 28
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -92,11 +92,11 @@
 | Las Palmas – FC Andorra | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.5% | 2.00 | Fallada | -1.000 |
 | Toulouse – Stade Rennais | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 69.7% | 1.67 | Acertada | 0.667 |
 | Lecce – Atalanta | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 78.8% | 1.53 | Acertada | 0.533 |
-| Espanyol – Getafe | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 71.8% | 1.53 | Pendiente | — |
+| Espanyol – Getafe | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 71.8% | 1.53 | Acertada | 0.533 |
 | Eibar – Burgos | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.0% | 1.73 | Fallada | -1.000 |
-| Cagliari – AC Milan | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 65.2% | 1.98 | Pendiente | — |
+| Cagliari – AC Milan | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 65.2% | 1.98 | Acertada | 0.975 |
 | Real Valladolid – Real Sociedad II | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 50.5% | 2.20 | Fallada | -1.000 |
-| Real Oviedo – RC Celta Fortuna | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 52.1% | 2.15 | Pendiente | — |
+| Real Oviedo – RC Celta Fortuna | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 52.1% | 2.15 | Fallada | -1.000 |
 | TSG Hoffenheim – FC Augsburg | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 51.3% | 2.10 | Fallada | -1.000 |
 | Everton – Liverpool | Sí (OFRECIDA_API_REGISTRADA) | 62.0% | 1.67 | Acertada | 0.667 |
 | Coventry City – Ipswich Town | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 68.9% | 1.67 | Pendiente | — |
