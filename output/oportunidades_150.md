@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 133 · **Finalizadas:** 95 · **Pendientes:** 38
+**Registradas:** 135 · **Finalizadas:** 95 · **Pendientes:** 40
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -139,6 +139,8 @@
 | Tottenham Hotspur – Arsenal | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.8% | 1.95 | Pendiente | — |
 | Lazio – Atalanta | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 71.6% | 1.73 | Pendiente | — |
 | Paris FC – Le Mans | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 66.4% | 1.61 | Pendiente | — |
+| Juventus – Udinese | Sí (OFRECIDA_API_REGISTRADA) | 53.7% | 2.00 | Pendiente | — |
+| Strasbourg – Lorient | Más de 8,5 córners totales (OFRECIDA_API_REGISTRADA) | 57.7% | 1.90 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
