@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 128 · **Finalizadas:** 95 · **Pendientes:** 33
+**Registradas:** 133 · **Finalizadas:** 95 · **Pendientes:** 38
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -134,6 +134,11 @@
 | Newcastle United – Sunderland | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 57.5% | 1.80 | Pendiente | — |
 | Schalke 04 – Borussia Dortmund | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 82.9% | 1.57 | Pendiente | — |
 | AS Monaco – Angers | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 71.9% | 1.67 | Pendiente | — |
+| Getafe – Valencia | No (OFRECIDA_API_REGISTRADA) | 62.1% | 1.67 | Pendiente | — |
+| Atlético Madrid – Real Betis | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 69.1% | 1.61 | Pendiente | — |
+| Tottenham Hotspur – Arsenal | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.8% | 1.95 | Pendiente | — |
+| Lazio – Atalanta | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 71.6% | 1.73 | Pendiente | — |
+| Paris FC – Le Mans | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 66.4% | 1.61 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.

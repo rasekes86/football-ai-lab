@@ -1,13 +1,13 @@
 {
   "version": "top3-bookmaker-prices-1.0",
-  "calculado_utc": "2026-12-01T23:02:24.778108+00:00",
+  "calculado_utc": "2026-12-02T04:28:51.118225+00:00",
   "selecciones_originales": 732,
-  "con_cuota_observada": 92,
-  "sin_cuota_observada": 640,
-  "pendientes_con_cuota": 28,
+  "con_cuota_observada": 96,
+  "sin_cuota_observada": 636,
+  "pendientes_con_cuota": 32,
   "solapadas_adicional": 5,
   "global": {
-    "cotizadas": 87,
+    "cotizadas": 91,
     "liquidadas": 59,
     "aciertos": 44,
     "fallos": 15,
@@ -26,7 +26,7 @@
       "roi_hipotetico_pct": -23.98
     },
     "LaLiga": {
-      "cotizadas": 14,
+      "cotizadas": 16,
       "liquidadas": 9,
       "aciertos": 7,
       "fallos": 2,
@@ -53,7 +53,7 @@
       "roi_hipotetico_pct": -16.68
     },
     "Segunda División": {
-      "cotizadas": 12,
+      "cotizadas": 13,
       "liquidadas": 11,
       "aciertos": 8,
       "fallos": 3,
@@ -62,7 +62,7 @@
       "roi_hipotetico_pct": -9.95
     },
     "Serie A": {
-      "cotizadas": 19,
+      "cotizadas": 20,
       "liquidadas": 15,
       "aciertos": 13,
       "fallos": 2,
@@ -73,7 +73,7 @@
   },
   "por_mercado": {
     "Total goles": {
-      "cotizadas": 92,
+      "cotizadas": 96,
       "liquidadas": 59,
       "aciertos": 44,
       "fallos": 15,
@@ -127,16 +127,16 @@
     },
     "Total goles": {
       "originales": 183,
-      "capturadas": 92,
+      "capturadas": 96,
       "no_equivalentes": 0,
-      "futuras_sin_captura": 66,
+      "futuras_sin_captura": 62,
       "sin_prueba_prepartido": 25
     }
   },
   "cobertura_nota": "Sin captura no confirma que se haya consultado; ningún mercado se sustituye por otro.",
   "por_dia": {
     "2026-12-06": {
-      "cotizadas": 5,
+      "cotizadas": 9,
       "liquidadas": 0,
       "aciertos": 0,
       "fallos": 0,
