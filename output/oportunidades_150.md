@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 137 · **Finalizadas:** 103 · **Pendientes:** 34
+**Registradas:** 142 · **Finalizadas:** 103 · **Pendientes:** 39
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -143,6 +143,11 @@
 | Strasbourg – Lorient | Más de 8,5 córners totales (OFRECIDA_API_REGISTRADA) | 57.7% | 1.90 | Pendiente | — |
 | Sevilla – Málaga | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 61.5% | 2.00 | Pendiente | — |
 | AC Milan – Parma | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 79.4% | 1.57 | Pendiente | — |
+| Osasuna – Elche | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 50.4% | 2.10 | Pendiente | — |
+| Leeds United – Ipswich Town | Sí (OFRECIDA_API_REGISTRADA) | 55.5% | 1.91 | Pendiente | — |
+| Venezia – Sassuolo | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 61.7% | 2.10 | Pendiente | — |
+| Fiorentina – Cagliari | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.8% | 2.10 | Pendiente | — |
+| Stade Rennais – Brest | Stade Rennais gana (OFRECIDA_API_REGISTRADA) | 60.0% | 2.00 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
