@@ -1,101 +1,5 @@
 # Football AI Lab — dossiers completos de la jornada
 
-## Real Sociedad – Real Madrid
-
-**LaLiga · 2026-12-02T18:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 23.4% | 22.5% | 54.1% | 63.4% |
-
-### Forma, descanso y estadísticas
-
-**Real Sociedad:** posición 6 · 22 puntos.
-- Últimos partidos: 2V · 0E · 3D; secuencia: D · D · V · D · V
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 19,8, a puerta 5,4, córners 6,6, amarillas 2,0
-
-**Real Madrid:** posición 3 · 33 puntos.
-- Últimos partidos: 4V · 0E · 1D; secuencia: D · V · V · V · V
-- Días desde el último partido liguero registrado: 4
-- Medias recientes: Tiros 19,8, a puerta 7,4, córners 7,6, amarillas 2,2
-
-### Enfrentamientos previos
-- 2026-08-26: Real Madrid 4-1 Sociedad
-- 2026-02-14: Real Madrid 4-1 Sociedad
-- 2025-09-13: Sociedad 1-2 Real Madrid
-- 2025-05-24: Real Madrid 2-0 Sociedad
-- 2024-09-14: Sociedad 0-2 Real Madrid
-
-### Tres selecciones del modelo (experimentales)
-1. **Real Madrid: más de 0,5 goles** (Goles equipo): 86.3% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Real Sociedad: menos de 2,5 goles** (Goles equipo): 86.1% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 19,5 tiros totales** (Tiros totales): 85.9% · cuota justa 1.17; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 36.2% / 19.5% / 44.3%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-02T04:27:53+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Barcelona – Atlético Madrid
-
-**LaLiga · 2026-12-02T20:30:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 62.6% | 20.5% | 17.0% | 64.2% |
-
-### Forma, descanso y estadísticas
-
-**Barcelona:** posición 1 · 39 puntos.
-- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · V · V · D
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 20,6, a puerta 7,6, córners 5,8, amarillas 2,0
-
-**Atlético Madrid:** posición 2 · 34 puntos.
-- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · D · V · V
-- Días desde el último partido liguero registrado: 4
-- Medias recientes: Tiros 14,8, a puerta 5,4, córners 3,6, amarillas 2,6
-
-### Enfrentamientos previos
-- 2026-11-08: Ath Madrid 1-2 Barcelona
-- 2026-04-04: Ath Madrid 1-2 Barcelona
-- 2025-12-02: Barcelona 3-1 Ath Madrid
-- 2025-03-16: Ath Madrid 2-4 Barcelona
-- 2024-12-21: Barcelona 1-2 Ath Madrid
-
-### Tres selecciones del modelo (experimentales)
-1. **Más de 19,5 tiros totales** (Tiros totales): 85.9% · cuota justa 1.17; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Más de 1,5 goles** (Total goles): 84.3% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **1X: Barcelona o empate** (Doble oportunidad): 83.0% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 53.1% / 16.0% / 31.0%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Alavés – Espanyol
 
 **LaLiga · 2026-12-04T20:00:00+00:00 · modelo poisson70-elo30-0.2**
@@ -248,7 +152,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Barcelona:** posición 1 · 39 puntos.
+**Barcelona:** posición 1 · 42 puntos.
 - Últimos partidos: 4V · 0E · 1D; secuencia: V · V · V · V · D
 - Días desde el último partido liguero registrado: 6
 - Medias recientes: Tiros 20,6, a puerta 7,6, córners 5,8, amarillas 2,0
@@ -346,7 +250,7 @@
 - Días desde el último partido liguero registrado: 8
 - Medias recientes: Tiros 14,4, a puerta 5,0, córners 5,0, amarillas 2,0
 
-**Real Madrid:** posición 3 · 33 puntos.
+**Real Madrid:** posición 2 · 36 puntos.
 - Últimos partidos: 4V · 0E · 1D; secuencia: D · V · V · V · V
 - Días desde el último partido liguero registrado: 8
 - Medias recientes: Tiros 19,8, a puerta 7,4, córners 7,6, amarillas 2,2
@@ -437,7 +341,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Atlético Madrid:** posición 2 · 34 puntos.
+**Atlético Madrid:** posición 3 · 34 puntos.
 - Últimos partidos: 4V · 0E · 1D; secuencia: V · V · D · V · V
 - Días desde el último partido liguero registrado: 8
 - Medias recientes: Tiros 14,8, a puerta 5,4, córners 3,6, amarillas 2,6
@@ -720,7 +624,7 @@
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 11,2, a puerta 4,2, córners 4,2, amarillas 2,0
 
-**Barcelona:** posición 1 · 39 puntos.
+**Barcelona:** posición 1 · 42 puntos.
 - Últimos partidos: 4V · 0E · 1D; secuencia: V · V · V · V · D
 - Días desde el último partido liguero registrado: 13
 - Medias recientes: Tiros 20,6, a puerta 7,6, córners 5,8, amarillas 2,0
@@ -759,7 +663,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Atlético Madrid:** posición 2 · 34 puntos.
+**Atlético Madrid:** posición 3 · 34 puntos.
 - Últimos partidos: 4V · 0E · 1D; secuencia: V · V · D · V · V
 - Días desde el último partido liguero registrado: 15
 - Medias recientes: Tiros 14,8, a puerta 5,4, córners 3,6, amarillas 2,6
@@ -855,7 +759,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Real Madrid:** posición 3 · 33 puntos.
+**Real Madrid:** posición 2 · 36 puntos.
 - Últimos partidos: 4V · 0E · 1D; secuencia: D · V · V · V · V
 - Días desde el último partido liguero registrado: 15
 - Medias recientes: Tiros 19,8, a puerta 7,4, córners 7,6, amarillas 2,2
@@ -2071,380 +1975,6 @@
 
 ---
 
-## Chelsea – Crystal Palace
-
-**Premier League · 2026-12-02T19:30:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 48.0% | 25.5% | 26.5% | 57.3% |
-
-### Forma, descanso y estadísticas
-
-**Chelsea:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 0E · 4D; secuencia: D · D · D · V · D
-- Días desde el último partido liguero registrado: 5
-- Medias recientes: Tiros 11,8, a puerta 4,8, córners 3,8, amarillas 2,6
-
-**Crystal Palace:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 0E · 5D; secuencia: D · D · D · D · D
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 12,2, a puerta 4,2, córners 4,4, amarillas 1,8
-
-### Enfrentamientos previos
-- 2026-01-25: Crystal Palace 1-3 Chelsea
-- 2025-08-17: Chelsea 0-0 Crystal Palace
-- 2025-01-04: Crystal Palace 1-1 Chelsea
-- 2024-09-01: Chelsea 1-1 Crystal Palace
-- 2024-02-12: Crystal Palace 1-3 Chelsea
-
-### Tres selecciones del modelo (experimentales)
-1. **Crystal Palace: menos de 2,5 goles** (Goles equipo): 86.3% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Chelsea: más de 0,5 goles** (Goles equipo): 81.9% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 4,5 goles** (Total goles): 81.8% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 60.3% / 23.8% / 15.8%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-02T04:28:23+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Hull City – Nottingham Forest
-
-**Premier League · 2026-12-02T19:30:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 45.5% | 26.6% | 27.9% | 50.3% |
-
-### Forma, descanso y estadísticas
-
-**Hull City:** posición 9 · 17 puntos.
-- Últimos partidos: 2V · 2E · 1D; secuencia: V · V · D · E · E
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 10,0, a puerta 3,4, córners 4,6, amarillas 2,4
-
-**Nottingham Forest:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: V · D · V · D · E
-- Días desde el último partido liguero registrado: 5
-- Medias recientes: Tiros 14,2, a puerta 3,8, córners 3,4, amarillas 1,8
-
-### Enfrentamientos previos
-- No disponibles en el histórico consultado
-
-### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 86.5% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Hull City: menos de 2,5 goles** (Goles equipo): 79.8% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Nottingham Forest +1,5** (Hándicap 2 vías (medio gol)): 76.4% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 47.3% / 28.8% / 23.9%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Liverpool – Sunderland
-
-**Premier League · 2026-12-02T19:30:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 56.5% | 25.3% | 18.3% | 48.5% |
-
-### Forma, descanso y estadísticas
-
-**Liverpool:** posición 4 · 22 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: E · V · V · D · V
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 19,8, a puerta 5,2, córners 8,4, amarillas 2,0
-
-**Sunderland:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 2E · 2D; secuencia: D · E · V · D · E
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 11,0, a puerta 2,0, córners 2,6, amarillas 2,4
-
-### Enfrentamientos previos
-- 2026-02-11: Sunderland 0-1 Liverpool
-- 2025-12-03: Liverpool 1-1 Sunderland
-
-### Tres selecciones del modelo (experimentales)
-1. **Sunderland +2,5** (Hándicap 2 vías (medio gol)): 85.2% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Liverpool: más de 0,5 goles** (Goles equipo): 82.5% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Sunderland: menos de 1,5 goles** (Goles equipo): 78.3% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 67.6% / 17.1% / 15.4%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Manchester City – Leeds United
-
-**Premier League · 2026-12-02T19:30:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 63.5% | 21.8% | 14.7% | 59.7% |
-
-### Forma, descanso y estadísticas
-
-**Manchester City:** posición 2 · 23 puntos.
-- Últimos partidos: 0V · 2E · 3D; secuencia: E · E · D · D · D
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 15,6, a puerta 5,0, córners 6,6, amarillas 2,2
-
-**Leeds United:** posición 7 · 20 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: V · V · V · D · E
-- Días desde el último partido liguero registrado: 4
-- Medias recientes: Tiros 16,0, a puerta 4,6, córners 5,2, amarillas 1,8
-
-### Enfrentamientos previos
-- 2026-02-28: Leeds 0-1 Man City
-- 2025-11-29: Man City 3-2 Leeds
-
-### Tres selecciones del modelo (experimentales)
-1. **1X: Manchester City o empate** (Doble oportunidad): 85.3% · cuota justa 1.17; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-2. **Más de 1,5 goles** (Total goles): 81.4% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Leeds United: menos de 1,5 goles** (Goles equipo): 78.4% · cuota justa 1.27; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 54.6% / 23.1% / 22.3%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## AFC Bournemouth – Brighton & Hove Albion
-
-**Premier League · 2026-12-02T20:15:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 44.3% | 27.6% | 28.1% | 44.9% |
-
-### Forma, descanso y estadísticas
-
-**AFC Bournemouth:** posición 5 · 21 puntos.
-- Últimos partidos: 5V · 0E · 0D; secuencia: V · V · V · V · V
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 13,2, a puerta 5,2, córners 4,6, amarillas 2,4
-
-**Brighton & Hove Albion:** posición 3 · 22 puntos.
-- Últimos partidos: 2V · 0E · 3D; secuencia: D · D · V · V · D
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 17,0, a puerta 5,2, córners 3,6, amarillas 3,2
-
-### Enfrentamientos previos
-- 2026-01-19: Brighton 1-1 Bournemouth
-- 2025-09-13: Bournemouth 2-1 Brighton
-- 2025-02-25: Brighton 2-1 Bournemouth
-- 2024-11-23: Bournemouth 1-2 Brighton
-- 2024-04-28: Bournemouth 3-0 Brighton
-
-### Tres selecciones del modelo (experimentales)
-1. **AFC Bournemouth: menos de 2,5 goles** (Goles equipo): 83.3% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Brighton & Hove Albion +1,5** (Hándicap 2 vías (medio gol)): 78.7% · cuota justa 1.27; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 77.2% · cuota justa 1.29; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 43.7% / 24.4% / 31.9%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Aston Villa – Everton
-
-**Premier League · 2026-12-02T20:15:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 45.2% | 28.1% | 26.7% | 41.5% |
-
-### Forma, descanso y estadísticas
-
-**Aston Villa:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 4E · 0D; secuencia: E · E · E · E · V
-- Días desde el último partido liguero registrado: 4
-- Medias recientes: Tiros 15,2, a puerta 5,2, córners 5,2, amarillas 2,6
-
-**Everton:** posición 10 · 17 puntos.
-- Últimos partidos: 2V · 1E · 2D; secuencia: E · D · V · V · D
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 11,4, a puerta 4,2, córners 3,6, amarillas 1,8
-
-### Enfrentamientos previos
-- 2026-01-18: Aston Villa 0-1 Everton
-- 2025-09-13: Everton 0-0 Aston Villa
-- 2025-01-15: Everton 0-1 Aston Villa
-- 2024-09-14: Aston Villa 3-2 Everton
-- 2024-01-14: Everton 0-0 Aston Villa
-
-### Tres selecciones del modelo (experimentales)
-1. **Aston Villa: menos de 2,5 goles** (Goles equipo): 84.8% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Everton +1,5** (Hándicap 2 vías (medio gol)): 79.2% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 3,5 goles** (Total goles): 79.1% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 46.6% / 29.1% / 24.4%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Brentford – Arsenal
-
-**Premier League · 2026-12-02T20:15:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 32.7% | 28.4% | 38.9% | 41.9% |
-
-### Forma, descanso y estadísticas
-
-**Brentford:** posición 6 · 20 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: V · V · D · V · E
-- Días desde el último partido liguero registrado: 4
-- Medias recientes: Tiros 11,8, a puerta 3,6, córners 4,6, amarillas 1,0
-
-**Arsenal:** posición 1 · 29 puntos.
-- Últimos partidos: 3V · 2E · 0D; secuencia: E · E · V · V · V
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 15,4, a puerta 5,2, córners 6,4, amarillas 2,8
-
-### Enfrentamientos previos
-- 2026-02-12: Brentford 1-1 Arsenal
-- 2025-12-03: Arsenal 2-0 Brentford
-- 2025-04-12: Arsenal 1-1 Brentford
-- 2025-01-01: Brentford 1-3 Arsenal
-- 2024-03-09: Arsenal 2-1 Brentford
-
-### Tres selecciones del modelo (experimentales)
-1. **Brentford +1,5** (Hándicap 2 vías (medio gol)): 85.2% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 78.7% · cuota justa 1.27; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 71.8% · cuota justa 1.39; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 39.3% / 28.6% / 32.1%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Newcastle United – Manchester United
-
-**Premier League · 2026-12-02T20:15:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 40.9% | 25.0% | 34.2% | 63.7% |
-
-### Forma, descanso y estadísticas
-
-**Newcastle United:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 2E · 1D; secuencia: V · E · E · D · V
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 10,8, a puerta 2,8, córners 4,4, amarillas 3,8
-
-**Manchester United:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · E · D · D
-- Días desde el último partido liguero registrado: 4
-- Medias recientes: Tiros 18,0, a puerta 6,0, córners 6,0, amarillas 2,8
-
-### Enfrentamientos previos
-- 2026-03-04: Newcastle 2-1 Man United
-- 2025-12-26: Man United 1-0 Newcastle
-- 2025-04-13: Newcastle 4-1 Man United
-- 2024-12-30: Man United 0-2 Newcastle
-- 2024-05-15: Man United 3-2 Newcastle
-
-### Tres selecciones del modelo (experimentales)
-1. **Más de 1,5 goles** (Total goles): 83.9% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Newcastle United +1,5** (Hándicap 2 vías (medio gol)): 82.5% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Newcastle United: más de 0,5 goles** (Goles equipo): 81.8% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 54.5% / 22.1% / 23.5%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Tottenham Hotspur – Fulham
 
 **Premier League · 2026-12-03T20:00:00+00:00 · modelo poisson70-elo30-0.2**
@@ -2457,7 +1987,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Tottenham Hotspur:** posición 8 · 18 puntos.
+**Tottenham Hotspur:** clasificación no disponible en datos recuperados.
 - Últimos partidos: 4V · 0E · 1D; secuencia: V · V · D · V · V
 - Días desde el último partido liguero registrado: 4
 - Medias recientes: Tiros 16,8, a puerta 6,0, córners 8,4, amarillas 2,4
@@ -2481,7 +2011,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 54.2% / 25.2% / 20.6%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-03T04:11:08+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -2505,12 +2035,12 @@
 
 ### Forma, descanso y estadísticas
 
-**Chelsea:** clasificación no disponible en datos recuperados.
+**Chelsea:** posición 8 · 19 puntos.
 - Últimos partidos: 1V · 0E · 4D; secuencia: D · D · D · V · D
 - Días desde el último partido liguero registrado: 8
 - Medias recientes: Tiros 11,8, a puerta 4,8, córners 3,8, amarillas 2,6
 
-**Liverpool:** posición 4 · 22 puntos.
+**Liverpool:** posición 3 · 25 puntos.
 - Últimos partidos: 3V · 1E · 1D; secuencia: E · V · V · D · V
 - Días desde el último partido liguero registrado: 6
 - Medias recientes: Tiros 19,8, a puerta 5,2, córners 8,4, amarillas 2,0
@@ -2553,12 +2083,12 @@
 
 ### Forma, descanso y estadísticas
 
-**AFC Bournemouth:** posición 5 · 21 puntos.
+**AFC Bournemouth:** posición 5 · 22 puntos.
 - Últimos partidos: 5V · 0E · 0D; secuencia: V · V · V · V · V
 - Días desde el último partido liguero registrado: 6
 - Medias recientes: Tiros 13,2, a puerta 5,2, córners 4,6, amarillas 2,4
 
-**Hull City:** posición 9 · 17 puntos.
+**Hull City:** posición 10 · 18 puntos.
 - Últimos partidos: 2V · 2E · 1D; secuencia: V · V · D · E · E
 - Días desde el último partido liguero registrado: 6
 - Medias recientes: Tiros 10,0, a puerta 3,4, córners 4,6, amarillas 2,4
@@ -2738,7 +2268,7 @@
 - Días desde el último partido liguero registrado: 8
 - Medias recientes: Tiros 14,2, a puerta 3,8, córners 3,4, amarillas 1,8
 
-**Brighton & Hove Albion:** posición 3 · 22 puntos.
+**Brighton & Hove Albion:** posición 4 · 23 puntos.
 - Últimos partidos: 2V · 0E · 3D; secuencia: D · D · V · V · D
 - Días desde el último partido liguero registrado: 6
 - Medias recientes: Tiros 17,0, a puerta 5,2, córners 3,6, amarillas 3,2
@@ -2781,12 +2311,12 @@
 
 ### Forma, descanso y estadísticas
 
-**Brentford:** posición 6 · 20 puntos.
+**Brentford:** posición 6 · 21 puntos.
 - Últimos partidos: 3V · 1E · 1D; secuencia: V · V · D · V · E
 - Días desde el último partido liguero registrado: 7
 - Medias recientes: Tiros 11,8, a puerta 3,6, córners 4,6, amarillas 1,0
 
-**Manchester City:** posición 2 · 23 puntos.
+**Manchester City:** posición 2 · 26 puntos.
 - Últimos partidos: 0V · 2E · 3D; secuencia: E · E · D · D · D
 - Días desde el último partido liguero registrado: 6
 - Medias recientes: Tiros 15,6, a puerta 5,0, córners 6,6, amarillas 2,2
@@ -2829,7 +2359,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Everton:** posición 10 · 17 puntos.
+**Everton:** clasificación no disponible en datos recuperados.
 - Últimos partidos: 2V · 1E · 2D; secuencia: E · D · V · V · D
 - Días desde el último partido liguero registrado: 7
 - Medias recientes: Tiros 11,4, a puerta 4,2, córners 3,6, amarillas 1,8
@@ -2877,7 +2407,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Newcastle United:** clasificación no disponible en datos recuperados.
+**Newcastle United:** posición 9 · 19 puntos.
 - Últimos partidos: 2V · 2E · 1D; secuencia: V · E · E · D · V
 - Días desde el último partido liguero registrado: 7
 - Medias recientes: Tiros 10,8, a puerta 2,8, córners 4,4, amarillas 3,8
@@ -2922,12 +2452,12 @@
 
 ### Forma, descanso y estadísticas
 
-**Tottenham Hotspur:** posición 8 · 18 puntos.
+**Tottenham Hotspur:** clasificación no disponible en datos recuperados.
 - Últimos partidos: 4V · 0E · 1D; secuencia: V · V · D · V · V
 - Días desde el último partido liguero registrado: 7
 - Medias recientes: Tiros 16,8, a puerta 6,0, córners 8,4, amarillas 2,4
 
-**Arsenal:** posición 1 · 29 puntos.
+**Arsenal:** posición 1 · 30 puntos.
 - Últimos partidos: 3V · 2E · 0D; secuencia: E · E · V · V · V
 - Días desde el último partido liguero registrado: 7
 - Medias recientes: Tiros 15,4, a puerta 5,2, córners 6,4, amarillas 2,8
@@ -2975,7 +2505,7 @@
 - Días desde el último partido liguero registrado: 13
 - Medias recientes: Tiros 10,0, a puerta 4,0, córners 5,0, amarillas 2,0
 
-**Brentford:** posición 6 · 20 puntos.
+**Brentford:** posición 6 · 21 puntos.
 - Últimos partidos: 3V · 1E · 1D; secuencia: V · V · D · V · E
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 11,8, a puerta 3,6, córners 4,6, amarillas 1,0
@@ -3023,7 +2553,7 @@
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 11,4, a puerta 3,2, córners 3,0, amarillas 1,8
 
-**Newcastle United:** clasificación no disponible en datos recuperados.
+**Newcastle United:** posición 9 · 19 puntos.
 - Últimos partidos: 2V · 2E · 1D; secuencia: V · E · E · D · V
 - Días desde el último partido liguero registrado: 13
 - Medias recientes: Tiros 10,8, a puerta 2,8, córners 4,4, amarillas 3,8
@@ -3063,7 +2593,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Liverpool:** posición 4 · 22 puntos.
+**Liverpool:** posición 3 · 25 puntos.
 - Últimos partidos: 3V · 1E · 1D; secuencia: E · V · V · D · V
 - Días desde el último partido liguero registrado: 13
 - Medias recientes: Tiros 19,8, a puerta 5,2, córners 8,4, amarillas 2,0
@@ -3108,12 +2638,12 @@
 
 ### Forma, descanso y estadísticas
 
-**Manchester City:** posición 2 · 23 puntos.
+**Manchester City:** posición 2 · 26 puntos.
 - Últimos partidos: 0V · 2E · 3D; secuencia: E · E · D · D · D
 - Días desde el último partido liguero registrado: 13
 - Medias recientes: Tiros 15,6, a puerta 5,0, córners 6,6, amarillas 2,2
 
-**Chelsea:** clasificación no disponible en datos recuperados.
+**Chelsea:** posición 8 · 19 puntos.
 - Últimos partidos: 1V · 0E · 4D; secuencia: D · D · D · V · D
 - Días desde el último partido liguero registrado: 15
 - Medias recientes: Tiros 11,8, a puerta 4,8, córners 3,8, amarillas 2,6
@@ -3156,12 +2686,12 @@
 
 ### Forma, descanso y estadísticas
 
-**Arsenal:** posición 1 · 29 puntos.
+**Arsenal:** posición 1 · 30 puntos.
 - Últimos partidos: 3V · 2E · 0D; secuencia: E · E · V · V · V
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 15,4, a puerta 5,2, córners 6,4, amarillas 2,8
 
-**AFC Bournemouth:** posición 5 · 21 puntos.
+**AFC Bournemouth:** posición 5 · 22 puntos.
 - Últimos partidos: 5V · 0E · 0D; secuencia: V · V · V · V · V
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 13,2, a puerta 5,2, córners 4,6, amarillas 2,4
@@ -3204,12 +2734,12 @@
 
 ### Forma, descanso y estadísticas
 
-**Brighton & Hove Albion:** posición 3 · 22 puntos.
+**Brighton & Hove Albion:** posición 4 · 23 puntos.
 - Últimos partidos: 2V · 0E · 3D; secuencia: D · D · V · V · D
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 17,0, a puerta 5,2, córners 3,6, amarillas 3,2
 
-**Everton:** posición 10 · 17 puntos.
+**Everton:** clasificación no disponible en datos recuperados.
 - Últimos partidos: 2V · 1E · 2D; secuencia: E · D · V · V · D
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 11,4, a puerta 4,2, córners 3,6, amarillas 1,8
@@ -3389,12 +2919,12 @@
 
 ### Forma, descanso y estadísticas
 
-**Hull City:** posición 9 · 17 puntos.
+**Hull City:** posición 10 · 18 puntos.
 - Últimos partidos: 2V · 2E · 1D; secuencia: V · V · D · E · E
 - Días desde el último partido liguero registrado: 15
 - Medias recientes: Tiros 10,0, a puerta 3,4, córners 4,6, amarillas 2,4
 
-**Tottenham Hotspur:** posición 8 · 18 puntos.
+**Tottenham Hotspur:** clasificación no disponible en datos recuperados.
 - Últimos partidos: 4V · 0E · 1D; secuencia: V · V · D · V · V
 - Días desde el último partido liguero registrado: 15
 - Medias recientes: Tiros 16,8, a puerta 6,0, córners 8,4, amarillas 2,4
@@ -4208,7 +3738,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 16.8% / 19.1% / 64.1%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-03T04:04:14+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades

@@ -1,16 +1,14 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-02T04:28:51.118225+00:00
+**UTC:** 2026-12-03T04:13:16.975245+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 128
+**Próximos partidos con pronóstico:** 118
 **Descartados por insuficiencia de datos:** 5
-**Históricos evaluados:** 116
-**Brier 1X2 medio:** 0.2080
+**Históricos evaluados:** 126
+**Brier 1X2 medio:** 0.2043
 
 | Liga | Fecha UTC | Partido | Local | Empate | Visitante |
 |---|---|---|---:|---:|---:|
-| LaLiga | 2026-12-02T18:00 | Real Sociedad - Real Madrid | 23.4% | 22.5% | 54.1% |
-| LaLiga | 2026-12-02T20:30 | Barcelona - Atlético Madrid | 62.6% | 20.5% | 17.0% |
 | LaLiga | 2026-12-04T20:00 | Alavés - Espanyol | 43.8% | 25.8% | 30.4% |
 | LaLiga | 2026-12-05T15:15 | Rayo Vallecano - Levante | 50.0% | 26.6% | 23.4% |
 | LaLiga | 2026-12-05T17:30 | Villarreal - Real Sociedad | 58.3% | 20.9% | 20.8% |
@@ -54,14 +52,6 @@
 | Segunda División | 2026-12-13T17:30 | Mallorca - Burgos | 46.4% | 25.9% | 27.7% |
 | Segunda División | 2026-12-13T20:00 | Real Valladolid - Tenerife | 53.5% | 23.7% | 22.8% |
 | Segunda División | 2026-12-14T19:30 | Eldense - FC Andorra | 39.5% | 23.4% | 37.0% |
-| Premier League | 2026-12-02T19:30 | Chelsea - Crystal Palace | 48.0% | 25.5% | 26.5% |
-| Premier League | 2026-12-02T19:30 | Hull City - Nottingham Forest | 45.5% | 26.6% | 27.9% |
-| Premier League | 2026-12-02T19:30 | Liverpool - Sunderland | 56.5% | 25.3% | 18.3% |
-| Premier League | 2026-12-02T19:30 | Manchester City - Leeds United | 63.5% | 21.8% | 14.7% |
-| Premier League | 2026-12-02T20:15 | AFC Bournemouth - Brighton & Hove Albion | 44.3% | 27.6% | 28.1% |
-| Premier League | 2026-12-02T20:15 | Aston Villa - Everton | 45.2% | 28.1% | 26.7% |
-| Premier League | 2026-12-02T20:15 | Brentford - Arsenal | 32.7% | 28.4% | 38.9% |
-| Premier League | 2026-12-02T20:15 | Newcastle United - Manchester United | 40.9% | 25.0% | 34.2% |
 | Premier League | 2026-12-03T20:00 | Tottenham Hotspur - Fulham | 40.2% | 28.5% | 31.3% |
 | Premier League | 2026-12-05T12:30 | Chelsea - Liverpool | 34.4% | 24.9% | 40.7% |
 | Premier League | 2026-12-05T15:00 | AFC Bournemouth - Hull City | 47.7% | 27.4% | 24.9% |
@@ -161,17 +151,17 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 ## Cuotas externas
 
-Mercados comparados: **2** / 128. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **2** / 118. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
 
 Pronósticos archivados: **244**
-Resultados reales verificados: **116**
+Resultados reales verificados: **126**
 Sin resultado en la fuente: **0**
 Excluidos por calidad/temporalidad: **0**
 Este apartado no incluye los backtests retrospectivos.
-Brier prospectivo: **0.20795**; log loss: **1.03673**. Acierto del favorito: **50.9%**.
+Brier prospectivo: **0.20427**; log loss: **1.0218**. Acierto del favorito: **52.4%**.
 
 ## Encuentros descartados
 
@@ -193,13 +183,13 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **133**; finalizadas: **95**; pendientes: **38**.
+Selecciones archivadas: **137**; finalizadas: **103**; pendientes: **34**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
-Seguimiento real del Top 3: **727** selecciones archivadas antes del partido; **346** resueltas.
+Seguimiento real del Top 3: **726** selecciones archivadas antes del partido; **376** resueltas.
 Informe completo de cada encuentro: output/informes_partidos.md.
 Líneas de córners/tiros/tarjetas aprobadas en backtest: **30**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
-Seguimiento futuro por mercados (FASE 4): 8650 líneas congeladas, 4054 evaluadas, independiente del Top 3.
+Seguimiento futuro por mercados (FASE 4): 8650 líneas congeladas, 4416 evaluadas, independiente del Top 3.
 Cuotas justas = valores matemáticos, NO precios ofrecidos.
 Tiros y goleadores individuales no disponibles.
 Ranking de valor vacío sin cuotas reales verificadas por mercado.
