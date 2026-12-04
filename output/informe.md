@@ -1,32 +1,32 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-03T09:02:30.214204+00:00
+**UTC:** 2026-12-04T05:30:33.940374+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 118
+**Próximos partidos con pronóstico:** 117
 **Descartados por insuficiencia de datos:** 5
-**Históricos evaluados:** 126
-**Brier 1X2 medio:** 0.2043
+**Históricos evaluados:** 127
+**Brier 1X2 medio:** 0.2047
 
 | Liga | Fecha UTC | Partido | Local | Empate | Visitante |
 |---|---|---|---:|---:|---:|
-| LaLiga | 2026-12-04T20:00 | Alavés - Espanyol | 43.8% | 25.8% | 30.4% |
-| LaLiga | 2026-12-05T15:15 | Rayo Vallecano - Levante | 50.0% | 26.6% | 23.4% |
-| LaLiga | 2026-12-05T17:30 | Villarreal - Real Sociedad | 58.3% | 20.9% | 20.8% |
-| LaLiga | 2026-12-05T20:00 | Barcelona - Celta Vigo | 66.5% | 21.4% | 12.1% |
-| LaLiga | 2026-12-06T13:00 | Osasuna - Elche | 47.2% | 24.8% | 28.0% |
-| LaLiga | 2026-12-06T15:15 | Athletic Club - Real Madrid | 24.6% | 26.3% | 49.0% |
-| LaLiga | 2026-12-06T17:30 | Getafe - Valencia | 40.4% | 29.2% | 30.4% |
-| LaLiga | 2026-12-06T20:00 | Atlético Madrid - Real Betis | 53.7% | 23.6% | 22.8% |
-| LaLiga | 2026-12-07T20:00 | Sevilla - Málaga | 49.6% | 26.6% | 23.7% |
-| LaLiga | 2026-12-09T19:00 | Rayo Vallecano - Athletic Club | 48.8% | 25.2% | 26.0% |
-| LaLiga | 2026-12-11T20:00 | Elche - Sevilla | 40.8% | 24.0% | 35.2% |
-| LaLiga | 2026-12-12T13:00 | Levante - Alavés | 43.3% | 24.2% | 32.5% |
-| LaLiga | 2026-12-12T15:15 | Villarreal - Rayo Vallecano | 63.0% | 20.6% | 16.4% |
-| LaLiga | 2026-12-12T17:30 | Málaga - Barcelona | 11.5% | 16.7% | 71.7% |
-| LaLiga | 2026-12-13T13:00 | Atlético Madrid - Valencia | 61.0% | 22.8% | 16.2% |
-| LaLiga | 2026-12-13T17:30 | Real Sociedad - Getafe | 53.7% | 24.7% | 21.6% |
-| LaLiga | 2026-12-13T20:00 | Real Madrid - Osasuna | 73.2% | 17.7% | 9.1% |
-| LaLiga | 2026-12-14T20:00 | Espanyol - Celta Vigo | 31.9% | 29.2% | 38.9% |
+| LaLiga | 2026-12-04T20:00 | Alavés - Espanyol | 43.9% | 25.7% | 30.4% |
+| LaLiga | 2026-12-05T15:15 | Rayo Vallecano - Levante | 50.1% | 26.5% | 23.4% |
+| LaLiga | 2026-12-05T17:30 | Villarreal - Real Sociedad | 58.6% | 20.8% | 20.5% |
+| LaLiga | 2026-12-05T20:00 | Barcelona - Celta Vigo | 65.9% | 21.6% | 12.5% |
+| LaLiga | 2026-12-06T13:00 | Osasuna - Elche | 47.3% | 24.7% | 28.0% |
+| LaLiga | 2026-12-06T15:15 | Athletic Club - Real Madrid | 23.5% | 26.0% | 50.5% |
+| LaLiga | 2026-12-06T17:30 | Getafe - Valencia | 40.5% | 29.1% | 30.4% |
+| LaLiga | 2026-12-06T20:00 | Atlético Madrid - Real Betis | 53.7% | 23.5% | 22.9% |
+| LaLiga | 2026-12-07T20:00 | Sevilla - Málaga | 49.7% | 26.6% | 23.8% |
+| LaLiga | 2026-12-09T19:00 | Rayo Vallecano - Athletic Club | 48.9% | 25.1% | 26.0% |
+| LaLiga | 2026-12-11T20:00 | Elche - Sevilla | 41.0% | 23.9% | 35.2% |
+| LaLiga | 2026-12-12T13:00 | Levante - Alavés | 43.5% | 24.1% | 32.4% |
+| LaLiga | 2026-12-12T15:15 | Villarreal - Rayo Vallecano | 63.1% | 20.5% | 16.4% |
+| LaLiga | 2026-12-12T17:30 | Málaga - Barcelona | 11.5% | 16.7% | 71.8% |
+| LaLiga | 2026-12-13T13:00 | Atlético Madrid - Valencia | 61.0% | 22.7% | 16.3% |
+| LaLiga | 2026-12-13T17:30 | Real Sociedad - Getafe | 52.6% | 24.8% | 22.6% |
+| LaLiga | 2026-12-13T20:00 | Real Madrid - Osasuna | 73.4% | 17.6% | 8.9% |
+| LaLiga | 2026-12-14T20:00 | Espanyol - Celta Vigo | 32.0% | 29.2% | 38.8% |
 | Segunda División | 2026-12-05T13:00 | Real Sociedad II - Leganés | 41.0% | 25.5% | 33.5% |
 | Segunda División | 2026-12-05T15:15 | CD Sabadell - Eibar | 40.5% | 28.1% | 31.4% |
 | Segunda División | 2026-12-05T17:30 | FC Andorra - Real Oviedo | 33.2% | 24.6% | 42.2% |
@@ -52,27 +52,26 @@
 | Segunda División | 2026-12-13T17:30 | Mallorca - Burgos | 46.4% | 25.9% | 27.7% |
 | Segunda División | 2026-12-13T20:00 | Real Valladolid - Tenerife | 53.5% | 23.7% | 22.8% |
 | Segunda División | 2026-12-14T19:30 | Eldense - FC Andorra | 39.5% | 23.4% | 37.0% |
-| Premier League | 2026-12-03T20:00 | Tottenham Hotspur - Fulham | 40.2% | 28.5% | 31.3% |
-| Premier League | 2026-12-05T12:30 | Chelsea - Liverpool | 34.4% | 24.9% | 40.7% |
-| Premier League | 2026-12-05T15:00 | AFC Bournemouth - Hull City | 47.7% | 27.4% | 24.9% |
-| Premier League | 2026-12-05T15:00 | Aston Villa - Crystal Palace | 51.7% | 26.0% | 22.2% |
-| Premier League | 2026-12-05T15:00 | Leeds United - Ipswich Town | 58.8% | 23.6% | 17.6% |
-| Premier League | 2026-12-05T15:00 | Manchester United - Coventry City | 57.7% | 22.7% | 19.6% |
-| Premier League | 2026-12-05T17:30 | Nottingham Forest - Brighton & Hove Albion | 32.5% | 28.6% | 38.9% |
-| Premier League | 2026-12-05T20:00 | Brentford - Manchester City | 37.1% | 26.4% | 36.5% |
-| Premier League | 2026-12-06T14:00 | Everton - Fulham | 45.2% | 28.0% | 26.8% |
-| Premier League | 2026-12-06T14:00 | Newcastle United - Sunderland | 49.9% | 25.0% | 25.1% |
-| Premier League | 2026-12-06T16:30 | Tottenham Hotspur - Arsenal | 19.2% | 26.2% | 54.6% |
-| Premier League | 2026-12-12T15:00 | Fulham - Brentford | 41.9% | 26.3% | 31.8% |
-| Premier League | 2026-12-12T15:00 | Ipswich Town - Newcastle United | 23.8% | 26.2% | 49.9% |
-| Premier League | 2026-12-12T15:00 | Liverpool - Leeds United | 53.1% | 25.4% | 21.5% |
-| Premier League | 2026-12-12T17:30 | Manchester City - Chelsea | 57.4% | 23.3% | 19.3% |
-| Premier League | 2026-12-13T14:00 | Arsenal - AFC Bournemouth | 63.3% | 21.8% | 14.9% |
-| Premier League | 2026-12-13T14:00 | Brighton & Hove Albion - Everton | 51.5% | 26.9% | 21.5% |
-| Premier League | 2026-12-13T14:00 | Sunderland - Nottingham Forest | 38.3% | 28.3% | 33.4% |
-| Premier League | 2026-12-13T16:30 | Coventry City - Aston Villa | 36.3% | 25.2% | 38.5% |
-| Premier League | 2026-12-13T19:00 | Crystal Palace - Manchester United | 30.0% | 26.2% | 43.7% |
-| Premier League | 2026-12-14T20:00 | Hull City - Tottenham Hotspur | 42.8% | 28.2% | 29.0% |
+| Premier League | 2026-12-05T12:30 | Chelsea - Liverpool | 34.5% | 24.8% | 40.7% |
+| Premier League | 2026-12-05T15:00 | AFC Bournemouth - Hull City | 46.9% | 27.9% | 25.2% |
+| Premier League | 2026-12-05T15:00 | Aston Villa - Crystal Palace | 52.8% | 25.5% | 21.7% |
+| Premier League | 2026-12-05T15:00 | Leeds United - Ipswich Town | 57.9% | 24.2% | 17.9% |
+| Premier League | 2026-12-05T15:00 | Manchester United - Coventry City | 57.2% | 22.9% | 19.9% |
+| Premier League | 2026-12-05T17:30 | Nottingham Forest - Brighton & Hove Albion | 31.2% | 29.0% | 39.8% |
+| Premier League | 2026-12-05T20:00 | Brentford - Manchester City | 36.1% | 26.5% | 37.4% |
+| Premier League | 2026-12-06T14:00 | Everton - Fulham | 44.7% | 28.2% | 27.1% |
+| Premier League | 2026-12-06T14:00 | Newcastle United - Sunderland | 50.1% | 25.3% | 24.6% |
+| Premier League | 2026-12-06T16:30 | Tottenham Hotspur - Arsenal | 19.5% | 26.3% | 54.2% |
+| Premier League | 2026-12-12T15:00 | Fulham - Brentford | 41.4% | 26.6% | 32.0% |
+| Premier League | 2026-12-12T15:00 | Ipswich Town - Newcastle United | 23.1% | 26.3% | 50.5% |
+| Premier League | 2026-12-12T15:00 | Liverpool - Leeds United | 50.8% | 26.7% | 22.5% |
+| Premier League | 2026-12-12T17:30 | Manchester City - Chelsea | 59.0% | 23.1% | 17.8% |
+| Premier League | 2026-12-13T14:00 | Arsenal - AFC Bournemouth | 63.0% | 22.1% | 14.9% |
+| Premier League | 2026-12-13T14:00 | Brighton & Hove Albion - Everton | 51.7% | 26.9% | 21.4% |
+| Premier League | 2026-12-13T14:00 | Sunderland - Nottingham Forest | 37.7% | 28.5% | 33.7% |
+| Premier League | 2026-12-13T16:30 | Coventry City - Aston Villa | 38.0% | 25.6% | 36.4% |
+| Premier League | 2026-12-13T19:00 | Crystal Palace - Manchester United | 30.2% | 26.3% | 43.5% |
+| Premier League | 2026-12-14T20:00 | Hull City - Tottenham Hotspur | 42.1% | 28.6% | 29.3% |
 | Bundesliga | 2026-12-04T19:30 | Bayern Munich - SC Paderborn 07 | 78.8% | 14.3% | 7.0% |
 | Bundesliga | 2026-12-05T14:30 | 1. FC Union Berlin - Hamburg SV | 46.8% | 24.3% | 29.0% |
 | Bundesliga | 2026-12-05T14:30 | Bayer Leverkusen - Borussia Mönchengladbach | 66.1% | 19.9% | 14.1% |
@@ -142,26 +141,26 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 | Liga | Muestra | Brier modelo | Brier base | Log loss modelo | Log loss base |
 |---|---:|---:|---:|---:|---:|
-| LaLiga | 96 | 0.19514 | 0.2219 | 0.98751 | 1.09399 |
+| LaLiga | 97 | 0.1945 | 0.2224 | 0.98501 | 1.09587 |
 | Segunda División | 101 | 0.20107 | 0.20901 | 1.00695 | 1.04056 |
-| Premier League | 101 | 0.21469 | 0.22077 | 1.06392 | 1.09202 |
+| Premier League | 103 | 0.21198 | 0.22146 | 1.05242 | 1.09493 |
 | Bundesliga | 91 | 0.19256 | 0.21068 | 0.96708 | 1.04705 |
 | Serie A | 120 | 0.17497 | 0.21076 | 0.9031 | 1.04469 |
 | Ligue 1 | 101 | 0.20502 | 0.21339 | 1.02555 | 1.05793 |
 
 ## Cuotas externas
 
-Mercados comparados: **2** / 118. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **2** / 117. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
 
 Pronósticos archivados: **244**
-Resultados reales verificados: **126**
+Resultados reales verificados: **127**
 Sin resultado en la fuente: **0**
 Excluidos por calidad/temporalidad: **0**
 Este apartado no incluye los backtests retrospectivos.
-Brier prospectivo: **0.20427**; log loss: **1.0218**. Acierto del favorito: **52.4%**.
+Brier prospectivo: **0.20472**; log loss: **1.02389**. Acierto del favorito: **52.0%**.
 
 ## Encuentros descartados
 
@@ -177,19 +176,19 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 | Partido | Mercado | Selección | Prob. modelo | Cuota justa |
 |---|---|---|---:|---:|
-| Real Sociedad – Getafe | Tarjetas amarillas totales | Más de 2,5 tarjetas amarillas totales | 87.0% | 1.15 |
 | Frosinone – Internazionale | Goles equipo | Internazionale: más de 0,5 goles | 87.0% | 1.15 |
 | Getafe – Valencia | Total goles | Menos de 3,5 goles | 87.0% | 1.15 |
+| Fulham – Brentford | Goles equipo | Brentford: menos de 2,5 goles | 87.0% | 1.15 |
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **144**; finalizadas: **103**; pendientes: **41**.
+Selecciones archivadas: **145**; finalizadas: **104**; pendientes: **41**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
-Seguimiento real del Top 3: **726** selecciones archivadas antes del partido; **376** resueltas.
+Seguimiento real del Top 3: **726** selecciones archivadas antes del partido; **379** resueltas.
 Informe completo de cada encuentro: output/informes_partidos.md.
-Líneas de córners/tiros/tarjetas aprobadas en backtest: **30**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
-Seguimiento futuro por mercados (FASE 4): 8650 líneas congeladas, 4416 evaluadas, independiente del Top 3.
+Líneas de córners/tiros/tarjetas aprobadas en backtest: **32**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
+Seguimiento futuro por mercados (FASE 4): 8650 líneas congeladas, 4454 evaluadas, independiente del Top 3.
 Cuotas justas = valores matemáticos, NO precios ofrecidos.
 Tiros y goleadores individuales no disponibles.
 Ranking de valor vacío sin cuotas reales verificadas por mercado.

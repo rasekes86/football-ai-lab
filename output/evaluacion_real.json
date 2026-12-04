@@ -1,18 +1,18 @@
 {
   "version": "prospectivo-0.5",
-  "calculado_utc": "2026-12-03T09:02:30.214204+00:00",
+  "calculado_utc": "2026-12-04T05:30:33.940374+00:00",
   "proporcion": "1X2 prepartido archivado; Brier dividido entre 3",
   "registrados": 244,
-  "finalizados_validos": 126,
-  "pendientes": 118,
+  "finalizados_validos": 127,
+  "pendientes": 117,
   "sin_resultado": 0,
   "excluidos": 0,
   "global": {
-    "muestra": 126,
-    "brier_medio": 0.20427,
-    "logloss_medio": 1.0218,
-    "acierto_favorito_pct": 52.4,
-    "ece": 0.02388,
+    "muestra": 127,
+    "brier_medio": 0.20472,
+    "logloss_medio": 1.02389,
+    "acierto_favorito_pct": 52.0,
+    "ece": 0.02369,
     "calibracion": [
       {
         "intervalo": "0-20%",
@@ -22,9 +22,9 @@
       },
       {
         "intervalo": "20-40%",
-        "observaciones": 234,
-        "probabilidad_media": 0.2722,
-        "frecuencia_observada": 0.2564
+        "observaciones": 237,
+        "probabilidad_media": 0.273,
+        "frecuencia_observada": 0.2574
       },
       {
         "intervalo": "40-60%",
@@ -81,11 +81,11 @@
       ]
     },
     "Premier League": {
-      "muestra": 29,
-      "brier_medio": 0.21785,
-      "logloss_medio": 1.07366,
-      "acierto_favorito_pct": 44.8,
-      "ece": 0.01789,
+      "muestra": 30,
+      "brier_medio": 0.21932,
+      "logloss_medio": 1.08075,
+      "acierto_favorito_pct": 43.3,
+      "ece": 0.0173,
       "calibracion": [
         {
           "intervalo": "0-20%",
@@ -95,9 +95,9 @@
         },
         {
           "intervalo": "20-40%",
-          "observaciones": 60,
-          "probabilidad_media": 0.2795,
-          "frecuencia_observada": 0.2833
+          "observaciones": 63,
+          "probabilidad_media": 0.2821,
+          "frecuencia_observada": 0.2857
         },
         {
           "intervalo": "40-60%",
@@ -275,11 +275,11 @@
       ]
     },
     "poisson70-elo30-0.2": {
-      "muestra": 125,
-      "brier_medio": 0.20391,
-      "logloss_medio": 1.02031,
-      "acierto_favorito_pct": 52.8,
-      "ece": 0.02635,
+      "muestra": 126,
+      "brier_medio": 0.20437,
+      "logloss_medio": 1.02242,
+      "acierto_favorito_pct": 52.4,
+      "ece": 0.02614,
       "calibracion": [
         {
           "intervalo": "0-20%",
@@ -289,9 +289,9 @@
         },
         {
           "intervalo": "20-40%",
-          "observaciones": 232,
-          "probabilidad_media": 0.2721,
-          "frecuencia_observada": 0.2543
+          "observaciones": 235,
+          "probabilidad_media": 0.2729,
+          "frecuencia_observada": 0.2553
         },
         {
           "intervalo": "40-60%",

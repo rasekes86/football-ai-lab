@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 144 · **Finalizadas:** 103 · **Pendientes:** 41
+**Registradas:** 145 · **Finalizadas:** 104 · **Pendientes:** 41
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -108,7 +108,7 @@
 | Liverpool – Sunderland | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 73.2% | 1.53 | Acertada | 0.533 |
 | Brentford – Arsenal | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 57.9% | 2.02 | Acertada | 1.025 |
 | SC Paderborn 07 – Schalke 04 | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 71.5% | 1.53 | Fallada | -1.000 |
-| Tottenham Hotspur – Fulham | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 58.8% | 2.00 | Pendiente | — |
+| Tottenham Hotspur – Fulham | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 58.8% | 2.00 | Acertada | 1.000 |
 | Manchester City – Leeds United | Manchester City gana (OFRECIDA_API_REGISTRADA) | 63.7% | 1.65 | Acertada | 0.650 |
 | Bologna – AS Roma | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 73.5% | 1.57 | Pendiente | — |
 | Toulouse – Paris Saint-Germain | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 60.5% | 1.73 | Pendiente | — |
@@ -150,6 +150,7 @@
 | Stade Rennais – Brest | Stade Rennais gana (OFRECIDA_API_REGISTRADA) | 60.0% | 2.00 | Pendiente | — |
 | Burgos – Cádiz | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 67.0% | 1.75 | Pendiente | — |
 | Marseille – Nice | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 72.8% | 1.53 | Pendiente | — |
+| Córdoba – Las Palmas | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 69.1% | 1.61 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.

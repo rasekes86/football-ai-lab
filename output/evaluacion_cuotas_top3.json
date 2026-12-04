@@ -1,19 +1,19 @@
 {
   "version": "top3-bookmaker-prices-1.0",
-  "calculado_utc": "2026-12-03T09:02:30.214204+00:00",
+  "calculado_utc": "2026-12-04T05:30:33.940374+00:00",
   "selecciones_originales": 732,
-  "con_cuota_observada": 106,
-  "sin_cuota_observada": 626,
+  "con_cuota_observada": 107,
+  "sin_cuota_observada": 625,
   "pendientes_con_cuota": 34,
   "solapadas_adicional": 6,
   "global": {
-    "cotizadas": 100,
-    "liquidadas": 66,
-    "aciertos": 51,
+    "cotizadas": 101,
+    "liquidadas": 67,
+    "aciertos": 52,
     "fallos": 15,
-    "acierto_pct": 77.27,
-    "beneficio_hipotetico_unidades": -2.83,
-    "roi_hipotetico_pct": -4.29
+    "acierto_pct": 77.61,
+    "beneficio_hipotetico_unidades": -2.43,
+    "roi_hipotetico_pct": -3.63
   },
   "por_liga": {
     "Bundesliga": {
@@ -45,15 +45,15 @@
     },
     "Premier League": {
       "cotizadas": 24,
-      "liquidadas": 15,
-      "aciertos": 12,
+      "liquidadas": 16,
+      "aciertos": 13,
       "fallos": 3,
-      "acierto_pct": 80.0,
-      "beneficio_hipotetico_unidades": 0.38,
-      "roi_hipotetico_pct": 2.53
+      "acierto_pct": 81.25,
+      "beneficio_hipotetico_unidades": 0.78,
+      "roi_hipotetico_pct": 4.88
     },
     "Segunda División": {
-      "cotizadas": 15,
+      "cotizadas": 16,
       "liquidadas": 11,
       "aciertos": 8,
       "fallos": 3,
@@ -73,13 +73,13 @@
   },
   "por_mercado": {
     "Total goles": {
-      "cotizadas": 106,
-      "liquidadas": 66,
-      "aciertos": 51,
+      "cotizadas": 107,
+      "liquidadas": 67,
+      "aciertos": 52,
       "fallos": 15,
-      "acierto_pct": 77.27,
-      "beneficio_hipotetico_unidades": -2.83,
-      "roi_hipotetico_pct": -4.29
+      "acierto_pct": 77.61,
+      "beneficio_hipotetico_unidades": -2.43,
+      "roi_hipotetico_pct": -3.63
     }
   },
   "cobertura_contratos": {
@@ -127,16 +127,16 @@
     },
     "Total goles": {
       "originales": 183,
-      "capturadas": 106,
+      "capturadas": 107,
       "no_equivalentes": 0,
-      "futuras_sin_captura": 51,
+      "futuras_sin_captura": 50,
       "sin_prueba_prepartido": 26
     }
   },
   "cobertura_nota": "Sin captura no confirma que se haya consultado; ningún mercado se sustituye por otro.",
   "por_dia": {
     "2026-12-07": {
-      "cotizadas": 4,
+      "cotizadas": 5,
       "liquidadas": 0,
       "aciertos": 0,
       "fallos": 0,
@@ -173,12 +173,12 @@
     },
     "2026-12-03": {
       "cotizadas": 1,
-      "liquidadas": 0,
-      "aciertos": 0,
+      "liquidadas": 1,
+      "aciertos": 1,
       "fallos": 0,
-      "acierto_pct": null,
-      "beneficio_hipotetico_unidades": 0,
-      "roi_hipotetico_pct": null
+      "acierto_pct": 100.0,
+      "beneficio_hipotetico_unidades": 0.4,
+      "roi_hipotetico_pct": 40.0
     },
     "2026-12-02": {
       "cotizadas": 7,
@@ -257,7 +257,7 @@
     "proveedor_principal": "5DollarFootballAPI Free",
     "maximo_interno_hora": 24,
     "creditos_mensuales_consumidos": 0,
-    "consultas_ultima_hora": 23,
+    "consultas_ultima_hora": 12,
     "otros_proveedores_de_pago": "DESACTIVADOS"
   },
   "nota": "Cuotas observadas antes del partido por proveedor externo, no precios garantizados al usuario ni apuestas realizadas. ROI SIMULADO solo sobre precios archivados de selecciones Top 3 activas, excluyendo solapamientos con la adicional. Sin cuota exacta no hay ROI; sin resultado no hay fallo."

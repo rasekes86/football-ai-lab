@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-03T09:02:30.214204+00:00",
+  "timestamp_utc": "2026-12-04T05:30:33.940374+00:00",
   "fuente": "sports-skills / Machina Sports",
   "estado": "PARCIAL",
   "clasificaciones": {
@@ -49,21 +49,21 @@
           "jugados": 13
         },
         {
-          "nombre": "Chelsea",
+          "nombre": "Tottenham Hotspur",
           "posicion": 8,
           "puntos": 19,
           "jugados": 13
         },
         {
-          "nombre": "Newcastle United",
+          "nombre": "Chelsea",
           "posicion": 9,
           "puntos": 19,
           "jugados": 13
         },
         {
-          "nombre": "Hull City",
+          "nombre": "Newcastle United",
           "posicion": 10,
-          "puntos": 18,
+          "puntos": 19,
           "jugados": 13
         }
       ]
@@ -391,10 +391,10 @@
       "equipo": "Crystal Palace",
       "bajas_reportadas": 12,
       "estados": {
-        "not_in_squad": 2,
+        "not_in_squad": 1,
+        "doubtful": 2,
         "unavailable": 7,
-        "injured": 2,
-        "doubtful": 1
+        "injured": 2
       }
     },
     {
@@ -416,11 +416,11 @@
     },
     {
       "equipo": "Hull City",
-      "bajas_reportadas": 17,
+      "bajas_reportadas": 20,
       "estados": {
         "injured": 5,
         "unavailable": 9,
-        "doubtful": 2,
+        "doubtful": 5,
         "suspended": 1
       }
     },
@@ -433,11 +433,11 @@
     },
     {
       "equipo": "Leeds",
-      "bajas_reportadas": 7,
+      "bajas_reportadas": 8,
       "estados": {
         "unavailable": 5,
         "doubtful": 1,
-        "injured": 1
+        "injured": 2
       }
     },
     {
@@ -486,9 +486,8 @@
     },
     {
       "equipo": "Spurs",
-      "bajas_reportadas": 16,
+      "bajas_reportadas": 14,
       "estados": {
-        "doubtful": 2,
         "injured": 5,
         "unavailable": 9
       }
@@ -498,8 +497,8 @@
       "bajas_reportadas": 14,
       "estados": {
         "unavailable": 5,
-        "injured": 6,
-        "doubtful": 2,
+        "injured": 4,
+        "doubtful": 4,
         "suspended": 1
       }
     }

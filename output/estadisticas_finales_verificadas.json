@@ -1,16 +1,16 @@
 {
   "version": "postmatch-stats-1.0",
-  "calculado_utc": "2026-12-03T09:02:30.214204+00:00",
+  "calculado_utc": "2026-12-04T05:30:33.940374+00:00",
   "auditoria": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-03T09:02:30.214204+00:00",
+    "calculado_utc": "2026-12-04T05:30:33.940374+00:00",
     "objetivos_conteo": 37,
     "completos": 37,
     "incompletos": 0,
-    "scoreboards_consultados": 0,
-    "summaries_consultados": 0,
-    "campos_recuperados": 0,
-    "campos_recuperados_cache": 362,
+    "scoreboards_consultados": 1,
+    "summaries_consultados": 1,
+    "campos_recuperados": 12,
+    "campos_recuperados_cache": 252,
     "conflictos_marcador": 0,
     "fallos_fuente": 0,
     "objetivos_detalle": [
@@ -508,8 +508,8 @@
       "ESTADISTICAS_INCOMPLETAS": 0
     },
     "exploracion": {
-      "objetivos_conteo": 102,
-      "completos": 102,
+      "objetivos_conteo": 103,
+      "completos": 103,
       "incompletos": 0,
       "objetivos_detalle": [
         {
@@ -2137,11 +2137,27 @@
           "motivo": "COMPLETO",
           "marcador_verificado": true,
           "marcador": "0-4"
+        },
+        {
+          "liga_codigo": "E0",
+          "fecha": "2026-12-03",
+          "local_normalizado": "tottenham",
+          "visitante_normalizado": "fulham",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "1-1"
         }
       ]
     },
-    "partidos_con_faltas": 126,
-    "objetivos_faltas": 126,
+    "partidos_con_faltas": 127,
+    "objetivos_faltas": 127,
     "limites": {
       "scoreboards": 24,
       "summaries": 32
@@ -5279,6 +5295,31 @@
         "away_yellow": 1,
         "away_red": 0,
         "away_fouls": 9
+      }
+    },
+    {
+      "liga_codigo": "E0",
+      "fecha": "2026-12-03",
+      "local": "Tottenham Hotspur",
+      "visitante": "Fulham",
+      "goles_local": 1,
+      "goles_visitante": 1,
+      "event_id": "401878749",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878749",
+      "verificado_utc": "2026-12-04T05:30:33.940374+00:00",
+      "estadisticas": {
+        "home_shots": 12,
+        "home_on_target": 1,
+        "home_corners": 5,
+        "home_yellow": 1,
+        "home_red": 0,
+        "home_fouls": 15,
+        "away_shots": 9,
+        "away_on_target": 4,
+        "away_corners": 1,
+        "away_yellow": 2,
+        "away_red": 0,
+        "away_fouls": 8
       }
     }
   ]
