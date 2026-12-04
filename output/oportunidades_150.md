@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 145 · **Finalizadas:** 104 · **Pendientes:** 41
+**Registradas:** 148 · **Finalizadas:** 104 · **Pendientes:** 44
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -151,6 +151,9 @@
 | Burgos – Cádiz | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 67.0% | 1.75 | Pendiente | — |
 | Marseille – Nice | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 72.8% | 1.53 | Pendiente | — |
 | Córdoba – Las Palmas | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 69.1% | 1.61 | Pendiente | — |
+| Real Sociedad II – Leganés | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.8% | 2.05 | Pendiente | — |
+| CD Sabadell – Eibar | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 68.3% | 1.61 | Pendiente | — |
+| Ceuta – Albacete | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.7% | 2.05 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
