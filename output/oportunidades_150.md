@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 148 · **Finalizadas:** 104 · **Pendientes:** 44
+**Registradas:** 149 · **Finalizadas:** 104 · **Pendientes:** 45
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -154,6 +154,7 @@
 | Real Sociedad II – Leganés | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.8% | 2.05 | Pendiente | — |
 | CD Sabadell – Eibar | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 68.3% | 1.61 | Pendiente | — |
 | Ceuta – Albacete | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.7% | 2.05 | Pendiente | — |
+| Bayern Munich – SC Paderborn 07 | Menos de 4,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 1.73 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.

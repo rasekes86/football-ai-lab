@@ -1,6 +1,6 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-04T05:30:33.940374+00:00
+**UTC:** 2026-12-04T15:57:21.347391+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
 **Próximos partidos con pronóstico:** 117
 **Descartados por insuficiencia de datos:** 5
@@ -52,24 +52,24 @@
 | Segunda División | 2026-12-13T17:30 | Mallorca - Burgos | 46.4% | 25.9% | 27.7% |
 | Segunda División | 2026-12-13T20:00 | Real Valladolid - Tenerife | 53.5% | 23.7% | 22.8% |
 | Segunda División | 2026-12-14T19:30 | Eldense - FC Andorra | 39.5% | 23.4% | 37.0% |
-| Premier League | 2026-12-05T12:30 | Chelsea - Liverpool | 34.5% | 24.8% | 40.7% |
+| Premier League | 2026-12-05T12:30 | Chelsea - Liverpool | 34.4% | 24.8% | 40.7% |
 | Premier League | 2026-12-05T15:00 | AFC Bournemouth - Hull City | 46.9% | 27.9% | 25.2% |
 | Premier League | 2026-12-05T15:00 | Aston Villa - Crystal Palace | 52.8% | 25.5% | 21.7% |
 | Premier League | 2026-12-05T15:00 | Leeds United - Ipswich Town | 57.9% | 24.2% | 17.9% |
 | Premier League | 2026-12-05T15:00 | Manchester United - Coventry City | 57.2% | 22.9% | 19.9% |
 | Premier League | 2026-12-05T17:30 | Nottingham Forest - Brighton & Hove Albion | 31.2% | 29.0% | 39.8% |
 | Premier League | 2026-12-05T20:00 | Brentford - Manchester City | 36.1% | 26.5% | 37.4% |
-| Premier League | 2026-12-06T14:00 | Everton - Fulham | 44.7% | 28.2% | 27.1% |
-| Premier League | 2026-12-06T14:00 | Newcastle United - Sunderland | 50.1% | 25.3% | 24.6% |
-| Premier League | 2026-12-06T16:30 | Tottenham Hotspur - Arsenal | 19.5% | 26.3% | 54.2% |
+| Premier League | 2026-12-06T14:00 | Everton - Fulham | 44.7% | 28.2% | 27.2% |
+| Premier League | 2026-12-06T14:00 | Newcastle United - Sunderland | 50.1% | 25.3% | 24.7% |
+| Premier League | 2026-12-06T16:30 | Tottenham Hotspur - Arsenal | 18.4% | 26.0% | 55.6% |
 | Premier League | 2026-12-12T15:00 | Fulham - Brentford | 41.4% | 26.6% | 32.0% |
-| Premier League | 2026-12-12T15:00 | Ipswich Town - Newcastle United | 23.1% | 26.3% | 50.5% |
+| Premier League | 2026-12-12T15:00 | Ipswich Town - Newcastle United | 23.1% | 26.3% | 50.6% |
 | Premier League | 2026-12-12T15:00 | Liverpool - Leeds United | 50.8% | 26.7% | 22.5% |
-| Premier League | 2026-12-12T17:30 | Manchester City - Chelsea | 59.0% | 23.1% | 17.8% |
+| Premier League | 2026-12-12T17:30 | Manchester City - Chelsea | 59.0% | 23.1% | 17.9% |
 | Premier League | 2026-12-13T14:00 | Arsenal - AFC Bournemouth | 63.0% | 22.1% | 14.9% |
 | Premier League | 2026-12-13T14:00 | Brighton & Hove Albion - Everton | 51.7% | 26.9% | 21.4% |
-| Premier League | 2026-12-13T14:00 | Sunderland - Nottingham Forest | 37.7% | 28.5% | 33.7% |
-| Premier League | 2026-12-13T16:30 | Coventry City - Aston Villa | 38.0% | 25.6% | 36.4% |
+| Premier League | 2026-12-13T14:00 | Sunderland - Nottingham Forest | 37.7% | 28.5% | 33.8% |
+| Premier League | 2026-12-13T16:30 | Coventry City - Aston Villa | 37.9% | 25.6% | 36.5% |
 | Premier League | 2026-12-13T19:00 | Crystal Palace - Manchester United | 30.2% | 26.3% | 43.5% |
 | Premier League | 2026-12-14T20:00 | Hull City - Tottenham Hotspur | 42.1% | 28.6% | 29.3% |
 | Bundesliga | 2026-12-04T19:30 | Bayern Munich - SC Paderborn 07 | 78.8% | 14.3% | 7.0% |
@@ -143,7 +143,7 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 |---|---:|---:|---:|---:|---:|
 | LaLiga | 97 | 0.1945 | 0.2224 | 0.98501 | 1.09587 |
 | Segunda División | 101 | 0.20107 | 0.20901 | 1.00695 | 1.04056 |
-| Premier League | 103 | 0.21198 | 0.22146 | 1.05242 | 1.09493 |
+| Premier League | 103 | 0.21252 | 0.22139 | 1.05492 | 1.09476 |
 | Bundesliga | 91 | 0.19256 | 0.21068 | 0.96708 | 1.04705 |
 | Serie A | 120 | 0.17497 | 0.21076 | 0.9031 | 1.04469 |
 | Ligue 1 | 101 | 0.20502 | 0.21339 | 1.02555 | 1.05793 |
@@ -177,17 +177,17 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 | Partido | Mercado | Selección | Prob. modelo | Cuota justa |
 |---|---|---|---:|---:|
 | Frosinone – Internazionale | Goles equipo | Internazionale: más de 0,5 goles | 87.0% | 1.15 |
+| Nottingham Forest – Brighton & Hove Albion | Goles equipo | Brighton & Hove Albion: menos de 2,5 goles | 87.0% | 1.15 |
 | Getafe – Valencia | Total goles | Menos de 3,5 goles | 87.0% | 1.15 |
-| Fulham – Brentford | Goles equipo | Brentford: menos de 2,5 goles | 87.0% | 1.15 |
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **145**; finalizadas: **104**; pendientes: **41**.
+Selecciones archivadas: **149**; finalizadas: **104**; pendientes: **45**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
 Seguimiento real del Top 3: **726** selecciones archivadas antes del partido; **379** resueltas.
 Informe completo de cada encuentro: output/informes_partidos.md.
-Líneas de córners/tiros/tarjetas aprobadas en backtest: **32**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
+Líneas de córners/tiros/tarjetas aprobadas en backtest: **33**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
 Seguimiento futuro por mercados (FASE 4): 8650 líneas congeladas, 4454 evaluadas, independiente del Top 3.
 Cuotas justas = valores matemáticos, NO precios ofrecidos.
 Tiros y goleadores individuales no disponibles.

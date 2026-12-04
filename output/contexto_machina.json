@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-04T05:30:33.940374+00:00",
+  "timestamp_utc": "2026-12-04T15:57:21.347391+00:00",
   "fuente": "sports-skills / Machina Sports",
   "estado": "PARCIAL",
   "clasificaciones": {
@@ -363,19 +363,19 @@
     },
     {
       "equipo": "Brighton",
-      "bajas_reportadas": 13,
+      "bajas_reportadas": 12,
       "estados": {
         "injured": 6,
         "unavailable": 5,
-        "doubtful": 2
+        "doubtful": 1
       }
     },
     {
       "equipo": "Chelsea",
-      "bajas_reportadas": 13,
+      "bajas_reportadas": 12,
       "estados": {
         "unavailable": 7,
-        "injured": 6
+        "injured": 5
       }
     },
     {
@@ -426,9 +426,11 @@
     },
     {
       "equipo": "Ipswich Town",
-      "bajas_reportadas": 8,
+      "bajas_reportadas": 10,
       "estados": {
-        "unavailable": 8
+        "unavailable": 8,
+        "doubtful": 1,
+        "injured": 1
       }
     },
     {
@@ -450,10 +452,9 @@
     },
     {
       "equipo": "Man City",
-      "bajas_reportadas": 8,
+      "bajas_reportadas": 7,
       "estados": {
-        "unavailable": 7,
-        "doubtful": 1
+        "unavailable": 7
       }
     },
     {
@@ -469,19 +470,18 @@
       "equipo": "Newcastle",
       "bajas_reportadas": 8,
       "estados": {
-        "injured": 3,
+        "injured": 2,
         "unavailable": 4,
-        "doubtful": 1
+        "doubtful": 2
       }
     },
     {
       "equipo": "Nott'm Forest",
-      "bajas_reportadas": 10,
+      "bajas_reportadas": 9,
       "estados": {
         "suspended": 1,
         "unavailable": 5,
-        "doubtful": 2,
-        "injured": 2
+        "injured": 3
       }
     },
     {

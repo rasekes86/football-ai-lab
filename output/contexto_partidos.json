@@ -1,5 +1,5 @@
 {
-  "calculado_utc": "2026-12-04T05:30:33.940374+00:00",
+  "calculado_utc": "2026-12-04T15:57:21.347391+00:00",
   "partidos": [
     {
       "id": "401882786",
@@ -8300,14 +8300,21 @@
       },
       "visitante_datos": {
         "partidos": 5,
-        "v": 1,
-        "e": 3,
+        "v": 0,
+        "e": 4,
         "d": 1,
         "goles_favor": 5,
-        "goles_contra": 5,
-        "puntos": 6,
-        "dias_descanso": 7,
+        "goles_contra": 6,
+        "puntos": 4,
+        "dias_descanso": 3,
         "ultimos": [
+          {
+            "fecha": "2026-12-03",
+            "local": "Tottenham",
+            "visitante": "Fulham",
+            "marcador": "1-1",
+            "resultado": "E"
+          },
           {
             "fecha": "2026-11-29",
             "local": "Fulham",
@@ -8335,19 +8342,12 @@
             "visitante": "Fulham",
             "marcador": "1-1",
             "resultado": "E"
-          },
-          {
-            "fecha": "2026-10-24",
-            "local": "Coventry",
-            "visitante": "Fulham",
-            "marcador": "0-1",
-            "resultado": "V"
           }
         ],
         "medias": {
-          "tiros": 10.0,
-          "tiros_puerta": 4.0,
-          "corners": 5.0,
+          "tiros": 9.4,
+          "tiros_puerta": 3.8,
+          "corners": 4.0,
           "amarillas": 2.0,
           "rojas": 0.0
         }
@@ -8392,8 +8392,8 @@
             "identificado": true
           },
           "visitante": {
-            "todos": 126,
-            "recinto": 63,
+            "todos": 127,
+            "recinto": 64,
             "identificado": true
           }
         },
@@ -8574,14 +8574,21 @@
       "fecha_corte": "2026-12-06",
       "local_datos": {
         "partidos": 5,
-        "v": 4,
-        "e": 0,
+        "v": 3,
+        "e": 1,
         "d": 1,
-        "goles_favor": 8,
-        "goles_contra": 1,
-        "puntos": 12,
-        "dias_descanso": 7,
+        "goles_favor": 7,
+        "goles_contra": 2,
+        "puntos": 10,
+        "dias_descanso": 3,
         "ultimos": [
+          {
+            "fecha": "2026-12-03",
+            "local": "Tottenham",
+            "visitante": "Fulham",
+            "marcador": "1-1",
+            "resultado": "E"
+          },
           {
             "fecha": "2026-11-29",
             "local": "Sunderland",
@@ -8609,20 +8616,13 @@
             "visitante": "Crystal Palace",
             "marcador": "2-0",
             "resultado": "V"
-          },
-          {
-            "fecha": "2026-10-24",
-            "local": "Chelsea",
-            "visitante": "Tottenham",
-            "marcador": "0-2",
-            "resultado": "V"
           }
         ],
         "medias": {
-          "tiros": 16.8,
-          "tiros_puerta": 6.0,
-          "corners": 8.4,
-          "amarillas": 2.4,
+          "tiros": 16.2,
+          "tiros_puerta": 5.4,
+          "corners": 8.2,
+          "amarillas": 2.0,
           "rojas": 0.0
         }
       },
@@ -8715,8 +8715,8 @@
       "calidad": {
         "equipos": {
           "local": {
-            "todos": 126,
-            "recinto": 63,
+            "todos": 127,
+            "recinto": 64,
             "identificado": true
           },
           "visitante": {
@@ -8747,14 +8747,21 @@
       "fecha_corte": "2026-12-12",
       "local_datos": {
         "partidos": 5,
-        "v": 1,
-        "e": 3,
+        "v": 0,
+        "e": 4,
         "d": 1,
         "goles_favor": 5,
-        "goles_contra": 5,
-        "puntos": 6,
-        "dias_descanso": 13,
+        "goles_contra": 6,
+        "puntos": 4,
+        "dias_descanso": 9,
         "ultimos": [
+          {
+            "fecha": "2026-12-03",
+            "local": "Tottenham",
+            "visitante": "Fulham",
+            "marcador": "1-1",
+            "resultado": "E"
+          },
           {
             "fecha": "2026-11-29",
             "local": "Fulham",
@@ -8782,19 +8789,12 @@
             "visitante": "Fulham",
             "marcador": "1-1",
             "resultado": "E"
-          },
-          {
-            "fecha": "2026-10-24",
-            "local": "Coventry",
-            "visitante": "Fulham",
-            "marcador": "0-1",
-            "resultado": "V"
           }
         ],
         "medias": {
-          "tiros": 10.0,
-          "tiros_puerta": 4.0,
-          "corners": 5.0,
+          "tiros": 9.4,
+          "tiros_puerta": 3.8,
+          "corners": 4.0,
           "amarillas": 2.0,
           "rojas": 0.0
         }
@@ -8888,7 +8888,7 @@
       "calidad": {
         "equipos": {
           "local": {
-            "todos": 126,
+            "todos": 127,
             "recinto": 63,
             "identificado": true
           },
@@ -10273,14 +10273,21 @@
       },
       "visitante_datos": {
         "partidos": 5,
-        "v": 4,
-        "e": 0,
+        "v": 3,
+        "e": 1,
         "d": 1,
-        "goles_favor": 8,
-        "goles_contra": 1,
-        "puntos": 12,
-        "dias_descanso": 15,
+        "goles_favor": 7,
+        "goles_contra": 2,
+        "puntos": 10,
+        "dias_descanso": 11,
         "ultimos": [
+          {
+            "fecha": "2026-12-03",
+            "local": "Tottenham",
+            "visitante": "Fulham",
+            "marcador": "1-1",
+            "resultado": "E"
+          },
           {
             "fecha": "2026-11-29",
             "local": "Sunderland",
@@ -10308,20 +10315,13 @@
             "visitante": "Crystal Palace",
             "marcador": "2-0",
             "resultado": "V"
-          },
-          {
-            "fecha": "2026-10-24",
-            "local": "Chelsea",
-            "visitante": "Tottenham",
-            "marcador": "0-2",
-            "resultado": "V"
           }
         ],
         "medias": {
-          "tiros": 16.8,
-          "tiros_puerta": 6.0,
-          "corners": 8.4,
-          "amarillas": 2.4,
+          "tiros": 16.2,
+          "tiros_puerta": 5.4,
+          "corners": 8.2,
+          "amarillas": 2.0,
           "rojas": 0.0
         }
       },
@@ -10334,7 +10334,7 @@
             "identificado": true
           },
           "visitante": {
-            "todos": 126,
+            "todos": 127,
             "recinto": 63,
             "identificado": true
           }

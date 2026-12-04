@@ -1,16 +1,16 @@
 {
   "version": "postmatch-breakdown-1.0",
-  "calculado_utc": "2026-12-04T05:30:33.940374+00:00",
+  "calculado_utc": "2026-12-04T15:57:21.347391+00:00",
   "auditoria_estadisticas": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-04T05:30:33.940374+00:00",
+    "calculado_utc": "2026-12-04T15:57:21.347391+00:00",
     "objetivos_conteo": 37,
     "completos": 37,
     "incompletos": 0,
-    "scoreboards_consultados": 1,
-    "summaries_consultados": 1,
-    "campos_recuperados": 12,
-    "campos_recuperados_cache": 252,
+    "scoreboards_consultados": 0,
+    "summaries_consultados": 0,
+    "campos_recuperados": 0,
+    "campos_recuperados_cache": 254,
     "conflictos_marcador": 0,
     "fallos_fuente": 0,
     "objetivos_detalle": [
@@ -15402,7 +15402,7 @@
       "visitante": "Fulham",
       "fecha_utc": "2026-12-03T20:00:00+00:00",
       "marcador": "1-1",
-      "fuente_marcador": "ESPN resultado final",
+      "fuente_marcador": "football-data.co.uk · histórico CSV",
       "estadisticas": {
         "shots": {
           "nombre": "Tiros totales",
@@ -15410,16 +15410,16 @@
           "visitante": 9,
           "total": 21,
           "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878749"
+            "football-data.co.uk · histórico CSV"
           ]
         },
         "on_target": {
           "nombre": "Tiros a puerta",
           "local": 1,
-          "visitante": 4,
-          "total": 5,
+          "visitante": 2,
+          "total": 3,
           "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878749"
+            "football-data.co.uk · histórico CSV"
           ]
         },
         "corners": {
@@ -15428,7 +15428,7 @@
           "visitante": 1,
           "total": 6,
           "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878749"
+            "football-data.co.uk · histórico CSV"
           ]
         },
         "yellow": {
@@ -15437,7 +15437,7 @@
           "visitante": 2,
           "total": 3,
           "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878749"
+            "football-data.co.uk · histórico CSV"
           ]
         },
         "red": {
@@ -15446,7 +15446,7 @@
           "visitante": 0,
           "total": 0,
           "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878749"
+            "football-data.co.uk · histórico CSV"
           ]
         },
         "fouls": {
@@ -15468,7 +15468,7 @@
           "resultado": "1",
           "valor_real": "1",
           "fuentes": [
-            "ESPN resultado final"
+            "football-data.co.uk · histórico CSV"
           ],
           "explicacion": "ACIERTO: marcador final 1-1; resultado observado 1."
         },
@@ -15480,7 +15480,7 @@
           "resultado": "1",
           "valor_real": "0",
           "fuentes": [
-            "ESPN resultado final"
+            "football-data.co.uk · histórico CSV"
           ],
           "explicacion": "ACIERTO: marcador final 1-1; resultado observado 0."
         },
@@ -15492,7 +15492,7 @@
           "resultado": "1",
           "valor_real": "2",
           "fuentes": [
-            "ESPN resultado final"
+            "football-data.co.uk · histórico CSV"
           ],
           "explicacion": "ACIERTO: marcador final 1-1; resultado observado 2."
         }
