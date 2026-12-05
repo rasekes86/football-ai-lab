@@ -1,33 +1,25 @@
 {
   "version": 1,
-  "comprobado_utc": "2026-12-05T11:10:52.990992+00:00",
-  "estado": "INCIDENCIAS",
-  "incidencias": [
-    {
-      "codigo": "LIQUIDACION_MATINAL_PENDIENTE",
-      "severidad": "MEDIA",
-      "descripcion": "4 partidos llevan más de 10 horas sin liquidar; revisar la ronda postpartido nocturna de GitHub Actions."
-    }
-  ],
+  "comprobado_utc": "2026-12-05T13:43:13.626172+00:00",
+  "estado": "CORRECTO",
+  "incidencias": [],
   "detalle": {
-    "analisis_utc": "2026-12-04T15:57:21.347391+00:00",
-    "partidos_proximos": 57,
-    "cuotas_utc": "2026-12-05T11:10:04.646681+00:00",
-    "consultas_utc": "2026-12-05T11:10:40.169964+00:00",
+    "analisis_utc": "2026-12-05T13:41:15.881354+00:00",
+    "partidos_proximos": 55,
+    "cuotas_utc": "2026-12-05T13:41:15.881354+00:00",
+    "consultas_utc": "2026-12-05T13:42:51.932196+00:00",
     "errores_calendario_ultima_ronda": 0,
     "errores_totales_proveedor_ultima_ronda": 0,
     "racha_calendario": 0,
     "racha_proveedor": 0,
-    "partidos_sin_liquidar_10h": 4,
+    "partidos_sin_liquidar_10h": 0,
     "partidos_sin_liquidar_48h": 0
   },
-  "ultima_captura_revisada": "2026-12-05T11:10:04.646681+00:00",
+  "ultima_captura_revisada": "2026-12-05T13:41:15.881354+00:00",
   "racha_calendario": 0,
   "racha_proveedor": 0,
   "fallos_workflow": {},
-  "notificadas": [
-    "LIQUIDACION_MATINAL_PENDIENTE"
-  ],
-  "ultima_entrega_utc": "2026-12-05T08:03:41.936636+00:00",
-  "envio": "SIN_NOVEDADES"
+  "notificadas": [],
+  "ultima_entrega_utc": "2026-12-05T13:43:13.626172+00:00",
+  "envio": "ENTREGADO"
 }
