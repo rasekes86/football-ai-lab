@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 151 · **Finalizadas:** 109 · **Pendientes:** 42
+**Registradas:** 152 · **Finalizadas:** 109 · **Pendientes:** 43
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -157,6 +157,7 @@
 | Bayern Munich – SC Paderborn 07 | Menos de 4,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 1.73 | Acertada | 0.727 |
 | FC Andorra – Mallorca | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 67.6% | 1.90 | Pendiente | — |
 | Granada – Tenerife | Granada gana (OFRECIDA_API_REGISTRADA) | 60.2% | 1.80 | Pendiente | — |
+| Castellón – Almería | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 59.2% | 1.75 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
