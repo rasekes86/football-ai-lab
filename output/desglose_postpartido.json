@@ -1,15 +1,15 @@
 {
   "version": "postmatch-breakdown-1.0",
-  "calculado_utc": "2026-12-04T15:57:21.347391+00:00",
+  "calculado_utc": "2026-12-05T13:41:15.881354+00:00",
   "auditoria_estadisticas": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-04T15:57:21.347391+00:00",
-    "objetivos_conteo": 37,
-    "completos": 37,
+    "calculado_utc": "2026-12-05T13:41:15.881354+00:00",
+    "objetivos_conteo": 38,
+    "completos": 38,
     "incompletos": 0,
-    "scoreboards_consultados": 0,
-    "summaries_consultados": 0,
-    "campos_recuperados": 0,
+    "scoreboards_consultados": 4,
+    "summaries_consultados": 4,
+    "campos_recuperados": 48,
     "campos_recuperados_cache": 254,
     "conflictos_marcador": 0,
     "fallos_fuente": 0,
@@ -500,6 +500,20 @@
         "motivo": "COMPLETO",
         "marcador_verificado": true,
         "marcador": "0-4"
+      },
+      {
+        "liga_codigo": "SP1",
+        "fecha": "2026-12-04",
+        "local_normalizado": "alaves",
+        "visitante_normalizado": "espanyol",
+        "metricas_requeridas": [
+          "shots",
+          "yellow"
+        ],
+        "campos_ausentes": [],
+        "motivo": "COMPLETO",
+        "marcador_verificado": true,
+        "marcador": "2-2"
       }
     ],
     "incompletos_por_motivo": {
@@ -508,8 +522,8 @@
       "ESTADISTICAS_INCOMPLETAS": 0
     },
     "exploracion": {
-      "objetivos_conteo": 103,
-      "completos": 103,
+      "objetivos_conteo": 106,
+      "completos": 106,
       "incompletos": 0,
       "objetivos_detalle": [
         {
@@ -2153,11 +2167,59 @@
           "motivo": "COMPLETO",
           "marcador_verificado": true,
           "marcador": "1-1"
+        },
+        {
+          "liga_codigo": "F1",
+          "fecha": "2026-12-04",
+          "local_normalizado": "toulouse",
+          "visitante_normalizado": "paris sg",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "0-2"
+        },
+        {
+          "liga_codigo": "I1",
+          "fecha": "2026-12-04",
+          "local_normalizado": "bologna",
+          "visitante_normalizado": "roma",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "1-0"
+        },
+        {
+          "liga_codigo": "SP1",
+          "fecha": "2026-12-04",
+          "local_normalizado": "alaves",
+          "visitante_normalizado": "espanyol",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "2-2"
         }
       ]
     },
-    "partidos_con_faltas": 127,
-    "objetivos_faltas": 127,
+    "partidos_con_faltas": 131,
+    "objetivos_faltas": 131,
     "limites": {
       "scoreboards": 24,
       "summaries": 32
@@ -15506,43 +15568,104 @@
       "local": "Bayern Munich",
       "visitante": "SC Paderborn 07",
       "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "marcador": null,
-      "fuente_marcador": "",
-      "estadisticas": {},
+      "marcador": "1-0",
+      "fuente_marcador": "ESPN resultado final",
+      "estadisticas": {
+        "shots": {
+          "nombre": "Tiros totales",
+          "local": 23,
+          "visitante": 18,
+          "total": 41,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884718"
+          ]
+        },
+        "on_target": {
+          "nombre": "Tiros a puerta",
+          "local": 8,
+          "visitante": 6,
+          "total": 14,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884718"
+          ]
+        },
+        "corners": {
+          "nombre": "Córners",
+          "local": 7,
+          "visitante": 4,
+          "total": 11,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884718"
+          ]
+        },
+        "yellow": {
+          "nombre": "Tarjetas amarillas",
+          "local": 2,
+          "visitante": 1,
+          "total": 3,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884718"
+          ]
+        },
+        "red": {
+          "nombre": "Tarjetas rojas",
+          "local": 0,
+          "visitante": 0,
+          "total": 0,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884718"
+          ]
+        },
+        "fouls": {
+          "nombre": "Faltas cometidas",
+          "local": 6,
+          "visitante": 7,
+          "total": 13,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884718"
+          ]
+        }
+      },
       "selecciones": [
         {
           "clave": "D1|202612041930|bayern munich|paderborn|Doble oportunidad|12: gana uno de los dos",
           "mercado": "Doble oportunidad",
           "seleccion": "12: gana uno de los dos",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "1",
+          "valor_real": "H",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "ACIERTO: marcador final 1-0; resultado observado H."
         },
         {
           "clave": "D1|202612041930|bayern munich|paderborn|Goles equipo|Bayern Munich: más de 1,5 goles",
           "mercado": "Goles equipo",
           "seleccion": "Bayern Munich: más de 1,5 goles",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "0",
+          "valor_real": "1",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "FALLO: marcador final 1-0; resultado observado 1."
         },
         {
           "clave": "D1|202612041930|bayern munich|paderborn|Goles equipo|SC Paderborn 07: menos de 1,5 goles",
           "mercado": "Goles equipo",
           "seleccion": "SC Paderborn 07: menos de 1,5 goles",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "1",
+          "valor_real": "0",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "ACIERTO: marcador final 1-0; resultado observado 0."
         }
       ],
-      "evaluadas": 0,
-      "aciertos": 0
+      "evaluadas": 3,
+      "aciertos": 2
     },
     {
       "id": "F1|202612041945|toulouse|paris sg",
@@ -15550,43 +15673,104 @@
       "local": "Toulouse",
       "visitante": "Paris Saint-Germain",
       "fecha_utc": "2026-12-04T19:45:00+00:00",
-      "marcador": null,
-      "fuente_marcador": "",
-      "estadisticas": {},
+      "marcador": "0-2",
+      "fuente_marcador": "ESPN resultado final",
+      "estadisticas": {
+        "shots": {
+          "nombre": "Tiros totales",
+          "local": 8,
+          "visitante": 18,
+          "total": 26,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/summary?event=401876378"
+          ]
+        },
+        "on_target": {
+          "nombre": "Tiros a puerta",
+          "local": 2,
+          "visitante": 5,
+          "total": 7,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/summary?event=401876378"
+          ]
+        },
+        "corners": {
+          "nombre": "Córners",
+          "local": 5,
+          "visitante": 8,
+          "total": 13,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/summary?event=401876378"
+          ]
+        },
+        "yellow": {
+          "nombre": "Tarjetas amarillas",
+          "local": 2,
+          "visitante": 1,
+          "total": 3,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/summary?event=401876378"
+          ]
+        },
+        "red": {
+          "nombre": "Tarjetas rojas",
+          "local": 0,
+          "visitante": 1,
+          "total": 1,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/summary?event=401876378"
+          ]
+        },
+        "fouls": {
+          "nombre": "Faltas cometidas",
+          "local": 12,
+          "visitante": 8,
+          "total": 20,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/summary?event=401876378"
+          ]
+        }
+      },
       "selecciones": [
         {
           "clave": "F1|202612041945|toulouse|paris sg|Goles equipo|Paris Saint-Germain: más de 0,5 goles",
           "mercado": "Goles equipo",
           "seleccion": "Paris Saint-Germain: más de 0,5 goles",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "1",
+          "valor_real": "2",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "ACIERTO: marcador final 0-2; resultado observado 2."
         },
         {
           "clave": "F1|202612041945|toulouse|paris sg|Hándicap 2 vías (medio gol)|Toulouse +2,5",
           "mercado": "Hándicap 2 vías (medio gol)",
           "seleccion": "Toulouse +2,5",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "1",
+          "valor_real": "-2",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "ACIERTO: marcador final 0-2; resultado observado -2."
         },
         {
           "clave": "F1|202612041945|toulouse|paris sg|Total goles|Más de 1,5 goles",
           "mercado": "Total goles",
           "seleccion": "Más de 1,5 goles",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "1",
+          "valor_real": "2",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "ACIERTO: marcador final 0-2; resultado observado 2."
         }
       ],
-      "evaluadas": 0,
-      "aciertos": 0
+      "evaluadas": 3,
+      "aciertos": 3
     },
     {
       "id": "I1|202612041945|bologna|roma",
@@ -15594,43 +15778,104 @@
       "local": "Bologna",
       "visitante": "AS Roma",
       "fecha_utc": "2026-12-04T19:45:00+00:00",
-      "marcador": null,
-      "fuente_marcador": "",
-      "estadisticas": {},
+      "marcador": "1-0",
+      "fuente_marcador": "ESPN resultado final",
+      "estadisticas": {
+        "shots": {
+          "nombre": "Tiros totales",
+          "local": 13,
+          "visitante": 21,
+          "total": 34,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874984"
+          ]
+        },
+        "on_target": {
+          "nombre": "Tiros a puerta",
+          "local": 7,
+          "visitante": 4,
+          "total": 11,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874984"
+          ]
+        },
+        "corners": {
+          "nombre": "Córners",
+          "local": 3,
+          "visitante": 10,
+          "total": 13,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874984"
+          ]
+        },
+        "yellow": {
+          "nombre": "Tarjetas amarillas",
+          "local": 1,
+          "visitante": 5,
+          "total": 6,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874984"
+          ]
+        },
+        "red": {
+          "nombre": "Tarjetas rojas",
+          "local": 0,
+          "visitante": 0,
+          "total": 0,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874984"
+          ]
+        },
+        "fouls": {
+          "nombre": "Faltas cometidas",
+          "local": 14,
+          "visitante": 19,
+          "total": 33,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874984"
+          ]
+        }
+      },
       "selecciones": [
         {
           "clave": "I1|202612041945|bologna|roma|Goles equipo|AS Roma: más de 0,5 goles",
           "mercado": "Goles equipo",
           "seleccion": "AS Roma: más de 0,5 goles",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "0",
+          "valor_real": "0",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "FALLO: marcador final 1-0; resultado observado 0."
         },
         {
           "clave": "I1|202612041945|bologna|roma|Goles equipo|Bologna: menos de 1,5 goles",
           "mercado": "Goles equipo",
           "seleccion": "Bologna: menos de 1,5 goles",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "1",
+          "valor_real": "1",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "ACIERTO: marcador final 1-0; resultado observado 1."
         },
         {
           "clave": "I1|202612041945|bologna|roma|Doble oportunidad|12: gana uno de los dos",
           "mercado": "Doble oportunidad",
           "seleccion": "12: gana uno de los dos",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "1",
+          "valor_real": "H",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "ACIERTO: marcador final 1-0; resultado observado H."
         }
       ],
-      "evaluadas": 0,
-      "aciertos": 0
+      "evaluadas": 3,
+      "aciertos": 2
     },
     {
       "id": "SP1|202612042000|alaves|espanyol",
@@ -15638,43 +15883,104 @@
       "local": "Alavés",
       "visitante": "Espanyol",
       "fecha_utc": "2026-12-04T20:00:00+00:00",
-      "marcador": null,
-      "fuente_marcador": "",
-      "estadisticas": {},
+      "marcador": "2-2",
+      "fuente_marcador": "ESPN resultado final",
+      "estadisticas": {
+        "shots": {
+          "nombre": "Tiros totales",
+          "local": 19,
+          "visitante": 15,
+          "total": 34,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882786"
+          ]
+        },
+        "on_target": {
+          "nombre": "Tiros a puerta",
+          "local": 5,
+          "visitante": 4,
+          "total": 9,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882786"
+          ]
+        },
+        "corners": {
+          "nombre": "Córners",
+          "local": 9,
+          "visitante": 7,
+          "total": 16,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882786"
+          ]
+        },
+        "yellow": {
+          "nombre": "Tarjetas amarillas",
+          "local": 4,
+          "visitante": 2,
+          "total": 6,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882786"
+          ]
+        },
+        "red": {
+          "nombre": "Tarjetas rojas",
+          "local": 0,
+          "visitante": 1,
+          "total": 1,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882786"
+          ]
+        },
+        "fouls": {
+          "nombre": "Faltas cometidas",
+          "local": 15,
+          "visitante": 12,
+          "total": 27,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882786"
+          ]
+        }
+      },
       "selecciones": [
         {
           "clave": "SP1|202612042000|alaves|espanyol|Hándicap 2 vías (medio gol)|Alavés +1,5",
           "mercado": "Hándicap 2 vías (medio gol)",
           "seleccion": "Alavés +1,5",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "1",
+          "valor_real": "0",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "ACIERTO: marcador final 2-2; resultado observado 0."
         },
         {
           "clave": "SP1|202612042000|alaves|espanyol|Tiros totales|Más de 19,5 tiros totales",
           "mercado": "Tiros totales",
           "seleccion": "Más de 19,5 tiros totales",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "1",
+          "valor_real": "34",
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882786"
+          ],
+          "explicacion": "ACIERTO: Tiros totales: 19 local + 15 visitante = 34; línea 19.5."
         },
         {
           "clave": "SP1|202612042000|alaves|espanyol|Tarjetas amarillas totales|Más de 2,5 tarjetas amarillas totales",
           "mercado": "Tarjetas amarillas totales",
           "seleccion": "Más de 2,5 tarjetas amarillas totales",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "1",
+          "valor_real": "6",
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882786"
+          ],
+          "explicacion": "ACIERTO: Tarjetas amarillas: 4 local + 2 visitante = 6; línea 2.5."
         }
       ],
-      "evaluadas": 0,
-      "aciertos": 0
+      "evaluadas": 3,
+      "aciertos": 3
     },
     {
       "id": "E0|202612051230|chelsea|liverpool",
@@ -20638,6 +20944,138 @@
           "clave": "SP1|202612142000|espanyol|celta|Tiros a puerta totales|Más de 5,5 tiros a puerta totales",
           "mercado": "Tiros a puerta totales",
           "seleccion": "Más de 5,5 tiros a puerta totales",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "I1|202612181730|frosinone|lazio",
+      "liga": "Serie A",
+      "local": "Frosinone",
+      "visitante": "Lazio",
+      "fecha_utc": "2026-12-18T17:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "I1|202612181730|frosinone|lazio|Goles equipo|Lazio: menos de 2,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Lazio: menos de 2,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202612181730|frosinone|lazio|Hándicap 2 vías (medio gol)|Frosinone +1,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Frosinone +1,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202612181730|frosinone|lazio|Tarjetas amarillas totales|Más de 2,5 tarjetas amarillas totales",
+          "mercado": "Tarjetas amarillas totales",
+          "seleccion": "Más de 2,5 tarjetas amarillas totales",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "D1|202612181930|bayern munich|werder bremen",
+      "liga": "Bundesliga",
+      "local": "Bayern Munich",
+      "visitante": "Werder Bremen",
+      "fecha_utc": "2026-12-18T19:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "D1|202612181930|bayern munich|werder bremen|Doble oportunidad|12: gana uno de los dos",
+          "mercado": "Doble oportunidad",
+          "seleccion": "12: gana uno de los dos",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "D1|202612181930|bayern munich|werder bremen|Goles equipo|Bayern Munich: más de 1,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Bayern Munich: más de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "D1|202612181930|bayern munich|werder bremen|Tiros a puerta totales|Más de 7,5 tiros a puerta totales",
+          "mercado": "Tiros a puerta totales",
+          "seleccion": "Más de 7,5 tiros a puerta totales",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "I1|202612181945|lecce|inter",
+      "liga": "Serie A",
+      "local": "Lecce",
+      "visitante": "Internazionale",
+      "fecha_utc": "2026-12-18T19:45:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "I1|202612181945|lecce|inter|Total goles|Menos de 4,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Menos de 4,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202612181945|lecce|inter|Goles equipo|Lecce: menos de 1,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Lecce: menos de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202612181945|lecce|inter|Doble oportunidad|12: gana uno de los dos",
+          "mercado": "Doble oportunidad",
+          "seleccion": "12: gana uno de los dos",
           "estado": "PENDIENTE",
           "resultado": "",
           "valor_real": "",

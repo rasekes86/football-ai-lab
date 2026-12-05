@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 150 · **Finalizadas:** 104 · **Pendientes:** 46
+**Registradas:** 151 · **Finalizadas:** 107 · **Pendientes:** 44
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -110,8 +110,8 @@
 | SC Paderborn 07 – Schalke 04 | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 71.5% | 1.53 | Fallada | -1.000 |
 | Tottenham Hotspur – Fulham | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 58.8% | 2.00 | Acertada | 1.000 |
 | Manchester City – Leeds United | Manchester City gana (OFRECIDA_API_REGISTRADA) | 63.7% | 1.65 | Acertada | 0.650 |
-| Bologna – AS Roma | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 73.5% | 1.57 | Pendiente | — |
-| Toulouse – Paris Saint-Germain | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 60.5% | 1.73 | Pendiente | — |
+| Bologna – AS Roma | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 73.5% | 1.57 | Acertada | 0.571 |
+| Toulouse – Paris Saint-Germain | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 60.5% | 1.73 | Acertada | 0.727 |
 | Rayo Vallecano – Levante | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 62.6% | 2.10 | Pendiente | — |
 | AFC Bournemouth – Hull City | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 77.0% | 1.53 | Pendiente | — |
 | Aston Villa – Crystal Palace | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 71.4% | 1.57 | Pendiente | — |
@@ -154,8 +154,9 @@
 | Real Sociedad II – Leganés | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.8% | 2.05 | Pendiente | — |
 | CD Sabadell – Eibar | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 68.3% | 1.61 | Pendiente | — |
 | Ceuta – Albacete | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.7% | 2.05 | Pendiente | — |
-| Bayern Munich – SC Paderborn 07 | Menos de 4,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 1.73 | Pendiente | — |
+| Bayern Munich – SC Paderborn 07 | Menos de 4,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 1.73 | Acertada | 0.727 |
 | FC Andorra – Mallorca | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 67.6% | 1.90 | Pendiente | — |
+| Granada – Tenerife | Granada gana (OFRECIDA_API_REGISTRADA) | 60.2% | 1.80 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.

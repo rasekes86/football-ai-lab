@@ -1,15 +1,15 @@
 {
   "version": "postmatch-stats-1.0",
-  "calculado_utc": "2026-12-04T15:57:21.347391+00:00",
+  "calculado_utc": "2026-12-05T13:41:15.881354+00:00",
   "auditoria": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-04T15:57:21.347391+00:00",
-    "objetivos_conteo": 37,
-    "completos": 37,
+    "calculado_utc": "2026-12-05T13:41:15.881354+00:00",
+    "objetivos_conteo": 38,
+    "completos": 38,
     "incompletos": 0,
-    "scoreboards_consultados": 0,
-    "summaries_consultados": 0,
-    "campos_recuperados": 0,
+    "scoreboards_consultados": 4,
+    "summaries_consultados": 4,
+    "campos_recuperados": 48,
     "campos_recuperados_cache": 254,
     "conflictos_marcador": 0,
     "fallos_fuente": 0,
@@ -500,6 +500,20 @@
         "motivo": "COMPLETO",
         "marcador_verificado": true,
         "marcador": "0-4"
+      },
+      {
+        "liga_codigo": "SP1",
+        "fecha": "2026-12-04",
+        "local_normalizado": "alaves",
+        "visitante_normalizado": "espanyol",
+        "metricas_requeridas": [
+          "shots",
+          "yellow"
+        ],
+        "campos_ausentes": [],
+        "motivo": "COMPLETO",
+        "marcador_verificado": true,
+        "marcador": "2-2"
       }
     ],
     "incompletos_por_motivo": {
@@ -508,8 +522,8 @@
       "ESTADISTICAS_INCOMPLETAS": 0
     },
     "exploracion": {
-      "objetivos_conteo": 103,
-      "completos": 103,
+      "objetivos_conteo": 106,
+      "completos": 106,
       "incompletos": 0,
       "objetivos_detalle": [
         {
@@ -2153,11 +2167,59 @@
           "motivo": "COMPLETO",
           "marcador_verificado": true,
           "marcador": "1-1"
+        },
+        {
+          "liga_codigo": "F1",
+          "fecha": "2026-12-04",
+          "local_normalizado": "toulouse",
+          "visitante_normalizado": "paris sg",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "0-2"
+        },
+        {
+          "liga_codigo": "I1",
+          "fecha": "2026-12-04",
+          "local_normalizado": "bologna",
+          "visitante_normalizado": "roma",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "1-0"
+        },
+        {
+          "liga_codigo": "SP1",
+          "fecha": "2026-12-04",
+          "local_normalizado": "alaves",
+          "visitante_normalizado": "espanyol",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "2-2"
         }
       ]
     },
-    "partidos_con_faltas": 127,
-    "objetivos_faltas": 127,
+    "partidos_con_faltas": 131,
+    "objetivos_faltas": 131,
     "limites": {
       "scoreboards": 24,
       "summaries": 32
@@ -5320,6 +5382,106 @@
         "away_yellow": 2,
         "away_red": 0,
         "away_fouls": 8
+      }
+    },
+    {
+      "liga_codigo": "D1",
+      "fecha": "2026-12-04",
+      "local": "Bayern Munich",
+      "visitante": "SC Paderborn 07",
+      "goles_local": 1,
+      "goles_visitante": 0,
+      "event_id": "401884718",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884718",
+      "verificado_utc": "2026-12-05T13:41:15.881354+00:00",
+      "estadisticas": {
+        "home_shots": 23,
+        "home_on_target": 8,
+        "home_corners": 7,
+        "home_yellow": 2,
+        "home_red": 0,
+        "home_fouls": 6,
+        "away_shots": 18,
+        "away_on_target": 6,
+        "away_corners": 4,
+        "away_yellow": 1,
+        "away_red": 0,
+        "away_fouls": 7
+      }
+    },
+    {
+      "liga_codigo": "F1",
+      "fecha": "2026-12-04",
+      "local": "Toulouse",
+      "visitante": "Paris Saint-Germain",
+      "goles_local": 0,
+      "goles_visitante": 2,
+      "event_id": "401876378",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/summary?event=401876378",
+      "verificado_utc": "2026-12-05T13:41:15.881354+00:00",
+      "estadisticas": {
+        "home_shots": 8,
+        "home_on_target": 2,
+        "home_corners": 5,
+        "home_yellow": 2,
+        "home_red": 0,
+        "home_fouls": 12,
+        "away_shots": 18,
+        "away_on_target": 5,
+        "away_corners": 8,
+        "away_yellow": 1,
+        "away_red": 1,
+        "away_fouls": 8
+      }
+    },
+    {
+      "liga_codigo": "I1",
+      "fecha": "2026-12-04",
+      "local": "Bologna",
+      "visitante": "AS Roma",
+      "goles_local": 1,
+      "goles_visitante": 0,
+      "event_id": "401874984",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874984",
+      "verificado_utc": "2026-12-05T13:41:15.881354+00:00",
+      "estadisticas": {
+        "home_shots": 13,
+        "home_on_target": 7,
+        "home_corners": 3,
+        "home_yellow": 1,
+        "home_red": 0,
+        "home_fouls": 14,
+        "away_shots": 21,
+        "away_on_target": 4,
+        "away_corners": 10,
+        "away_yellow": 5,
+        "away_red": 0,
+        "away_fouls": 19
+      }
+    },
+    {
+      "liga_codigo": "SP1",
+      "fecha": "2026-12-04",
+      "local": "Alavés",
+      "visitante": "Espanyol",
+      "goles_local": 2,
+      "goles_visitante": 2,
+      "event_id": "401882786",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882786",
+      "verificado_utc": "2026-12-05T13:41:15.881354+00:00",
+      "estadisticas": {
+        "home_shots": 19,
+        "home_on_target": 5,
+        "home_corners": 9,
+        "home_yellow": 4,
+        "home_red": 0,
+        "home_fouls": 15,
+        "away_shots": 15,
+        "away_on_target": 4,
+        "away_corners": 7,
+        "away_yellow": 2,
+        "away_red": 1,
+        "away_fouls": 12
       }
     }
   ]

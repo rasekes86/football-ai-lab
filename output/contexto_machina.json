@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-04T15:57:21.347391+00:00",
+  "timestamp_utc": "2026-12-05T13:41:15.881354+00:00",
   "fuente": "sports-skills / Machina Sports",
   "estado": "PARCIAL",
   "clasificaciones": {
@@ -108,22 +108,22 @@
           "jugados": 15
         },
         {
-          "nombre": "Racing Santander",
+          "nombre": "Alavés",
           "posicion": 7,
+          "puntos": 20,
+          "jugados": 15
+        },
+        {
+          "nombre": "Racing Santander",
+          "posicion": 8,
           "puntos": 20,
           "jugados": 14
         },
         {
           "nombre": "Athletic Club",
-          "posicion": 8,
-          "puntos": 19,
-          "jugados": 13
-        },
-        {
-          "nombre": "Alavés",
           "posicion": 9,
           "puntos": 19,
-          "jugados": 14
+          "jugados": 13
         },
         {
           "nombre": "Villarreal",
@@ -137,15 +137,15 @@
       "temporada": "bundesliga-2026",
       "top10": [
         {
-          "nombre": "Borussia Dortmund",
+          "nombre": "Bayern Munich",
           "posicion": 1,
-          "puntos": 24,
-          "jugados": 11
+          "puntos": 26,
+          "jugados": 12
         },
         {
-          "nombre": "Bayern Munich",
+          "nombre": "Borussia Dortmund",
           "posicion": 2,
-          "puntos": 23,
+          "puntos": 24,
           "jugados": 11
         },
         {
@@ -211,7 +211,7 @@
           "nombre": "AS Roma",
           "posicion": 2,
           "puntos": 33,
-          "jugados": 13
+          "jugados": 14
         },
         {
           "nombre": "Internazionale",
@@ -238,19 +238,19 @@
           "jugados": 13
         },
         {
-          "nombre": "Juventus",
+          "nombre": "Bologna",
           "posicion": 7,
+          "puntos": 22,
+          "jugados": 14
+        },
+        {
+          "nombre": "Juventus",
+          "posicion": 8,
           "puntos": 21,
           "jugados": 13
         },
         {
           "nombre": "Napoli",
-          "posicion": 8,
-          "puntos": 19,
-          "jugados": 13
-        },
-        {
-          "nombre": "Bologna",
           "posicion": 9,
           "puntos": 19,
           "jugados": 13
@@ -269,8 +269,8 @@
         {
           "nombre": "Paris Saint-Germain",
           "posicion": 1,
-          "puntos": 29,
-          "jugados": 12
+          "puntos": 32,
+          "jugados": 13
         },
         {
           "nombre": "Paris FC",
@@ -324,7 +324,7 @@
           "nombre": "Toulouse",
           "posicion": 10,
           "puntos": 17,
-          "jugados": 12
+          "jugados": 13
         }
       ]
     }
@@ -416,11 +416,11 @@
     },
     {
       "equipo": "Hull City",
-      "bajas_reportadas": 20,
+      "bajas_reportadas": 22,
       "estados": {
         "injured": 5,
         "unavailable": 9,
-        "doubtful": 5,
+        "doubtful": 7,
         "suspended": 1
       }
     },
@@ -444,10 +444,11 @@
     },
     {
       "equipo": "Liverpool",
-      "bajas_reportadas": 11,
+      "bajas_reportadas": 12,
       "estados": {
         "unavailable": 5,
-        "injured": 6
+        "injured": 6,
+        "doubtful": 1
       }
     },
     {
@@ -470,9 +471,9 @@
       "equipo": "Newcastle",
       "bajas_reportadas": 8,
       "estados": {
-        "injured": 2,
+        "injured": 1,
         "unavailable": 4,
-        "doubtful": 2
+        "doubtful": 3
       }
     },
     {
