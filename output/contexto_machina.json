@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-05T13:41:15.881354+00:00",
+  "timestamp_utc": "2026-12-05T16:22:09.905310+00:00",
   "fuente": "sports-skills / Machina Sports",
   "estado": "PARCIAL",
   "clasificaciones": {
@@ -22,7 +22,7 @@
           "nombre": "Liverpool",
           "posicion": 3,
           "puntos": 25,
-          "jugados": 13
+          "jugados": 14
         },
         {
           "nombre": "Brighton & Hove Albion",
@@ -37,25 +37,25 @@
           "jugados": 13
         },
         {
-          "nombre": "Brentford",
+          "nombre": "Chelsea",
           "posicion": 6,
+          "puntos": 22,
+          "jugados": 14
+        },
+        {
+          "nombre": "Brentford",
+          "posicion": 7,
           "puntos": 21,
           "jugados": 13
         },
         {
           "nombre": "Leeds United",
-          "posicion": 7,
+          "posicion": 8,
           "puntos": 20,
           "jugados": 13
         },
         {
           "nombre": "Tottenham Hotspur",
-          "posicion": 8,
-          "puntos": 19,
-          "jugados": 13
-        },
-        {
-          "nombre": "Chelsea",
           "posicion": 9,
           "puntos": 19,
           "jugados": 13
@@ -117,7 +117,7 @@
           "nombre": "Racing Santander",
           "posicion": 8,
           "puntos": 20,
-          "jugados": 14
+          "jugados": 15
         },
         {
           "nombre": "Athletic Club",
@@ -229,7 +229,7 @@
           "nombre": "Como",
           "posicion": 5,
           "puntos": 29,
-          "jugados": 13
+          "jugados": 14
         },
         {
           "nombre": "Frosinone",
@@ -416,12 +416,12 @@
     },
     {
       "equipo": "Hull City",
-      "bajas_reportadas": 22,
+      "bajas_reportadas": 17,
       "estados": {
         "injured": 5,
         "unavailable": 9,
-        "doubtful": 7,
-        "suspended": 1
+        "suspended": 1,
+        "doubtful": 2
       }
     },
     {
@@ -435,20 +435,20 @@
     },
     {
       "equipo": "Leeds",
-      "bajas_reportadas": 8,
+      "bajas_reportadas": 7,
       "estados": {
         "unavailable": 5,
-        "doubtful": 1,
         "injured": 2
       }
     },
     {
       "equipo": "Liverpool",
-      "bajas_reportadas": 12,
+      "bajas_reportadas": 14,
       "estados": {
         "unavailable": 5,
         "injured": 6,
-        "doubtful": 1
+        "doubtful": 1,
+        "suspended": 2
       }
     },
     {
@@ -460,11 +460,10 @@
     },
     {
       "equipo": "Man Utd",
-      "bajas_reportadas": 9,
+      "bajas_reportadas": 8,
       "estados": {
         "injured": 4,
-        "unavailable": 4,
-        "doubtful": 1
+        "unavailable": 4
       }
     },
     {

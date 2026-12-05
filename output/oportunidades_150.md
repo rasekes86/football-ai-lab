@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 151 · **Finalizadas:** 107 · **Pendientes:** 44
+**Registradas:** 151 · **Finalizadas:** 109 · **Pendientes:** 42
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -117,7 +117,7 @@
 | Aston Villa – Crystal Palace | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 71.4% | 1.57 | Pendiente | — |
 | FC Augsburg – FC Cologne | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 66.2% | 1.73 | Pendiente | — |
 | SC Freiburg – TSG Hoffenheim | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 72.2% | 1.53 | Pendiente | — |
-| Monza – Como | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 71.1% | 1.67 | Pendiente | — |
+| Monza – Como | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 71.1% | 1.67 | Acertada | 0.667 |
 | Bayer Leverkusen – Borussia Mönchengladbach | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 55.6% | 2.00 | Pendiente | — |
 | Villarreal – Real Sociedad | Menos de 10,5 córners totales (OFRECIDA_API_REGISTRADA) | 57.1% | 1.93 | Pendiente | — |
 | Barcelona – Celta Vigo | Menos de 4,5 goles (OFRECIDA_API_REGISTRADA) | 85.0% | 1.67 | Pendiente | — |
@@ -151,7 +151,7 @@
 | Burgos – Cádiz | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 67.0% | 1.75 | Pendiente | — |
 | Marseille – Nice | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 72.8% | 1.53 | Pendiente | — |
 | Córdoba – Las Palmas | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 69.1% | 1.61 | Pendiente | — |
-| Real Sociedad II – Leganés | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.8% | 2.05 | Pendiente | — |
+| Real Sociedad II – Leganés | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.8% | 2.05 | Acertada | 1.050 |
 | CD Sabadell – Eibar | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 68.3% | 1.61 | Pendiente | — |
 | Ceuta – Albacete | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.7% | 2.05 | Pendiente | — |
 | Bayern Munich – SC Paderborn 07 | Menos de 4,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 1.73 | Acertada | 0.727 |

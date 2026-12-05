@@ -1,50 +1,5 @@
 # Football AI Lab — dossiers completos de la jornada
 
-## Rayo Vallecano – Levante
-
-**LaLiga · 2026-12-05T15:15:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 50.1% | 26.5% | 23.4% | 37.5% |
-
-### Forma, descanso y estadísticas
-
-**Rayo Vallecano:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 0E · 3D; secuencia: V · D · D · V · D
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 15,4, a puerta 5,0, córners 4,6, amarillas 2,2
-
-**Levante:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 2E · 3D; secuencia: D · E · E · D · D
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 14,6, a puerta 2,2, córners 4,6, amarillas 2,2
-
-### Enfrentamientos previos
-- 2026-03-16: Vallecano 1-1 Levante
-- 2025-10-19: Levante 0-3 Vallecano
-
-### Tres selecciones del modelo (experimentales)
-1. **Rayo Vallecano: menos de 2,5 goles** (Goles equipo): 83.7% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 82.6% · cuota justa 1.21; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-3. **Menos de 3,5 goles** (Total goles): 82.1% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 48.9% / 25.3% / 25.7%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Villarreal – Real Sociedad
 
 **LaLiga · 2026-12-05T17:30:00+00:00 · modelo poisson70-elo30-0.2**
@@ -81,7 +36,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 43.2% / 24.0% / 32.8%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-05T16:22:56+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -783,50 +738,6 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost para este encuentro: sin predicción reciente y verificada
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## CD Sabadell – Eibar
-
-**Segunda División · 2026-12-05T15:15:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 40.5% | 28.1% | 31.4% | 31.7% |
-
-### Forma, descanso y estadísticas
-
-**CD Sabadell:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 3E · 2D; secuencia: E · E · D · E · D
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 14,8, a puerta 3,4, córners 6,4, amarillas 2,6
-
-**Eibar:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 2E · 2D; secuencia: V · D · E · E · D
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 16,6, a puerta 5,2, córners 3,6, amarillas 2,2
-
-### Enfrentamientos previos
-- No disponibles en el histórico consultado
-
-### Tres selecciones del modelo (experimentales)
-1. **Más de 0,5 goles** (Total goles): 86.2% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Eibar +1,5** (Hándicap 2 vías (medio gol)): 82.5% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Eibar: menos de 1,5 goles** (Goles equipo): 79.0% · cuota justa 1.27; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 33.2% / 27.1% / 39.7%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1883,145 +1794,9 @@
 
 ---
 
-## AFC Bournemouth – Hull City
-
-**Premier League · 2026-12-05T15:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 46.9% | 27.9% | 25.2% | 43.4% |
-
-### Forma, descanso y estadísticas
-
-**AFC Bournemouth:** posición 5 · 22 puntos.
-- Últimos partidos: 4V · 1E · 0D; secuencia: E · V · V · V · V
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 13,8, a puerta 5,2, córners 4,0, amarillas 2,4
-
-**Hull City:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · V · D · E
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 11,0, a puerta 4,2, córners 5,2, amarillas 3,0
-
-### Enfrentamientos previos
-- No disponibles en el histórico consultado
-
-### Tres selecciones del modelo (experimentales)
-1. **AFC Bournemouth: menos de 2,5 goles** (Goles equipo): 83.1% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 77.6% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Hull City +1,5** (Hándicap 2 vías (medio gol)): 77.5% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 55.8% / 24.1% / 20.1%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Aston Villa – Crystal Palace
-
-**Premier League · 2026-12-05T15:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 52.8% | 25.5% | 21.7% | 55.4% |
-
-### Forma, descanso y estadísticas
-
-**Aston Villa:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 4E · 0D; secuencia: V · E · E · E · E
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 16,4, a puerta 5,6, córners 6,2, amarillas 2,4
-
-**Crystal Palace:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 0E · 5D; secuencia: D · D · D · D · D
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 10,6, a puerta 3,8, córners 3,2, amarillas 2,0
-
-### Enfrentamientos previos
-- 2026-01-07: Crystal Palace 0-0 Aston Villa
-- 2025-08-31: Aston Villa 0-3 Crystal Palace
-- 2025-02-25: Crystal Palace 4-1 Aston Villa
-- 2024-11-23: Aston Villa 2-2 Crystal Palace
-- 2024-05-19: Crystal Palace 5-0 Aston Villa
-
-### Tres selecciones del modelo (experimentales)
-1. **Crystal Palace +2,5** (Hándicap 2 vías (medio gol)): 86.9% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 4,5 goles** (Total goles): 83.2% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Aston Villa: más de 0,5 goles** (Goles equipo): 83.0% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 63.8% / 21.2% / 14.9%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Leeds United – Ipswich Town
-
-**Premier League · 2026-12-05T15:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 57.9% | 24.2% | 17.9% | 56.8% |
-
-### Forma, descanso y estadísticas
-
-**Leeds United:** posición 7 · 20 puntos.
-- Últimos partidos: 3V · 0E · 2D; secuencia: D · V · V · V · D
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 15,6, a puerta 4,0, córners 5,2, amarillas 1,4
-
-**Ipswich Town:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 2E · 3D; secuencia: D · E · D · D · E
-- Días desde el último partido liguero registrado: 4
-- Medias recientes: Tiros 12,6, a puerta 3,0, córners 4,4, amarillas 2,0
-
-### Enfrentamientos previos
-- No disponibles en el histórico consultado
-
-### Tres selecciones del modelo (experimentales)
-1. **Leeds United: más de 0,5 goles** (Goles equipo): 85.8% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Ipswich Town +2,5** (Hándicap 2 vías (medio gol)): 82.7% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 4,5 goles** (Total goles): 82.2% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 54.6% / 28.8% / 16.6%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Manchester United – Coventry City
 
-**Premier League · 2026-12-05T15:00:00+00:00 · modelo poisson70-elo30-0.2**
+**Premier League · 2026-12-05T16:35:00+00:00 · modelo poisson70-elo30-0.2**
 
 ### Probabilidades del modelo principal
 
@@ -2050,7 +1825,7 @@
 3. **Coventry City: menos de 1,5 goles** (Goles equipo): 69.8% · cuota justa 1.43; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 55.8% / 22.9% / 21.3%. No sustituye al modelo principal.
+- XGBoost para este encuentro: sin predicción reciente y verificada
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2123,7 +1898,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Brentford:** posición 6 · 21 puntos.
+**Brentford:** posición 7 · 21 puntos.
 - Últimos partidos: 3V · 1E · 1D; secuencia: E · V · V · D · V
 - Días desde el último partido liguero registrado: 3
 - Medias recientes: Tiros 11,6, a puerta 3,2, córners 4,0, amarillas 1,0
@@ -2264,7 +2039,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Tottenham Hotspur:** posición 8 · 19 puntos.
+**Tottenham Hotspur:** posición 9 · 19 puntos.
 - Últimos partidos: 3V · 1E · 1D; secuencia: E · V · V · D · V
 - Días desde el último partido liguero registrado: 3
 - Medias recientes: Tiros 16,2, a puerta 5,4, córners 8,2, amarillas 2,0
@@ -2317,7 +2092,7 @@
 - Días desde el último partido liguero registrado: 9
 - Medias recientes: Tiros 9,4, a puerta 3,8, córners 4,0, amarillas 2,0
 
-**Brentford:** posición 6 · 21 puntos.
+**Brentford:** posición 7 · 21 puntos.
 - Últimos partidos: 3V · 1E · 1D; secuencia: E · V · V · D · V
 - Días desde el último partido liguero registrado: 10
 - Medias recientes: Tiros 11,6, a puerta 3,2, córners 4,0, amarillas 1,0
@@ -2410,7 +2185,7 @@
 - Días desde el último partido liguero registrado: 10
 - Medias recientes: Tiros 22,6, a puerta 5,8, córners 9,6, amarillas 2,2
 
-**Leeds United:** posición 7 · 20 puntos.
+**Leeds United:** posición 8 · 20 puntos.
 - Últimos partidos: 3V · 0E · 2D; secuencia: D · V · V · V · D
 - Días desde el último partido liguero registrado: 10
 - Medias recientes: Tiros 15,6, a puerta 4,0, córners 5,2, amarillas 1,4
@@ -2455,7 +2230,7 @@
 - Días desde el último partido liguero registrado: 10
 - Medias recientes: Tiros 14,8, a puerta 4,2, córners 6,2, amarillas 1,4
 
-**Chelsea:** posición 9 · 19 puntos.
+**Chelsea:** posición 6 · 22 puntos.
 - Últimos partidos: 2V · 0E · 3D; secuencia: V · D · D · D · V
 - Días desde el último partido liguero registrado: 10
 - Medias recientes: Tiros 15,2, a puerta 6,0, córners 5,4, amarillas 2,0
@@ -2736,7 +2511,7 @@
 - Días desde el último partido liguero registrado: 12
 - Medias recientes: Tiros 11,0, a puerta 4,2, córners 5,2, amarillas 3,0
 
-**Tottenham Hotspur:** posición 8 · 19 puntos.
+**Tottenham Hotspur:** posición 9 · 19 puntos.
 - Últimos partidos: 3V · 1E · 1D; secuencia: E · V · V · D · V
 - Días desde el último partido liguero registrado: 11
 - Medias recientes: Tiros 16,2, a puerta 5,4, córners 8,2, amarillas 2,0
@@ -2751,242 +2526,6 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost para este encuentro: sin predicción reciente y verificada
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## 1. FC Union Berlin – Hamburg SV
-
-**Bundesliga · 2026-12-05T14:30:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 46.8% | 24.3% | 29.0% | 53.4% |
-
-### Forma, descanso y estadísticas
-
-**1. FC Union Berlin:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 2E · 3D; secuencia: D · D · D · E · E
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 7,8, a puerta 3,0, córners 2,4, amarillas 2,4
-
-**Hamburg SV:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: E · D · V · D · D
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 12,8, a puerta 3,6, córners 5,2, amarillas 2,6
-
-### Enfrentamientos previos
-- 2026-02-14: Hamburg 3-2 Union Berlin
-- 2025-09-28: Union Berlin 0-0 Hamburg
-
-### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 84.5% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **1. FC Union Berlin: más de 0,5 goles** (Goles equipo): 81.4% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 78.1% · cuota justa 1.28; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 38.5% / 29.6% / 31.9%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Bayer Leverkusen – Borussia Mönchengladbach
-
-**Bundesliga · 2026-12-05T14:30:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 66.1% | 19.9% | 14.1% | 66.2% |
-
-### Forma, descanso y estadísticas
-
-**Bayer Leverkusen:** posición 5 · 22 puntos.
-- Últimos partidos: 3V · 0E · 2D; secuencia: V · V · V · D · D
-- Días desde el último partido liguero registrado: 6
-- Medias recientes: Tiros 18,4, a puerta 6,8, córners 6,8, amarillas 3,2
-
-**Borussia Mönchengladbach:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 2E · 2D; secuencia: E · D · D · E · V
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 15,2, a puerta 4,8, córners 4,6, amarillas 2,8
-
-### Enfrentamientos previos
-- 2026-02-07: M'gladbach 1-1 Leverkusen
-- 2025-09-21: Leverkusen 1-1 M'gladbach
-- 2025-01-18: Leverkusen 3-1 M'gladbach
-- 2024-08-23: M'gladbach 2-3 Leverkusen
-- 2024-01-27: Leverkusen 0-0 M'gladbach
-
-### Tres selecciones del modelo (experimentales)
-1. **1X: Bayer Leverkusen o empate** (Doble oportunidad): 85.9% · cuota justa 1.16; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-2. **Más de 1,5 goles** (Total goles): 85.4% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 7,5 tiros a puerta totales** (Tiros a puerta totales): 80.8% · cuota justa 1.24; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 77.1% / 13.0% / 10.0%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-05T13:42:05+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## FC Augsburg – FC Cologne
-
-**Bundesliga · 2026-12-05T14:30:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 49.4% | 24.0% | 26.5% | 56.2% |
-
-### Forma, descanso y estadísticas
-
-**FC Augsburg:** posición 8 · 15 puntos.
-- Últimos partidos: 2V · 1E · 2D; secuencia: V · V · D · D · E
-- Días desde el último partido liguero registrado: 6
-- Medias recientes: Tiros 19,2, a puerta 7,0, córners 4,2, amarillas 1,2
-
-**FC Cologne:** posición 10 · 13 puntos.
-- Últimos partidos: 1V · 3E · 1D; secuencia: V · E · D · E · E
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 13,2, a puerta 4,6, córners 3,8, amarillas 2,8
-
-### Enfrentamientos previos
-- 2026-02-27: Augsburg 2-0 FC Koln
-- 2025-10-18: FC Koln 1-1 Augsburg
-- 2024-03-31: Augsburg 1-1 FC Koln
-- 2023-11-04: FC Koln 1-1 Augsburg
-
-### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 82.6% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **FC Augsburg: más de 0,5 goles** (Goles equipo): 81.8% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **12: gana uno de los dos** (Doble oportunidad): 76.0% · cuota justa 1.32; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 70.4% / 14.7% / 14.9%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## RB Leipzig – Mainz
-
-**Bundesliga · 2026-12-05T14:30:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 60.5% | 20.3% | 19.3% | 72.5% |
-
-### Forma, descanso y estadísticas
-
-**RB Leipzig:** posición 4 · 22 puntos.
-- Últimos partidos: 4V · 1E · 0D; secuencia: E · V · V · V · V
-- Días desde el último partido liguero registrado: 6
-- Medias recientes: Tiros 19,2, a puerta 7,8, córners 5,0, amarillas 1,4
-
-**Mainz:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 0E · 4D; secuencia: V · D · D · D · D
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 12,4, a puerta 4,2, córners 6,0, amarillas 3,0
-
-### Enfrentamientos previos
-- 2026-01-31: RB Leipzig 1-2 Mainz
-- 2025-09-13: Mainz 0-1 RB Leipzig
-- 2025-03-01: RB Leipzig 1-2 Mainz
-- 2024-10-19: Mainz 0-2 RB Leipzig
-- 2024-03-30: RB Leipzig 0-0 Mainz
-
-### Tres selecciones del modelo (experimentales)
-1. **Mainz: menos de 2,5 goles** (Goles equipo): 85.4% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **1X: RB Leipzig o empate** (Doble oportunidad): 80.7% · cuota justa 1.24; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-3. **Más de 7,5 tiros a puerta totales** (Tiros a puerta totales): 79.8% · cuota justa 1.25; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 78.9% / 9.1% / 12.0%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## SC Freiburg – TSG Hoffenheim
-
-**Bundesliga · 2026-12-05T14:30:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 50.6% | 21.8% | 27.6% | 72.2% |
-
-### Forma, descanso y estadísticas
-
-**SC Freiburg:** posición 3 · 23 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: E · V · V · V · D
-- Días desde el último partido liguero registrado: 6
-- Medias recientes: Tiros 13,6, a puerta 3,8, córners 3,8, amarillas 2,2
-
-**TSG Hoffenheim:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 0E · 3D; secuencia: D · D · V · D · V
-- Días desde el último partido liguero registrado: 6
-- Medias recientes: Tiros 16,0, a puerta 4,6, córners 5,6, amarillas 1,2
-
-### Enfrentamientos previos
-- 2026-02-14: Hoffenheim 3-0 Freiburg
-- 2025-09-28: Freiburg 1-1 Hoffenheim
-- 2025-04-19: Freiburg 3-2 Hoffenheim
-- 2024-12-08: Hoffenheim 1-1 Freiburg
-- 2024-01-20: Freiburg 3-2 Hoffenheim
-
-### Tres selecciones del modelo (experimentales)
-1. **SC Freiburg +1,5** (Hándicap 2 vías (medio gol)): 86.5% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **TSG Hoffenheim: más de 0,5 goles** (Goles equipo): 79.6% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 2,5 goles** (Total goles): 72.2% · cuota justa 1.39; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 62.1% / 20.6% / 17.4%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3518,51 +3057,6 @@
 
 ---
 
-## Monza – Como
-
-**Serie A · 2026-12-05T14:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 14.7% | 21.1% | 64.1% | 51.1% |
-
-### Forma, descanso y estadísticas
-
-**Monza:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 0E · 4D; secuencia: D · V · D · D · D
-- Días desde el último partido liguero registrado: 6
-- Medias recientes: Tiros 13,6, a puerta 4,8, córners 3,6, amarillas 2,2
-
-**Como:** posición 5 · 29 puntos.
-- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · D · V · V
-- Días desde el último partido liguero registrado: 6
-- Medias recientes: Tiros 14,0, a puerta 4,8, córners 6,0, amarillas 0,6
-
-### Enfrentamientos previos
-- 2025-04-05: Monza 1-3 Como
-- 2024-11-30: Como 1-1 Monza
-
-### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 86.0% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Como: más de 0,5 goles** (Goles equipo): 85.6% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **X2: empate o Como** (Doble oportunidad): 85.3% · cuota justa 1.17; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 19.8% / 24.2% / 55.9%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-05T13:42:03+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Frosinone – Internazionale
 
 **Serie A · 2026-12-05T17:00:00+00:00 · modelo poisson70-elo30-0.2**
@@ -3596,7 +3090,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 40.8% / 24.5% / 34.8%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-05T16:23:03+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -4490,53 +3984,6 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost para este encuentro: sin predicción reciente y verificada
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Lille – AJ Auxerre
-
-**Ligue 1 · 2026-12-05T16:15:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 55.4% | 24.5% | 20.1% | 48.9% |
-
-### Forma, descanso y estadísticas
-
-**Lille:** posición 5 · 21 puntos.
-- Últimos partidos: 2V · 1E · 2D; secuencia: D · D · V · V · E
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 10,4, a puerta 4,0, córners 4,6, amarillas 2,6
-
-**AJ Auxerre:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 2E · 3D; secuencia: D · E · D · D · E
-- Días desde el último partido liguero registrado: 6
-- Medias recientes: Tiros 9,8, a puerta 3,0, córners 3,0, amarillas 2,4
-
-### Enfrentamientos previos
-- 2026-05-17: Lille 0-2 Auxerre
-- 2025-12-14: Auxerre 3-4 Lille
-- 2025-04-20: Lille 3-1 Auxerre
-- 2025-01-10: Auxerre 0-0 Lille
-
-### Tres selecciones del modelo (experimentales)
-1. **Lille: más de 0,5 goles** (Goles equipo): 81.2% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **1X: Lille o empate** (Doble oportunidad): 79.9% · cuota justa 1.25; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-3. **AJ Auxerre: menos de 1,5 goles** (Goles equipo): 75.2% · cuota justa 1.33; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 58.0% / 26.9% / 15.1%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
