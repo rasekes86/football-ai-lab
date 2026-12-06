@@ -1,43 +1,43 @@
 {
   "version": "market-prospective-0.8",
-  "calculado_utc": "2026-12-06T13:52:43.423024+00:00",
+  "calculado_utc": "2026-12-06T16:22:44.856573+00:00",
   "registradas": 798,
-  "finalizadas": 479,
-  "pendientes": 319,
+  "finalizadas": 497,
+  "pendientes": 301,
   "sin_resultado": 0,
   "sin_estadistica": 0,
   "excluidas": 0,
   "global": {
-    "muestra": 479,
-    "acierto_pct": 80.17,
-    "brier": 0.159088,
-    "logloss": 0.498736,
-    "ece": 0.023978,
+    "muestra": 497,
+    "acierto_pct": 80.28,
+    "brier": 0.158278,
+    "logloss": 0.496659,
+    "ece": 0.022716,
     "advertencia": "Resultados prospectivos descriptivos, no ganancia económica"
   },
   "por_mercado": {
     "Tiros a puerta totales": {
-      "muestra": 25,
-      "acierto_pct": 92.0,
-      "brier": 0.082149,
-      "logloss": 0.313197,
-      "ece": 0.090451,
+      "muestra": 26,
+      "acierto_pct": 92.31,
+      "brier": 0.079725,
+      "logloss": 0.306878,
+      "ece": 0.092294,
       "advertencia": "Muestra pequeña: no permite inferir ventaja rentable"
     },
     "Goles equipo": {
-      "muestra": 175,
-      "acierto_pct": 79.43,
-      "brier": 0.166017,
-      "logloss": 0.516323,
-      "ece": 0.05662,
+      "muestra": 181,
+      "acierto_pct": 79.56,
+      "brier": 0.165122,
+      "logloss": 0.514115,
+      "ece": 0.057052,
       "advertencia": "Resultados prospectivos descriptivos, no ganancia económica"
     },
     "Tarjetas amarillas totales": {
-      "muestra": 9,
-      "acierto_pct": 77.78,
-      "brier": 0.166538,
-      "logloss": 0.509356,
-      "ece": 0.035231,
+      "muestra": 10,
+      "acierto_pct": 70.0,
+      "brier": 0.219056,
+      "logloss": 0.636618,
+      "ece": 0.104076,
       "advertencia": "Muestra pequeña: no permite inferir ventaja rentable"
     },
     "Tiros totales": {
@@ -49,45 +49,45 @@
       "advertencia": "Muestra pequeña: no permite inferir ventaja rentable"
     },
     "Hándicap 2 vías (medio gol)": {
-      "muestra": 94,
-      "acierto_pct": 78.72,
-      "brier": 0.166939,
-      "logloss": 0.516966,
-      "ece": 0.044258,
+      "muestra": 97,
+      "acierto_pct": 79.38,
+      "brier": 0.163038,
+      "logloss": 0.507794,
+      "ece": 0.036812,
       "advertencia": "Muestra pequeña: no permite inferir ventaja rentable"
     },
     "Total goles": {
-      "muestra": 114,
-      "acierto_pct": 78.95,
-      "brier": 0.165667,
-      "logloss": 0.513714,
-      "ece": 0.038744,
+      "muestra": 120,
+      "acierto_pct": 79.17,
+      "brier": 0.163481,
+      "logloss": 0.507759,
+      "ece": 0.036325,
       "advertencia": "Resultados prospectivos descriptivos, no ganancia económica"
     },
     "Doble oportunidad": {
-      "muestra": 39,
-      "acierto_pct": 79.49,
-      "brier": 0.16299,
-      "logloss": 0.508823,
-      "ece": 0.021555,
+      "muestra": 40,
+      "acierto_pct": 80.0,
+      "brier": 0.160467,
+      "logloss": 0.503268,
+      "ece": 0.027246,
       "advertencia": "Muestra pequeña: no permite inferir ventaja rentable"
     }
   },
   "por_liga": {
     "LaLiga": {
-      "muestra": 65,
-      "acierto_pct": 89.23,
-      "brier": 0.099213,
-      "logloss": 0.353578,
-      "ece": 0.051634,
+      "muestra": 68,
+      "acierto_pct": 88.24,
+      "brier": 0.105573,
+      "logloss": 0.368571,
+      "ece": 0.0412,
       "advertencia": "Muestra pequeña: no permite inferir ventaja rentable"
     },
     "Premier League": {
-      "muestra": 113,
-      "acierto_pct": 82.3,
-      "brier": 0.144348,
-      "logloss": 0.462743,
-      "ece": 0.050979,
+      "muestra": 119,
+      "acierto_pct": 81.51,
+      "brier": 0.149357,
+      "logloss": 0.474638,
+      "ece": 0.04687,
       "advertencia": "Resultados prospectivos descriptivos, no ganancia económica"
     },
     "Bundesliga": {
@@ -99,53 +99,53 @@
       "advertencia": "Muestra pequeña: no permite inferir ventaja rentable"
     },
     "Serie A": {
-      "muestra": 74,
-      "acierto_pct": 77.03,
-      "brier": 0.179487,
-      "logloss": 0.547931,
-      "ece": 0.047883,
+      "muestra": 77,
+      "acierto_pct": 77.92,
+      "brier": 0.17336,
+      "logloss": 0.532866,
+      "ece": 0.040217,
       "advertencia": "Muestra pequeña: no permite inferir ventaja rentable"
     },
     "Ligue 1": {
-      "muestra": 71,
-      "acierto_pct": 76.06,
-      "brier": 0.184523,
-      "logloss": 0.558851,
-      "ece": 0.067383,
+      "muestra": 74,
+      "acierto_pct": 77.03,
+      "brier": 0.178621,
+      "logloss": 0.544972,
+      "ece": 0.056794,
       "advertencia": "Muestra pequeña: no permite inferir ventaja rentable"
     },
     "Segunda División": {
-      "muestra": 93,
-      "acierto_pct": 81.72,
-      "brier": 0.150671,
-      "logloss": 0.480285,
-      "ece": 0.011885,
+      "muestra": 96,
+      "acierto_pct": 82.29,
+      "brier": 0.146851,
+      "logloss": 0.470892,
+      "ece": 0.011029,
       "advertencia": "Muestra pequeña: no permite inferir ventaja rentable"
     }
   },
   "por_origen": {
     "Modelo de conteos con auditoría temporal": {
-      "muestra": 57,
-      "acierto_pct": 87.72,
-      "brier": 0.109036,
-      "logloss": 0.377823,
-      "ece": 0.051837,
+      "muestra": 59,
+      "acierto_pct": 86.44,
+      "brier": 0.117388,
+      "logloss": 0.397742,
+      "ece": 0.038328,
       "advertencia": "Muestra pequeña: no permite inferir ventaja rentable"
     },
     "Poisson de goles": {
-      "muestra": 383,
-      "acierto_pct": 79.11,
-      "brier": 0.166139,
-      "logloss": 0.515704,
-      "ece": 0.036791,
+      "muestra": 398,
+      "acierto_pct": 79.4,
+      "brier": 0.164119,
+      "logloss": 0.510658,
+      "ece": 0.033796,
       "advertencia": "Resultados prospectivos descriptivos, no ganancia económica"
     },
     "Consenso Poisson/Elo": {
-      "muestra": 39,
-      "acierto_pct": 79.49,
-      "brier": 0.16299,
-      "logloss": 0.508823,
-      "ece": 0.021555,
+      "muestra": 40,
+      "acierto_pct": 80.0,
+      "brier": 0.160467,
+      "logloss": 0.503268,
+      "ece": 0.027246,
       "advertencia": "Muestra pequeña: no permite inferir ventaja rentable"
     }
   },

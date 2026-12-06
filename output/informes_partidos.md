@@ -1,53 +1,5 @@
 # Football AI Lab — dossiers completos de la jornada
 
-## Athletic Club – Real Madrid
-
-**LaLiga · 2026-12-06T15:15:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 23.5% | 26.0% | 50.5% | 42.0% |
-
-### Forma, descanso y estadísticas
-
-**Athletic Club:** posición 10 · 19 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: V · D · E · V · V
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 14,4, a puerta 5,0, córners 5,0, amarillas 2,0
-
-**Real Madrid:** posición 2 · 36 puntos.
-- Últimos partidos: 4V · 0E · 1D; secuencia: V · D · V · V · V
-- Días desde el último partido liguero registrado: 4
-- Medias recientes: Tiros 21,0, a puerta 8,2, córners 8,8, amarillas 1,8
-
-### Enfrentamientos previos
-- 2026-05-23: Real Madrid 4-2 Ath Bilbao
-- 2025-12-03: Ath Bilbao 0-3 Real Madrid
-- 2025-04-20: Real Madrid 1-0 Ath Bilbao
-- 2024-12-04: Ath Bilbao 2-1 Real Madrid
-- 2024-03-31: Real Madrid 2-0 Ath Bilbao
-
-### Tres selecciones del modelo (experimentales)
-1. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 83.5% · cuota justa 1.20; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Real Madrid: menos de 2,5 goles** (Goles equipo): 82.5% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 19,5 tiros totales** (Tiros totales): 81.5% · cuota justa 1.23; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 29.8% / 22.8% / 47.3%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Getafe – Valencia
 
 **LaLiga · 2026-12-06T17:30:00+00:00 · modelo poisson70-elo30-0.2**
@@ -84,7 +36,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 42.1% / 29.4% / 28.5%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-06T16:20:42+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -740,53 +692,6 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost para este encuentro: sin predicción reciente y verificada
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Castellón – Almería
-
-**Segunda División · 2026-12-06T15:15:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 51.0% | 22.4% | 26.7% | 59.2% |
-
-### Forma, descanso y estadísticas
-
-**Castellón:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 3V · 2E · 0D; secuencia: E · V · V · E · V
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 12,0, a puerta 3,4, córners 4,8, amarillas 2,8
-
-**Almería:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 4V · 1E · 0D; secuencia: V · V · V · V · E
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 10,6, a puerta 3,8, córners 2,0, amarillas 2,4
-
-### Enfrentamientos previos
-- 2026-04-02: Castellon 2-0 Almeria
-- 2025-10-26: Almeria 1-0 Castellon
-- 2025-04-18: Castellon 4-1 Almeria
-- 2024-09-16: Almeria 2-5 Castellon
-
-### Tres selecciones del modelo (experimentales)
-1. **Almería +2,5** (Hándicap 2 vías (medio gol)): 85.6% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Castellón: más de 0,5 goles** (Goles equipo): 84.8% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 1,5 goles** (Total goles): 81.1% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 49.7% / 21.1% / 29.2%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1883,99 +1788,6 @@
 
 ---
 
-## Everton – Fulham
-
-**Premier League · 2026-12-06T14:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 44.7% | 28.2% | 27.2% | 42.0% |
-
-### Forma, descanso y estadísticas
-
-**Everton:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: D · E · D · V · V
-- Días desde el último partido liguero registrado: 4
-- Medias recientes: Tiros 12,6, a puerta 4,2, córners 4,2, amarillas 2,0
-
-**Fulham:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 4E · 1D; secuencia: E · D · E · E · E
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 9,4, a puerta 3,8, córners 4,0, amarillas 2,0
-
-### Enfrentamientos previos
-- 2026-02-07: Fulham 1-2 Everton
-- 2025-11-08: Everton 2-0 Fulham
-- 2025-05-10: Fulham 1-3 Everton
-- 2024-10-26: Everton 1-1 Fulham
-- 2024-01-30: Fulham 0-0 Everton
-
-### Tres selecciones del modelo (experimentales)
-1. **Everton: menos de 2,5 goles** (Goles equipo): 84.0% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 78.7% · cuota justa 1.27; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Fulham +1,5** (Hándicap 2 vías (medio gol)): 78.3% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 43.2% / 29.7% / 27.0%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-06T13:53:28+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Newcastle United – Sunderland
-
-**Premier League · 2026-12-06T14:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 50.1% | 25.3% | 24.7% | 57.5% |
-
-### Forma, descanso y estadísticas
-
-**Newcastle United:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 2E · 1D; secuencia: V · V · E · E · D
-- Días desde el último partido liguero registrado: 4
-- Medias recientes: Tiros 11,2, a puerta 3,4, córners 4,4, amarillas 3,8
-
-**Sunderland:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: D · D · E · V · D
-- Días desde el último partido liguero registrado: 4
-- Medias recientes: Tiros 10,0, a puerta 1,6, córners 2,2, amarillas 2,4
-
-### Enfrentamientos previos
-- 2026-03-22: Newcastle 1-2 Sunderland
-- 2025-12-14: Sunderland 1-0 Newcastle
-
-### Tres selecciones del modelo (experimentales)
-1. **Sunderland +2,5** (Hándicap 2 vías (medio gol)): 86.9% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Newcastle United: más de 0,5 goles** (Goles equipo): 83.6% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 4,5 goles** (Total goles): 81.7% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 44.2% / 30.6% / 25.2%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-06T13:53:21+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Tottenham Hotspur – Arsenal
 
 **Premier League · 2026-12-06T16:30:00+00:00 · modelo poisson70-elo30-0.2**
@@ -2012,7 +1824,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 26.2% / 31.5% / 42.3%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-06T16:23:37+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -2716,50 +2528,6 @@
 
 ---
 
-## Schalke 04 – Borussia Dortmund
-
-**Bundesliga · 2026-12-06T14:30:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 22.3% | 27.0% | 50.8% | 36.4% |
-
-### Forma, descanso y estadísticas
-
-**Schalke 04:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 2E · 3D; secuencia: D · E · D · D · E
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 13,4, a puerta 3,6, córners 3,8, amarillas 1,8
-
-**Borussia Dortmund:** posición 4 · 24 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: D · V · V · E · V
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 15,4, a puerta 5,2, córners 6,0, amarillas 1,0
-
-### Enfrentamientos previos
-- No disponibles en el histórico consultado
-
-### Tres selecciones del modelo (experimentales)
-1. **Borussia Dortmund: menos de 2,5 goles** (Goles equipo): 84.5% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 82.9% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Schalke 04: menos de 1,5 goles** (Goles equipo): 81.0% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 14.7% / 29.9% / 55.4%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Hamburg SV – Schalke 04
 
 **Bundesliga · 2026-12-11T19:30:00+00:00 · modelo poisson70-elo30-0.2**
@@ -3374,54 +3142,6 @@
 
 ---
 
-## Lazio – Atalanta
-
-**Serie A · 2026-12-06T14:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 43.8% | 24.5% | 31.8% | 50.4% |
-
-### Forma, descanso y estadísticas
-
-**Lazio:** posición 1 · 35 puntos.
-- Últimos partidos: 4V · 1E · 0D; secuencia: V · V · E · V · V
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 14,4, a puerta 5,6, córners 5,2, amarillas 0,8
-
-**Atalanta:** posición 10 · 18 puntos.
-- Últimos partidos: 2V · 2E · 1D; secuencia: V · E · V · D · E
-- Días desde el último partido liguero registrado: 6
-- Medias recientes: Tiros 11,6, a puerta 6,4, córners 3,8, amarillas 1,4
-
-### Enfrentamientos previos
-- 2026-02-14: Lazio 0-2 Atalanta
-- 2025-10-19: Atalanta 0-0 Lazio
-- 2025-04-06: Atalanta 0-1 Lazio
-- 2024-12-28: Lazio 1-1 Atalanta
-- 2024-02-04: Atalanta 3-1 Lazio
-
-### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 86.4% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Atalanta: menos de 2,5 goles** (Goles equipo): 86.0% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Lazio +1,5** (Hándicap 2 vías (medio gol)): 85.0% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 56.0% / 29.6% / 14.4%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-06T13:53:22+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Juventus – Udinese
 
 **Serie A · 2026-12-06T17:00:00+00:00 · modelo poisson70-elo30-0.2**
@@ -3458,7 +3178,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 59.9% / 23.5% / 16.5%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-06T16:23:37+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -3805,7 +3525,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Lazio:** posición 1 · 35 puntos.
+**Lazio:** posición 1 · 36 puntos.
 - Últimos partidos: 4V · 1E · 0D; secuencia: V · V · E · V · V
 - Días desde el último partido liguero registrado: 15
 - Medias recientes: Tiros 14,4, a puerta 5,6, córners 5,2, amarillas 0,8
@@ -3996,7 +3716,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Atalanta:** posición 10 · 18 puntos.
+**Atalanta:** posición 10 · 19 puntos.
 - Últimos partidos: 2V · 2E · 1D; secuencia: V · E · V · D · E
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 11,6, a puerta 6,4, córners 3,8, amarillas 1,4
@@ -4096,7 +3816,7 @@
 - Días desde el último partido liguero registrado: 20
 - Medias recientes: Tiros 22,4, a puerta 7,8, córners 9,8, amarillas 1,2
 
-**Lazio:** posición 1 · 35 puntos.
+**Lazio:** posición 1 · 36 puntos.
 - Últimos partidos: 4V · 1E · 0D; secuencia: V · V · E · V · V
 - Días desde el último partido liguero registrado: 20
 - Medias recientes: Tiros 14,4, a puerta 5,6, córners 5,2, amarillas 0,8
@@ -4312,98 +4032,6 @@
 
 ---
 
-## Troyes – Lyon
-
-**Ligue 1 · 2026-12-06T14:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 32.8% | 25.5% | 41.7% | 50.6% |
-
-### Forma, descanso y estadísticas
-
-**Troyes:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: D · V · D · V · E
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 12,2, a puerta 4,0, córners 4,2, amarillas 1,6
-
-**Lyon:** posición 8 · 20 puntos.
-- Últimos partidos: 2V · 0E · 3D; secuencia: D · V · D · V · D
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 12,4, a puerta 4,0, córners 4,8, amarillas 1,2
-
-### Enfrentamientos previos
-- No disponibles en el histórico consultado
-
-### Tres selecciones del modelo (experimentales)
-1. **Troyes: menos de 2,5 goles** (Goles equipo): 86.6% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 4,5 goles** (Total goles): 86.3% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Lyon +1,5** (Hándicap 2 vías (medio gol)): 85.7% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 31.0% / 28.2% / 40.8%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Stade Rennais – Brest
-
-**Ligue 1 · 2026-12-06T16:15:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 60.0% | 21.1% | 18.9% | 58.3% |
-
-### Forma, descanso y estadísticas
-
-**Stade Rennais:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: D · E · D · D · V
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 16,6, a puerta 5,2, córners 6,2, amarillas 1,8
-
-**Brest:** posición 6 · 21 puntos.
-- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · V · V · D
-- Días desde el último partido liguero registrado: 9
-- Medias recientes: Tiros 14,2, a puerta 4,4, córners 2,0, amarillas 1,6
-
-### Enfrentamientos previos
-- 2026-04-04: Brest 3-4 Rennes
-- 2025-12-13: Rennes 3-1 Brest
-- 2025-01-18: Rennes 1-2 Brest
-- 2024-10-19: Brest 1-1 Rennes
-- 2024-04-28: Rennes 4-5 Brest
-
-### Tres selecciones del modelo (experimentales)
-1. **1X: Stade Rennais o empate** (Doble oportunidad): 81.1% · cuota justa 1.23; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-2. **Menos de 4,5 goles** (Total goles): 81.1% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Brest: menos de 1,5 goles** (Goles equipo): 77.7% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 56.3% / 19.4% / 24.2%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Marseille – Nice
 
 **Ligue 1 · 2026-12-06T19:45:00+00:00 · modelo poisson70-elo30-0.2**
@@ -4416,12 +4044,12 @@
 
 ### Forma, descanso y estadísticas
 
-**Marseille:** posición 5 · 21 puntos.
+**Marseille:** posición 6 · 21 puntos.
 - Últimos partidos: 4V · 0E · 1D; secuencia: V · D · V · V · V
 - Días desde el último partido liguero registrado: 7
 - Medias recientes: Tiros 12,8, a puerta 4,6, córners 4,6, amarillas 1,6
 
-**Nice:** posición 7 · 20 puntos.
+**Nice:** posición 8 · 20 puntos.
 - Últimos partidos: 4V · 0E · 1D; secuencia: V · D · V · V · V
 - Días desde el último partido liguero registrado: 8
 - Medias recientes: Tiros 12,6, a puerta 5,6, córners 4,6, amarillas 2,6
@@ -4603,7 +4231,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Brest:** posición 6 · 21 puntos.
+**Brest:** posición 7 · 21 puntos.
 - Últimos partidos: 4V · 0E · 1D; secuencia: V · V · V · V · D
 - Días desde el último partido liguero registrado: 15
 - Medias recientes: Tiros 14,2, a puerta 4,4, córners 2,0, amarillas 1,6
@@ -4691,7 +4319,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Nice:** posición 7 · 20 puntos.
+**Nice:** posición 8 · 20 puntos.
 - Últimos partidos: 4V · 0E · 1D; secuencia: V · D · V · V · V
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 12,6, a puerta 5,6, córners 4,6, amarillas 2,6
@@ -4744,7 +4372,7 @@
 - Días desde el último partido liguero registrado: 15
 - Medias recientes: Tiros 9,8, a puerta 1,6, córners 5,2, amarillas 1,4
 
-**Lille:** posición 4 · 22 puntos.
+**Lille:** posición 5 · 22 puntos.
 - Últimos partidos: 2V · 1E · 2D; secuencia: D · D · V · V · E
 - Días desde el último partido liguero registrado: 15
 - Medias recientes: Tiros 10,4, a puerta 4,0, córners 4,6, amarillas 2,6
@@ -4791,7 +4419,7 @@
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 16,6, a puerta 5,2, córners 6,2, amarillas 1,8
 
-**AS Monaco:** posición 3 · 23 puntos.
+**AS Monaco:** posición 4 · 23 puntos.
 - Últimos partidos: 1V · 3E · 1D; secuencia: V · E · E · D · E
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 13,2, a puerta 4,2, córners 4,2, amarillas 1,4
@@ -4834,12 +4462,12 @@
 
 ### Forma, descanso y estadísticas
 
-**Lyon:** posición 8 · 20 puntos.
+**Lyon:** posición 3 · 23 puntos.
 - Últimos partidos: 2V · 0E · 3D; secuencia: D · V · D · V · D
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 12,4, a puerta 4,0, córners 4,8, amarillas 1,2
 
-**Marseille:** posición 5 · 21 puntos.
+**Marseille:** posición 6 · 21 puntos.
 - Últimos partidos: 4V · 0E · 1D; secuencia: V · D · V · V · V
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 12,8, a puerta 4,6, córners 4,6, amarillas 1,6
