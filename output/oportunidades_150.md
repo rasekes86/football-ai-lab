@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 153 · **Finalizadas:** 134 · **Pendientes:** 19
+**Registradas:** 157 · **Finalizadas:** 134 · **Pendientes:** 23
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -159,6 +159,10 @@
 | Granada – Tenerife | Granada gana (OFRECIDA_API_REGISTRADA) | 60.2% | 1.80 | Pendiente | — |
 | Castellón – Almería | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 59.2% | 1.75 | Pendiente | — |
 | Castellón – Eibar | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.3% | 2.25 | Pendiente | — |
+| Elche – Sevilla | Sí (OFRECIDA_API_REGISTRADA) | 61.7% | 1.80 | Pendiente | — |
+| Hamburg SV – Schalke 04 | Hamburg SV gana (OFRECIDA_API_REGISTRADA) | 50.5% | 2.20 | Pendiente | — |
+| Udinese – Frosinone | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 76.4% | 1.67 | Pendiente | — |
+| AJ Auxerre – Toulouse | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 61.3% | 2.10 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
