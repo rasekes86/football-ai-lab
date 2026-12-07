@@ -1,13 +1,13 @@
 {
   "version": "top3-bookmaker-prices-1.0",
-  "calculado_utc": "2026-12-07T09:44:55.180839+00:00",
+  "calculado_utc": "2026-12-07T16:05:22.913137+00:00",
   "selecciones_originales": 867,
-  "con_cuota_observada": 114,
-  "sin_cuota_observada": 753,
-  "pendientes_con_cuota": 8,
+  "con_cuota_observada": 119,
+  "sin_cuota_observada": 748,
+  "pendientes_con_cuota": 13,
   "solapadas_adicional": 7,
   "global": {
-    "cotizadas": 107,
+    "cotizadas": 112,
     "liquidadas": 99,
     "aciertos": 80,
     "fallos": 19,
@@ -17,7 +17,7 @@
   },
   "por_liga": {
     "Bundesliga": {
-      "cotizadas": 11,
+      "cotizadas": 13,
       "liquidadas": 9,
       "aciertos": 7,
       "fallos": 2,
@@ -44,7 +44,7 @@
       "roi_hipotetico_pct": -1.7
     },
     "Premier League": {
-      "cotizadas": 24,
+      "cotizadas": 26,
       "liquidadas": 23,
       "aciertos": 18,
       "fallos": 5,
@@ -62,7 +62,7 @@
       "roi_hipotetico_pct": 2.25
     },
     "Serie A": {
-      "cotizadas": 25,
+      "cotizadas": 26,
       "liquidadas": 20,
       "aciertos": 17,
       "fallos": 3,
@@ -73,7 +73,7 @@
   },
   "por_mercado": {
     "Total goles": {
-      "cotizadas": 114,
+      "cotizadas": 119,
       "liquidadas": 99,
       "aciertos": 80,
       "fallos": 19,
@@ -127,14 +127,23 @@
     },
     "Total goles": {
       "originales": 216,
-      "capturadas": 114,
+      "capturadas": 119,
       "no_equivalentes": 0,
-      "futuras_sin_captura": 74,
+      "futuras_sin_captura": 69,
       "sin_prueba_prepartido": 28
     }
   },
   "cobertura_nota": "Sin captura no confirma que se haya consultado; ningún mercado se sustituye por otro.",
   "por_dia": {
+    "2026-12-12": {
+      "cotizadas": 5,
+      "liquidadas": 0,
+      "aciertos": 0,
+      "fallos": 0,
+      "acierto_pct": null,
+      "beneficio_hipotetico_unidades": 0,
+      "roi_hipotetico_pct": null
+    },
     "2026-12-11": {
       "cotizadas": 3,
       "liquidadas": 0,
@@ -275,7 +284,7 @@
     "proveedor_principal": "5DollarFootballAPI Free",
     "maximo_interno_hora": 24,
     "creditos_mensuales_consumidos": 0,
-    "consultas_ultima_hora": 4,
+    "consultas_ultima_hora": 12,
     "otros_proveedores_de_pago": "DESACTIVADOS"
   },
   "nota": "Cuotas observadas antes del partido por proveedor externo, no precios garantizados al usuario ni apuestas realizadas. ROI SIMULADO solo sobre precios archivados de selecciones Top 3 activas, excluyendo solapamientos con la adicional. Sin cuota exacta no hay ROI; sin resultado no hay fallo."

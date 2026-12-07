@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 157 · **Finalizadas:** 145 · **Pendientes:** 12
+**Registradas:** 162 · **Finalizadas:** 145 · **Pendientes:** 17
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -163,6 +163,11 @@
 | Hamburg SV – Schalke 04 | Hamburg SV gana (OFRECIDA_API_REGISTRADA) | 50.5% | 2.20 | Pendiente | — |
 | Udinese – Frosinone | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 76.4% | 1.67 | Pendiente | — |
 | AJ Auxerre – Toulouse | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 61.3% | 2.10 | Pendiente | — |
+| Villarreal – Rayo Vallecano | Menos de 10,5 córners totales (OFRECIDA_API_REGISTRADA) | 54.7% | 1.95 | Pendiente | — |
+| Ipswich Town – Newcastle United | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 52.1% | 2.30 | Pendiente | — |
+| Liverpool – Leeds United | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 53.3% | 2.10 | Pendiente | — |
+| FC Cologne – RB Leipzig | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 57.6% | 1.93 | Pendiente | — |
+| Cagliari – Venezia | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 63.0% | 1.88 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.

@@ -1,8 +1,8 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-07T09:44:55.180839+00:00
+**UTC:** 2026-12-07T16:05:22.913137+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 109
+**Próximos partidos con pronóstico:** 108
 **Descartados por insuficiencia de datos:** 6
 **Históricos evaluados:** 180
 **Brier 1X2 medio:** 0.2070
@@ -26,7 +26,6 @@
 | LaLiga | 2026-12-20T15:15 | Celta Vigo - Atlético Madrid | 30.8% | 24.6% | 44.6% |
 | LaLiga | 2026-12-20T17:30 | Alavés - Elche | 47.6% | 24.4% | 28.0% |
 | LaLiga | 2026-12-20T17:30 | Getafe - Levante | 43.2% | 28.9% | 27.9% |
-| Segunda División | 2026-12-07T15:15 | Burgos - Cádiz | 55.2% | 26.5% | 18.3% |
 | Segunda División | 2026-12-07T17:30 | Córdoba - Las Palmas | 41.8% | 24.2% | 34.0% |
 | Segunda División | 2026-12-09T20:00 | Castellón - Eibar | 53.1% | 24.1% | 22.8% |
 | Segunda División | 2026-12-09T20:00 | FC Andorra - Mallorca | 36.1% | 28.2% | 35.7% |
@@ -142,7 +141,7 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 ## Cuotas externas
 
-Mercados comparados: **3** / 109. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **3** / 108. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
@@ -175,7 +174,7 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **157**; finalizadas: **145**; pendientes: **12**.
+Selecciones archivadas: **162**; finalizadas: **145**; pendientes: **17**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
 Seguimiento real del Top 3: **860** selecciones archivadas antes del partido; **534** resueltas.

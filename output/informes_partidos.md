@@ -790,53 +790,6 @@
 
 ---
 
-## Burgos – Cádiz
-
-**Segunda División · 2026-12-07T15:15:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 55.2% | 26.5% | 18.3% | 33.0% |
-
-### Forma, descanso y estadísticas
-
-**Burgos:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: D · V · D · V · E
-- Días desde el último partido liguero registrado: 9
-- Medias recientes: Tiros 14,6, a puerta 4,0, córners 6,0, amarillas 2,8
-
-**Cádiz:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: D · V · E · D · D
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 11,8, a puerta 3,8, córners 2,8, amarillas 2,6
-
-### Enfrentamientos previos
-- 2026-02-14: Burgos 1-1 Cadiz
-- 2025-10-20: Cadiz 1-3 Burgos
-- 2025-04-19: Burgos 2-2 Cadiz
-- 2024-12-19: Cadiz 1-1 Burgos
-
-### Tres selecciones del modelo (experimentales)
-1. **Más de 0,5 goles** (Total goles): 86.8% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Cádiz: menos de 1,5 goles** (Goles equipo): 85.0% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Burgos: menos de 2,5 goles** (Goles equipo): 84.7% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 52.6% / 26.7% / 20.7%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-07T09:40:25+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Córdoba – Las Palmas
 
 **Segunda División · 2026-12-07T17:30:00+00:00 · modelo poisson70-elo30-0.2**
@@ -870,7 +823,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 57.4% / 23.3% / 19.2%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-07T09:34:51+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-07T16:04:48+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -3632,7 +3585,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 46.0% / 24.9% / 29.1%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-07T09:39:11+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-07T16:06:21+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -3680,7 +3633,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 44.8% / 25.4% / 29.7%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-07T16:06:13+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
