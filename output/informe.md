@@ -1,16 +1,14 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-06T16:22:44.856573+00:00
+**UTC:** 2026-12-07T09:44:55.180839+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 97
+**Próximos partidos con pronóstico:** 109
 **Descartados por insuficiencia de datos:** 6
-**Históricos evaluados:** 167
-**Brier 1X2 medio:** 0.2089
+**Históricos evaluados:** 180
+**Brier 1X2 medio:** 0.2070
 
 | Liga | Fecha UTC | Partido | Local | Empate | Visitante |
 |---|---|---|---:|---:|---:|
-| LaLiga | 2026-12-06T17:30 | Getafe - Valencia | 40.5% | 29.1% | 30.4% |
-| LaLiga | 2026-12-06T20:00 | Atlético Madrid - Real Betis | 53.7% | 23.5% | 22.9% |
 | LaLiga | 2026-12-07T20:00 | Sevilla - Málaga | 49.7% | 26.6% | 23.8% |
 | LaLiga | 2026-12-09T19:00 | Rayo Vallecano - Athletic Club | 48.9% | 25.1% | 26.0% |
 | LaLiga | 2026-12-11T20:00 | Elche - Sevilla | 41.0% | 23.9% | 35.2% |
@@ -24,9 +22,10 @@
 | LaLiga | 2026-12-19T15:15 | Valencia - Espanyol | 36.1% | 26.2% | 37.7% |
 | LaLiga | 2026-12-19T17:30 | Osasuna - Villarreal | 36.2% | 25.4% | 38.4% |
 | LaLiga | 2026-12-19T20:00 | Barcelona - Real Sociedad | 73.9% | 16.6% | 9.5% |
-| Segunda División | 2026-12-06T17:30 | Ceuta - Albacete | 35.8% | 26.7% | 37.5% |
-| Segunda División | 2026-12-06T17:30 | Sporting Gijón - Granada | 42.5% | 26.1% | 31.3% |
-| Segunda División | 2026-12-06T20:00 | Girona - Real Valladolid | 58.1% | 21.6% | 20.3% |
+| LaLiga | 2026-12-20T13:00 | Rayo Vallecano - Málaga | 54.4% | 26.1% | 19.4% |
+| LaLiga | 2026-12-20T15:15 | Celta Vigo - Atlético Madrid | 30.8% | 24.6% | 44.6% |
+| LaLiga | 2026-12-20T17:30 | Alavés - Elche | 47.6% | 24.4% | 28.0% |
+| LaLiga | 2026-12-20T17:30 | Getafe - Levante | 43.2% | 28.9% | 27.9% |
 | Segunda División | 2026-12-07T15:15 | Burgos - Cádiz | 55.2% | 26.5% | 18.3% |
 | Segunda División | 2026-12-07T17:30 | Córdoba - Las Palmas | 41.8% | 24.2% | 34.0% |
 | Segunda División | 2026-12-09T20:00 | Castellón - Eibar | 53.1% | 24.1% | 22.8% |
@@ -48,7 +47,11 @@
 | Segunda División | 2026-12-19T17:30 | Burgos - Girona | 46.4% | 27.4% | 26.2% |
 | Segunda División | 2026-12-19T17:30 | Real Sociedad II - Córdoba | 31.3% | 22.6% | 46.1% |
 | Segunda División | 2026-12-19T20:00 | Almería - Real Valladolid | 65.5% | 19.3% | 15.2% |
-| Premier League | 2026-12-06T16:30 | Tottenham Hotspur - Arsenal | 18.4% | 26.0% | 55.6% |
+| Segunda División | 2026-12-20T13:00 | Albacete - Mallorca | 38.8% | 28.3% | 32.9% |
+| Segunda División | 2026-12-20T15:15 | Tenerife - Real Oviedo | 35.5% | 28.3% | 36.2% |
+| Segunda División | 2026-12-20T17:30 | FC Andorra - Cádiz | 45.3% | 24.4% | 30.2% |
+| Segunda División | 2026-12-20T17:30 | Sporting Gijón - Leganés | 51.0% | 25.3% | 23.7% |
+| Segunda División | 2026-12-20T20:00 | Castellón - Granada | 56.6% | 22.2% | 21.2% |
 | Premier League | 2026-12-12T15:00 | Fulham - Brentford | 41.4% | 26.6% | 32.0% |
 | Premier League | 2026-12-12T15:00 | Ipswich Town - Newcastle United | 23.1% | 26.3% | 50.6% |
 | Premier League | 2026-12-12T15:00 | Liverpool - Leeds United | 50.8% | 26.7% | 22.5% |
@@ -64,6 +67,10 @@
 | Premier League | 2026-12-19T15:00 | Leeds United - Fulham | 51.4% | 27.5% | 21.1% |
 | Premier League | 2026-12-19T15:00 | Manchester City - Hull City | 61.5% | 23.3% | 15.2% |
 | Premier League | 2026-12-19T17:30 | Liverpool - Tottenham Hotspur | 46.6% | 28.1% | 25.3% |
+| Premier League | 2026-12-20T14:00 | Brighton & Hove Albion - Ipswich Town | 62.7% | 22.6% | 14.7% |
+| Premier League | 2026-12-20T14:00 | Nottingham Forest - Everton | 36.3% | 30.2% | 33.6% |
+| Premier League | 2026-12-20T14:00 | Sunderland - Crystal Palace | 44.4% | 28.4% | 27.2% |
+| Premier League | 2026-12-20T16:30 | Arsenal - Manchester United | 62.9% | 23.3% | 13.8% |
 | Bundesliga | 2026-12-11T19:30 | Hamburg SV - Schalke 04 | 50.5% | 23.5% | 26.0% |
 | Bundesliga | 2026-12-12T14:30 | Borussia Dortmund - FC Augsburg | 66.1% | 19.4% | 14.4% |
 | Bundesliga | 2026-12-12T14:30 | FC Cologne - RB Leipzig | 37.9% | 23.3% | 38.8% |
@@ -77,8 +84,9 @@
 | Bundesliga | 2026-12-19T14:30 | FC Augsburg - SC Paderborn 07 | 47.2% | 24.6% | 28.2% |
 | Bundesliga | 2026-12-19T14:30 | Mainz - FC Cologne | 45.8% | 25.0% | 29.1% |
 | Bundesliga | 2026-12-19T17:30 | RB Leipzig - Borussia Dortmund | 42.8% | 23.4% | 33.9% |
-| Serie A | 2026-12-06T17:00 | Juventus - Udinese | 58.8% | 22.1% | 19.1% |
-| Serie A | 2026-12-06T19:45 | AC Milan - Parma | 58.7% | 24.2% | 17.1% |
+| Bundesliga | 2026-12-20T14:30 | SC Freiburg - VfB Stuttgart | 42.0% | 22.1% | 35.9% |
+| Bundesliga | 2026-12-20T16:30 | 1. FC Union Berlin - TSG Hoffenheim | 33.8% | 22.7% | 43.4% |
+| Bundesliga | 2026-12-20T18:30 | Schalke 04 - Borussia Mönchengladbach | 44.9% | 27.3% | 27.8% |
 | Serie A | 2026-12-07T17:30 | Venezia - Sassuolo | 36.6% | 26.7% | 36.7% |
 | Serie A | 2026-12-07T19:45 | Fiorentina - Cagliari | 43.5% | 25.2% | 31.2% |
 | Serie A | 2026-12-11T19:45 | Udinese - Frosinone | 41.9% | 25.3% | 32.8% |
@@ -96,7 +104,11 @@
 | Serie A | 2026-12-19T14:00 | Sassuolo - Parma | 44.6% | 25.8% | 29.6% |
 | Serie A | 2026-12-19T17:00 | AC Milan - Como | 34.5% | 24.2% | 41.3% |
 | Serie A | 2026-12-19T19:45 | AS Roma - Juventus | 57.1% | 23.2% | 19.6% |
-| Ligue 1 | 2026-12-06T19:45 | Marseille - Nice | 62.1% | 19.5% | 18.4% |
+| Serie A | 2026-12-20T11:30 | Fiorentina - Bologna | 27.6% | 23.8% | 48.6% |
+| Serie A | 2026-12-20T14:00 | Torino - Cagliari | 44.9% | 23.3% | 31.8% |
+| Serie A | 2026-12-20T14:00 | Venezia - Monza | 49.3% | 24.6% | 26.1% |
+| Serie A | 2026-12-20T17:00 | Genoa - Udinese | 38.1% | 23.7% | 38.2% |
+| Serie A | 2026-12-20T19:45 | Atalanta - Napoli | 37.6% | 25.7% | 36.7% |
 | Ligue 1 | 2026-12-11T19:45 | AJ Auxerre - Toulouse | 31.8% | 27.5% | 40.7% |
 | Ligue 1 | 2026-12-12T16:15 | Paris Saint-Germain - Paris FC | 60.5% | 23.6% | 15.9% |
 | Ligue 1 | 2026-12-12T19:45 | Angers - Strasbourg | 30.7% | 23.9% | 45.4% |
@@ -130,24 +142,24 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 ## Cuotas externas
 
-Mercados comparados: **3** / 97. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **3** / 109. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
 
-Pronósticos archivados: **268**
-Resultados reales verificados: **167**
+Pronósticos archivados: **289**
+Resultados reales verificados: **180**
 Sin resultado en la fuente: **0**
 Excluidos por calidad/temporalidad: **0**
 Este apartado no incluye los backtests retrospectivos.
-Brier prospectivo: **0.20891**; log loss: **1.04333**. Acierto del favorito: **49.1%**.
+Brier prospectivo: **0.20701**; log loss: **1.03537**. Acierto del favorito: **49.4%**.
 
 ## Encuentros descartados
 
 - Real Betis - Racing Santander: historial insuficiente o nombre desconocido
 - Deportivo - Athletic Club: historial insuficiente o nombre desconocido
 - Sevilla - Racing Santander: historial insuficiente o nombre desconocido
-- SV Elversberg - VfB Stuttgart: historial insuficiente o nombre desconocido
+- Deportivo - Real Madrid: historial insuficiente o nombre desconocido
 - SC Paderborn 07 - SV Elversberg: historial insuficiente o nombre desconocido
 - SV Elversberg - Hamburg SV: historial insuficiente o nombre desconocido
 
@@ -157,19 +169,19 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 | Partido | Mercado | Selección | Prob. modelo | Cuota justa |
 |---|---|---|---:|---:|
-| Getafe – Valencia | Total goles | Menos de 3,5 goles | 87.0% | 1.15 |
 | Rayo Vallecano – Athletic Club | Tiros totales | Más de 19,5 tiros totales | 86.9% | 1.15 |
 | Almería – Albacete | Total goles | Menos de 4,5 goles | 86.9% | 1.15 |
+| Fulham – Brentford | Goles equipo | Brentford: menos de 2,5 goles | 86.9% | 1.15 |
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **153**; finalizadas: **134**; pendientes: **19**.
+Selecciones archivadas: **157**; finalizadas: **145**; pendientes: **12**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
-Seguimiento real del Top 3: **798** selecciones archivadas antes del partido; **497** resueltas.
+Seguimiento real del Top 3: **860** selecciones archivadas antes del partido; **534** resueltas.
 Informe completo de cada encuentro: output/informes_partidos.md.
 Líneas de córners/tiros/tarjetas aprobadas en backtest: **33**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
-Seguimiento futuro por mercados (FASE 4): 9464 líneas congeladas, 5864 evaluadas, independiente del Top 3.
+Seguimiento futuro por mercados (FASE 4): 10234 líneas congeladas, 6358 evaluadas, independiente del Top 3.
 Cuotas justas = valores matemáticos, NO precios ofrecidos.
 Tiros y goleadores individuales no disponibles.
 Ranking de valor vacío sin cuotas reales verificadas por mercado.

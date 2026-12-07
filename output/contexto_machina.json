@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-06T16:22:44.856573+00:00",
+  "timestamp_utc": "2026-12-07T09:44:55.180839+00:00",
   "fuente": "sports-skills / Machina Sports",
   "estado": "PARCIAL",
   "clasificaciones": {
@@ -9,8 +9,8 @@
         {
           "nombre": "Arsenal",
           "posicion": 1,
-          "puntos": 30,
-          "jugados": 13
+          "puntos": 31,
+          "jugados": 14
         },
         {
           "nombre": "Manchester City",
@@ -63,8 +63,8 @@
         {
           "nombre": "Tottenham Hotspur",
           "posicion": 10,
-          "puntos": 19,
-          "jugados": 13
+          "puntos": 20,
+          "jugados": 14
         }
       ]
     },
@@ -80,20 +80,20 @@
         {
           "nombre": "Real Madrid",
           "posicion": 2,
-          "puntos": 36,
-          "jugados": 15
+          "puntos": 37,
+          "jugados": 16
         },
         {
           "nombre": "Atlético Madrid",
           "posicion": 3,
           "puntos": 34,
-          "jugados": 15
+          "jugados": 16
         },
         {
           "nombre": "Real Betis",
           "posicion": 4,
-          "puntos": 27,
-          "jugados": 14
+          "puntos": 30,
+          "jugados": 15
         },
         {
           "nombre": "Sevilla",
@@ -114,22 +114,22 @@
           "jugados": 15
         },
         {
-          "nombre": "Alavés",
+          "nombre": "Athletic Club",
           "posicion": 8,
           "puntos": 20,
-          "jugados": 15
+          "jugados": 14
         },
         {
-          "nombre": "Racing Santander",
+          "nombre": "Alavés",
           "posicion": 9,
           "puntos": 20,
           "jugados": 15
         },
         {
-          "nombre": "Athletic Club",
+          "nombre": "Racing Santander",
           "posicion": 10,
-          "puntos": 19,
-          "jugados": 13
+          "puntos": 20,
+          "jugados": 15
         }
       ]
     },
@@ -137,28 +137,28 @@
       "temporada": "bundesliga-2026",
       "top10": [
         {
-          "nombre": "Bayern Munich",
+          "nombre": "Borussia Dortmund",
           "posicion": 1,
+          "puntos": 27,
+          "jugados": 12
+        },
+        {
+          "nombre": "Bayern Munich",
+          "posicion": 2,
           "puntos": 26,
           "jugados": 12
         },
         {
           "nombre": "Bayer Leverkusen",
-          "posicion": 2,
+          "posicion": 3,
           "puntos": 25,
           "jugados": 12
         },
         {
           "nombre": "SC Freiburg",
-          "posicion": 3,
-          "puntos": 24,
-          "jugados": 12
-        },
-        {
-          "nombre": "Borussia Dortmund",
           "posicion": 4,
           "puntos": 24,
-          "jugados": 11
+          "jugados": 12
         },
         {
           "nombre": "RB Leipzig",
@@ -191,7 +191,7 @@
           "jugados": 12
         },
         {
-          "nombre": "Hamburg SV",
+          "nombre": "SV Elversberg",
           "posicion": 10,
           "puntos": 16,
           "jugados": 12
@@ -222,8 +222,8 @@
         {
           "nombre": "AC Milan",
           "posicion": 4,
-          "puntos": 30,
-          "jugados": 13
+          "puntos": 33,
+          "jugados": 14
         },
         {
           "nombre": "Como",
@@ -238,16 +238,16 @@
           "jugados": 14
         },
         {
-          "nombre": "Bologna",
+          "nombre": "Juventus",
           "posicion": 7,
-          "puntos": 22,
+          "puntos": 24,
           "jugados": 14
         },
         {
-          "nombre": "Juventus",
+          "nombre": "Bologna",
           "posicion": 8,
-          "puntos": 21,
-          "jugados": 13
+          "puntos": 22,
+          "jugados": 14
         },
         {
           "nombre": "Napoli",
@@ -273,57 +273,57 @@
           "jugados": 13
         },
         {
-          "nombre": "Paris FC",
+          "nombre": "Marseille",
           "posicion": 2,
           "puntos": 24,
           "jugados": 13
         },
         {
-          "nombre": "Lyon",
+          "nombre": "Paris FC",
           "posicion": 3,
-          "puntos": 23,
+          "puntos": 24,
           "jugados": 13
         },
         {
-          "nombre": "AS Monaco",
+          "nombre": "Lyon",
           "posicion": 4,
           "puntos": 23,
           "jugados": 13
         },
         {
-          "nombre": "Lille",
+          "nombre": "AS Monaco",
           "posicion": 5,
-          "puntos": 22,
+          "puntos": 23,
           "jugados": 13
         },
         {
-          "nombre": "Marseille",
+          "nombre": "Lille",
           "posicion": 6,
-          "puntos": 21,
-          "jugados": 12
+          "puntos": 22,
+          "jugados": 13
         },
         {
           "nombre": "Brest",
           "posicion": 7,
           "puntos": 21,
-          "jugados": 12
+          "jugados": 13
         },
         {
           "nombre": "Nice",
           "posicion": 8,
           "puntos": 20,
-          "jugados": 12
-        },
-        {
-          "nombre": "Lorient",
-          "posicion": 9,
-          "puntos": 19,
           "jugados": 13
         },
         {
-          "nombre": "Lens",
+          "nombre": "Stade Rennais",
+          "posicion": 9,
+          "puntos": 20,
+          "jugados": 13
+        },
+        {
+          "nombre": "Lorient",
           "posicion": 10,
-          "puntos": 17,
+          "puntos": 19,
           "jugados": 13
         }
       ]
@@ -400,21 +400,20 @@
     },
     {
       "equipo": "Everton",
-      "bajas_reportadas": 5,
+      "bajas_reportadas": 4,
       "estados": {
         "injured": 1,
-        "suspended": 1,
         "unavailable": 3
       }
     },
     {
       "equipo": "Fulham",
-      "bajas_reportadas": 9,
+      "bajas_reportadas": 10,
       "estados": {
         "injured": 4,
         "unavailable": 2,
         "suspended": 1,
-        "doubtful": 2
+        "doubtful": 3
       }
     },
     {
@@ -464,11 +463,11 @@
     },
     {
       "equipo": "Man Utd",
-      "bajas_reportadas": 11,
+      "bajas_reportadas": 12,
       "estados": {
         "injured": 4,
         "unavailable": 4,
-        "doubtful": 3
+        "doubtful": 4
       }
     },
     {

@@ -1,16 +1,16 @@
 {
   "version": "postmatch-stats-1.0",
-  "calculado_utc": "2026-12-06T16:22:44.856573+00:00",
+  "calculado_utc": "2026-12-07T09:44:55.180839+00:00",
   "auditoria": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-06T16:22:44.856573+00:00",
-    "objetivos_conteo": 52,
-    "completos": 52,
+    "calculado_utc": "2026-12-07T09:44:55.180839+00:00",
+    "objetivos_conteo": 57,
+    "completos": 57,
     "incompletos": 0,
-    "scoreboards_consultados": 5,
-    "summaries_consultados": 6,
-    "campos_recuperados": 72,
-    "campos_recuperados_cache": 650,
+    "scoreboards_consultados": 6,
+    "summaries_consultados": 13,
+    "campos_recuperados": 156,
+    "campos_recuperados_cache": 722,
     "conflictos_marcador": 0,
     "fallos_fuente": 0,
     "objetivos_detalle": [
@@ -687,6 +687,46 @@
         "marcador": "1-1"
       },
       {
+        "liga_codigo": "F1",
+        "fecha": "2026-12-06",
+        "local_normalizado": "marseille",
+        "visitante_normalizado": "nice",
+        "metricas_requeridas": [
+          "on_target"
+        ],
+        "campos_ausentes": [],
+        "motivo": "COMPLETO",
+        "marcador_verificado": true,
+        "marcador": "1-0"
+      },
+      {
+        "liga_codigo": "SP1",
+        "fecha": "2026-12-06",
+        "local_normalizado": "ath bilbao",
+        "visitante_normalizado": "real madrid",
+        "metricas_requeridas": [
+          "on_target",
+          "shots"
+        ],
+        "campos_ausentes": [],
+        "motivo": "COMPLETO",
+        "marcador_verificado": true,
+        "marcador": "1-1"
+      },
+      {
+        "liga_codigo": "SP1",
+        "fecha": "2026-12-06",
+        "local_normalizado": "ath madrid",
+        "visitante_normalizado": "betis",
+        "metricas_requeridas": [
+          "shots"
+        ],
+        "campos_ausentes": [],
+        "motivo": "COMPLETO",
+        "marcador_verificado": true,
+        "marcador": "5-6"
+      },
+      {
         "liga_codigo": "SP1",
         "fecha": "2026-12-06",
         "local_normalizado": "osasuna",
@@ -699,6 +739,32 @@
         "motivo": "COMPLETO",
         "marcador_verificado": true,
         "marcador": "2-0"
+      },
+      {
+        "liga_codigo": "SP2",
+        "fecha": "2026-12-06",
+        "local_normalizado": "ceuta",
+        "visitante_normalizado": "albacete",
+        "metricas_requeridas": [
+          "shots"
+        ],
+        "campos_ausentes": [],
+        "motivo": "COMPLETO",
+        "marcador_verificado": true,
+        "marcador": "0-0"
+      },
+      {
+        "liga_codigo": "SP2",
+        "fecha": "2026-12-06",
+        "local_normalizado": "sp gijon",
+        "visitante_normalizado": "granada",
+        "metricas_requeridas": [
+          "shots"
+        ],
+        "campos_ausentes": [],
+        "motivo": "COMPLETO",
+        "marcador_verificado": true,
+        "marcador": "0-0"
       }
     ],
     "incompletos_por_motivo": {
@@ -707,8 +773,8 @@
       "ESTADISTICAS_INCOMPLETAS": 0
     },
     "exploracion": {
-      "objetivos_conteo": 135,
-      "completos": 135,
+      "objetivos_conteo": 146,
+      "completos": 146,
       "incompletos": 0,
       "objetivos_detalle": [
         {
@@ -2818,6 +2884,54 @@
           "marcador": "0-1"
         },
         {
+          "liga_codigo": "E0",
+          "fecha": "2026-12-06",
+          "local_normalizado": "tottenham",
+          "visitante_normalizado": "arsenal",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "1-1"
+        },
+        {
+          "liga_codigo": "F1",
+          "fecha": "2026-12-06",
+          "local_normalizado": "marseille",
+          "visitante_normalizado": "nice",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "1-0"
+        },
+        {
+          "liga_codigo": "F1",
+          "fecha": "2026-12-06",
+          "local_normalizado": "rennes",
+          "visitante_normalizado": "brest",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "4-3"
+        },
+        {
           "liga_codigo": "I1",
           "fecha": "2026-12-06",
           "local_normalizado": "genoa",
@@ -2836,6 +2950,22 @@
         {
           "liga_codigo": "I1",
           "fecha": "2026-12-06",
+          "local_normalizado": "juventus",
+          "visitante_normalizado": "udinese",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "4-0"
+        },
+        {
+          "liga_codigo": "I1",
+          "fecha": "2026-12-06",
           "local_normalizado": "lazio",
           "visitante_normalizado": "atalanta",
           "metricas_requeridas": [
@@ -2848,6 +2978,70 @@
           "motivo": "COMPLETO",
           "marcador_verificado": true,
           "marcador": "2-2"
+        },
+        {
+          "liga_codigo": "I1",
+          "fecha": "2026-12-06",
+          "local_normalizado": "milan",
+          "visitante_normalizado": "parma",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "1-0"
+        },
+        {
+          "liga_codigo": "SP1",
+          "fecha": "2026-12-06",
+          "local_normalizado": "ath bilbao",
+          "visitante_normalizado": "real madrid",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "1-1"
+        },
+        {
+          "liga_codigo": "SP1",
+          "fecha": "2026-12-06",
+          "local_normalizado": "ath madrid",
+          "visitante_normalizado": "betis",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "5-6"
+        },
+        {
+          "liga_codigo": "SP1",
+          "fecha": "2026-12-06",
+          "local_normalizado": "getafe",
+          "visitante_normalizado": "valencia",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "0-3"
         },
         {
           "liga_codigo": "SP1",
@@ -2864,11 +3058,59 @@
           "motivo": "COMPLETO",
           "marcador_verificado": true,
           "marcador": "2-0"
+        },
+        {
+          "liga_codigo": "SP2",
+          "fecha": "2026-12-06",
+          "local_normalizado": "castellon",
+          "visitante_normalizado": "almeria",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "2-0"
+        },
+        {
+          "liga_codigo": "SP2",
+          "fecha": "2026-12-06",
+          "local_normalizado": "ceuta",
+          "visitante_normalizado": "albacete",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "0-0"
+        },
+        {
+          "liga_codigo": "SP2",
+          "fecha": "2026-12-06",
+          "local_normalizado": "sp gijon",
+          "visitante_normalizado": "granada",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "0-0"
         }
       ]
     },
-    "partidos_con_faltas": 166,
-    "objetivos_faltas": 166,
+    "partidos_con_faltas": 179,
+    "objetivos_faltas": 179,
     "limites": {
       "scoreboards": 24,
       "summaries": 32
@@ -6834,6 +7076,31 @@
       }
     },
     {
+      "liga_codigo": "D1",
+      "fecha": "2026-12-06",
+      "local": "Schalke 04",
+      "visitante": "Borussia Dortmund",
+      "goles_local": 0,
+      "goles_visitante": 1,
+      "event_id": "401884711",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884711",
+      "verificado_utc": "2026-12-07T09:44:55.180839+00:00",
+      "estadisticas": {
+        "home_shots": 15,
+        "home_on_target": 3,
+        "home_corners": 2,
+        "home_yellow": 3,
+        "home_red": 0,
+        "home_fouls": 7,
+        "away_shots": 15,
+        "away_on_target": 2,
+        "away_corners": 4,
+        "away_yellow": 1,
+        "away_red": 0,
+        "away_fouls": 10
+      }
+    },
+    {
       "liga_codigo": "E0",
       "fecha": "2026-12-06",
       "local": "Newcastle United",
@@ -6884,6 +7151,31 @@
       }
     },
     {
+      "liga_codigo": "E0",
+      "fecha": "2026-12-06",
+      "local": "Tottenham Hotspur",
+      "visitante": "Arsenal",
+      "goles_local": 1,
+      "goles_visitante": 1,
+      "event_id": "401879209",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879209",
+      "verificado_utc": "2026-12-07T09:44:55.180839+00:00",
+      "estadisticas": {
+        "home_shots": 13,
+        "home_on_target": 4,
+        "home_corners": 3,
+        "home_yellow": 2,
+        "home_red": 0,
+        "home_fouls": 16,
+        "away_shots": 10,
+        "away_on_target": 4,
+        "away_corners": 3,
+        "away_yellow": 1,
+        "away_red": 0,
+        "away_fouls": 12
+      }
+    },
+    {
       "liga_codigo": "F1",
       "fecha": "2026-12-06",
       "local": "Troyes",
@@ -6906,6 +7198,56 @@
         "away_yellow": 2,
         "away_red": 0,
         "away_fouls": 15
+      }
+    },
+    {
+      "liga_codigo": "F1",
+      "fecha": "2026-12-06",
+      "local": "Stade Rennais",
+      "visitante": "Brest",
+      "goles_local": 4,
+      "goles_visitante": 3,
+      "event_id": "401876380",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/summary?event=401876380",
+      "verificado_utc": "2026-12-07T09:44:55.180839+00:00",
+      "estadisticas": {
+        "home_shots": 18,
+        "home_on_target": 8,
+        "home_corners": 4,
+        "home_yellow": 2,
+        "home_red": 0,
+        "home_fouls": 13,
+        "away_shots": 11,
+        "away_on_target": 3,
+        "away_corners": 3,
+        "away_yellow": 1,
+        "away_red": 0,
+        "away_fouls": 9
+      }
+    },
+    {
+      "liga_codigo": "F1",
+      "fecha": "2026-12-06",
+      "local": "Marseille",
+      "visitante": "Nice",
+      "goles_local": 1,
+      "goles_visitante": 0,
+      "event_id": "401876383",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/summary?event=401876383",
+      "verificado_utc": "2026-12-07T09:44:55.180839+00:00",
+      "estadisticas": {
+        "home_shots": 19,
+        "home_on_target": 5,
+        "home_corners": 4,
+        "home_yellow": 2,
+        "home_red": 0,
+        "home_fouls": 9,
+        "away_shots": 12,
+        "away_on_target": 4,
+        "away_corners": 7,
+        "away_yellow": 3,
+        "away_red": 0,
+        "away_fouls": 9
       }
     },
     {
@@ -6959,6 +7301,56 @@
       }
     },
     {
+      "liga_codigo": "I1",
+      "fecha": "2026-12-06",
+      "local": "Juventus",
+      "visitante": "Udinese",
+      "goles_local": 4,
+      "goles_visitante": 0,
+      "event_id": "401875006",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875006",
+      "verificado_utc": "2026-12-07T09:44:55.180839+00:00",
+      "estadisticas": {
+        "home_shots": 16,
+        "home_on_target": 6,
+        "home_corners": 10,
+        "home_yellow": 0,
+        "home_red": 0,
+        "home_fouls": 11,
+        "away_shots": 4,
+        "away_on_target": 0,
+        "away_corners": 0,
+        "away_yellow": 2,
+        "away_red": 0,
+        "away_fouls": 5
+      }
+    },
+    {
+      "liga_codigo": "I1",
+      "fecha": "2026-12-06",
+      "local": "AC Milan",
+      "visitante": "Parma",
+      "goles_local": 1,
+      "goles_visitante": 0,
+      "event_id": "401874995",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874995",
+      "verificado_utc": "2026-12-07T09:44:55.180839+00:00",
+      "estadisticas": {
+        "home_shots": 19,
+        "home_on_target": 4,
+        "home_corners": 11,
+        "home_yellow": 0,
+        "home_red": 0,
+        "home_fouls": 9,
+        "away_shots": 4,
+        "away_on_target": 0,
+        "away_corners": 0,
+        "away_yellow": 2,
+        "away_red": 1,
+        "away_fouls": 11
+      }
+    },
+    {
       "liga_codigo": "SP1",
       "fecha": "2026-12-06",
       "local": "Osasuna",
@@ -6984,6 +7376,81 @@
       }
     },
     {
+      "liga_codigo": "SP1",
+      "fecha": "2026-12-06",
+      "local": "Getafe",
+      "visitante": "Valencia",
+      "goles_local": 0,
+      "goles_visitante": 3,
+      "event_id": "401882782",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882782",
+      "verificado_utc": "2026-12-07T09:44:55.180839+00:00",
+      "estadisticas": {
+        "home_shots": 19,
+        "home_on_target": 4,
+        "home_corners": 6,
+        "home_yellow": 2,
+        "home_red": 1,
+        "home_fouls": 14,
+        "away_shots": 5,
+        "away_on_target": 3,
+        "away_corners": 1,
+        "away_yellow": 1,
+        "away_red": 0,
+        "away_fouls": 15
+      }
+    },
+    {
+      "liga_codigo": "SP1",
+      "fecha": "2026-12-06",
+      "local": "Atlético Madrid",
+      "visitante": "Real Betis",
+      "goles_local": 5,
+      "goles_visitante": 6,
+      "event_id": "401882784",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882784",
+      "verificado_utc": "2026-12-07T09:44:55.180839+00:00",
+      "estadisticas": {
+        "home_shots": 15,
+        "home_on_target": 7,
+        "home_corners": 8,
+        "home_yellow": 0,
+        "home_red": 0,
+        "home_fouls": 12,
+        "away_shots": 13,
+        "away_on_target": 9,
+        "away_corners": 3,
+        "away_yellow": 2,
+        "away_red": 0,
+        "away_fouls": 6
+      }
+    },
+    {
+      "liga_codigo": "SP1",
+      "fecha": "2026-12-06",
+      "local": "Athletic Club",
+      "visitante": "Real Madrid",
+      "goles_local": 1,
+      "goles_visitante": 1,
+      "event_id": "401882785",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882785",
+      "verificado_utc": "2026-12-07T09:44:55.180839+00:00",
+      "estadisticas": {
+        "home_shots": 18,
+        "home_on_target": 5,
+        "home_corners": 8,
+        "home_yellow": 6,
+        "home_red": 0,
+        "home_fouls": 27,
+        "away_shots": 9,
+        "away_on_target": 3,
+        "away_corners": 4,
+        "away_yellow": 2,
+        "away_red": 1,
+        "away_fouls": 8
+      }
+    },
+    {
       "liga_codigo": "SP2",
       "fecha": "2026-12-06",
       "local": "RC Celta Fortuna",
@@ -7006,6 +7473,106 @@
         "away_yellow": 1,
         "away_red": 0,
         "away_fouls": 14
+      }
+    },
+    {
+      "liga_codigo": "SP2",
+      "fecha": "2026-12-06",
+      "local": "Ceuta",
+      "visitante": "Albacete",
+      "goles_local": 0,
+      "goles_visitante": 0,
+      "event_id": "401882292",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401882292",
+      "verificado_utc": "2026-12-07T09:44:55.180839+00:00",
+      "estadisticas": {
+        "home_shots": 7,
+        "home_on_target": 1,
+        "home_corners": 5,
+        "home_yellow": 3,
+        "home_red": 0,
+        "home_fouls": 18,
+        "away_shots": 13,
+        "away_on_target": 7,
+        "away_corners": 2,
+        "away_yellow": 3,
+        "away_red": 0,
+        "away_fouls": 15
+      }
+    },
+    {
+      "liga_codigo": "SP2",
+      "fecha": "2026-12-06",
+      "local": "Sporting Gijón",
+      "visitante": "Granada",
+      "goles_local": 0,
+      "goles_visitante": 0,
+      "event_id": "401882290",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401882290",
+      "verificado_utc": "2026-12-07T09:44:55.180839+00:00",
+      "estadisticas": {
+        "home_shots": 19,
+        "home_on_target": 6,
+        "home_corners": 9,
+        "home_yellow": 1,
+        "home_red": 1,
+        "home_fouls": 14,
+        "away_shots": 4,
+        "away_on_target": 0,
+        "away_corners": 2,
+        "away_yellow": 4,
+        "away_red": 0,
+        "away_fouls": 16
+      }
+    },
+    {
+      "liga_codigo": "SP2",
+      "fecha": "2026-12-06",
+      "local": "Castellón",
+      "visitante": "Almería",
+      "goles_local": 2,
+      "goles_visitante": 0,
+      "event_id": "401883099",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883099",
+      "verificado_utc": "2026-12-07T09:44:55.180839+00:00",
+      "estadisticas": {
+        "home_shots": 14,
+        "home_on_target": 6,
+        "home_corners": 5,
+        "home_yellow": 5,
+        "home_red": 0,
+        "home_fouls": 20,
+        "away_shots": 3,
+        "away_on_target": 2,
+        "away_corners": 4,
+        "away_yellow": 2,
+        "away_red": 0,
+        "away_fouls": 20
+      }
+    },
+    {
+      "liga_codigo": "SP2",
+      "fecha": "2026-12-06",
+      "local": "Girona",
+      "visitante": "Real Valladolid",
+      "goles_local": 2,
+      "goles_visitante": 0,
+      "event_id": "401883097",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883097",
+      "verificado_utc": "2026-12-07T09:44:55.180839+00:00",
+      "estadisticas": {
+        "home_shots": 12,
+        "home_on_target": 2,
+        "home_corners": 8,
+        "home_yellow": 2,
+        "home_red": 0,
+        "home_fouls": 16,
+        "away_shots": 9,
+        "away_on_target": 2,
+        "away_corners": 10,
+        "away_yellow": 2,
+        "away_red": 0,
+        "away_fouls": 17
       }
     }
   ]
