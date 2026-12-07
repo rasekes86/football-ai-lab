@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 162 · **Finalizadas:** 145 · **Pendientes:** 17
+**Registradas:** 163 · **Finalizadas:** 145 · **Pendientes:** 18
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -168,6 +168,7 @@
 | Liverpool – Leeds United | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 53.3% | 2.10 | Pendiente | — |
 | FC Cologne – RB Leipzig | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 57.6% | 1.93 | Pendiente | — |
 | Cagliari – Venezia | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 63.0% | 1.88 | Pendiente | — |
+| VfB Stuttgart – 1. FC Union Berlin | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 70.9% | 1.88 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
