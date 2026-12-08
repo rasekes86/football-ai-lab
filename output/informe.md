@@ -1,6 +1,6 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-08T15:50:39.629307+00:00
+**UTC:** 2026-12-08T19:31:34.078475+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
 **Próximos partidos con pronóstico:** 107
 **Descartados por insuficiencia de datos:** 6
@@ -173,7 +173,7 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **174**; finalizadas: **150**; pendientes: **24**.
+Selecciones archivadas: **185**; finalizadas: **150**; pendientes: **35**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
 Seguimiento real del Top 3: **869** selecciones archivadas antes del partido; **549** resueltas.
