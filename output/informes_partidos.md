@@ -8,19 +8,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 48.9% | 25.1% | 26.0% | 45.6% |
+| 49.4% | 25.0% | 25.6% | 45.8% |
 
 ### Forma, descanso y estadísticas
 
 **Rayo Vallecano:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 0E · 3D; secuencia: V · D · D · V · D
-- Días desde el último partido liguero registrado: 11
-- Medias recientes: Tiros 15,4, a puerta 5,0, córners 4,6, amarillas 2,2
+- Últimos partidos: 3V · 0E · 2D; secuencia: V · V · D · D · V
+- Días desde el último partido liguero registrado: 4
+- Medias recientes: Tiros 16,6, a puerta 5,4, córners 6,0, amarillas 2,0
 
 **Athletic Club:** posición 8 · 20 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: V · D · E · V · V
-- Días desde el último partido liguero registrado: 11
-- Medias recientes: Tiros 14,4, a puerta 5,0, córners 5,0, amarillas 2,0
+- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · D · E · V
+- Días desde el último partido liguero registrado: 3
+- Medias recientes: Tiros 15,8, a puerta 5,2, córners 6,2, amarillas 3,0
 
 ### Enfrentamientos previos
 - 2026-02-28: Vallecano 1-1 Ath Bilbao
@@ -30,9 +30,9 @@
 - 2024-05-25: Vallecano 0-1 Ath Bilbao
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 19,5 tiros totales** (Tiros totales): 86.9% · cuota justa 1.15; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Más de 6,5 tiros a puerta totales** (Tiros a puerta totales): 81.2% · cuota justa 1.23; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 79.9% · cuota justa 1.25; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+1. **Más de 6,5 tiros a puerta totales** (Tiros a puerta totales): 81.6% · cuota justa 1.23; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+2. **Rayo Vallecano: menos de 2,5 goles** (Goles equipo): 79.4% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 79.4% · cuota justa 1.26; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 39.8% / 28.4% / 31.8%. No sustituye al modelo principal.
@@ -56,19 +56,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 41.0% | 23.9% | 35.2% | 59.5% |
+| 40.3% | 24.0% | 35.7% | 58.9% |
 
 ### Forma, descanso y estadísticas
 
 **Elche:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: D · E · D · D · V
-- Días desde el último partido liguero registrado: 13
-- Medias recientes: Tiros 11,8, a puerta 4,0, córners 4,8, amarillas 2,8
+- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · E · D · D
+- Días desde el último partido liguero registrado: 5
+- Medias recientes: Tiros 11,6, a puerta 3,0, córners 6,4, amarillas 2,4
 
-**Sevilla:** posición 5 · 22 puntos.
-- Últimos partidos: 2V · 2E · 1D; secuencia: V · E · E · D · V
-- Días desde el último partido liguero registrado: 12
-- Medias recientes: Tiros 15,2, a puerta 5,4, córners 4,8, amarillas 3,2
+**Sevilla:** posición 5 · 25 puntos.
+- Últimos partidos: 2V · 2E · 1D; secuencia: V · V · E · E · D
+- Días desde el último partido liguero registrado: 4
+- Medias recientes: Tiros 15,2, a puerta 5,8, córners 4,4, amarillas 3,4
 
 ### Enfrentamientos previos
 - 2026-01-19: Elche 2-2 Sevilla
@@ -77,7 +77,7 @@
 ### Tres selecciones del modelo (experimentales)
 1. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 84.1% · cuota justa 1.19; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 2. **Elche +1,5** (Hándicap 2 vías (medio gol)): 83.5% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Sevilla: menos de 2,5 goles** (Goles equipo): 81.5% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Sevilla: menos de 2,5 goles** (Goles equipo): 81.8% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 29.5% / 32.2% / 38.3%. No sustituye al modelo principal.
@@ -101,19 +101,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 43.5% | 24.1% | 32.4% | 56.6% |
+| 43.2% | 24.2% | 32.6% | 56.0% |
 
 ### Forma, descanso y estadísticas
 
 **Levante:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 2E · 3D; secuencia: D · E · E · D · D
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 14,6, a puerta 2,2, córners 4,6, amarillas 2,2
+- Últimos partidos: 0V · 2E · 3D; secuencia: D · D · E · E · D
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 16,2, a puerta 2,6, córners 5,2, amarillas 1,6
 
 **Alavés:** posición 9 · 20 puntos.
-- Últimos partidos: 2V · 2E · 1D; secuencia: V · V · E · D · E
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 12,6, a puerta 3,8, córners 4,6, amarillas 3,0
+- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · V · E · D
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 12,8, a puerta 4,0, córners 5,0, amarillas 3,4
 
 ### Enfrentamientos previos
 - 2026-02-27: Levante 2-0 Alaves
@@ -122,7 +122,7 @@
 ### Tres selecciones del modelo (experimentales)
 1. **Levante +1,5** (Hándicap 2 vías (medio gol)): 86.3% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 86.1% · cuota justa 1.16; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-3. **Alavés: menos de 2,5 goles** (Goles equipo): 85.0% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Alavés: menos de 2,5 goles** (Goles equipo): 85.3% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 47.5% / 25.9% / 26.5%. No sustituye al modelo principal.
@@ -146,19 +146,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 63.1% | 20.5% | 16.4% | 57.4% |
+| 62.9% | 20.5% | 16.6% | 57.8% |
 
 ### Forma, descanso y estadísticas
 
 **Villarreal:** posición 7 · 21 puntos.
-- Últimos partidos: 3V · 0E · 2D; secuencia: V · D · V · D · V
-- Días desde el último partido liguero registrado: 13
-- Medias recientes: Tiros 12,8, a puerta 3,6, córners 5,4, amarillas 4,0
+- Últimos partidos: 3V · 0E · 2D; secuencia: V · V · D · V · D
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 12,8, a puerta 4,4, córners 5,2, amarillas 3,6
 
 **Rayo Vallecano:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 0E · 3D; secuencia: V · D · D · V · D
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 15,4, a puerta 5,0, córners 4,6, amarillas 2,2
+- Últimos partidos: 3V · 0E · 2D; secuencia: V · V · D · D · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 16,6, a puerta 5,4, córners 6,0, amarillas 2,0
 
 ### Enfrentamientos previos
 - 2026-05-17: Vallecano 2-0 Villarreal
@@ -168,9 +168,9 @@
 - 2024-04-28: Villarreal 3-0 Vallecano
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 19,5 tiros totales** (Tiros totales): 85.7% · cuota justa 1.17; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **1X: Villarreal o empate** (Doble oportunidad): 83.6% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 82.4% · cuota justa 1.21; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+1. **Más de 19,5 tiros totales** (Tiros totales): 85.9% · cuota justa 1.16; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+2. **1X: Villarreal o empate** (Doble oportunidad): 83.4% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 82.3% · cuota justa 1.22; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 51.4% / 23.7% / 24.9%. No sustituye al modelo principal.
@@ -194,27 +194,27 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 11.5% | 16.7% | 71.8% | 81.6% |
+| 11.5% | 16.8% | 71.8% | 81.3% |
 
 ### Forma, descanso y estadísticas
 
 **Málaga:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · D · D · E
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 11,2, a puerta 4,2, córners 4,2, amarillas 2,0
+- Últimos partidos: 0V · 0E · 5D; secuencia: D · D · D · D · D
+- Días desde el último partido liguero registrado: 5
+- Medias recientes: Tiros 11,6, a puerta 3,8, córners 4,6, amarillas 2,4
 
 **Barcelona:** posición 1 · 45 puntos.
 - Últimos partidos: 5V · 0E · 0D; secuencia: V · V · V · V · V
-- Días desde el último partido liguero registrado: 10
-- Medias recientes: Tiros 19,6, a puerta 7,8, córners 5,6, amarillas 2,0
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 21,2, a puerta 7,6, córners 5,4, amarillas 1,8
 
 ### Enfrentamientos previos
 - No disponibles en el histórico consultado
 
 ### Tres selecciones del modelo (experimentales)
-1. **Málaga: menos de 2,5 goles** (Goles equipo): 86.6% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **12: gana uno de los dos** (Doble oportunidad): 83.3% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-3. **Barcelona: más de 1,5 goles** (Goles equipo): 82.2% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Málaga: menos de 2,5 goles** (Goles equipo): 86.7% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **12: gana uno de los dos** (Doble oportunidad): 83.2% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+3. **Barcelona: más de 1,5 goles** (Goles equipo): 81.9% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 9.6% / 12.7% / 77.6%. No sustituye al modelo principal.
@@ -238,19 +238,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 61.0% | 22.7% | 16.3% | 50.3% |
+| 57.7% | 22.7% | 19.6% | 56.5% |
 
 ### Forma, descanso y estadísticas
 
 **Atlético Madrid:** posición 3 · 34 puntos.
-- Últimos partidos: 3V · 0E · 2D; secuencia: D · V · V · D · V
-- Días desde el último partido liguero registrado: 11
-- Medias recientes: Tiros 12,8, a puerta 5,6, córners 4,4, amarillas 2,0
+- Últimos partidos: 2V · 0E · 3D; secuencia: D · D · V · V · D
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 13,6, a puerta 6,0, córners 5,4, amarillas 2,0
 
 **Valencia:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: E · V · D · V · D
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 8,4, a puerta 3,0, córners 4,2, amarillas 3,0
+- Últimos partidos: 3V · 1E · 1D; secuencia: V · E · V · D · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 7,6, a puerta 2,6, córners 3,2, amarillas 2,2
 
 ### Enfrentamientos previos
 - 2026-05-02: Valencia 0-2 Ath Madrid
@@ -260,9 +260,9 @@
 - 2024-01-28: Ath Madrid 2-0 Valencia
 
 ### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 86.5% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 86.4% · cuota justa 1.16; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-3. **Atlético Madrid: más de 0,5 goles** (Goles equipo): 84.4% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Atlético Madrid: más de 0,5 goles** (Goles equipo): 85.2% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Valencia +2,5** (Hándicap 2 vías (medio gol)): 83.8% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Más de 19,5 tiros totales** (Tiros totales): 82.8% · cuota justa 1.21; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 60.5% / 24.7% / 14.9%. No sustituye al modelo principal.
@@ -286,19 +286,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 52.6% | 24.8% | 22.6% | 43.9% |
+| 52.5% | 24.9% | 22.5% | 43.4% |
 
 ### Forma, descanso y estadísticas
 
 **Real Sociedad:** posición 6 · 22 puntos.
-- Últimos partidos: 1V · 0E · 4D; secuencia: D · D · D · V · D
-- Días desde el último partido liguero registrado: 11
-- Medias recientes: Tiros 18,0, a puerta 5,4, córners 7,0, amarillas 2,4
+- Últimos partidos: 1V · 0E · 4D; secuencia: D · D · D · D · V
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 17,6, a puerta 4,8, córners 6,6, amarillas 1,8
 
 **Getafe:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: E · D · D · V · D
-- Días desde el último partido liguero registrado: 13
-- Medias recientes: Tiros 9,8, a puerta 2,2, córners 3,0, amarillas 2,4
+- Últimos partidos: 1V · 1E · 3D; secuencia: D · E · D · D · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 12,2, a puerta 2,8, córners 3,4, amarillas 2,6
 
 ### Enfrentamientos previos
 - 2026-04-22: Sociedad 0-1 Getafe
@@ -308,9 +308,9 @@
 - 2024-04-21: Getafe 1-1 Sociedad
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 83.9% · cuota justa 1.19; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Real Sociedad: más de 0,5 goles** (Goles equipo): 79.5% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Getafe: menos de 1,5 goles** (Goles equipo): 79.1% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 84.0% · cuota justa 1.19; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+2. **Getafe: menos de 1,5 goles** (Goles equipo): 79.3% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Real Sociedad: más de 0,5 goles** (Goles equipo): 79.2% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 56.4% / 27.3% / 16.3%. No sustituye al modelo principal.
@@ -334,19 +334,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 73.4% | 17.6% | 8.9% | 63.6% |
+| 72.9% | 17.8% | 9.2% | 62.8% |
 
 ### Forma, descanso y estadísticas
 
 **Real Madrid:** posición 2 · 37 puntos.
-- Últimos partidos: 4V · 0E · 1D; secuencia: V · D · V · V · V
-- Días desde el último partido liguero registrado: 11
-- Medias recientes: Tiros 21,0, a puerta 8,2, córners 8,8, amarillas 1,8
+- Últimos partidos: 3V · 1E · 1D; secuencia: E · V · D · V · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 18,4, a puerta 7,4, córners 8,4, amarillas 2,2
 
 **Osasuna:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 2E · 2D; secuencia: E · V · E · D · D
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 12,4, a puerta 3,2, córners 4,2, amarillas 3,0
+- Últimos partidos: 2V · 2E · 1D; secuencia: V · E · V · E · D
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 12,6, a puerta 3,6, córners 3,6, amarillas 2,8
 
 ### Enfrentamientos previos
 - 2026-02-21: Osasuna 2-1 Real Madrid
@@ -356,9 +356,9 @@
 - 2024-03-16: Osasuna 2-4 Real Madrid
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 6,5 tiros a puerta totales** (Tiros a puerta totales): 84.4% · cuota justa 1.18; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Más de 1,5 goles** (Total goles): 83.8% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Osasuna: menos de 1,5 goles** (Goles equipo): 83.2% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Más de 6,5 tiros a puerta totales** (Tiros a puerta totales): 84.5% · cuota justa 1.18; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+2. **Más de 1,5 goles** (Total goles): 83.4% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Osasuna: menos de 1,5 goles** (Goles equipo): 83.3% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 88.2% / 5.9% / 5.9%. No sustituye al modelo principal.
@@ -382,19 +382,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 32.0% | 29.2% | 38.8% | 29.9% |
+| 33.6% | 28.9% | 37.5% | 31.3% |
 
 ### Forma, descanso y estadísticas
 
 **Espanyol:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · E · V · D
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 9,0, a puerta 2,8, córners 4,4, amarillas 2,8
+- Últimos partidos: 2V · 3E · 0D; secuencia: E · E · V · E · V
+- Días desde el último partido liguero registrado: 10
+- Medias recientes: Tiros 9,8, a puerta 3,6, córners 5,0, amarillas 2,6
 
 **Celta Vigo:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 2E · 3D; secuencia: D · D · E · D · E
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 13,0, a puerta 3,8, córners 3,6, amarillas 1,4
+- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · D · E · D
+- Días desde el último partido liguero registrado: 9
+- Medias recientes: Tiros 12,2, a puerta 4,0, córners 3,6, amarillas 2,0
 
 ### Enfrentamientos previos
 - 2026-02-14: Espanol 2-2 Celta
@@ -403,9 +403,9 @@
 - 2024-11-30: Espanol 3-1 Celta
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 0,5 goles** (Total goles): 85.2% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 84.6% · cuota justa 1.18; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-3. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 84.5% · cuota justa 1.18; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+1. **Menos de 3,5 goles** (Total goles): 86.4% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 85.1% · cuota justa 1.17; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 84.6% · cuota justa 1.18; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 38.8% / 28.0% / 33.2%. No sustituye al modelo principal.
@@ -429,19 +429,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 36.1% | 26.2% | 37.7% | 44.1% |
+| 35.4% | 25.9% | 38.7% | 45.4% |
 
 ### Forma, descanso y estadísticas
 
 **Valencia:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: E · V · D · V · D
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 8,4, a puerta 3,0, córners 4,2, amarillas 3,0
+- Últimos partidos: 3V · 1E · 1D; secuencia: V · E · V · D · V
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 7,6, a puerta 2,6, córners 3,2, amarillas 2,2
 
 **Espanyol:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · E · V · D
-- Días desde el último partido liguero registrado: 19
-- Medias recientes: Tiros 9,0, a puerta 2,8, córners 4,4, amarillas 2,8
+- Últimos partidos: 2V · 3E · 0D; secuencia: E · E · V · E · V
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 9,8, a puerta 3,6, córners 5,0, amarillas 2,6
 
 ### Enfrentamientos previos
 - 2026-01-24: Valencia 3-2 Espanol
@@ -450,9 +450,9 @@
 - 2024-12-18: Espanol 1-1 Valencia
 
 ### Tres selecciones del modelo (experimentales)
-1. **Espanyol: menos de 2,5 goles** (Goles equipo): 85.0% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 84.7% · cuota justa 1.18; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-3. **Más de 19,5 tiros totales** (Tiros totales): 84.6% · cuota justa 1.18; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+1. **Más de 19,5 tiros totales** (Tiros totales): 85.3% · cuota justa 1.17; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+2. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 85.3% · cuota justa 1.17; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+3. **Espanyol: menos de 2,5 goles** (Goles equipo): 83.6% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 32.0% / 33.6% / 34.4%. No sustituye al modelo principal.
@@ -476,19 +476,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 36.2% | 25.4% | 38.4% | 49.8% |
+| 36.2% | 25.5% | 38.4% | 49.2% |
 
 ### Forma, descanso y estadísticas
 
 **Osasuna:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 2E · 2D; secuencia: E · V · E · D · D
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 12,4, a puerta 3,2, córners 4,2, amarillas 3,0
+- Últimos partidos: 2V · 2E · 1D; secuencia: V · E · V · E · D
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 12,6, a puerta 3,6, córners 3,6, amarillas 2,8
 
 **Villarreal:** posición 7 · 21 puntos.
-- Últimos partidos: 3V · 0E · 2D; secuencia: V · D · V · D · V
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 12,8, a puerta 3,6, córners 5,4, amarillas 4,0
+- Últimos partidos: 3V · 0E · 2D; secuencia: V · V · D · V · D
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 12,8, a puerta 4,4, córners 5,2, amarillas 3,6
 
 ### Enfrentamientos previos
 - 2026-01-31: Osasuna 2-2 Villarreal
@@ -498,9 +498,9 @@
 - 2024-05-25: Osasuna 1-1 Villarreal
 
 ### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 86.8% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Villarreal: menos de 2,5 goles** (Goles equipo): 85.7% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 84.4% · cuota justa 1.19; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+1. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 86.6% · cuota justa 1.15; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+2. **Villarreal: menos de 2,5 goles** (Goles equipo): 85.9% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Osasuna: menos de 2,5 goles** (Goles equipo): 84.6% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 34.3% / 28.1% / 37.6%. No sustituye al modelo principal.
@@ -524,19 +524,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 73.9% | 16.6% | 9.5% | 76.1% |
+| 74.9% | 16.1% | 9.0% | 78.1% |
 
 ### Forma, descanso y estadísticas
 
 **Barcelona:** posición 1 · 45 puntos.
 - Últimos partidos: 5V · 0E · 0D; secuencia: V · V · V · V · V
-- Días desde el último partido liguero registrado: 17
-- Medias recientes: Tiros 19,6, a puerta 7,8, córners 5,6, amarillas 2,0
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 21,2, a puerta 7,6, córners 5,4, amarillas 1,8
 
 **Real Sociedad:** posición 6 · 22 puntos.
-- Últimos partidos: 1V · 0E · 4D; secuencia: D · D · D · V · D
-- Días desde el último partido liguero registrado: 17
-- Medias recientes: Tiros 18,0, a puerta 5,4, córners 7,0, amarillas 2,4
+- Últimos partidos: 1V · 0E · 4D; secuencia: D · D · D · D · V
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 17,6, a puerta 4,8, córners 6,6, amarillas 1,8
 
 ### Enfrentamientos previos
 - 2026-01-18: Sociedad 2-1 Barcelona
@@ -547,8 +547,8 @@
 
 ### Tres selecciones del modelo (experimentales)
 1. **Más de 6,5 tiros a puerta totales** (Tiros a puerta totales): 86.6% · cuota justa 1.16; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **12: gana uno de los dos** (Doble oportunidad): 83.4% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-3. **Más de 21,5 tiros totales** (Tiros totales): 83.1% · cuota justa 1.20; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+2. **12: gana uno de los dos** (Doble oportunidad): 83.9% · cuota justa 1.19; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+3. **Barcelona: más de 1,5 goles** (Goles equipo): 81.5% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 77.0% / 9.9% / 13.1%. No sustituye al modelo principal.
@@ -572,27 +572,27 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 54.4% | 26.1% | 19.4% | 35.7% |
+| 59.2% | 23.7% | 17.0% | 42.8% |
 
 ### Forma, descanso y estadísticas
 
 **Rayo Vallecano:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 0E · 3D; secuencia: V · D · D · V · D
-- Días desde el último partido liguero registrado: 22
-- Medias recientes: Tiros 15,4, a puerta 5,0, córners 4,6, amarillas 2,2
+- Últimos partidos: 3V · 0E · 2D; secuencia: V · V · D · D · V
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 16,6, a puerta 5,4, córners 6,0, amarillas 2,0
 
 **Málaga:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · D · D · E
-- Días desde el último partido liguero registrado: 22
-- Medias recientes: Tiros 11,2, a puerta 4,2, córners 4,2, amarillas 2,0
+- Últimos partidos: 0V · 0E · 5D; secuencia: D · D · D · D · D
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 11,6, a puerta 3,8, córners 4,6, amarillas 2,4
 
 ### Enfrentamientos previos
 - No disponibles en el histórico consultado
 
 ### Tres selecciones del modelo (experimentales)
-1. **Málaga: menos de 1,5 goles** (Goles equipo): 84.7% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 83.4% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Rayo Vallecano: menos de 2,5 goles** (Goles equipo): 82.5% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Málaga +2,5** (Hándicap 2 vías (medio gol)): 84.5% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Málaga: menos de 1,5 goles** (Goles equipo): 84.4% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Rayo Vallecano: más de 0,5 goles** (Goles equipo): 81.6% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 59.0% / 24.8% / 16.2%. No sustituye al modelo principal.
@@ -616,19 +616,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 30.8% | 24.6% | 44.6% | 54.0% |
+| 31.1% | 24.7% | 44.3% | 53.4% |
 
 ### Forma, descanso y estadísticas
 
 **Celta Vigo:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 2E · 3D; secuencia: D · D · E · D · E
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 13,0, a puerta 3,8, córners 3,6, amarillas 1,4
+- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · D · E · D
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 12,2, a puerta 4,0, córners 3,6, amarillas 2,0
 
 **Atlético Madrid:** posición 3 · 34 puntos.
-- Últimos partidos: 3V · 0E · 2D; secuencia: D · V · V · D · V
-- Días desde el último partido liguero registrado: 18
-- Medias recientes: Tiros 12,8, a puerta 5,6, córners 4,4, amarillas 2,0
+- Últimos partidos: 2V · 0E · 3D; secuencia: D · D · V · V · D
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 13,6, a puerta 6,0, córners 5,4, amarillas 2,0
 
 ### Enfrentamientos previos
 - 2026-05-09: Ath Madrid 0-1 Celta
@@ -638,9 +638,9 @@
 - 2024-05-12: Ath Madrid 1-0 Celta
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 86.4% · cuota justa 1.16; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Atlético Madrid +1,5** (Hándicap 2 vías (medio gol)): 86.0% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Celta Vigo: menos de 2,5 goles** (Goles equipo): 85.6% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 86.5% · cuota justa 1.16; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+2. **Atlético Madrid +1,5** (Hándicap 2 vías (medio gol)): 86.1% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Celta Vigo: menos de 2,5 goles** (Goles equipo): 85.9% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 25.2% / 26.0% / 48.8%. No sustituye al modelo principal.
@@ -664,28 +664,28 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 47.6% | 24.4% | 28.0% | 53.3% |
+| 48.7% | 24.4% | 27.0% | 52.6% |
 
 ### Forma, descanso y estadísticas
 
 **Alavés:** posición 9 · 20 puntos.
-- Últimos partidos: 2V · 2E · 1D; secuencia: V · V · E · D · E
-- Días desde el último partido liguero registrado: 22
-- Medias recientes: Tiros 12,6, a puerta 3,8, córners 4,6, amarillas 3,0
+- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · V · E · D
+- Días desde el último partido liguero registrado: 16
+- Medias recientes: Tiros 12,8, a puerta 4,0, córners 5,0, amarillas 3,4
 
 **Elche:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: D · E · D · D · V
-- Días desde el último partido liguero registrado: 22
-- Medias recientes: Tiros 11,8, a puerta 4,0, córners 4,8, amarillas 2,8
+- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · E · D · D
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 11,6, a puerta 3,0, córners 6,4, amarillas 2,4
 
 ### Enfrentamientos previos
 - 2026-05-09: Elche 1-1 Alaves
 - 2025-10-05: Alaves 3-1 Elche
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 85.6% · cuota justa 1.17; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Menos de 4,5 goles** (Total goles): 84.6% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 84.3% · cuota justa 1.19; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+1. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 86.2% · cuota justa 1.16; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+2. **Menos de 4,5 goles** (Total goles): 85.1% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 83.8% · cuota justa 1.19; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 43.4% / 29.9% / 26.7%. No sustituye al modelo principal.
@@ -709,31 +709,79 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 43.2% | 28.9% | 27.9% | 30.2% |
+| 41.0% | 29.0% | 30.1% | 31.0% |
 
 ### Forma, descanso y estadísticas
 
 **Getafe:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: E · D · D · V · D
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 9,8, a puerta 2,2, córners 3,0, amarillas 2,4
+- Últimos partidos: 1V · 1E · 3D; secuencia: D · E · D · D · V
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 12,2, a puerta 2,8, córners 3,4, amarillas 2,6
 
 **Levante:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 2E · 3D; secuencia: D · E · E · D · D
-- Días desde el último partido liguero registrado: 23
-- Medias recientes: Tiros 14,6, a puerta 2,2, córners 4,6, amarillas 2,2
+- Últimos partidos: 0V · 2E · 3D; secuencia: D · D · E · E · D
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 16,2, a puerta 2,6, córners 5,2, amarillas 1,6
 
 ### Enfrentamientos previos
 - 2026-04-13: Levante 1-0 Getafe
 - 2025-09-27: Getafe 1-1 Levante
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 0,5 goles** (Total goles): 85.4% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 83.8% · cuota justa 1.19; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-3. **Levante +1,5** (Hándicap 2 vías (medio gol)): 82.3% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Menos de 3,5 goles** (Total goles): 86.6% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Levante +1,5** (Hándicap 2 vías (medio gol)): 84.1% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 83.7% · cuota justa 1.20; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 31.3% / 34.5% / 34.1%. No sustituye al modelo principal.
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Athletic Club – Real Betis
+
+**LaLiga · 2026-12-21T20:00:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 35.9% | 25.8% | 38.3% | 47.1% |
+
+### Forma, descanso y estadísticas
+
+**Athletic Club:** posición 8 · 20 puntos.
+- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · D · E · V
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 15,8, a puerta 5,2, córners 6,2, amarillas 3,0
+
+**Real Betis:** posición 4 · 30 puntos.
+- Últimos partidos: 3V · 1E · 1D; secuencia: V · D · E · V · V
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 15,0, a puerta 6,4, córners 6,4, amarillas 2,4
+
+### Enfrentamientos previos
+- 2026-03-22: Ath Bilbao 2-1 Betis
+- 2025-08-31: Betis 1-2 Ath Bilbao
+- 2025-02-02: Betis 2-2 Ath Bilbao
+- 2024-11-03: Ath Bilbao 1-1 Betis
+- 2024-02-25: Betis 3-1 Ath Bilbao
+
+### Tres selecciones del modelo (experimentales)
+1. **Real Betis: menos de 2,5 goles** (Goles equipo): 86.3% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Athletic Club: menos de 2,5 goles** (Goles equipo): 86.1% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Más de 19,5 tiros totales** (Tiros totales): 84.0% · cuota justa 1.19; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -754,19 +802,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 53.1% | 24.1% | 22.8% | 45.7% |
+| 53.5% | 24.9% | 21.6% | 42.0% |
 
 ### Forma, descanso y estadísticas
 
 **Castellón:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 3V · 2E · 0D; secuencia: E · V · V · E · V
-- Días desde el último partido liguero registrado: 10
-- Medias recientes: Tiros 12,0, a puerta 3,4, córners 4,8, amarillas 2,8
+- Últimos partidos: 3V · 2E · 0D; secuencia: V · E · V · V · E
+- Días desde el último partido liguero registrado: 3
+- Medias recientes: Tiros 12,0, a puerta 3,4, córners 5,4, amarillas 3,6
 
 **Eibar:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 2E · 2D; secuencia: V · D · E · E · D
-- Días desde el último partido liguero registrado: 11
-- Medias recientes: Tiros 16,6, a puerta 5,2, córners 3,6, amarillas 2,2
+- Últimos partidos: 1V · 3E · 1D; secuencia: E · V · D · E · E
+- Días desde el último partido liguero registrado: 4
+- Medias recientes: Tiros 15,2, a puerta 4,8, córners 3,8, amarillas 2,0
 
 ### Enfrentamientos previos
 - 2026-05-31: Castellon 2-1 Eibar
@@ -775,13 +823,13 @@
 - 2024-08-17: Eibar 1-0 Castellon
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 19,5 tiros totales** (Tiros totales): 83.7% · cuota justa 1.20; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Castellón: más de 0,5 goles** (Goles equipo): 79.9% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Eibar: menos de 1,5 goles** (Goles equipo): 77.4% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Eibar: menos de 1,5 goles** (Goles equipo): 80.3% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Castellón: menos de 2,5 goles** (Goles equipo): 79.7% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 3,5 goles** (Total goles): 78.7% · cuota justa 1.27; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 59.3% / 20.6% / 20.1%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-07T20:29:37+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-08T15:18:21+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -801,31 +849,31 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 36.1% | 28.2% | 35.7% | 32.4% |
+| 35.1% | 29.2% | 35.8% | 29.8% |
 
 ### Forma, descanso y estadísticas
 
 **FC Andorra:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · D · E · D
-- Días desde el último partido liguero registrado: 11
-- Medias recientes: Tiros 16,0, a puerta 6,2, córners 5,6, amarillas 3,4
+- Últimos partidos: 1V · 1E · 3D; secuencia: V · D · D · D · E
+- Días desde el último partido liguero registrado: 4
+- Medias recientes: Tiros 15,6, a puerta 5,6, córners 5,6, amarillas 3,4
 
 **Mallorca:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 4E · 0D; secuencia: E · E · E · V · E
-- Días desde el último partido liguero registrado: 10
-- Medias recientes: Tiros 13,0, a puerta 3,6, córners 5,8, amarillas 3,0
+- Últimos partidos: 2V · 3E · 0D; secuencia: V · E · E · E · V
+- Días desde el último partido liguero registrado: 3
+- Medias recientes: Tiros 14,0, a puerta 3,4, córners 6,4, amarillas 2,4
 
 ### Enfrentamientos previos
 - No disponibles en el histórico consultado
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 0,5 goles** (Total goles): 86.5% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Mallorca +1,5** (Hándicap 2 vías (medio gol)): 85.9% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Mallorca: menos de 1,5 goles** (Goles equipo): 74.8% · cuota justa 1.34; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Más de 0,5 goles** (Total goles): 85.1% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Mallorca: menos de 1,5 goles** (Goles equipo): 75.9% · cuota justa 1.32; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **FC Andorra: menos de 1,5 goles** (Goles equipo): 74.7% · cuota justa 1.34; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 47.9% / 22.4% / 29.7%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-07T20:29:37+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-08T14:52:58+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -845,19 +893,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 60.2% | 22.3% | 17.4% | 46.7% |
+| 60.1% | 22.7% | 17.3% | 46.7% |
 
 ### Forma, descanso y estadísticas
 
 **Granada:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 4V · 1E · 0D; secuencia: V · E · V · V · V
-- Días desde el último partido liguero registrado: 10
-- Medias recientes: Tiros 11,8, a puerta 4,2, córners 1,8, amarillas 2,8
+- Últimos partidos: 3V · 2E · 0D; secuencia: E · V · E · V · V
+- Días desde el último partido liguero registrado: 3
+- Medias recientes: Tiros 10,6, a puerta 2,8, córners 1,6, amarillas 3,4
 
 **Tenerife:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 3E · 1D; secuencia: D · E · V · E · E
-- Días desde el último partido liguero registrado: 11
-- Medias recientes: Tiros 9,6, a puerta 3,2, córners 5,6, amarillas 2,8
+- Últimos partidos: 1V · 3E · 1D; secuencia: E · D · E · V · E
+- Días desde el último partido liguero registrado: 4
+- Medias recientes: Tiros 10,0, a puerta 3,4, córners 5,6, amarillas 3,2
 
 ### Enfrentamientos previos
 - 2025-03-28: Tenerife 2-1 Granada
@@ -890,19 +938,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 58.3% | 22.9% | 18.8% | 49.6% |
+| 57.9% | 23.2% | 18.9% | 49.6% |
 
 ### Forma, descanso y estadísticas
 
 **Almería:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 4V · 1E · 0D; secuencia: V · V · V · V · E
-- Días desde el último partido liguero registrado: 12
-- Medias recientes: Tiros 10,6, a puerta 3,8, córners 2,0, amarillas 2,4
+- Últimos partidos: 4V · 0E · 1D; secuencia: D · V · V · V · V
+- Días desde el último partido liguero registrado: 5
+- Medias recientes: Tiros 8,6, a puerta 3,6, córners 2,2, amarillas 2,2
 
 **Albacete:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 4V · 0E · 1D; secuencia: V · D · V · V · V
-- Días desde el último partido liguero registrado: 13
-- Medias recientes: Tiros 13,4, a puerta 4,4, córners 6,4, amarillas 2,4
+- Últimos partidos: 3V · 1E · 1D; secuencia: E · V · D · V · V
+- Días desde el último partido liguero registrado: 5
+- Medias recientes: Tiros 15,0, a puerta 5,4, córners 5,4, amarillas 2,8
 
 ### Enfrentamientos previos
 - 2026-02-27: Albacete 1-1 Almeria
@@ -937,28 +985,28 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 51.3% | 24.2% | 24.5% | 47.5% |
+| 50.8% | 24.5% | 24.7% | 47.5% |
 
 ### Forma, descanso y estadísticas
 
 **Leganés:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: E · V · V · D · D
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 12,8, a puerta 5,8, córners 4,6, amarillas 4,0
+- Últimos partidos: 2V · 1E · 2D; secuencia: D · E · V · V · D
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 9,8, a puerta 3,8, córners 4,6, amarillas 4,0
 
 **Ceuta:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 0E · 5D; secuencia: D · D · D · D · D
-- Días desde el último partido liguero registrado: 13
-- Medias recientes: Tiros 13,4, a puerta 4,2, córners 6,2, amarillas 3,8
+- Últimos partidos: 0V · 1E · 4D; secuencia: E · D · D · D · D
+- Días desde el último partido liguero registrado: 6
+- Medias recientes: Tiros 12,0, a puerta 3,4, córners 6,0, amarillas 3,2
 
 ### Enfrentamientos previos
 - 2026-03-21: Leganes 5-2 Ceuta
 - 2025-11-16: Ceuta 1-2 Leganes
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 19,5 tiros totales** (Tiros totales): 83.9% · cuota justa 1.19; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Leganés: más de 0,5 goles** (Goles equipo): 79.7% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **12: gana uno de los dos** (Doble oportunidad): 75.8% · cuota justa 1.32; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+1. **Leganés: más de 0,5 goles** (Goles equipo): 79.8% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **12: gana uno de los dos** (Doble oportunidad): 75.5% · cuota justa 1.32; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+3. **Ceuta: menos de 1,5 goles** (Goles equipo): 74.5% · cuota justa 1.34; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 52.8% / 26.4% / 20.8%. No sustituye al modelo principal.
@@ -982,19 +1030,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 34.7% | 28.7% | 36.6% | 30.5% |
+| 34.4% | 29.0% | 36.6% | 30.5% |
 
 ### Forma, descanso y estadísticas
 
 **Cádiz:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: D · V · E · D · D
-- Días desde el último partido liguero registrado: 13
-- Medias recientes: Tiros 11,8, a puerta 3,8, córners 2,8, amarillas 2,6
+- Últimos partidos: 1V · 1E · 3D; secuencia: D · D · V · E · D
+- Días desde el último partido liguero registrado: 5
+- Medias recientes: Tiros 12,4, a puerta 4,2, córners 3,0, amarillas 2,8
 
 **CD Sabadell:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 3E · 2D; secuencia: E · E · D · E · D
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 14,8, a puerta 3,4, córners 6,4, amarillas 2,6
+- Últimos partidos: 0V · 4E · 1D; secuencia: E · E · E · D · E
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 12,6, a puerta 2,8, córners 7,2, amarillas 2,0
 
 ### Enfrentamientos previos
 - No disponibles en el histórico consultado
@@ -1026,27 +1074,27 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 52.2% | 24.6% | 23.2% | 46.4% |
+| 51.5% | 24.9% | 23.6% | 46.4% |
 
 ### Forma, descanso y estadísticas
 
 **Real Oviedo:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: E · D · D · V · D
-- Días desde el último partido liguero registrado: 12
-- Medias recientes: Tiros 13,0, a puerta 4,6, córners 4,6, amarillas 3,4
+- Últimos partidos: 1V · 1E · 3D; secuencia: D · E · D · D · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 10,4, a puerta 3,6, córners 4,8, amarillas 3,8
 
 **Real Sociedad II:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 2E · 2D; secuencia: D · D · E · E · V
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 14,0, a puerta 3,8, córners 4,6, amarillas 3,6
+- Últimos partidos: 1V · 2E · 2D; secuencia: V · D · D · E · E
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 14,2, a puerta 3,6, córners 5,0, amarillas 3,2
 
 ### Enfrentamientos previos
 - No disponibles en el histórico consultado
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 21,5 tiros totales** (Tiros totales): 82.8% · cuota justa 1.21; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Real Oviedo: menos de 2,5 goles** (Goles equipo): 80.2% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **1X: Real Oviedo o empate** (Doble oportunidad): 76.8% · cuota justa 1.30; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+1. **Real Oviedo: menos de 2,5 goles** (Goles equipo): 80.2% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **1X: Real Oviedo o empate** (Doble oportunidad): 76.4% · cuota justa 1.31; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+3. **Menos de 3,5 goles** (Total goles): 75.1% · cuota justa 1.33; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 57.0% / 24.7% / 18.3%. No sustituye al modelo principal.
@@ -1070,19 +1118,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 59.9% | 22.3% | 17.8% | 48.5% |
+| 59.7% | 22.7% | 17.7% | 48.5% |
 
 ### Forma, descanso y estadísticas
 
 **Las Palmas:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · D · V · V
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 12,0, a puerta 5,8, córners 4,8, amarillas 2,6
+- Últimos partidos: 3V · 0E · 2D; secuencia: D · V · V · D · V
+- Días desde el último partido liguero registrado: 5
+- Medias recientes: Tiros 12,4, a puerta 5,8, córners 4,6, amarillas 2,8
 
 **RC Celta Fortuna:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 3E · 2D; secuencia: E · E · D · D · E
-- Días desde el último partido liguero registrado: 12
-- Medias recientes: Tiros 13,6, a puerta 5,4, córners 4,6, amarillas 3,2
+- Últimos partidos: 0V · 2E · 3D; secuencia: D · E · E · D · D
+- Días desde el último partido liguero registrado: 6
+- Medias recientes: Tiros 11,2, a puerta 4,2, córners 4,2, amarillas 3,0
 
 ### Enfrentamientos previos
 - No disponibles en el histórico consultado
@@ -1114,19 +1162,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 51.1% | 24.2% | 24.7% | 48.3% |
+| 50.9% | 24.5% | 24.6% | 48.3% |
 
 ### Forma, descanso y estadísticas
 
 **Eibar:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 2E · 2D; secuencia: V · D · E · E · D
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 16,6, a puerta 5,2, córners 3,6, amarillas 2,2
+- Últimos partidos: 1V · 3E · 1D; secuencia: E · V · D · E · E
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 15,2, a puerta 4,8, córners 3,8, amarillas 2,0
 
 **Sporting Gijón:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: D · D · E · D · V
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 14,8, a puerta 5,0, córners 5,0, amarillas 4,0
+- Últimos partidos: 0V · 2E · 3D; secuencia: E · D · D · E · D
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 14,6, a puerta 4,6, córners 6,2, amarillas 3,8
 
 ### Enfrentamientos previos
 - 2026-02-01: Eibar 1-0 Sp Gijon
@@ -1136,9 +1184,9 @@
 - 2024-05-26: Sp Gijon 1-0 Eibar
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 19,5 tiros totales** (Tiros totales): 81.7% · cuota justa 1.22; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Eibar: más de 0,5 goles** (Goles equipo): 79.4% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **12: gana uno de los dos** (Doble oportunidad): 75.8% · cuota justa 1.32; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+1. **Eibar: más de 0,5 goles** (Goles equipo): 79.5% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **12: gana uno de los dos** (Doble oportunidad): 75.4% · cuota justa 1.32; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+3. **Menos de 3,5 goles** (Total goles): 73.5% · cuota justa 1.36; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 57.3% / 23.7% / 19.0%. No sustituye al modelo principal.
@@ -1162,19 +1210,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 45.0% | 25.1% | 29.9% | 46.8% |
+| 44.7% | 25.4% | 30.0% | 46.8% |
 
 ### Forma, descanso y estadísticas
 
 **Granada:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 4V · 1E · 0D; secuencia: V · E · V · V · V
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 11,8, a puerta 4,2, córners 1,8, amarillas 2,8
+- Últimos partidos: 3V · 2E · 0D; secuencia: E · V · E · V · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 10,6, a puerta 2,8, córners 1,6, amarillas 3,4
 
 **Girona:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 0E · 3D; secuencia: D · V · V · D · D
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 13,0, a puerta 3,4, córners 3,8, amarillas 2,6
+- Últimos partidos: 3V · 0E · 2D; secuencia: V · D · V · V · D
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 13,8, a puerta 3,2, córners 5,2, amarillas 3,0
 
 ### Enfrentamientos previos
 - No disponibles en el histórico consultado
@@ -1206,19 +1254,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 31.5% | 25.8% | 42.7% | 43.0% |
+| 32.2% | 25.7% | 42.1% | 45.5% |
 
 ### Forma, descanso y estadísticas
 
 **Córdoba:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 3V · 2E · 0D; secuencia: V · V · E · V · E
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 14,6, a puerta 6,6, córners 7,0, amarillas 3,8
+- Últimos partidos: 4V · 1E · 0D; secuencia: V · V · V · E · V
+- Días desde el último partido liguero registrado: 6
+- Medias recientes: Tiros 16,2, a puerta 7,0, córners 6,2, amarillas 3,0
 
 **Castellón:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 3V · 2E · 0D; secuencia: E · V · V · E · V
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 12,0, a puerta 3,4, córners 4,8, amarillas 2,8
+- Últimos partidos: 3V · 2E · 0D; secuencia: V · E · V · V · E
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 12,0, a puerta 3,4, córners 5,4, amarillas 3,6
 
 ### Enfrentamientos previos
 - 2026-05-02: Castellon 1-2 Cordoba
@@ -1227,9 +1275,9 @@
 - 2024-11-10: Cordoba 2-2 Castellon
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 19,5 tiros totales** (Tiros totales): 86.8% · cuota justa 1.15; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Castellón: menos de 2,5 goles** (Goles equipo): 84.9% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Córdoba +1,5** (Hándicap 2 vías (medio gol)): 80.1% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Castellón: menos de 2,5 goles** (Goles equipo): 84.1% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Córdoba +1,5** (Hándicap 2 vías (medio gol)): 80.2% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 3,5 goles** (Total goles): 75.8% · cuota justa 1.32; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 40.9% / 24.7% / 34.3%. No sustituye al modelo principal.
@@ -1253,25 +1301,25 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 46.4% | 25.9% | 27.7% | 39.4% |
+| 46.4% | 26.2% | 27.4% | 39.4% |
 
 ### Forma, descanso y estadísticas
 
 **Mallorca:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 4E · 0D; secuencia: E · E · E · V · E
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 13,0, a puerta 3,6, córners 5,8, amarillas 3,0
+- Últimos partidos: 2V · 3E · 0D; secuencia: V · E · E · E · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 14,0, a puerta 3,4, córners 6,4, amarillas 2,4
 
 **Burgos:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: D · V · D · V · E
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 14,6, a puerta 4,0, córners 6,0, amarillas 2,8
+- Últimos partidos: 3V · 0E · 2D; secuencia: V · D · V · D · V
+- Días desde el último partido liguero registrado: 6
+- Medias recientes: Tiros 16,6, a puerta 4,6, córners 7,0, amarillas 2,6
 
 ### Enfrentamientos previos
 - No disponibles en el histórico consultado
 
 ### Tres selecciones del modelo (experimentales)
-1. **Mallorca: menos de 2,5 goles** (Goles equipo): 83.8% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Mallorca: menos de 2,5 goles** (Goles equipo): 83.7% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Menos de 3,5 goles** (Total goles): 80.7% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **Burgos: menos de 1,5 goles** (Goles equipo): 78.0% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
@@ -1297,19 +1345,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 53.5% | 23.7% | 22.8% | 47.1% |
+| 53.1% | 24.0% | 22.9% | 47.1% |
 
 ### Forma, descanso y estadísticas
 
 **Real Valladolid:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 3V · 1E · 1D; secuencia: V · E · D · V · V
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 14,0, a puerta 6,6, córners 6,0, amarillas 2,8
+- Últimos partidos: 2V · 1E · 2D; secuencia: D · V · E · D · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 12,4, a puerta 5,0, córners 6,8, amarillas 3,0
 
 **Tenerife:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 3E · 1D; secuencia: D · E · V · E · E
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 9,6, a puerta 3,2, córners 5,6, amarillas 2,8
+- Últimos partidos: 1V · 3E · 1D; secuencia: E · D · E · V · E
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 10,0, a puerta 3,4, córners 5,6, amarillas 3,2
 
 ### Enfrentamientos previos
 - 2024-06-02: Tenerife 2-1 Valladolid
@@ -1318,7 +1366,7 @@
 ### Tres selecciones del modelo (experimentales)
 1. **Tenerife +2,5** (Hándicap 2 vías (medio gol)): 86.8% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Real Valladolid: más de 0,5 goles** (Goles equipo): 81.0% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 19,5 tiros totales** (Tiros totales): 77.6% · cuota justa 1.29; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+3. **Tenerife: menos de 1,5 goles** (Goles equipo): 77.4% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 61.7% / 23.5% / 14.7%. No sustituye al modelo principal.
@@ -1342,28 +1390,28 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 39.5% | 23.4% | 37.0% | 59.1% |
+| 39.0% | 23.7% | 37.2% | 59.2% |
 
 ### Forma, descanso y estadísticas
 
 **Eldense:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 0E · 3D; secuencia: V · D · V · D · D
-- Días desde el último partido liguero registrado: 16
-- Medias recientes: Tiros 13,6, a puerta 5,4, córners 3,2, amarillas 3,8
+- Últimos partidos: 2V · 1E · 2D; secuencia: E · V · D · V · D
+- Días desde el último partido liguero registrado: 9
+- Medias recientes: Tiros 13,4, a puerta 4,6, córners 3,4, amarillas 4,0
 
 **FC Andorra:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · D · E · D
-- Días desde el último partido liguero registrado: 16
-- Medias recientes: Tiros 16,0, a puerta 6,2, córners 5,6, amarillas 3,4
+- Últimos partidos: 1V · 1E · 3D; secuencia: V · D · D · D · E
+- Días desde el último partido liguero registrado: 9
+- Medias recientes: Tiros 15,6, a puerta 5,6, córners 5,6, amarillas 3,4
 
 ### Enfrentamientos previos
 - 2024-04-06: Eldense 0-2 Andorra
 - 2023-11-12: Andorra 1-3 Eldense
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 19,5 tiros totales** (Tiros totales): 84.4% · cuota justa 1.19; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **FC Andorra +1,5** (Hándicap 2 vías (medio gol)): 82.8% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Eldense: menos de 2,5 goles** (Goles equipo): 81.1% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **FC Andorra +1,5** (Hándicap 2 vías (medio gol)): 82.7% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Más de 1,5 goles** (Total goles): 81.1% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Eldense: menos de 2,5 goles** (Goles equipo): 81.0% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 50.3% / 27.5% / 22.2%. No sustituye al modelo principal.
@@ -1387,27 +1435,27 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 43.3% | 25.2% | 31.5% | 45.1% |
+| 44.4% | 25.7% | 29.9% | 43.1% |
 
 ### Forma, descanso y estadísticas
 
 **CD Sabadell:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 3E · 2D; secuencia: E · E · D · E · D
-- Días desde el último partido liguero registrado: 22
-- Medias recientes: Tiros 14,8, a puerta 3,4, córners 6,4, amarillas 2,6
+- Últimos partidos: 0V · 4E · 1D; secuencia: E · E · E · D · E
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 12,6, a puerta 2,8, córners 7,2, amarillas 2,0
 
 **Las Palmas:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · D · V · V
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 12,0, a puerta 5,8, córners 4,8, amarillas 2,6
+- Últimos partidos: 3V · 0E · 2D; secuencia: D · V · V · D · V
+- Días desde el último partido liguero registrado: 12
+- Medias recientes: Tiros 12,4, a puerta 5,8, córners 4,6, amarillas 2,8
 
 ### Enfrentamientos previos
 - No disponibles en el histórico consultado
 
 ### Tres selecciones del modelo (experimentales)
-1. **CD Sabadell: menos de 2,5 goles** (Goles equipo): 82.6% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Las Palmas +1,5** (Hándicap 2 vías (medio gol)): 77.7% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 3,5 goles** (Total goles): 76.2% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **CD Sabadell: menos de 2,5 goles** (Goles equipo): 82.8% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 3,5 goles** (Total goles): 77.8% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Las Palmas +1,5** (Hándicap 2 vías (medio gol)): 77.0% · cuota justa 1.30; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 35.5% / 29.7% / 34.7%. No sustituye al modelo principal.
@@ -1431,28 +1479,28 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 31.1% | 26.5% | 42.4% | 39.8% |
+| 29.5% | 27.1% | 43.3% | 37.9% |
 
 ### Forma, descanso y estadísticas
 
 **Ceuta:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 0E · 5D; secuencia: D · D · D · D · D
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 13,4, a puerta 4,2, córners 6,2, amarillas 3,8
+- Últimos partidos: 0V · 1E · 4D; secuencia: E · D · D · D · D
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 12,0, a puerta 3,4, córners 6,0, amarillas 3,2
 
 **Eibar:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 2E · 2D; secuencia: V · D · E · E · D
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 16,6, a puerta 5,2, córners 3,6, amarillas 2,2
+- Últimos partidos: 1V · 3E · 1D; secuencia: E · V · D · E · E
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 15,2, a puerta 4,8, córners 3,8, amarillas 2,0
 
 ### Enfrentamientos previos
 - 2026-04-05: Eibar 3-0 Ceuta
 - 2025-10-03: Ceuta 1-0 Eibar
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 19,5 tiros totales** (Tiros totales): 84.7% · cuota justa 1.18; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Ceuta +1,5** (Hándicap 2 vías (medio gol)): 82.7% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 3,5 goles** (Total goles): 80.4% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Ceuta +1,5** (Hándicap 2 vías (medio gol)): 81.9% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 3,5 goles** (Total goles): 81.8% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Más de 6,5 tiros a puerta totales** (Tiros a puerta totales): 74.7% · cuota justa 1.34; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 22.9% / 26.9% / 50.2%. No sustituye al modelo principal.
@@ -1476,27 +1524,27 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 46.4% | 27.4% | 26.2% | 33.9% |
+| 46.1% | 26.7% | 27.2% | 38.8% |
 
 ### Forma, descanso y estadísticas
 
 **Burgos:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: D · V · D · V · E
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 14,6, a puerta 4,0, córners 6,0, amarillas 2,8
+- Últimos partidos: 3V · 0E · 2D; secuencia: V · D · V · D · V
+- Días desde el último partido liguero registrado: 12
+- Medias recientes: Tiros 16,6, a puerta 4,6, córners 7,0, amarillas 2,6
 
 **Girona:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 0E · 3D; secuencia: D · V · V · D · D
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 13,0, a puerta 3,4, córners 3,8, amarillas 2,6
+- Últimos partidos: 3V · 0E · 2D; secuencia: V · D · V · V · D
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 13,8, a puerta 3,2, córners 5,2, amarillas 3,0
 
 ### Enfrentamientos previos
 - No disponibles en el histórico consultado
 
 ### Tres selecciones del modelo (experimentales)
-1. **Menos de 3,5 goles** (Total goles): 84.7% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Girona +1,5** (Hándicap 2 vías (medio gol)): 80.4% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Girona: menos de 1,5 goles** (Goles equipo): 79.2% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Burgos: menos de 2,5 goles** (Goles equipo): 85.9% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 3,5 goles** (Total goles): 81.1% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Girona +1,5** (Hándicap 2 vías (medio gol)): 79.6% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 46.6% / 27.0% / 26.3%. No sustituye al modelo principal.
@@ -1520,28 +1568,28 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 31.3% | 22.6% | 46.1% | 63.2% |
+| 30.7% | 22.9% | 46.4% | 62.5% |
 
 ### Forma, descanso y estadísticas
 
 **Real Sociedad II:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 2E · 2D; secuencia: D · D · E · E · V
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 14,0, a puerta 3,8, córners 4,6, amarillas 3,6
+- Últimos partidos: 1V · 2E · 2D; secuencia: V · D · D · E · E
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 14,2, a puerta 3,6, córners 5,0, amarillas 3,2
 
 **Córdoba:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 3V · 2E · 0D; secuencia: V · V · E · V · E
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 14,6, a puerta 6,6, córners 7,0, amarillas 3,8
+- Últimos partidos: 4V · 1E · 0D; secuencia: V · V · V · E · V
+- Días desde el último partido liguero registrado: 12
+- Medias recientes: Tiros 16,2, a puerta 7,0, córners 6,2, amarillas 3,0
 
 ### Enfrentamientos previos
 - 2026-03-15: Cordoba 0-2 Sociedad B
 - 2025-09-28: Sociedad B 1-1 Cordoba
 
 ### Tres selecciones del modelo (experimentales)
-1. **Córdoba +1,5** (Hándicap 2 vías (medio gol)): 86.2% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Córdoba +1,5** (Hándicap 2 vías (medio gol)): 86.7% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Córdoba: más de 0,5 goles** (Goles equipo): 83.8% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 1,5 goles** (Total goles): 83.6% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Real Sociedad II: menos de 2,5 goles** (Goles equipo): 83.3% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 20.9% / 22.3% / 56.9%. No sustituye al modelo principal.
@@ -1565,28 +1613,28 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 65.5% | 19.3% | 15.2% | 64.4% |
+| 66.2% | 19.2% | 14.6% | 64.8% |
 
 ### Forma, descanso y estadísticas
 
 **Almería:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 4V · 1E · 0D; secuencia: V · V · V · V · E
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 10,6, a puerta 3,8, córners 2,0, amarillas 2,4
+- Últimos partidos: 4V · 0E · 1D; secuencia: D · V · V · V · V
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 8,6, a puerta 3,6, córners 2,2, amarillas 2,2
 
 **Real Valladolid:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 3V · 1E · 1D; secuencia: V · E · D · V · V
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 14,0, a puerta 6,6, córners 6,0, amarillas 2,8
+- Últimos partidos: 2V · 1E · 2D; secuencia: D · V · E · D · V
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 12,4, a puerta 5,0, córners 6,8, amarillas 3,0
 
 ### Enfrentamientos previos
 - 2026-05-31: Almeria 1-0 Valladolid
 - 2025-09-13: Valladolid 3-1 Almeria
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 19,5 tiros totales** (Tiros totales): 85.2% · cuota justa 1.17; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **1X: Almería o empate** (Doble oportunidad): 84.8% · cuota justa 1.18; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-3. **Más de 1,5 goles** (Total goles): 84.4% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **1X: Almería o empate** (Doble oportunidad): 85.4% · cuota justa 1.17; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+2. **Más de 1,5 goles** (Total goles): 84.6% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Más de 6,5 tiros a puerta totales** (Tiros a puerta totales): 77.1% · cuota justa 1.30; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 49.5% / 29.5% / 21.1%. No sustituye al modelo principal.
@@ -1610,27 +1658,27 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 38.8% | 28.3% | 32.9% | 31.8% |
+| 36.7% | 29.0% | 34.3% | 30.4% |
 
 ### Forma, descanso y estadísticas
 
 **Albacete:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 4V · 0E · 1D; secuencia: V · D · V · V · V
-- Días desde el último partido liguero registrado: 22
-- Medias recientes: Tiros 13,4, a puerta 4,4, córners 6,4, amarillas 2,4
+- Últimos partidos: 3V · 1E · 1D; secuencia: E · V · D · V · V
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 15,0, a puerta 5,4, córners 5,4, amarillas 2,8
 
 **Mallorca:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 4E · 0D; secuencia: E · E · E · V · E
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 13,0, a puerta 3,6, córners 5,8, amarillas 3,0
+- Últimos partidos: 2V · 3E · 0D; secuencia: V · E · E · E · V
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 14,0, a puerta 3,4, córners 6,4, amarillas 2,4
 
 ### Enfrentamientos previos
 - No disponibles en el histórico consultado
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 0,5 goles** (Total goles): 86.2% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Mallorca +1,5** (Hándicap 2 vías (medio gol)): 85.0% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Mallorca: menos de 1,5 goles** (Goles equipo): 76.3% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Mallorca +1,5** (Hándicap 2 vías (medio gol)): 86.6% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Más de 0,5 goles** (Total goles): 85.4% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Mallorca: menos de 1,5 goles** (Goles equipo): 75.9% · cuota justa 1.32; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 42.9% / 29.6% / 27.5%. No sustituye al modelo principal.
@@ -1654,19 +1702,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 35.5% | 28.3% | 36.2% | 32.1% |
+| 36.7% | 29.0% | 34.3% | 30.3% |
 
 ### Forma, descanso y estadísticas
 
 **Tenerife:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 3E · 1D; secuencia: D · E · V · E · E
-- Días desde el último partido liguero registrado: 22
-- Medias recientes: Tiros 9,6, a puerta 3,2, córners 5,6, amarillas 2,8
+- Últimos partidos: 1V · 3E · 1D; secuencia: E · D · E · V · E
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 10,0, a puerta 3,4, córners 5,6, amarillas 3,2
 
 **Real Oviedo:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: E · D · D · V · D
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 13,0, a puerta 4,6, córners 4,6, amarillas 3,4
+- Últimos partidos: 1V · 1E · 3D; secuencia: D · E · D · D · V
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 10,4, a puerta 3,6, córners 4,8, amarillas 3,8
 
 ### Enfrentamientos previos
 - 2025-05-25: Tenerife 0-1 Oviedo
@@ -1675,9 +1723,9 @@
 - 2023-08-14: Tenerife 1-0 Oviedo
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 0,5 goles** (Total goles): 86.4% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Real Oviedo +1,5** (Hándicap 2 vías (medio gol)): 85.8% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Real Oviedo: menos de 1,5 goles** (Goles equipo): 75.1% · cuota justa 1.33; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Más de 0,5 goles** (Total goles): 85.4% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Real Oviedo +1,5** (Hándicap 2 vías (medio gol)): 85.3% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Real Oviedo: menos de 1,5 goles** (Goles equipo): 77.4% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 32.7% / 29.2% / 38.1%. No sustituye al modelo principal.
@@ -1701,28 +1749,28 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 45.3% | 24.4% | 30.2% | 51.0% |
+| 46.4% | 24.2% | 29.4% | 54.3% |
 
 ### Forma, descanso y estadísticas
 
 **FC Andorra:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · D · E · D
-- Días desde el último partido liguero registrado: 22
-- Medias recientes: Tiros 16,0, a puerta 6,2, córners 5,6, amarillas 3,4
+- Últimos partidos: 1V · 1E · 3D; secuencia: V · D · D · D · E
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 15,6, a puerta 5,6, córners 5,6, amarillas 3,4
 
 **Cádiz:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: D · V · E · D · D
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 11,8, a puerta 3,8, córners 2,8, amarillas 2,6
+- Últimos partidos: 1V · 1E · 3D; secuencia: D · D · V · E · D
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 12,4, a puerta 4,2, córners 3,0, amarillas 2,8
 
 ### Enfrentamientos previos
 - 2026-04-12: Cadiz 0-1 Andorra
 - 2025-11-02: Andorra 0-0 Cadiz
 
 ### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 86.1% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Más de 19,5 tiros totales** (Tiros totales): 82.2% · cuota justa 1.22; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-3. **FC Andorra: menos de 2,5 goles** (Goles equipo): 81.0% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **FC Andorra +1,5** (Hándicap 2 vías (medio gol)): 87.0% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Cádiz: menos de 2,5 goles** (Goles equipo): 86.4% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 4,5 goles** (Total goles): 84.0% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 52.9% / 24.4% / 22.7%. No sustituye al modelo principal.
@@ -1746,19 +1794,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 51.0% | 25.3% | 23.7% | 40.6% |
+| 51.4% | 25.7% | 22.9% | 39.7% |
 
 ### Forma, descanso y estadísticas
 
 **Sporting Gijón:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: D · D · E · D · V
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 14,8, a puerta 5,0, córners 5,0, amarillas 4,0
+- Últimos partidos: 0V · 2E · 3D; secuencia: E · D · D · E · D
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 14,6, a puerta 4,6, córners 6,2, amarillas 3,8
 
 **Leganés:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: E · V · V · D · D
-- Días desde el último partido liguero registrado: 23
-- Medias recientes: Tiros 12,8, a puerta 5,8, córners 4,6, amarillas 4,0
+- Últimos partidos: 2V · 1E · 2D; secuencia: D · E · V · V · D
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 9,8, a puerta 3,8, córners 4,6, amarillas 4,0
 
 ### Enfrentamientos previos
 - 2026-03-02: Sp Gijon 0-0 Leganes
@@ -1767,9 +1815,9 @@
 - 2023-12-16: Sp Gijon 1-1 Leganes
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 19,5 tiros totales** (Tiros totales): 85.0% · cuota justa 1.18; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Sporting Gijón: menos de 2,5 goles** (Goles equipo): 81.8% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 3,5 goles** (Total goles): 79.8% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Sporting Gijón: menos de 2,5 goles** (Goles equipo): 82.1% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 3,5 goles** (Total goles): 80.5% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Leganés: menos de 1,5 goles** (Goles equipo): 80.2% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 49.6% / 25.7% / 24.7%. No sustituye al modelo principal.
@@ -1793,19 +1841,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 56.6% | 22.2% | 21.2% | 55.7% |
+| 57.7% | 22.6% | 19.7% | 52.9% |
 
 ### Forma, descanso y estadísticas
 
 **Castellón:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 3V · 2E · 0D; secuencia: E · V · V · E · V
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 12,0, a puerta 3,4, córners 4,8, amarillas 2,8
+- Últimos partidos: 3V · 2E · 0D; secuencia: V · E · V · V · E
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 12,0, a puerta 3,4, córners 5,4, amarillas 3,6
 
 **Granada:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 4V · 1E · 0D; secuencia: V · E · V · V · V
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 11,8, a puerta 4,2, córners 1,8, amarillas 2,8
+- Últimos partidos: 3V · 2E · 0D; secuencia: E · V · E · V · V
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 10,6, a puerta 2,8, córners 1,6, amarillas 3,4
 
 ### Enfrentamientos previos
 - 2026-04-06: Castellon 3-2 Granada
@@ -1814,12 +1862,56 @@
 - 2024-10-22: Castellon 2-3 Granada
 
 ### Tres selecciones del modelo (experimentales)
-1. **Castellón: más de 0,5 goles** (Goles equipo): 84.8% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Más de 19,5 tiros totales** (Tiros totales): 84.7% · cuota justa 1.18; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-3. **Granada +2,5** (Hándicap 2 vías (medio gol)): 84.2% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Menos de 4,5 goles** (Total goles): 84.9% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Castellón: más de 0,5 goles** (Goles equipo): 84.4% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Granada +2,5** (Hándicap 2 vías (medio gol)): 83.7% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 63.1% / 18.9% / 18.0%. No sustituye al modelo principal.
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## RC Celta Fortuna – Eldense
+
+**Segunda División · 2026-12-21T19:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 48.4% | 24.5% | 27.1% | 49.1% |
+
+### Forma, descanso y estadísticas
+
+**RC Celta Fortuna:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 0V · 2E · 3D; secuencia: D · E · E · D · D
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 11,2, a puerta 4,2, córners 4,2, amarillas 3,0
+
+**Eldense:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 2V · 1E · 2D; secuencia: E · V · D · V · D
+- Días desde el último partido liguero registrado: 16
+- Medias recientes: Tiros 13,4, a puerta 4,6, córners 3,4, amarillas 4,0
+
+### Enfrentamientos previos
+- No disponibles en el histórico consultado
+
+### Tres selecciones del modelo (experimentales)
+1. **RC Celta Fortuna: más de 0,5 goles** (Goles equipo): 79.6% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **12: gana uno de los dos** (Doble oportunidad): 75.5% · cuota justa 1.32; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+3. **Más de 1,5 goles** (Total goles): 74.0% · cuota justa 1.35; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1840,19 +1932,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 41.4% | 26.6% | 32.0% | 53.0% |
+| 41.3% | 26.7% | 32.0% | 53.2% |
 
 ### Forma, descanso y estadísticas
 
 **Fulham:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 4E · 1D; secuencia: E · D · E · E · E
-- Días desde el último partido liguero registrado: 9
-- Medias recientes: Tiros 9,4, a puerta 3,8, córners 4,0, amarillas 2,0
+- Últimos partidos: 0V · 4E · 1D; secuencia: E · E · D · E · E
+- Días desde el último partido liguero registrado: 6
+- Medias recientes: Tiros 9,6, a puerta 4,0, córners 3,6, amarillas 1,8
 
 **Brentford:** posición 6 · 22 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: E · V · V · D · V
-- Días desde el último partido liguero registrado: 10
-- Medias recientes: Tiros 11,6, a puerta 3,2, córners 4,0, amarillas 1,0
+- Últimos partidos: 2V · 2E · 1D; secuencia: E · E · V · V · D
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 13,0, a puerta 3,8, córners 4,8, amarillas 1,0
 
 ### Enfrentamientos previos
 - 2026-04-18: Brentford 0-0 Fulham
@@ -1862,9 +1954,9 @@
 - 2024-05-04: Brentford 0-0 Fulham
 
 ### Tres selecciones del modelo (experimentales)
-1. **Brentford: menos de 2,5 goles** (Goles equipo): 86.9% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 4,5 goles** (Total goles): 84.8% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Fulham: menos de 2,5 goles** (Goles equipo): 79.6% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Brentford: menos de 2,5 goles** (Goles equipo): 86.8% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 4,5 goles** (Total goles): 84.7% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Fulham: menos de 2,5 goles** (Goles equipo): 79.5% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 33.4% / 26.2% / 40.5%. No sustituye al modelo principal.
@@ -1888,27 +1980,27 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 23.1% | 26.3% | 50.6% | 47.9% |
+| 23.2% | 26.4% | 50.4% | 48.2% |
 
 ### Forma, descanso y estadísticas
 
 **Ipswich Town:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 2E · 3D; secuencia: D · E · D · D · E
-- Días desde el último partido liguero registrado: 11
-- Medias recientes: Tiros 12,6, a puerta 3,0, córners 4,4, amarillas 2,0
+- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · E · D · D
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 10,8, a puerta 2,6, córners 4,2, amarillas 2,0
 
 **Newcastle United:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 2E · 1D; secuencia: V · V · E · E · D
-- Días desde el último partido liguero registrado: 10
-- Medias recientes: Tiros 11,2, a puerta 3,4, córners 4,4, amarillas 3,8
+- Últimos partidos: 2V · 2E · 1D; secuencia: D · V · V · E · E
+- Días desde el último partido liguero registrado: 6
+- Medias recientes: Tiros 11,8, a puerta 3,8, córners 6,8, amarillas 3,6
 
 ### Enfrentamientos previos
 - 2025-04-26: Newcastle 3-0 Ipswich
 - 2024-12-21: Ipswich 0-4 Newcastle
 
 ### Tres selecciones del modelo (experimentales)
-1. **Newcastle United: más de 0,5 goles** (Goles equipo): 80.5% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **X2: empate o Newcastle United** (Doble oportunidad): 76.9% · cuota justa 1.30; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+1. **Newcastle United: más de 0,5 goles** (Goles equipo): 80.7% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **X2: empate o Newcastle United** (Doble oportunidad): 76.8% · cuota justa 1.30; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 3. **Ipswich Town: menos de 1,5 goles** (Goles equipo): 75.3% · cuota justa 1.33; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
@@ -1933,28 +2025,28 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 50.8% | 26.7% | 22.5% | 46.7% |
+| 50.2% | 26.9% | 22.9% | 46.8% |
 
 ### Forma, descanso y estadísticas
 
 **Liverpool:** posición 3 · 25 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: V · E · V · V · D
-- Días desde el último partido liguero registrado: 10
-- Medias recientes: Tiros 22,6, a puerta 5,8, córners 9,6, amarillas 2,2
+- Últimos partidos: 3V · 1E · 1D; secuencia: D · V · E · V · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 21,0, a puerta 6,2, córners 8,8, amarillas 2,4
 
 **Leeds United:** posición 5 · 23 puntos.
-- Últimos partidos: 3V · 0E · 2D; secuencia: D · V · V · V · D
-- Días desde el último partido liguero registrado: 10
-- Medias recientes: Tiros 15,6, a puerta 4,0, córners 5,2, amarillas 1,4
+- Últimos partidos: 4V · 0E · 1D; secuencia: V · D · V · V · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 15,6, a puerta 4,4, córners 5,0, amarillas 1,4
 
 ### Enfrentamientos previos
 - 2026-01-01: Liverpool 0-0 Leeds
 - 2025-12-06: Leeds 3-3 Liverpool
 
 ### Tres selecciones del modelo (experimentales)
-1. **Liverpool: más de 0,5 goles** (Goles equipo): 79.4% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **1X: Liverpool o empate** (Doble oportunidad): 77.5% · cuota justa 1.29; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-3. **Leeds United: menos de 1,5 goles** (Goles equipo): 75.0% · cuota justa 1.33; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Liverpool: más de 0,5 goles** (Goles equipo): 79.5% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **1X: Liverpool o empate** (Doble oportunidad): 77.1% · cuota justa 1.30; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+3. **Leeds United: menos de 1,5 goles** (Goles equipo): 74.9% · cuota justa 1.33; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 64.0% / 17.6% / 18.4%. No sustituye al modelo principal.
@@ -1978,19 +2070,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 59.0% | 23.1% | 17.9% | 63.4% |
+| 58.5% | 23.3% | 18.2% | 63.6% |
 
 ### Forma, descanso y estadísticas
 
 **Manchester City:** posición 2 · 27 puntos.
-- Últimos partidos: 1V · 2E · 2D; secuencia: V · E · E · D · D
-- Días desde el último partido liguero registrado: 10
-- Medias recientes: Tiros 14,8, a puerta 4,2, córners 6,2, amarillas 1,4
+- Últimos partidos: 1V · 3E · 1D; secuencia: E · V · E · E · D
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 14,0, a puerta 4,4, córners 5,4, amarillas 1,6
 
 **Chelsea:** posición 7 · 22 puntos.
-- Últimos partidos: 2V · 0E · 3D; secuencia: V · D · D · D · V
-- Días desde el último partido liguero registrado: 10
-- Medias recientes: Tiros 15,2, a puerta 6,0, córners 5,4, amarillas 2,0
+- Últimos partidos: 2V · 0E · 3D; secuencia: V · V · D · D · D
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 16,0, a puerta 6,0, córners 5,2, amarillas 2,6
 
 ### Enfrentamientos previos
 - 2026-04-12: Chelsea 0-3 Man City
@@ -2000,9 +2092,9 @@
 - 2024-02-17: Man City 1-1 Chelsea
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 1,5 goles** (Total goles): 83.8% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **1X: Manchester City o empate** (Doble oportunidad): 82.1% · cuota justa 1.22; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 75.9% · cuota justa 1.32; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+1. **Más de 1,5 goles** (Total goles): 83.9% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **1X: Manchester City o empate** (Doble oportunidad): 81.8% · cuota justa 1.22; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 76.0% · cuota justa 1.32; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 55.2% / 23.9% / 20.9%. No sustituye al modelo principal.
@@ -2026,19 +2118,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 63.0% | 22.1% | 14.9% | 61.5% |
+| 63.0% | 22.2% | 14.8% | 61.7% |
 
 ### Forma, descanso y estadísticas
 
 **Arsenal:** posición 1 · 31 puntos.
-- Últimos partidos: 2V · 3E · 0D; secuencia: E · E · E · V · V
-- Días desde el último partido liguero registrado: 11
-- Medias recientes: Tiros 14,8, a puerta 5,6, córners 4,6, amarillas 3,0
+- Últimos partidos: 1V · 4E · 0D; secuencia: E · E · E · E · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 14,8, a puerta 5,8, córners 4,4, amarillas 2,4
 
 **AFC Bournemouth:** posición 8 · 22 puntos.
-- Últimos partidos: 4V · 1E · 0D; secuencia: E · V · V · V · V
-- Días desde el último partido liguero registrado: 11
-- Medias recientes: Tiros 13,8, a puerta 5,2, córners 4,0, amarillas 2,4
+- Últimos partidos: 3V · 1E · 1D; secuencia: D · E · V · V · V
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 16,4, a puerta 5,8, córners 5,8, amarillas 2,2
 
 ### Enfrentamientos previos
 - 2026-04-11: Arsenal 1-2 Bournemouth
@@ -2048,9 +2140,9 @@
 - 2024-05-04: Arsenal 3-0 Bournemouth
 
 ### Tres selecciones del modelo (experimentales)
-1. **1X: Arsenal o empate** (Doble oportunidad): 85.1% · cuota justa 1.18; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-2. **Más de 1,5 goles** (Total goles): 82.6% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **AFC Bournemouth: menos de 1,5 goles** (Goles equipo): 76.3% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **1X: Arsenal o empate** (Doble oportunidad): 85.2% · cuota justa 1.17; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+2. **Más de 1,5 goles** (Total goles): 82.7% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **AFC Bournemouth: menos de 1,5 goles** (Goles equipo): 76.2% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 50.2% / 28.7% / 21.0%. No sustituye al modelo principal.
@@ -2074,19 +2166,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 51.7% | 26.9% | 21.4% | 43.4% |
+| 51.6% | 27.1% | 21.4% | 43.5% |
 
 ### Forma, descanso y estadísticas
 
 **Brighton & Hove Albion:** posición 4 · 24 puntos.
-- Últimos partidos: 2V · 1E · 2D; secuencia: E · D · D · V · V
-- Días desde el último partido liguero registrado: 11
-- Medias recientes: Tiros 16,6, a puerta 5,6, córners 4,6, amarillas 3,2
+- Últimos partidos: 1V · 2E · 2D; secuencia: E · E · D · D · V
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 18,4, a puerta 5,2, córners 5,0, amarillas 3,0
 
 **Everton:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: D · E · D · V · V
-- Días desde el último partido liguero registrado: 11
-- Medias recientes: Tiros 12,6, a puerta 4,2, córners 4,2, amarillas 2,0
+- Últimos partidos: 1V · 2E · 2D; secuencia: E · D · E · D · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 13,4, a puerta 4,4, córners 5,4, amarillas 1,8
 
 ### Enfrentamientos previos
 - 2026-01-31: Brighton 1-1 Everton
@@ -2096,8 +2188,8 @@
 - 2024-02-24: Brighton 1-1 Everton
 
 ### Tres selecciones del modelo (experimentales)
-1. **Brighton & Hove Albion: menos de 2,5 goles** (Goles equipo): 79.4% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Everton: menos de 1,5 goles** (Goles equipo): 79.0% · cuota justa 1.27; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Brighton & Hove Albion: menos de 2,5 goles** (Goles equipo): 79.3% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Everton: menos de 1,5 goles** (Goles equipo): 78.8% · cuota justa 1.27; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **1X: Brighton & Hove Albion o empate** (Doble oportunidad): 78.6% · cuota justa 1.27; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
@@ -2122,27 +2214,27 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 37.7% | 28.5% | 33.8% | 42.7% |
+| 37.9% | 28.6% | 33.4% | 42.8% |
 
 ### Forma, descanso y estadísticas
 
 **Sunderland:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: D · D · E · V · D
-- Días desde el último partido liguero registrado: 11
-- Medias recientes: Tiros 10,0, a puerta 1,6, córners 2,2, amarillas 2,4
+- Últimos partidos: 2V · 1E · 2D; secuencia: V · D · D · E · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 7,6, a puerta 1,8, córners 1,4, amarillas 2,6
 
 **Nottingham Forest:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: E · V · D · V · D
-- Días desde el último partido liguero registrado: 11
-- Medias recientes: Tiros 13,2, a puerta 3,6, córners 2,8, amarillas 1,8
+- Últimos partidos: 2V · 2E · 1D; secuencia: E · E · V · D · V
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 13,0, a puerta 3,8, córners 3,0, amarillas 1,4
 
 ### Enfrentamientos previos
 - 2026-04-24: Sunderland 0-5 Nott'm Forest
 - 2025-09-27: Nott'm Forest 0-1 Sunderland
 
 ### Tres selecciones del modelo (experimentales)
-1. **Sunderland +1,5** (Hándicap 2 vías (medio gol)): 85.3% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 78.2% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Sunderland +1,5** (Hándicap 2 vías (medio gol)): 85.2% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 3,5 goles** (Total goles): 78.0% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 76.4% · cuota justa 1.31; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
@@ -2167,27 +2259,27 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 37.9% | 25.6% | 36.5% | 60.9% |
+| 37.8% | 25.7% | 36.5% | 61.0% |
 
 ### Forma, descanso y estadísticas
 
 **Coventry City:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 3V · 0E · 2D; secuencia: V · D · V · D · V
-- Días desde el último partido liguero registrado: 12
-- Medias recientes: Tiros 13,4, a puerta 5,2, córners 3,4, amarillas 1,0
+- Últimos partidos: 2V · 0E · 3D; secuencia: D · V · D · V · D
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 13,0, a puerta 5,6, córners 3,6, amarillas 1,0
 
 **Aston Villa:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 4E · 0D; secuencia: V · E · E · E · E
-- Días desde el último partido liguero registrado: 11
-- Medias recientes: Tiros 16,4, a puerta 5,6, córners 6,2, amarillas 2,4
+- Últimos partidos: 1V · 4E · 0D; secuencia: E · V · E · E · E
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 17,6, a puerta 6,4, córners 7,2, amarillas 2,4
 
 ### Enfrentamientos previos
 - No disponibles en el histórico consultado
 
 ### Tres selecciones del modelo (experimentales)
-1. **Coventry City +1,5** (Hándicap 2 vías (medio gol)): 83.3% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Más de 1,5 goles** (Total goles): 82.1% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Aston Villa: menos de 2,5 goles** (Goles equipo): 80.8% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Coventry City +1,5** (Hándicap 2 vías (medio gol)): 83.2% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Más de 1,5 goles** (Total goles): 82.2% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Aston Villa: menos de 2,5 goles** (Goles equipo): 80.7% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 36.0% / 31.2% / 32.8%. No sustituye al modelo principal.
@@ -2211,19 +2303,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 30.2% | 26.3% | 43.5% | 54.1% |
+| 29.9% | 26.4% | 43.6% | 54.3% |
 
 ### Forma, descanso y estadísticas
 
 **Crystal Palace:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 0E · 5D; secuencia: D · D · D · D · D
-- Días desde el último partido liguero registrado: 11
-- Medias recientes: Tiros 10,6, a puerta 3,8, córners 3,2, amarillas 2,0
+- Últimos partidos: 0V · 1E · 4D; secuencia: E · D · D · D · D
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 11,2, a puerta 4,4, córners 3,2, amarillas 2,8
 
 **Manchester United:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · D · E · D
-- Días desde el último partido liguero registrado: 11
-- Medias recientes: Tiros 17,2, a puerta 5,6, córners 5,6, amarillas 2,6
+- Últimos partidos: 1V · 1E · 3D; secuencia: V · D · D · D · E
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 19,8, a puerta 6,6, córners 5,0, amarillas 1,6
 
 ### Enfrentamientos previos
 - 2026-03-01: Man United 2-1 Crystal Palace
@@ -2233,9 +2325,9 @@
 - 2024-05-06: Crystal Palace 4-0 Man United
 
 ### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 84.1% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Manchester United: más de 0,5 goles** (Goles equipo): 79.8% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Crystal Palace +1,5** (Hándicap 2 vías (medio gol)): 76.5% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Menos de 4,5 goles** (Total goles): 83.9% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Manchester United: más de 0,5 goles** (Goles equipo): 80.0% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Crystal Palace +1,5** (Hándicap 2 vías (medio gol)): 76.3% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 37.0% / 23.4% / 39.6%. No sustituye al modelo principal.
@@ -2259,19 +2351,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 42.1% | 28.6% | 29.3% | 41.3% |
+| 42.2% | 28.8% | 29.0% | 41.4% |
 
 ### Forma, descanso y estadísticas
 
 **Hull City:** posición 9 · 21 puntos.
-- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · V · D · E
-- Días desde el último partido liguero registrado: 12
-- Medias recientes: Tiros 11,0, a puerta 4,2, córners 5,2, amarillas 3,0
+- Últimos partidos: 3V · 1E · 1D; secuencia: V · E · V · V · D
+- Días desde el último partido liguero registrado: 9
+- Medias recientes: Tiros 10,4, a puerta 4,4, córners 4,4, amarillas 2,8
 
 **Tottenham Hotspur:** posición 10 · 20 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: E · V · V · D · V
-- Días desde el último partido liguero registrado: 11
-- Medias recientes: Tiros 16,2, a puerta 5,4, córners 8,2, amarillas 2,0
+- Últimos partidos: 2V · 2E · 1D; secuencia: E · E · V · V · D
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 12,0, a puerta 4,4, córners 5,0, amarillas 2,2
 
 ### Enfrentamientos previos
 - No disponibles en el histórico consultado
@@ -2303,19 +2395,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 51.4% | 26.2% | 22.4% | 47.1% |
+| 51.6% | 26.6% | 21.8% | 45.9% |
 
 ### Forma, descanso y estadísticas
 
 **Brentford:** posición 6 · 22 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: E · V · V · D · V
-- Días desde el último partido liguero registrado: 17
-- Medias recientes: Tiros 11,6, a puerta 3,2, córners 4,0, amarillas 1,0
+- Últimos partidos: 2V · 2E · 1D; secuencia: E · E · V · V · D
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 13,0, a puerta 3,8, córners 4,8, amarillas 1,0
 
 **Newcastle United:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 2E · 1D; secuencia: V · V · E · E · D
-- Días desde el último partido liguero registrado: 17
-- Medias recientes: Tiros 11,2, a puerta 3,4, córners 4,4, amarillas 3,8
+- Últimos partidos: 2V · 2E · 1D; secuencia: D · V · V · E · E
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 11,8, a puerta 3,8, córners 6,8, amarillas 3,6
 
 ### Enfrentamientos previos
 - 2026-02-07: Newcastle 2-3 Brentford
@@ -2325,9 +2417,9 @@
 - 2024-05-19: Brentford 2-4 Newcastle
 
 ### Tres selecciones del modelo (experimentales)
-1. **Brentford: más de 0,5 goles** (Goles equipo): 80.8% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **1X: Brentford o empate** (Doble oportunidad): 77.6% · cuota justa 1.29; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-3. **Newcastle United: menos de 1,5 goles** (Goles equipo): 77.0% · cuota justa 1.30; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Brentford: más de 0,5 goles** (Goles equipo): 80.3% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **1X: Brentford o empate** (Doble oportunidad): 78.2% · cuota justa 1.28; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+3. **Newcastle United: menos de 1,5 goles** (Goles equipo): 77.8% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 53.9% / 25.4% / 20.7%. No sustituye al modelo principal.
@@ -2351,27 +2443,27 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 58.1% | 25.2% | 16.7% | 46.3% |
+| 57.4% | 25.3% | 17.2% | 47.1% |
 
 ### Forma, descanso y estadísticas
 
 **AFC Bournemouth:** posición 8 · 22 puntos.
-- Últimos partidos: 4V · 1E · 0D; secuencia: E · V · V · V · V
-- Días desde el último partido liguero registrado: 17
-- Medias recientes: Tiros 13,8, a puerta 5,2, córners 4,0, amarillas 2,4
+- Últimos partidos: 3V · 1E · 1D; secuencia: D · E · V · V · V
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 16,4, a puerta 5,8, córners 5,8, amarillas 2,2
 
 **Coventry City:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 3V · 0E · 2D; secuencia: V · D · V · D · V
-- Días desde el último partido liguero registrado: 18
-- Medias recientes: Tiros 13,4, a puerta 5,2, córners 3,4, amarillas 1,0
+- Últimos partidos: 2V · 0E · 3D; secuencia: D · V · D · V · D
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 13,0, a puerta 5,6, córners 3,6, amarillas 1,0
 
 ### Enfrentamientos previos
 - No disponibles en el histórico consultado
 
 ### Tres selecciones del modelo (experimentales)
-1. **Coventry City +2,5** (Hándicap 2 vías (medio gol)): 83.8% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **AFC Bournemouth: más de 0,5 goles** (Goles equipo): 82.8% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Coventry City: menos de 1,5 goles** (Goles equipo): 82.2% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Coventry City +2,5** (Hándicap 2 vías (medio gol)): 84.0% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **AFC Bournemouth: más de 0,5 goles** (Goles equipo): 82.9% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Coventry City: menos de 1,5 goles** (Goles equipo): 81.2% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 55.3% / 27.2% / 17.5%. No sustituye al modelo principal.
@@ -2395,28 +2487,28 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 51.4% | 27.5% | 21.1% | 39.6% |
+| 50.5% | 27.4% | 22.1% | 42.5% |
 
 ### Forma, descanso y estadísticas
 
 **Leeds United:** posición 5 · 23 puntos.
-- Últimos partidos: 3V · 0E · 2D; secuencia: D · V · V · V · D
-- Días desde el último partido liguero registrado: 17
-- Medias recientes: Tiros 15,6, a puerta 4,0, córners 5,2, amarillas 1,4
+- Últimos partidos: 4V · 0E · 1D; secuencia: V · D · V · V · V
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 15,6, a puerta 4,4, córners 5,0, amarillas 1,4
 
 **Fulham:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 4E · 1D; secuencia: E · D · E · E · E
-- Días desde el último partido liguero registrado: 16
-- Medias recientes: Tiros 9,4, a puerta 3,8, córners 4,0, amarillas 2,0
+- Últimos partidos: 0V · 4E · 1D; secuencia: E · E · D · E · E
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 9,6, a puerta 4,0, córners 3,6, amarillas 1,8
 
 ### Enfrentamientos previos
 - 2026-01-17: Leeds 1-0 Fulham
 - 2025-09-13: Fulham 1-0 Leeds
 
 ### Tres selecciones del modelo (experimentales)
-1. **Fulham: menos de 1,5 goles** (Goles equipo): 81.6% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Leeds United: menos de 2,5 goles** (Goles equipo): 81.2% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 3,5 goles** (Total goles): 80.6% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Leeds United: menos de 2,5 goles** (Goles equipo): 80.4% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Fulham: menos de 1,5 goles** (Goles equipo): 78.7% · cuota justa 1.27; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 3,5 goles** (Total goles): 78.3% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 53.3% / 30.4% / 16.3%. No sustituye al modelo principal.
@@ -2440,27 +2532,27 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 61.5% | 23.3% | 15.2% | 56.0% |
+| 58.3% | 24.5% | 17.2% | 53.8% |
 
 ### Forma, descanso y estadísticas
 
 **Manchester City:** posición 2 · 27 puntos.
-- Últimos partidos: 1V · 2E · 2D; secuencia: V · E · E · D · D
-- Días desde el último partido liguero registrado: 17
-- Medias recientes: Tiros 14,8, a puerta 4,2, córners 6,2, amarillas 1,4
+- Últimos partidos: 1V · 3E · 1D; secuencia: E · V · E · E · D
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 14,0, a puerta 4,4, córners 5,4, amarillas 1,6
 
 **Hull City:** posición 9 · 21 puntos.
-- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · V · D · E
-- Días desde el último partido liguero registrado: 17
-- Medias recientes: Tiros 11,0, a puerta 4,2, córners 5,2, amarillas 3,0
+- Últimos partidos: 3V · 1E · 1D; secuencia: V · E · V · V · D
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 10,4, a puerta 4,4, córners 4,4, amarillas 2,8
 
 ### Enfrentamientos previos
 - No disponibles en el histórico consultado
 
 ### Tres selecciones del modelo (experimentales)
-1. **1X: Manchester City o empate** (Doble oportunidad): 84.8% · cuota justa 1.18; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-2. **Menos de 4,5 goles** (Total goles): 82.7% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Hull City: menos de 1,5 goles** (Goles equipo): 77.8% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Manchester City: más de 0,5 goles** (Goles equipo): 85.2% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 4,5 goles** (Total goles): 84.3% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **1X: Manchester City o empate** (Doble oportunidad): 82.8% · cuota justa 1.21; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 60.0% / 23.3% / 16.7%. No sustituye al modelo principal.
@@ -2484,19 +2576,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 46.6% | 28.1% | 25.3% | 43.7% |
+| 46.1% | 28.2% | 25.7% | 43.8% |
 
 ### Forma, descanso y estadísticas
 
 **Liverpool:** posición 3 · 25 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: V · E · V · V · D
-- Días desde el último partido liguero registrado: 17
-- Medias recientes: Tiros 22,6, a puerta 5,8, córners 9,6, amarillas 2,2
+- Últimos partidos: 3V · 1E · 1D; secuencia: D · V · E · V · V
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 21,0, a puerta 6,2, córners 8,8, amarillas 2,4
 
 **Tottenham Hotspur:** posición 10 · 20 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: E · V · V · D · V
-- Días desde el último partido liguero registrado: 16
-- Medias recientes: Tiros 16,2, a puerta 5,4, córners 8,2, amarillas 2,0
+- Últimos partidos: 2V · 2E · 1D; secuencia: E · E · V · V · D
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 12,0, a puerta 4,4, córners 5,0, amarillas 2,2
 
 ### Enfrentamientos previos
 - 2026-03-15: Liverpool 1-1 Tottenham
@@ -2508,7 +2600,7 @@
 ### Tres selecciones del modelo (experimentales)
 1. **Liverpool: menos de 2,5 goles** (Goles equipo): 84.3% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Tottenham Hotspur +1,5** (Hándicap 2 vías (medio gol)): 79.6% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 3,5 goles** (Total goles): 77.3% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 3,5 goles** (Total goles): 77.2% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 63.1% / 19.0% / 17.9%. No sustituye al modelo principal.
@@ -2532,28 +2624,28 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 62.7% | 22.6% | 14.7% | 60.5% |
+| 63.1% | 22.4% | 14.5% | 62.6% |
 
 ### Forma, descanso y estadísticas
 
 **Brighton & Hove Albion:** posición 4 · 24 puntos.
-- Últimos partidos: 2V · 1E · 2D; secuencia: E · D · D · V · V
-- Días desde el último partido liguero registrado: 18
-- Medias recientes: Tiros 16,6, a puerta 5,6, córners 4,6, amarillas 3,2
+- Últimos partidos: 1V · 2E · 2D; secuencia: E · E · D · D · V
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 18,4, a puerta 5,2, córners 5,0, amarillas 3,0
 
 **Ipswich Town:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 2E · 3D; secuencia: D · E · D · D · E
-- Días desde el último partido liguero registrado: 19
-- Medias recientes: Tiros 12,6, a puerta 3,0, córners 4,4, amarillas 2,0
+- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · E · D · D
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 10,8, a puerta 2,6, córners 4,2, amarillas 2,0
 
 ### Enfrentamientos previos
 - 2025-01-16: Ipswich 0-2 Brighton
 - 2024-09-14: Brighton 0-0 Ipswich
 
 ### Tres selecciones del modelo (experimentales)
-1. **1X: Brighton & Hove Albion o empate** (Doble oportunidad): 85.3% · cuota justa 1.17; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-2. **Más de 1,5 goles** (Total goles): 81.9% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 77.7% · cuota justa 1.29; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+1. **1X: Brighton & Hove Albion o empate** (Doble oportunidad): 85.5% · cuota justa 1.17; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+2. **Más de 1,5 goles** (Total goles): 83.3% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 77.3% · cuota justa 1.29; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 67.8% / 21.8% / 10.5%. No sustituye al modelo principal.
@@ -2577,19 +2669,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 36.3% | 30.2% | 33.6% | 34.6% |
+| 34.8% | 31.0% | 34.2% | 31.8% |
 
 ### Forma, descanso y estadísticas
 
 **Nottingham Forest:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: E · V · D · V · D
-- Días desde el último partido liguero registrado: 18
-- Medias recientes: Tiros 13,2, a puerta 3,6, córners 2,8, amarillas 1,8
+- Últimos partidos: 2V · 2E · 1D; secuencia: E · E · V · D · V
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 13,0, a puerta 3,8, córners 3,0, amarillas 1,4
 
 **Everton:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: D · E · D · V · V
-- Días desde el último partido liguero registrado: 18
-- Medias recientes: Tiros 12,6, a puerta 4,2, córners 4,2, amarillas 2,0
+- Últimos partidos: 1V · 2E · 2D; secuencia: E · D · E · D · V
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 13,4, a puerta 4,4, córners 5,4, amarillas 1,8
 
 ### Enfrentamientos previos
 - 2025-12-30: Nott'm Forest 0-2 Everton
@@ -2599,9 +2691,9 @@
 - 2024-04-21: Everton 2-0 Nott'm Forest
 
 ### Tres selecciones del modelo (experimentales)
-1. **Nottingham Forest +1,5** (Hándicap 2 vías (medio gol)): 86.5% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 84.2% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 9,5 tiros a puerta totales** (Tiros a puerta totales): 72.5% · cuota justa 1.38; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+1. **Más de 0,5 goles** (Total goles): 86.2% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Nottingham Forest +1,5** (Hándicap 2 vías (medio gol)): 86.2% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 4,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 75.7% · cuota justa 1.32; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 39.8% / 32.1% / 28.1%. No sustituye al modelo principal.
@@ -2625,28 +2717,28 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 44.4% | 28.4% | 27.2% | 41.5% |
+| 45.8% | 28.1% | 26.2% | 43.6% |
 
 ### Forma, descanso y estadísticas
 
 **Sunderland:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: D · D · E · V · D
-- Días desde el último partido liguero registrado: 18
-- Medias recientes: Tiros 10,0, a puerta 1,6, córners 2,2, amarillas 2,4
+- Últimos partidos: 2V · 1E · 2D; secuencia: V · D · D · E · V
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 7,6, a puerta 1,8, córners 1,4, amarillas 2,6
 
 **Crystal Palace:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 0E · 5D; secuencia: D · D · D · D · D
-- Días desde el último partido liguero registrado: 18
-- Medias recientes: Tiros 10,6, a puerta 3,8, córners 3,2, amarillas 2,0
+- Últimos partidos: 0V · 1E · 4D; secuencia: E · D · D · D · D
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 11,2, a puerta 4,4, córners 3,2, amarillas 2,8
 
 ### Enfrentamientos previos
 - 2026-01-17: Sunderland 2-1 Crystal Palace
 - 2025-09-13: Crystal Palace 0-0 Sunderland
 
 ### Tres selecciones del modelo (experimentales)
-1. **Sunderland: menos de 2,5 goles** (Goles equipo): 85.0% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Crystal Palace +1,5** (Hándicap 2 vías (medio gol)): 79.7% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 3,5 goles** (Total goles): 79.1% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Sunderland: menos de 2,5 goles** (Goles equipo): 83.3% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Crystal Palace +1,5** (Hándicap 2 vías (medio gol)): 78.0% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 3,5 goles** (Total goles): 77.5% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 45.6% / 30.2% / 24.2%. No sustituye al modelo principal.
@@ -2670,19 +2762,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 62.9% | 23.3% | 13.8% | 53.7% |
+| 62.5% | 23.5% | 14.0% | 53.9% |
 
 ### Forma, descanso y estadísticas
 
 **Arsenal:** posición 1 · 31 puntos.
-- Últimos partidos: 2V · 3E · 0D; secuencia: E · E · E · V · V
-- Días desde el último partido liguero registrado: 18
-- Medias recientes: Tiros 14,8, a puerta 5,6, córners 4,6, amarillas 3,0
+- Últimos partidos: 1V · 4E · 0D; secuencia: E · E · E · E · V
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 14,8, a puerta 5,8, córners 4,4, amarillas 2,4
 
 **Manchester United:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · D · E · D
-- Días desde el último partido liguero registrado: 18
-- Medias recientes: Tiros 17,2, a puerta 5,6, córners 5,6, amarillas 2,6
+- Últimos partidos: 1V · 1E · 3D; secuencia: V · D · D · D · E
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 19,8, a puerta 6,6, córners 5,0, amarillas 1,6
 
 ### Enfrentamientos previos
 - 2026-01-25: Arsenal 2-3 Man United
@@ -2693,11 +2785,59 @@
 
 ### Tres selecciones del modelo (experimentales)
 1. **Arsenal: más de 0,5 goles** (Goles equipo): 86.7% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **1X: Arsenal o empate** (Doble oportunidad): 86.2% · cuota justa 1.16; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-3. **Menos de 4,5 goles** (Total goles): 84.3% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **1X: Arsenal o empate** (Doble oportunidad): 86.0% · cuota justa 1.16; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+3. **Menos de 4,5 goles** (Total goles): 84.2% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 63.2% / 25.8% / 11.0%. No sustituye al modelo principal.
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Chelsea – Aston Villa
+
+**Premier League · 2026-12-21T20:00:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 39.8% | 25.4% | 34.8% | 63.8% |
+
+### Forma, descanso y estadísticas
+
+**Chelsea:** posición 7 · 22 puntos.
+- Últimos partidos: 2V · 0E · 3D; secuencia: V · V · D · D · D
+- Días desde el último partido liguero registrado: 16
+- Medias recientes: Tiros 16,0, a puerta 6,0, córners 5,2, amarillas 2,6
+
+**Aston Villa:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 4E · 0D; secuencia: E · V · E · E · E
+- Días desde el último partido liguero registrado: 16
+- Medias recientes: Tiros 17,6, a puerta 6,4, córners 7,2, amarillas 2,4
+
+### Enfrentamientos previos
+- 2026-03-04: Aston Villa 1-4 Chelsea
+- 2025-12-27: Chelsea 1-2 Aston Villa
+- 2025-02-22: Aston Villa 2-1 Chelsea
+- 2024-12-01: Chelsea 3-0 Aston Villa
+- 2024-04-27: Aston Villa 2-2 Chelsea
+
+### Tres selecciones del modelo (experimentales)
+1. **Más de 1,5 goles** (Total goles): 84.0% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Chelsea +1,5** (Hándicap 2 vías (medio gol)): 82.6% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Chelsea: más de 0,5 goles** (Goles equipo): 81.9% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2718,26 +2858,26 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 50.5% | 23.5% | 26.0% | 57.5% |
+| 50.9% | 23.5% | 25.6% | 57.4% |
 
 ### Forma, descanso y estadísticas
 
 **Hamburg SV:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: E · D · V · D · D
-- Días desde el último partido liguero registrado: 13
-- Medias recientes: Tiros 12,8, a puerta 3,6, córners 5,2, amarillas 2,6
+- Últimos partidos: 2V · 1E · 2D; secuencia: V · E · D · V · D
+- Días desde el último partido liguero registrado: 6
+- Medias recientes: Tiros 14,0, a puerta 4,6, córners 5,4, amarillas 2,4
 
 **Schalke 04:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 2E · 3D; secuencia: D · E · D · D · E
-- Días desde el último partido liguero registrado: 13
-- Medias recientes: Tiros 13,4, a puerta 3,6, córners 3,8, amarillas 1,8
+- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · E · D · D
+- Días desde el último partido liguero registrado: 5
+- Medias recientes: Tiros 14,6, a puerta 4,0, córners 3,2, amarillas 1,8
 
 ### Enfrentamientos previos
 - No disponibles en el histórico consultado
 
 ### Tres selecciones del modelo (experimentales)
-1. **Schalke 04 +2,5** (Hándicap 2 vías (medio gol)): 86.6% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Hamburg SV: más de 0,5 goles** (Goles equipo): 83.7% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Schalke 04 +2,5** (Hándicap 2 vías (medio gol)): 86.7% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Hamburg SV: más de 0,5 goles** (Goles equipo): 83.7% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **Menos de 4,5 goles** (Total goles): 81.7% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
@@ -2762,19 +2902,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 66.1% | 19.4% | 14.4% | 67.2% |
+| 65.9% | 19.6% | 14.6% | 67.2% |
 
 ### Forma, descanso y estadísticas
 
 **Borussia Dortmund:** posición 1 · 27 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: D · V · V · E · V
-- Días desde el último partido liguero registrado: 13
-- Medias recientes: Tiros 15,4, a puerta 5,2, córners 6,0, amarillas 1,0
+- Últimos partidos: 3V · 1E · 1D; secuencia: V · D · V · V · E
+- Días desde el último partido liguero registrado: 6
+- Medias recientes: Tiros 14,8, a puerta 4,6, córners 4,2, amarillas 1,2
 
 **FC Augsburg:** posición 8 · 18 puntos.
-- Últimos partidos: 2V · 1E · 2D; secuencia: V · V · D · D · E
-- Días desde el último partido liguero registrado: 13
-- Medias recientes: Tiros 19,2, a puerta 7,0, córners 4,2, amarillas 1,2
+- Últimos partidos: 3V · 0E · 2D; secuencia: V · V · V · D · D
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 17,2, a puerta 7,4, córners 4,6, amarillas 1,6
 
 ### Enfrentamientos previos
 - 2026-03-14: Dortmund 2-0 Augsburg
@@ -2785,8 +2925,8 @@
 
 ### Tres selecciones del modelo (experimentales)
 1. **Más de 1,5 goles** (Total goles): 86.0% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **1X: Borussia Dortmund o empate** (Doble oportunidad): 85.5% · cuota justa 1.17; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-3. **Más de 7,5 tiros a puerta totales** (Tiros a puerta totales): 74.3% · cuota justa 1.35; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+2. **1X: Borussia Dortmund o empate** (Doble oportunidad): 85.4% · cuota justa 1.17; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+3. **FC Augsburg: menos de 1,5 goles** (Goles equipo): 73.0% · cuota justa 1.37; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 56.1% / 22.3% / 21.6%. No sustituye al modelo principal.
@@ -2810,19 +2950,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 37.9% | 23.3% | 38.8% | 64.4% |
+| 37.9% | 23.4% | 38.8% | 64.5% |
 
 ### Forma, descanso y estadísticas
 
 **FC Cologne:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 3E · 1D; secuencia: V · E · D · E · E
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 13,2, a puerta 4,6, córners 3,8, amarillas 2,8
+- Últimos partidos: 1V · 2E · 2D; secuencia: D · V · E · D · E
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 11,8, a puerta 4,2, córners 3,0, amarillas 2,8
 
 **RB Leipzig:** posición 5 · 22 puntos.
-- Últimos partidos: 4V · 1E · 0D; secuencia: E · V · V · V · V
-- Días desde el último partido liguero registrado: 13
-- Medias recientes: Tiros 19,2, a puerta 7,8, córners 5,0, amarillas 1,4
+- Últimos partidos: 3V · 1E · 1D; secuencia: D · E · V · V · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 20,2, a puerta 7,8, córners 5,4, amarillas 1,2
 
 ### Enfrentamientos previos
 - 2026-02-08: FC Koln 1-2 RB Leipzig
@@ -2832,8 +2972,8 @@
 
 ### Tres selecciones del modelo (experimentales)
 1. **Más de 1,5 goles** (Total goles): 84.4% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **FC Cologne +1,5** (Hándicap 2 vías (medio gol)): 83.9% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **FC Cologne: más de 0,5 goles** (Goles equipo): 83.1% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **FC Cologne +1,5** (Hándicap 2 vías (medio gol)): 83.7% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **FC Cologne: más de 0,5 goles** (Goles equipo): 83.0% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 27.6% / 26.2% / 46.2%. No sustituye al modelo principal.
@@ -2857,19 +2997,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 61.0% | 22.5% | 16.4% | 51.2% |
+| 60.8% | 22.7% | 16.5% | 51.1% |
 
 ### Forma, descanso y estadísticas
 
 **VfB Stuttgart:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 2E · 1D; secuencia: E · E · V · V · D
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 15,4, a puerta 5,2, córners 4,8, amarillas 2,4
+- Últimos partidos: 2V · 2E · 1D; secuencia: D · E · E · V · V
+- Días desde el último partido liguero registrado: 6
+- Medias recientes: Tiros 16,6, a puerta 5,0, córners 5,0, amarillas 2,4
 
 **1. FC Union Berlin:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 2E · 3D; secuencia: D · D · D · E · E
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 7,8, a puerta 3,0, córners 2,4, amarillas 2,4
+- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · D · D · E
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 11,0, a puerta 3,6, córners 2,8, amarillas 2,2
 
 ### Enfrentamientos previos
 - 2026-01-18: Stuttgart 1-1 Union Berlin
@@ -2880,8 +3020,8 @@
 
 ### Tres selecciones del modelo (experimentales)
 1. **Menos de 4,5 goles** (Total goles): 86.0% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **VfB Stuttgart: más de 0,5 goles** (Goles equipo): 84.9% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **1X: VfB Stuttgart o empate** (Doble oportunidad): 83.6% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+2. **VfB Stuttgart: más de 0,5 goles** (Goles equipo): 84.8% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **1X: VfB Stuttgart o empate** (Doble oportunidad): 83.5% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 63.2% / 24.4% / 12.4%. No sustituye al modelo principal.
@@ -2905,19 +3045,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 34.4% | 22.3% | 43.3% | 72.1% |
+| 33.8% | 22.3% | 43.9% | 72.3% |
 
 ### Forma, descanso y estadísticas
 
 **Borussia Mönchengladbach:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 2E · 2D; secuencia: E · D · D · E · V
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 15,2, a puerta 4,8, córners 4,6, amarillas 2,8
+- Últimos partidos: 0V · 2E · 3D; secuencia: D · E · D · D · E
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 14,2, a puerta 4,6, córners 4,0, amarillas 2,2
 
 **Eintracht Frankfurt:** posición 7 · 19 puntos.
-- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · E · V · D
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 16,0, a puerta 5,8, córners 6,0, amarillas 1,6
+- Últimos partidos: 3V · 2E · 0D; secuencia: V · E · V · E · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 19,8, a puerta 6,0, córners 8,4, amarillas 1,4
 
 ### Enfrentamientos previos
 - 2026-02-14: Ein Frankfurt 3-0 M'gladbach
@@ -2927,9 +3067,9 @@
 - 2024-05-11: M'gladbach 1-1 Ein Frankfurt
 
 ### Tres selecciones del modelo (experimentales)
-1. **Eintracht Frankfurt: más de 0,5 goles** (Goles equipo): 86.1% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Borussia Mönchengladbach: más de 0,5 goles** (Goles equipo): 82.8% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Eintracht Frankfurt +1,5** (Hándicap 2 vías (medio gol)): 82.2% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Eintracht Frankfurt: más de 0,5 goles** (Goles equipo): 86.4% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Borussia Mönchengladbach: más de 0,5 goles** (Goles equipo): 82.7% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Eintracht Frankfurt +1,5** (Hándicap 2 vías (medio gol)): 82.4% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 40.8% / 24.4% / 34.7%. No sustituye al modelo principal.
@@ -2953,19 +3093,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 36.1% | 25.2% | 38.7% | 51.8% |
+| 36.4% | 25.3% | 38.3% | 51.9% |
 
 ### Forma, descanso y estadísticas
 
 **Mainz:** posición 9 · 16 puntos.
-- Últimos partidos: 1V · 0E · 4D; secuencia: V · D · D · D · D
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 12,4, a puerta 4,2, córners 6,0, amarillas 3,0
+- Últimos partidos: 2V · 0E · 3D; secuencia: V · V · D · D · D
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 12,0, a puerta 4,0, córners 6,0, amarillas 3,0
 
 **SC Freiburg:** posición 4 · 24 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: E · V · V · V · D
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 13,6, a puerta 3,8, córners 3,8, amarillas 2,2
+- Últimos partidos: 3V · 2E · 0D; secuencia: E · E · V · V · V
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 13,2, a puerta 4,4, córners 3,4, amarillas 2,2
 
 ### Enfrentamientos previos
 - 2026-04-12: Mainz 0-1 Freiburg
@@ -2975,9 +3115,9 @@
 - 2024-04-21: Freiburg 1-1 Mainz
 
 ### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 85.6% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Mainz: menos de 2,5 goles** (Goles equipo): 84.6% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **SC Freiburg +1,5** (Hándicap 2 vías (medio gol)): 83.7% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Menos de 4,5 goles** (Total goles): 85.5% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Mainz: menos de 2,5 goles** (Goles equipo): 84.7% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **SC Freiburg +1,5** (Hándicap 2 vías (medio gol)): 83.9% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 32.8% / 26.8% / 40.4%. No sustituye al modelo principal.
@@ -3001,19 +3141,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 16.3% | 18.9% | 64.9% | 75.3% |
+| 16.1% | 18.8% | 65.1% | 75.6% |
 
 ### Forma, descanso y estadísticas
 
 **TSG Hoffenheim:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 0E · 3D; secuencia: D · D · V · D · V
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 16,0, a puerta 4,6, córners 5,6, amarillas 1,2
+- Últimos partidos: 1V · 1E · 3D; secuencia: E · D · D · V · D
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 14,4, a puerta 3,8, córners 5,6, amarillas 0,6
 
 **Bayern Munich:** posición 2 · 26 puntos.
-- Últimos partidos: 2V · 3E · 0D; secuencia: E · E · V · E · V
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 18,8, a puerta 4,8, córners 5,6, amarillas 1,0
+- Últimos partidos: 2V · 3E · 0D; secuencia: V · E · E · V · E
+- Días desde el último partido liguero registrado: 9
+- Medias recientes: Tiros 20,0, a puerta 4,6, córners 5,8, amarillas 1,2
 
 ### Enfrentamientos previos
 - 2026-02-08: Bayern Munich 5-1 Hoffenheim
@@ -3023,9 +3163,9 @@
 - 2024-05-18: Hoffenheim 4-2 Bayern Munich
 
 ### Tres selecciones del modelo (experimentales)
-1. **X2: empate o Bayern Munich** (Doble oportunidad): 83.7% · cuota justa 1.19; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-2. **Más de 7,5 tiros a puerta totales** (Tiros a puerta totales): 77.4% · cuota justa 1.29; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-3. **Más de 2,5 goles** (Total goles): 75.3% · cuota justa 1.33; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **X2: empate o Bayern Munich** (Doble oportunidad): 83.9% · cuota justa 1.19; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+2. **Más de 2,5 goles** (Total goles): 75.6% · cuota justa 1.32; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Bayern Munich: más de 1,5 goles** (Goles equipo): 75.5% · cuota justa 1.32; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 17.3% / 21.1% / 61.7%. No sustituye al modelo principal.
@@ -3049,19 +3189,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 30.3% | 23.0% | 46.7% | 65.5% |
+| 29.7% | 23.0% | 47.2% | 65.7% |
 
 ### Forma, descanso y estadísticas
 
 **Werder Bremen:** posición 6 · 19 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: E · V · D · V · V
-- Días desde el último partido liguero registrado: 16
-- Medias recientes: Tiros 19,2, a puerta 6,4, córners 5,2, amarillas 2,2
+- Últimos partidos: 2V · 1E · 2D; secuencia: D · E · V · D · V
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 18,2, a puerta 5,6, córners 4,2, amarillas 2,6
 
 **Bayer Leverkusen:** posición 3 · 25 puntos.
-- Últimos partidos: 3V · 0E · 2D; secuencia: V · V · V · D · D
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 18,4, a puerta 6,8, córners 6,8, amarillas 3,2
+- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · V · V · D
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 22,0, a puerta 8,6, córners 9,0, amarillas 2,6
 
 ### Enfrentamientos previos
 - 2026-01-24: Leverkusen 1-0 Werder Bremen
@@ -3071,9 +3211,9 @@
 - 2024-04-14: Leverkusen 5-0 Werder Bremen
 
 ### Tres selecciones del modelo (experimentales)
-1. **Bayer Leverkusen +1,5** (Hándicap 2 vías (medio gol)): 85.4% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Más de 1,5 goles** (Total goles): 85.0% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Bayer Leverkusen: más de 0,5 goles** (Goles equipo): 84.5% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Bayer Leverkusen +1,5** (Hándicap 2 vías (medio gol)): 85.6% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Más de 1,5 goles** (Total goles): 85.1% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Bayer Leverkusen: más de 0,5 goles** (Goles equipo): 84.7% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 51.4% / 19.4% / 29.2%. No sustituye al modelo principal.
@@ -3097,19 +3237,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 74.7% | 16.0% | 9.3% | 79.7% |
+| 75.8% | 15.7% | 8.5% | 78.9% |
 
 ### Forma, descanso y estadísticas
 
 **Bayern Munich:** posición 2 · 26 puntos.
-- Últimos partidos: 2V · 3E · 0D; secuencia: E · E · V · E · V
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 18,8, a puerta 4,8, córners 5,6, amarillas 1,0
+- Últimos partidos: 2V · 3E · 0D; secuencia: V · E · E · V · E
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 20,0, a puerta 4,6, córners 5,8, amarillas 1,2
 
 **Werder Bremen:** posición 6 · 19 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: E · V · D · V · V
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 19,2, a puerta 6,4, córners 5,2, amarillas 2,2
+- Últimos partidos: 2V · 1E · 2D; secuencia: D · E · V · D · V
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 18,2, a puerta 5,6, córners 4,2, amarillas 2,6
 
 ### Enfrentamientos previos
 - 2026-02-14: Werder Bremen 0-3 Bayern Munich
@@ -3119,9 +3259,9 @@
 - 2024-01-21: Bayern Munich 0-1 Werder Bremen
 
 ### Tres selecciones del modelo (experimentales)
-1. **12: gana uno de los dos** (Doble oportunidad): 84.0% · cuota justa 1.19; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-2. **Bayern Munich: más de 1,5 goles** (Goles equipo): 82.6% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 7,5 tiros a puerta totales** (Tiros a puerta totales): 82.4% · cuota justa 1.21; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+1. **12: gana uno de los dos** (Doble oportunidad): 84.3% · cuota justa 1.19; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+2. **Bayern Munich: más de 1,5 goles** (Goles equipo): 82.8% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Más de 2,5 goles** (Total goles): 78.9% · cuota justa 1.27; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 61.1% / 16.4% / 22.5%. No sustituye al modelo principal.
@@ -3145,19 +3285,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 58.2% | 20.5% | 21.4% | 74.9% |
+| 58.6% | 20.2% | 21.2% | 77.0% |
 
 ### Forma, descanso y estadísticas
 
 **Bayer Leverkusen:** posición 3 · 25 puntos.
-- Últimos partidos: 3V · 0E · 2D; secuencia: V · V · V · D · D
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 18,4, a puerta 6,8, córners 6,8, amarillas 3,2
+- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · V · V · D
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 22,0, a puerta 8,6, córners 9,0, amarillas 2,6
 
 **Eintracht Frankfurt:** posición 7 · 19 puntos.
-- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · E · V · D
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 16,0, a puerta 5,8, córners 6,0, amarillas 1,6
+- Últimos partidos: 3V · 2E · 0D; secuencia: V · E · V · E · V
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 19,8, a puerta 6,0, córners 8,4, amarillas 1,4
 
 ### Enfrentamientos previos
 - 2026-01-31: Ein Frankfurt 1-3 Leverkusen
@@ -3167,9 +3307,9 @@
 - 2024-05-05: Ein Frankfurt 1-5 Leverkusen
 
 ### Tres selecciones del modelo (experimentales)
-1. **Eintracht Frankfurt: menos de 2,5 goles** (Goles equipo): 81.9% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **12: gana uno de los dos** (Doble oportunidad): 79.5% · cuota justa 1.26; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-3. **Más de 7,5 tiros a puerta totales** (Tiros a puerta totales): 75.5% · cuota justa 1.32; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+1. **Eintracht Frankfurt: menos de 2,5 goles** (Goles equipo): 80.8% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **12: gana uno de los dos** (Doble oportunidad): 79.8% · cuota justa 1.25; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+3. **Más de 2,5 goles** (Total goles): 77.0% · cuota justa 1.30; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 73.6% / 12.7% / 13.8%. No sustituye al modelo principal.
@@ -3193,27 +3333,27 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 47.2% | 24.6% | 28.2% | 52.1% |
+| 49.4% | 25.0% | 25.6% | 48.0% |
 
 ### Forma, descanso y estadísticas
 
 **FC Augsburg:** posición 8 · 18 puntos.
-- Últimos partidos: 2V · 1E · 2D; secuencia: V · V · D · D · E
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 19,2, a puerta 7,0, córners 4,2, amarillas 1,2
+- Últimos partidos: 3V · 0E · 2D; secuencia: V · V · V · D · D
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 17,2, a puerta 7,4, córners 4,6, amarillas 1,6
 
 **SC Paderborn 07:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 2E · 1D; secuencia: V · D · E · E · V
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 14,4, a puerta 5,0, córners 4,0, amarillas 0,8
+- Últimos partidos: 1V · 2E · 2D; secuencia: D · V · D · E · E
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 14,8, a puerta 5,0, córners 3,6, amarillas 0,8
 
 ### Enfrentamientos previos
 - No disponibles en el histórico consultado
 
 ### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 85.3% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **FC Augsburg: más de 0,5 goles** (Goles equipo): 80.1% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **12: gana uno de los dos** (Doble oportunidad): 75.4% · cuota justa 1.33; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+1. **FC Augsburg: más de 0,5 goles** (Goles equipo): 79.6% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **12: gana uno de los dos** (Doble oportunidad): 75.0% · cuota justa 1.33; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+3. **Menos de 3,5 goles** (Total goles): 73.8% · cuota justa 1.36; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 66.6% / 16.1% / 17.2%. No sustituye al modelo principal.
@@ -3237,19 +3377,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 45.8% | 25.0% | 29.1% | 51.7% |
+| 46.2% | 25.1% | 28.7% | 51.8% |
 
 ### Forma, descanso y estadísticas
 
 **Mainz:** posición 9 · 16 puntos.
-- Últimos partidos: 1V · 0E · 4D; secuencia: V · D · D · D · D
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 12,4, a puerta 4,2, córners 6,0, amarillas 3,0
+- Últimos partidos: 2V · 0E · 3D; secuencia: V · V · D · D · D
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 12,0, a puerta 4,0, córners 6,0, amarillas 3,0
 
 **FC Cologne:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 3E · 1D; secuencia: V · E · D · E · E
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 13,2, a puerta 4,6, córners 3,8, amarillas 2,8
+- Últimos partidos: 1V · 2E · 2D; secuencia: D · V · E · D · E
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 11,8, a puerta 4,2, córners 3,0, amarillas 2,8
 
 ### Enfrentamientos previos
 - 2026-01-17: FC Koln 2-1 Mainz
@@ -3258,9 +3398,9 @@
 - 2023-12-10: FC Koln 0-0 Mainz
 
 ### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 85.6% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Mainz: menos de 2,5 goles** (Goles equipo): 80.5% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **FC Cologne +1,5** (Hándicap 2 vías (medio gol)): 78.2% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Mainz +1,5** (Hándicap 2 vías (medio gol)): 86.9% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 4,5 goles** (Total goles): 85.6% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Mainz: menos de 2,5 goles** (Goles equipo): 80.6% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 42.7% / 31.8% / 25.5%. No sustituye al modelo principal.
@@ -3284,19 +3424,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 42.8% | 23.4% | 33.9% | 63.6% |
+| 39.8% | 23.6% | 36.5% | 63.0% |
 
 ### Forma, descanso y estadísticas
 
 **RB Leipzig:** posición 5 · 22 puntos.
-- Últimos partidos: 4V · 1E · 0D; secuencia: E · V · V · V · V
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 19,2, a puerta 7,8, córners 5,0, amarillas 1,4
+- Últimos partidos: 3V · 1E · 1D; secuencia: D · E · V · V · V
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 20,2, a puerta 7,8, córners 5,4, amarillas 1,2
 
 **Borussia Dortmund:** posición 1 · 27 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: D · V · V · E · V
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 15,4, a puerta 5,2, córners 6,0, amarillas 1,0
+- Últimos partidos: 3V · 1E · 1D; secuencia: V · D · V · V · E
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 14,8, a puerta 4,6, córners 4,2, amarillas 1,2
 
 ### Enfrentamientos previos
 - 2026-02-21: RB Leipzig 2-2 Dortmund
@@ -3306,9 +3446,9 @@
 - 2024-04-27: RB Leipzig 4-1 Dortmund
 
 ### Tres selecciones del modelo (experimentales)
-1. **RB Leipzig +1,5** (Hándicap 2 vías (medio gol)): 84.8% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Más de 1,5 goles** (Total goles): 83.8% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **RB Leipzig: más de 0,5 goles** (Goles equipo): 83.2% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Más de 1,5 goles** (Total goles): 83.5% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **RB Leipzig +1,5** (Hándicap 2 vías (medio gol)): 82.9% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **RB Leipzig: más de 0,5 goles** (Goles equipo): 81.6% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 51.6% / 16.7% / 31.8%. No sustituye al modelo principal.
@@ -3332,19 +3472,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 42.0% | 22.1% | 35.9% | 74.2% |
+| 44.0% | 21.8% | 34.2% | 76.2% |
 
 ### Forma, descanso y estadísticas
 
 **SC Freiburg:** posición 4 · 24 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: E · V · V · V · D
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 13,6, a puerta 3,8, córners 3,8, amarillas 2,2
+- Últimos partidos: 3V · 2E · 0D; secuencia: E · E · V · V · V
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 13,2, a puerta 4,4, córners 3,4, amarillas 2,2
 
 **VfB Stuttgart:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 2E · 1D; secuencia: E · E · V · V · D
-- Días desde el último partido liguero registrado: 22
-- Medias recientes: Tiros 15,4, a puerta 5,2, córners 4,8, amarillas 2,4
+- Últimos partidos: 2V · 2E · 1D; secuencia: D · E · E · V · V
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 16,6, a puerta 5,0, córners 5,0, amarillas 2,4
 
 ### Enfrentamientos previos
 - 2026-02-01: Stuttgart 1-0 Freiburg
@@ -3354,9 +3494,9 @@
 - 2024-02-03: Freiburg 1-3 Stuttgart
 
 ### Tres selecciones del modelo (experimentales)
-1. **SC Freiburg: más de 0,5 goles** (Goles equipo): 86.2% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **VfB Stuttgart: más de 0,5 goles** (Goles equipo): 84.8% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **SC Freiburg +1,5** (Hándicap 2 vías (medio gol)): 80.1% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **VfB Stuttgart: más de 0,5 goles** (Goles equipo): 84.8% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **SC Freiburg +1,5** (Hándicap 2 vías (medio gol)): 81.4% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Más de 2,5 goles** (Total goles): 76.2% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 47.9% / 24.4% / 27.7%. No sustituye al modelo principal.
@@ -3380,19 +3520,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 33.8% | 22.7% | 43.4% | 68.1% |
+| 32.3% | 23.0% | 44.7% | 66.1% |
 
 ### Forma, descanso y estadísticas
 
 **1. FC Union Berlin:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 2E · 3D; secuencia: D · D · D · E · E
-- Días desde el último partido liguero registrado: 22
-- Medias recientes: Tiros 7,8, a puerta 3,0, córners 2,4, amarillas 2,4
+- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · D · D · E
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 11,0, a puerta 3,6, córners 2,8, amarillas 2,2
 
 **TSG Hoffenheim:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 0E · 3D; secuencia: D · D · V · D · V
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 16,0, a puerta 4,6, córners 5,6, amarillas 1,2
+- Últimos partidos: 1V · 1E · 3D; secuencia: E · D · D · V · D
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 14,4, a puerta 3,8, córners 5,6, amarillas 0,6
 
 ### Enfrentamientos previos
 - 2026-01-31: Hoffenheim 3-1 Union Berlin
@@ -3402,9 +3542,9 @@
 - 2024-02-17: Hoffenheim 0-1 Union Berlin
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 1,5 goles** (Total goles): 86.5% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **TSG Hoffenheim: más de 0,5 goles** (Goles equipo): 85.2% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **TSG Hoffenheim +1,5** (Hándicap 2 vías (medio gol)): 84.2% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **TSG Hoffenheim +1,5** (Hándicap 2 vías (medio gol)): 85.4% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Más de 1,5 goles** (Total goles): 85.4% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **TSG Hoffenheim: más de 0,5 goles** (Goles equipo): 84.8% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 34.5% / 30.5% / 35.0%. No sustituye al modelo principal.
@@ -3428,27 +3568,27 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 44.9% | 27.3% | 27.8% | 38.1% |
+| 43.5% | 28.4% | 28.1% | 33.8% |
 
 ### Forma, descanso y estadísticas
 
 **Schalke 04:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 2E · 3D; secuencia: D · E · D · D · E
-- Días desde el último partido liguero registrado: 22
-- Medias recientes: Tiros 13,4, a puerta 3,6, córners 3,8, amarillas 1,8
+- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · E · D · D
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 14,6, a puerta 4,0, córners 3,2, amarillas 1,8
 
 **Borussia Mönchengladbach:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 2E · 2D; secuencia: E · D · D · E · V
-- Días desde el último partido liguero registrado: 23
-- Medias recientes: Tiros 15,2, a puerta 4,8, córners 4,6, amarillas 2,8
+- Últimos partidos: 0V · 2E · 3D; secuencia: D · E · D · D · E
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 14,2, a puerta 4,6, córners 4,0, amarillas 2,2
 
 ### Enfrentamientos previos
 - No disponibles en el histórico consultado
 
 ### Tres selecciones del modelo (experimentales)
-1. **Schalke 04: menos de 2,5 goles** (Goles equipo): 86.5% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 81.6% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Borussia Mönchengladbach +1,5** (Hándicap 2 vías (medio gol)): 80.4% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Menos de 3,5 goles** (Total goles): 84.7% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Borussia Mönchengladbach +1,5** (Hándicap 2 vías (medio gol)): 82.3% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Borussia Mönchengladbach: menos de 1,5 goles** (Goles equipo): 77.3% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 41.0% / 30.7% / 28.2%. No sustituye al modelo principal.
@@ -3472,28 +3612,28 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 41.9% | 25.3% | 32.8% | 44.8% |
+| 41.4% | 25.5% | 33.1% | 44.7% |
 
 ### Forma, descanso y estadísticas
 
 **Udinese:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 2E · 2D; secuencia: V · E · D · D · E
-- Días desde el último partido liguero registrado: 12
-- Medias recientes: Tiros 14,6, a puerta 4,8, córners 5,4, amarillas 1,4
+- Últimos partidos: 1V · 1E · 3D; secuencia: D · V · E · D · D
+- Días desde el último partido liguero registrado: 5
+- Medias recientes: Tiros 11,4, a puerta 3,8, córners 4,2, amarillas 1,4
 
 **Frosinone:** posición 6 · 24 puntos.
-- Últimos partidos: 3V · 0E · 2D; secuencia: V · D · D · V · V
-- Días desde el último partido liguero registrado: 13
-- Medias recientes: Tiros 22,4, a puerta 7,8, córners 9,8, amarillas 1,2
+- Últimos partidos: 2V · 1E · 2D; secuencia: E · V · D · D · V
+- Días desde el último partido liguero registrado: 6
+- Medias recientes: Tiros 21,0, a puerta 7,8, córners 8,8, amarillas 1,6
 
 ### Enfrentamientos previos
 - 2024-05-26: Frosinone 0-1 Udinese
 - 2023-09-02: Udinese 0-0 Frosinone
 
 ### Tres selecciones del modelo (experimentales)
-1. **Udinese: menos de 2,5 goles** (Goles equipo): 84.7% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Udinese: menos de 2,5 goles** (Goles equipo): 84.8% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Frosinone +1,5** (Hándicap 2 vías (medio gol)): 80.8% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 3,5 goles** (Total goles): 76.4% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 3,5 goles** (Total goles): 76.5% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 20.0% / 14.0% / 66.0%. No sustituye al modelo principal.
@@ -3517,26 +3657,26 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 52.1% | 25.7% | 22.2% | 37.0% |
+| 51.4% | 25.9% | 22.7% | 36.9% |
 
 ### Forma, descanso y estadísticas
 
 **Cagliari:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 0E · 4D; secuencia: D · D · V · D · D
-- Días desde el último partido liguero registrado: 12
-- Medias recientes: Tiros 12,2, a puerta 3,8, córners 3,6, amarillas 1,6
+- Últimos partidos: 1V · 0E · 4D; secuencia: D · D · D · V · D
+- Días desde el último partido liguero registrado: 5
+- Medias recientes: Tiros 9,4, a puerta 2,8, córners 2,6, amarillas 1,8
 
 **Venezia:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: E · D · V · D · D
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 12,2, a puerta 3,0, córners 2,4, amarillas 1,2
+- Últimos partidos: 2V · 1E · 2D; secuencia: V · E · D · V · D
+- Días desde el último partido liguero registrado: 5
+- Medias recientes: Tiros 15,8, a puerta 3,8, córners 3,4, amarillas 2,2
 
 ### Enfrentamientos previos
 - 2025-05-18: Cagliari 3-0 Venezia
 - 2024-12-22: Venezia 2-1 Cagliari
 
 ### Tres selecciones del modelo (experimentales)
-1. **Cagliari: menos de 2,5 goles** (Goles equipo): 83.5% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Cagliari: menos de 2,5 goles** (Goles equipo): 83.6% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Menos de 3,5 goles** (Total goles): 82.5% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **Venezia: menos de 1,5 goles** (Goles equipo): 81.6% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
@@ -3562,19 +3702,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 32.8% | 26.0% | 41.2% | 40.0% |
+| 33.6% | 26.5% | 39.9% | 38.5% |
 
 ### Forma, descanso y estadísticas
 
 **Lecce:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · E · D · D
-- Días desde el último partido liguero registrado: 12
-- Medias recientes: Tiros 13,8, a puerta 4,8, córners 5,4, amarillas 2,6
+- Últimos partidos: 1V · 1E · 3D; secuencia: V · D · D · E · D
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 11,8, a puerta 4,2, córners 5,4, amarillas 2,2
 
 **Sassuolo:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 1E · 4D; secuencia: E · D · D · D · D
-- Días desde el último partido liguero registrado: 13
-- Medias recientes: Tiros 11,6, a puerta 2,4, córners 2,8, amarillas 1,6
+- Últimos partidos: 0V · 1E · 4D; secuencia: D · E · D · D · D
+- Días desde el último partido liguero registrado: 5
+- Medias recientes: Tiros 11,8, a puerta 2,8, córners 3,0, amarillas 1,8
 
 ### Enfrentamientos previos
 - 2026-05-17: Sassuolo 2-3 Lecce
@@ -3583,9 +3723,9 @@
 - 2023-10-06: Lecce 1-1 Sassuolo
 
 ### Tres selecciones del modelo (experimentales)
-1. **Sassuolo: menos de 2,5 goles** (Goles equipo): 85.7% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 80.2% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Lecce +1,5** (Hándicap 2 vías (medio gol)): 80.0% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Sassuolo: menos de 2,5 goles** (Goles equipo): 86.6% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 3,5 goles** (Total goles): 81.4% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Lecce +1,5** (Hándicap 2 vías (medio gol)): 80.6% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 51.2% / 23.7% / 25.2%. No sustituye al modelo principal.
@@ -3609,19 +3749,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 50.3% | 25.1% | 24.6% | 42.6% |
+| 49.3% | 25.3% | 25.3% | 42.5% |
 
 ### Forma, descanso y estadísticas
 
 **Como:** posición 5 · 29 puntos.
-- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · D · V · V
-- Días desde el último partido liguero registrado: 13
-- Medias recientes: Tiros 14,0, a puerta 4,8, córners 6,0, amarillas 0,6
+- Últimos partidos: 3V · 0E · 2D; secuencia: D · V · V · D · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 13,2, a puerta 4,4, córners 5,8, amarillas 0,6
 
 **Bologna:** posición 8 · 22 puntos.
-- Últimos partidos: 3V · 2E · 0D; secuencia: E · E · V · V · V
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 16,6, a puerta 6,0, córners 7,4, amarillas 2,4
+- Últimos partidos: 3V · 2E · 0D; secuencia: V · E · E · V · V
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 17,4, a puerta 6,4, córners 7,4, amarillas 2,2
 
 ### Enfrentamientos previos
 - 2026-01-10: Como 1-1 Bologna
@@ -3630,9 +3770,9 @@
 - 2024-09-14: Como 2-2 Bologna
 
 ### Tres selecciones del modelo (experimentales)
-1. **Como: menos de 2,5 goles** (Goles equipo): 82.6% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 78.2% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Bologna +1,5** (Hándicap 2 vías (medio gol)): 76.3% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Menos de 11,5 córners totales** (Córners totales): 83.4% · cuota justa 1.20; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+2. **Como: menos de 2,5 goles** (Goles equipo): 82.6% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 3,5 goles** (Total goles): 78.3% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 57.3% / 27.0% / 15.7%. No sustituye al modelo principal.
@@ -3656,19 +3796,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 33.2% | 23.5% | 43.3% | 54.9% |
+| 32.5% | 23.5% | 44.0% | 55.6% |
 
 ### Forma, descanso y estadísticas
 
 **Lazio:** posición 1 · 36 puntos.
-- Últimos partidos: 4V · 1E · 0D; secuencia: V · V · E · V · V
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 14,4, a puerta 5,6, córners 5,2, amarillas 0,8
+- Últimos partidos: 3V · 2E · 0D; secuencia: E · V · V · E · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 14,2, a puerta 5,0, córners 6,6, amarillas 0,8
 
 **AS Roma:** posición 2 · 33 puntos.
-- Últimos partidos: 5V · 0E · 0D; secuencia: V · V · V · V · V
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 20,0, a puerta 8,6, córners 6,8, amarillas 1,2
+- Últimos partidos: 4V · 0E · 1D; secuencia: D · V · V · V · V
+- Días desde el último partido liguero registrado: 9
+- Medias recientes: Tiros 20,2, a puerta 7,8, córners 7,4, amarillas 2,2
 
 ### Enfrentamientos previos
 - 2026-05-17: Roma 2-0 Lazio
@@ -3678,9 +3818,9 @@
 - 2024-04-06: Roma 1-0 Lazio
 
 ### Tres selecciones del modelo (experimentales)
-1. **Lazio: menos de 2,5 goles** (Goles equipo): 86.4% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 4,5 goles** (Total goles): 83.5% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **AS Roma: más de 0,5 goles** (Goles equipo): 80.0% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Lazio: menos de 2,5 goles** (Goles equipo): 86.8% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 4,5 goles** (Total goles): 83.1% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **AS Roma: más de 0,5 goles** (Goles equipo): 80.9% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 24.9% / 35.3% / 39.8%. No sustituye al modelo principal.
@@ -3704,19 +3844,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 74.5% | 16.4% | 9.1% | 67.9% |
+| 71.8% | 17.7% | 10.5% | 65.8% |
 
 ### Forma, descanso y estadísticas
 
 **Internazionale:** posición 3 · 33 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: V · E · V · D · V
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 16,0, a puerta 4,8, córners 6,2, amarillas 1,4
+- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · E · V · D
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 18,8, a puerta 6,6, córners 6,4, amarillas 1,2
 
 **Torino:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · E · D · D
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 11,2, a puerta 3,8, córners 4,8, amarillas 1,8
+- Últimos partidos: 0V · 2E · 3D; secuencia: E · D · D · E · D
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 12,0, a puerta 3,6, córners 4,2, amarillas 2,2
 
 ### Enfrentamientos previos
 - 2026-04-26: Torino 2-2 Inter
@@ -3726,9 +3866,9 @@
 - 2024-04-28: Inter 2-0 Torino
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 1,5 goles** (Total goles): 86.4% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **12: gana uno de los dos** (Doble oportunidad): 83.6% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-3. **Torino: menos de 1,5 goles** (Goles equipo): 80.1% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Más de 1,5 goles** (Total goles): 85.2% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **12: gana uno de los dos** (Doble oportunidad): 82.3% · cuota justa 1.22; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+3. **Torino: menos de 1,5 goles** (Goles equipo): 78.4% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 70.2% / 17.3% / 12.5%. No sustituye al modelo principal.
@@ -3752,19 +3892,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 34.4% | 25.3% | 40.2% | 44.6% |
+| 33.9% | 25.5% | 40.6% | 44.5% |
 
 ### Forma, descanso y estadísticas
 
 **Parma:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: D · D · D · V · E
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 11,2, a puerta 3,4, córners 3,2, amarillas 1,0
+- Últimos partidos: 1V · 0E · 4D; secuencia: D · D · D · D · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 10,4, a puerta 3,0, córners 2,6, amarillas 1,2
 
 **Fiorentina:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 2E · 2D; secuencia: D · D · E · V · E
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 15,0, a puerta 5,4, córners 5,4, amarillas 2,0
+- Últimos partidos: 2V · 1E · 2D; secuencia: V · D · D · E · V
+- Días desde el último partido liguero registrado: 6
+- Medias recientes: Tiros 17,6, a puerta 6,8, córners 5,4, amarillas 1,6
 
 ### Enfrentamientos previos
 - 2026-03-08: Fiorentina 0-0 Parma
@@ -3774,8 +3914,8 @@
 
 ### Tres selecciones del modelo (experimentales)
 1. **Fiorentina: menos de 2,5 goles** (Goles equipo): 84.8% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Parma +1,5** (Hándicap 2 vías (medio gol)): 80.7% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 3,5 goles** (Total goles): 76.6% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 11,5 córners totales** (Córners totales): 81.9% · cuota justa 1.22; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+3. **Parma +1,5** (Hándicap 2 vías (medio gol)): 80.7% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 27.1% / 24.2% / 48.7%. No sustituye al modelo principal.
@@ -3799,19 +3939,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 36.8% | 26.4% | 36.8% | 39.6% |
+| 35.1% | 26.5% | 38.4% | 39.9% |
 
 ### Forma, descanso y estadísticas
 
 **Napoli:** posición 9 · 19 puntos.
-- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · E · D · V
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 16,4, a puerta 6,4, córners 6,0, amarillas 1,8
+- Últimos partidos: 1V · 2E · 2D; secuencia: D · E · V · E · D
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 18,0, a puerta 5,8, córners 8,0, amarillas 1,8
 
 **AC Milan:** posición 4 · 33 puntos.
-- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · V · V · D
-- Días desde el último partido liguero registrado: 13
-- Medias recientes: Tiros 9,4, a puerta 4,2, córners 2,8, amarillas 1,6
+- Últimos partidos: 5V · 0E · 0D; secuencia: V · V · V · V · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 11,6, a puerta 4,4, córners 4,6, amarillas 1,6
 
 ### Enfrentamientos previos
 - 2026-04-06: Napoli 1-0 Milan
@@ -3821,9 +3961,9 @@
 - 2024-02-11: Milan 1-0 Napoli
 
 ### Tres selecciones del modelo (experimentales)
-1. **AC Milan +1,5** (Hándicap 2 vías (medio gol)): 86.4% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 80.6% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Napoli: menos de 1,5 goles** (Goles equipo): 69.9% · cuota justa 1.43; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Napoli +1,5** (Hándicap 2 vías (medio gol)): 83.3% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 3,5 goles** (Total goles): 80.3% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 11,5 córners totales** (Córners totales): 80.0% · cuota justa 1.25; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 45.0% / 23.9% / 31.1%. No sustituye al modelo principal.
@@ -3847,19 +3987,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 51.4% | 24.6% | 24.0% | 45.0% |
+| 51.4% | 24.8% | 23.8% | 44.9% |
 
 ### Forma, descanso y estadísticas
 
 **Atalanta:** posición 10 · 19 puntos.
-- Últimos partidos: 2V · 2E · 1D; secuencia: V · E · V · D · E
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 11,6, a puerta 6,4, córners 3,8, amarillas 1,4
+- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · E · V · D
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 14,0, a puerta 7,0, córners 4,0, amarillas 1,8
 
 **Genoa:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 3V · 0E · 2D; secuencia: D · V · D · V · V
-- Días desde el último partido liguero registrado: 16
-- Medias recientes: Tiros 13,2, a puerta 3,6, córners 4,4, amarillas 0,8
+- Últimos partidos: 2V · 1E · 2D; secuencia: E · D · V · D · V
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 12,8, a puerta 3,8, córners 4,2, amarillas 1,0
 
 ### Enfrentamientos previos
 - 2026-05-02: Atalanta 0-0 Genoa
@@ -3869,9 +4009,9 @@
 - 2024-02-11: Genoa 1-4 Atalanta
 
 ### Tres selecciones del modelo (experimentales)
-1. **Atalanta: menos de 2,5 goles** (Goles equipo): 80.7% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Atalanta: menos de 2,5 goles** (Goles equipo): 80.8% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Menos de 3,5 goles** (Total goles): 76.3% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **1X: Atalanta o empate** (Doble oportunidad): 76.0% · cuota justa 1.32; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+3. **1X: Atalanta o empate** (Doble oportunidad): 76.2% · cuota justa 1.31; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 45.5% / 24.8% / 29.6%. No sustituye al modelo principal.
@@ -3895,19 +4035,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 74.5% | 16.6% | 8.8% | 63.9% |
+| 75.0% | 16.3% | 8.7% | 65.5% |
 
 ### Forma, descanso y estadísticas
 
 **Juventus:** posición 7 · 24 puntos.
-- Últimos partidos: 2V · 1E · 2D; secuencia: D · V · E · V · D
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 14,2, a puerta 4,6, córners 8,4, amarillas 1,4
+- Últimos partidos: 3V · 1E · 1D; secuencia: V · D · V · E · V
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 14,0, a puerta 5,0, córners 8,6, amarillas 1,2
 
 **Monza:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 0E · 4D; secuencia: D · V · D · D · D
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 13,6, a puerta 4,8, córners 3,6, amarillas 2,2
+- Últimos partidos: 2V · 0E · 3D; secuencia: V · D · V · D · D
+- Días desde el último partido liguero registrado: 9
+- Medias recientes: Tiros 13,4, a puerta 4,6, córners 3,4, amarillas 1,8
 
 ### Enfrentamientos previos
 - 2025-04-27: Juventus 2-0 Monza
@@ -3916,9 +4056,9 @@
 - 2023-12-01: Monza 1-2 Juventus
 
 ### Tres selecciones del modelo (experimentales)
-1. **Más de 1,5 goles** (Total goles): 84.0% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Monza: menos de 1,5 goles** (Goles equipo): 83.5% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **12: gana uno de los dos** (Doble oportunidad): 83.4% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+1. **Más de 1,5 goles** (Total goles): 85.0% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **12: gana uno de los dos** (Doble oportunidad): 83.7% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+3. **Monza: menos de 1,5 goles** (Goles equipo): 83.5% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 60.1% / 24.6% / 15.3%. No sustituye al modelo principal.
@@ -3942,27 +4082,27 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 29.7% | 25.4% | 45.0% | 44.0% |
+| 29.4% | 24.9% | 45.7% | 47.2% |
 
 ### Forma, descanso y estadísticas
 
 **Frosinone:** posición 6 · 24 puntos.
-- Últimos partidos: 3V · 0E · 2D; secuencia: V · D · D · V · V
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 22,4, a puerta 7,8, córners 9,8, amarillas 1,2
+- Últimos partidos: 2V · 1E · 2D; secuencia: E · V · D · D · V
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 21,0, a puerta 7,8, córners 8,8, amarillas 1,6
 
 **Lazio:** posición 1 · 36 puntos.
-- Últimos partidos: 4V · 1E · 0D; secuencia: V · V · E · V · V
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 14,4, a puerta 5,6, córners 5,2, amarillas 0,8
+- Últimos partidos: 3V · 2E · 0D; secuencia: E · V · V · E · V
+- Días desde el último partido liguero registrado: 12
+- Medias recientes: Tiros 14,2, a puerta 5,0, córners 6,6, amarillas 0,8
 
 ### Enfrentamientos previos
 - 2024-03-16: Frosinone 2-3 Lazio
 - 2023-12-29: Lazio 3-1 Frosinone
 
 ### Tres selecciones del modelo (experimentales)
-1. **Lazio: menos de 2,5 goles** (Goles equipo): 84.6% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Frosinone +1,5** (Hándicap 2 vías (medio gol)): 80.1% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Lazio: menos de 2,5 goles** (Goles equipo): 82.4% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Frosinone +1,5** (Hándicap 2 vías (medio gol)): 78.6% · cuota justa 1.27; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 77.7% · cuota justa 1.29; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
@@ -3987,19 +4127,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 12.4% | 19.4% | 68.1% | 56.9% |
+| 12.6% | 19.4% | 68.0% | 57.6% |
 
 ### Forma, descanso y estadísticas
 
 **Lecce:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · E · D · D
-- Días desde el último partido liguero registrado: 18
-- Medias recientes: Tiros 13,8, a puerta 4,8, córners 5,4, amarillas 2,6
+- Últimos partidos: 1V · 1E · 3D; secuencia: V · D · D · E · D
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 11,8, a puerta 4,2, córners 5,4, amarillas 2,2
 
 **Internazionale:** posición 3 · 33 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: V · E · V · D · V
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 16,0, a puerta 4,8, córners 6,2, amarillas 1,4
+- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · E · V · D
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 18,8, a puerta 6,6, córners 6,4, amarillas 1,2
 
 ### Enfrentamientos previos
 - 2026-02-21: Lecce 0-2 Inter
@@ -4009,7 +4149,7 @@
 - 2024-02-25: Lecce 0-4 Inter
 
 ### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 82.1% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Menos de 4,5 goles** (Total goles): 81.6% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Lecce: menos de 1,5 goles** (Goles equipo): 81.2% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **12: gana uno de los dos** (Doble oportunidad): 80.6% · cuota justa 1.24; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 
@@ -4035,28 +4175,28 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 44.6% | 25.8% | 29.6% | 40.8% |
+| 43.7% | 26.2% | 30.1% | 39.9% |
 
 ### Forma, descanso y estadísticas
 
 **Sassuolo:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 1E · 4D; secuencia: E · D · D · D · D
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 11,6, a puerta 2,4, córners 2,8, amarillas 1,6
+- Últimos partidos: 0V · 1E · 4D; secuencia: D · E · D · D · D
+- Días desde el último partido liguero registrado: 12
+- Medias recientes: Tiros 11,8, a puerta 2,8, córners 3,0, amarillas 1,8
 
 **Parma:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: D · D · D · V · E
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 11,2, a puerta 3,4, córners 3,2, amarillas 1,0
+- Últimos partidos: 1V · 0E · 4D; secuencia: D · D · D · D · V
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 10,4, a puerta 3,0, córners 2,6, amarillas 1,2
 
 ### Enfrentamientos previos
 - 2026-05-24: Parma 1-0 Sassuolo
 - 2026-01-03: Sassuolo 1-1 Parma
 
 ### Tres selecciones del modelo (experimentales)
-1. **Sassuolo: menos de 2,5 goles** (Goles equipo): 85.1% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 79.6% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Parma +1,5** (Hándicap 2 vías (medio gol)): 79.4% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Sassuolo: menos de 2,5 goles** (Goles equipo): 85.8% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 3,5 goles** (Total goles): 80.3% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Parma +1,5** (Hándicap 2 vías (medio gol)): 80.1% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 34.8% / 30.7% / 34.5%. No sustituye al modelo principal.
@@ -4080,19 +4220,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 34.5% | 24.2% | 41.3% | 50.2% |
+| 37.3% | 25.0% | 37.7% | 47.7% |
 
 ### Forma, descanso y estadísticas
 
 **AC Milan:** posición 4 · 33 puntos.
-- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · V · V · D
-- Días desde el último partido liguero registrado: 19
-- Medias recientes: Tiros 9,4, a puerta 4,2, córners 2,8, amarillas 1,6
+- Últimos partidos: 5V · 0E · 0D; secuencia: V · V · V · V · V
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 11,6, a puerta 4,4, córners 4,6, amarillas 1,6
 
 **Como:** posición 5 · 29 puntos.
-- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · D · V · V
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 14,0, a puerta 4,8, córners 6,0, amarillas 0,6
+- Últimos partidos: 3V · 0E · 2D; secuencia: D · V · V · D · V
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 13,2, a puerta 4,4, córners 5,8, amarillas 0,6
 
 ### Enfrentamientos previos
 - 2026-02-18: Milan 1-1 Como
@@ -4101,9 +4241,9 @@
 - 2025-01-14: Como 1-2 Milan
 
 ### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 86.6% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Como: menos de 2,5 goles** (Goles equipo): 80.6% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **AC Milan +1,5** (Hándicap 2 vías (medio gol)): 77.5% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Como +1,5** (Hándicap 2 vías (medio gol)): 86.4% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Como: menos de 2,5 goles** (Goles equipo): 83.9% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 11,5 córners totales** (Córners totales): 81.2% · cuota justa 1.23; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 31.7% / 27.0% / 41.3%. No sustituye al modelo principal.
@@ -4127,19 +4267,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 57.1% | 23.2% | 19.6% | 44.7% |
+| 56.5% | 23.4% | 20.1% | 44.6% |
 
 ### Forma, descanso y estadísticas
 
 **AS Roma:** posición 2 · 33 puntos.
-- Últimos partidos: 5V · 0E · 0D; secuencia: V · V · V · V · V
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 20,0, a puerta 8,6, córners 6,8, amarillas 1,2
+- Últimos partidos: 4V · 0E · 1D; secuencia: D · V · V · V · V
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 20,2, a puerta 7,8, córners 7,4, amarillas 2,2
 
 **Juventus:** posición 7 · 24 puntos.
-- Últimos partidos: 2V · 1E · 2D; secuencia: D · V · E · V · D
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 14,2, a puerta 4,6, córners 8,4, amarillas 1,4
+- Últimos partidos: 3V · 1E · 1D; secuencia: V · D · V · E · V
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 14,0, a puerta 5,0, córners 8,6, amarillas 1,2
 
 ### Enfrentamientos previos
 - 2026-03-01: Roma 3-3 Juventus
@@ -4149,9 +4289,9 @@
 - 2024-05-05: Roma 1-1 Juventus
 
 ### Tres selecciones del modelo (experimentales)
-1. **Juventus +2,5** (Hándicap 2 vías (medio gol)): 85.6% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Juventus +2,5** (Hándicap 2 vías (medio gol)): 85.7% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Juventus: menos de 1,5 goles** (Goles equipo): 81.3% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **AS Roma: más de 0,5 goles** (Goles equipo): 81.3% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **AS Roma: más de 0,5 goles** (Goles equipo): 81.2% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 76.1% / 12.7% / 11.1%. No sustituye al modelo principal.
@@ -4175,19 +4315,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 27.6% | 23.8% | 48.6% | 48.4% |
+| 29.0% | 24.5% | 46.5% | 47.7% |
 
 ### Forma, descanso y estadísticas
 
 **Fiorentina:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 2E · 2D; secuencia: D · D · E · V · E
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 15,0, a puerta 5,4, córners 5,4, amarillas 2,0
+- Últimos partidos: 2V · 1E · 2D; secuencia: V · D · D · E · V
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 17,6, a puerta 6,8, córners 5,4, amarillas 1,6
 
 **Bologna:** posición 8 · 22 puntos.
-- Últimos partidos: 3V · 2E · 0D; secuencia: E · E · V · V · V
-- Días desde el último partido liguero registrado: 23
-- Medias recientes: Tiros 16,6, a puerta 6,0, córners 7,4, amarillas 2,4
+- Últimos partidos: 3V · 2E · 0D; secuencia: V · E · E · V · V
+- Días desde el último partido liguero registrado: 16
+- Medias recientes: Tiros 17,4, a puerta 6,4, córners 7,4, amarillas 2,2
 
 ### Enfrentamientos previos
 - 2026-01-18: Bologna 1-2 Fiorentina
@@ -4197,9 +4337,9 @@
 - 2024-02-14: Bologna 2-0 Fiorentina
 
 ### Tres selecciones del modelo (experimentales)
-1. **Bologna: más de 0,5 goles** (Goles equipo): 80.0% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **12: gana uno de los dos** (Doble oportunidad): 76.2% · cuota justa 1.31; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 75.7% · cuota justa 1.32; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+1. **Bologna: menos de 2,5 goles** (Goles equipo): 80.0% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 76.4% · cuota justa 1.31; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+3. **Menos de 11,5 córners totales** (Córners totales): 75.9% · cuota justa 1.32; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 24.9% / 18.8% / 56.4%. No sustituye al modelo principal.
@@ -4223,19 +4363,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 44.9% | 23.3% | 31.8% | 56.8% |
+| 46.7% | 23.3% | 30.0% | 57.2% |
 
 ### Forma, descanso y estadísticas
 
 **Torino:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · E · D · D
-- Días desde el último partido liguero registrado: 22
-- Medias recientes: Tiros 11,2, a puerta 3,8, córners 4,8, amarillas 1,8
+- Últimos partidos: 0V · 2E · 3D; secuencia: E · D · D · E · D
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 12,0, a puerta 3,6, córners 4,2, amarillas 2,2
 
 **Cagliari:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 0E · 4D; secuencia: D · D · V · D · D
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 12,2, a puerta 3,8, córners 3,6, amarillas 1,6
+- Últimos partidos: 1V · 0E · 4D; secuencia: D · D · D · V · D
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 9,4, a puerta 2,8, córners 2,6, amarillas 1,8
 
 ### Enfrentamientos previos
 - 2026-05-17: Cagliari 2-1 Torino
@@ -4245,9 +4385,9 @@
 - 2024-01-26: Cagliari 1-2 Torino
 
 ### Tres selecciones del modelo (experimentales)
-1. **Torino +1,5** (Hándicap 2 vías (medio gol)): 86.3% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Cagliari: menos de 2,5 goles** (Goles equipo): 85.0% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 4,5 goles** (Total goles): 82.2% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Cagliari: menos de 2,5 goles** (Goles equipo): 85.9% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 4,5 goles** (Total goles): 81.9% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Torino: más de 0,5 goles** (Goles equipo): 81.5% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 43.2% / 32.0% / 24.7%. No sustituye al modelo principal.
@@ -4271,19 +4411,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 49.3% | 24.6% | 26.1% | 45.8% |
+| 48.5% | 24.8% | 26.7% | 46.3% |
 
 ### Forma, descanso y estadísticas
 
 **Venezia:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: E · D · V · D · D
-- Días desde el último partido liguero registrado: 23
-- Medias recientes: Tiros 12,2, a puerta 3,0, córners 2,4, amarillas 1,2
+- Últimos partidos: 2V · 1E · 2D; secuencia: V · E · D · V · D
+- Días desde el último partido liguero registrado: 13
+- Medias recientes: Tiros 15,8, a puerta 3,8, córners 3,4, amarillas 2,2
 
 **Monza:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 0E · 4D; secuencia: D · V · D · D · D
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 13,6, a puerta 4,8, córners 3,6, amarillas 2,2
+- Últimos partidos: 2V · 0E · 3D; secuencia: V · D · V · D · D
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 13,4, a puerta 4,6, córners 3,4, amarillas 1,8
 
 ### Enfrentamientos previos
 - 2025-04-12: Venezia 1-0 Monza
@@ -4291,8 +4431,8 @@
 
 ### Tres selecciones del modelo (experimentales)
 1. **Venezia: menos de 2,5 goles** (Goles equipo): 81.1% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Monza +1,5** (Hándicap 2 vías (medio gol)): 75.7% · cuota justa 1.32; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 3,5 goles** (Total goles): 75.6% · cuota justa 1.32; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 11,5 córners totales** (Córners totales): 76.2% · cuota justa 1.31; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+3. **Monza +1,5** (Hándicap 2 vías (medio gol)): 76.2% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 37.5% / 30.9% / 31.6%. No sustituye al modelo principal.
@@ -4316,19 +4456,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 38.1% | 23.7% | 38.2% | 55.2% |
+| 41.1% | 23.6% | 35.4% | 57.7% |
 
 ### Forma, descanso y estadísticas
 
 **Genoa:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 3V · 0E · 2D; secuencia: D · V · D · V · V
-- Días desde el último partido liguero registrado: 22
-- Medias recientes: Tiros 13,2, a puerta 3,6, córners 4,4, amarillas 0,8
+- Últimos partidos: 2V · 1E · 2D; secuencia: E · D · V · D · V
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 12,8, a puerta 3,8, córners 4,2, amarillas 1,0
 
 **Udinese:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 2E · 2D; secuencia: V · E · D · D · E
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 14,6, a puerta 4,8, córners 5,4, amarillas 1,4
+- Últimos partidos: 1V · 1E · 3D; secuencia: D · V · E · D · D
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 11,4, a puerta 3,8, córners 4,2, amarillas 1,4
 
 ### Enfrentamientos previos
 - 2026-03-20: Genoa 0-2 Udinese
@@ -4338,9 +4478,9 @@
 - 2024-02-24: Genoa 2-0 Udinese
 
 ### Tres selecciones del modelo (experimentales)
-1. **Udinese +1,5** (Hándicap 2 vías (medio gol)): 85.3% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Genoa: menos de 2,5 goles** (Goles equipo): 84.7% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 4,5 goles** (Total goles): 83.3% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Udinese +1,5** (Hándicap 2 vías (medio gol)): 82.1% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 4,5 goles** (Total goles): 81.5% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Genoa: menos de 2,5 goles** (Goles equipo): 81.1% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 42.0% / 29.7% / 28.4%. No sustituye al modelo principal.
@@ -4364,19 +4504,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 37.6% | 25.7% | 36.7% | 43.4% |
+| 38.2% | 25.9% | 35.9% | 43.3% |
 
 ### Forma, descanso y estadísticas
 
 **Atalanta:** posición 10 · 19 puntos.
-- Últimos partidos: 2V · 2E · 1D; secuencia: V · E · V · D · E
-- Días desde el último partido liguero registrado: 20
-- Medias recientes: Tiros 11,6, a puerta 6,4, córners 3,8, amarillas 1,4
+- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · E · V · D
+- Días desde el último partido liguero registrado: 14
+- Medias recientes: Tiros 14,0, a puerta 7,0, córners 4,0, amarillas 1,8
 
 **Napoli:** posición 9 · 19 puntos.
-- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · E · D · V
-- Días desde el último partido liguero registrado: 21
-- Medias recientes: Tiros 16,4, a puerta 6,4, córners 6,0, amarillas 1,8
+- Últimos partidos: 1V · 2E · 2D; secuencia: D · E · V · E · D
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 18,0, a puerta 5,8, córners 8,0, amarillas 1,8
 
 ### Enfrentamientos previos
 - 2026-02-22: Atalanta 2-1 Napoli
@@ -4387,8 +4527,8 @@
 
 ### Tres selecciones del modelo (experimentales)
 1. **Atalanta +1,5** (Hándicap 2 vías (medio gol)): 84.9% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 77.6% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Atalanta: más de 0,5 goles** (Goles equipo): 70.3% · cuota justa 1.42; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 3,5 goles** (Total goles): 77.7% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 11,5 córners totales** (Córners totales): 74.8% · cuota justa 1.34; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 37.5% / 27.2% / 35.2%. No sustituye al modelo principal.
@@ -4412,19 +4552,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 31.8% | 27.5% | 40.7% | 38.7% |
+| 32.3% | 27.5% | 40.1% | 38.8% |
 
 ### Forma, descanso y estadísticas
 
 **AJ Auxerre:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 2E · 3D; secuencia: D · E · D · D · E
-- Días desde el último partido liguero registrado: 12
-- Medias recientes: Tiros 9,8, a puerta 3,0, córners 3,0, amarillas 2,4
+- Últimos partidos: 0V · 2E · 3D; secuencia: E · D · E · D · D
+- Días desde el último partido liguero registrado: 6
+- Medias recientes: Tiros 8,8, a puerta 2,6, córners 2,2, amarillas 3,2
 
 **Toulouse:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 2E · 1D; secuencia: V · E · V · D · E
-- Días desde el último partido liguero registrado: 12
-- Medias recientes: Tiros 9,8, a puerta 4,8, córners 4,2, amarillas 2,6
+- Últimos partidos: 2V · 1E · 2D; secuencia: D · V · E · V · D
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 10,0, a puerta 4,6, córners 4,4, amarillas 1,8
 
 ### Enfrentamientos previos
 - 2026-02-01: Toulouse 0-0 Auxerre
@@ -4433,8 +4573,8 @@
 - 2024-12-01: Toulouse 2-0 Auxerre
 
 ### Tres selecciones del modelo (experimentales)
-1. **AJ Auxerre +1,5** (Hándicap 2 vías (medio gol)): 81.6% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 81.2% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **AJ Auxerre +1,5** (Hándicap 2 vías (medio gol)): 81.8% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 3,5 goles** (Total goles): 81.1% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 76.9% · cuota justa 1.30; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
@@ -4459,27 +4599,27 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 60.5% | 23.6% | 15.9% | 47.1% |
+| 61.0% | 23.4% | 15.5% | 47.5% |
 
 ### Forma, descanso y estadísticas
 
 **Paris Saint-Germain:** posición 1 · 32 puntos.
 - Últimos partidos: 5V · 0E · 0D; secuencia: V · V · V · V · V
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 17,4, a puerta 8,8, córners 6,0, amarillas 1,2
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 17,6, a puerta 7,8, córners 6,2, amarillas 1,4
 
 **Paris FC:** posición 3 · 24 puntos.
-- Últimos partidos: 3V · 0E · 2D; secuencia: D · V · V · V · D
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 13,8, a puerta 6,2, córners 4,8, amarillas 2,0
+- Últimos partidos: 3V · 1E · 1D; secuencia: E · D · V · V · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 16,6, a puerta 7,8, córners 5,6, amarillas 2,4
 
 ### Enfrentamientos previos
 - 2026-05-17: Paris FC 2-1 Paris SG
 - 2026-01-04: Paris SG 2-1 Paris FC
 
 ### Tres selecciones del modelo (experimentales)
-1. **1X: Paris Saint-Germain o empate** (Doble oportunidad): 84.1% · cuota justa 1.19; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-2. **Paris Saint-Germain: más de 0,5 goles** (Goles equipo): 83.0% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **1X: Paris Saint-Germain o empate** (Doble oportunidad): 84.5% · cuota justa 1.18; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+2. **Paris Saint-Germain: más de 0,5 goles** (Goles equipo): 83.3% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **Paris FC: menos de 1,5 goles** (Goles equipo): 81.3% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
@@ -4504,19 +4644,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 30.7% | 23.9% | 45.4% | 60.0% |
+| 31.3% | 23.9% | 44.8% | 60.1% |
 
 ### Forma, descanso y estadísticas
 
 **Angers:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · D · D · E
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 9,4, a puerta 3,4, córners 4,0, amarillas 1,4
+- Últimos partidos: 0V · 0E · 5D; secuencia: D · D · D · D · D
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 9,6, a puerta 3,0, córners 3,0, amarillas 1,6
 
 **Strasbourg:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 0E · 3D; secuencia: V · D · D · V · D
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 16,2, a puerta 6,6, córners 4,2, amarillas 2,2
+- Últimos partidos: 2V · 0E · 3D; secuencia: D · V · D · D · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 17,8, a puerta 6,8, córners 5,4, amarillas 1,6
 
 ### Enfrentamientos previos
 - 2026-05-10: Angers 1-1 Strasbourg
@@ -4525,9 +4665,9 @@
 - 2024-09-15: Strasbourg 1-1 Angers
 
 ### Tres selecciones del modelo (experimentales)
-1. **Strasbourg +1,5** (Hándicap 2 vías (medio gol)): 86.4% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Angers: menos de 2,5 goles** (Goles equipo): 83.9% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Strasbourg: más de 0,5 goles** (Goles equipo): 82.3% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Strasbourg +1,5** (Hándicap 2 vías (medio gol)): 86.1% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Angers: menos de 2,5 goles** (Goles equipo): 83.6% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Strasbourg: más de 0,5 goles** (Goles equipo): 82.1% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 26.2% / 24.9% / 48.9%. No sustituye al modelo principal.
@@ -4551,26 +4691,26 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 54.6% | 24.3% | 21.2% | 47.5% |
+| 54.7% | 24.2% | 21.1% | 47.7% |
 
 ### Forma, descanso y estadísticas
 
 **Brest:** posición 7 · 21 puntos.
-- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · V · V · D
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 14,2, a puerta 4,4, córners 2,0, amarillas 1,6
+- Últimos partidos: 4V · 0E · 1D; secuencia: D · V · V · V · V
+- Días desde el último partido liguero registrado: 6
+- Medias recientes: Tiros 13,8, a puerta 3,6, córners 2,0, amarillas 1,2
 
 **Troyes:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: D · V · D · V · E
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 12,2, a puerta 4,0, córners 4,2, amarillas 1,6
+- Últimos partidos: 2V · 0E · 3D; secuencia: D · D · V · D · V
+- Días desde el último partido liguero registrado: 6
+- Medias recientes: Tiros 13,8, a puerta 5,0, córners 5,2, amarillas 1,4
 
 ### Enfrentamientos previos
 - No disponibles en el histórico consultado
 
 ### Tres selecciones del modelo (experimentales)
-1. **Troyes +2,5** (Hándicap 2 vías (medio gol)): 86.1% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Brest: más de 0,5 goles** (Goles equipo): 81.7% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Troyes +2,5** (Hándicap 2 vías (medio gol)): 86.0% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Brest: más de 0,5 goles** (Goles equipo): 81.8% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **Troyes: menos de 1,5 goles** (Goles equipo): 78.0% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
@@ -4595,27 +4735,27 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 32.2% | 25.4% | 42.4% | 51.3% |
+| 32.4% | 26.1% | 41.4% | 46.8% |
 
 ### Forma, descanso y estadísticas
 
 **Le Havre AC:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 0E · 5D; secuencia: D · D · D · D · D
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 14,8, a puerta 4,2, córners 3,6, amarillas 1,4
+- Últimos partidos: 1V · 0E · 4D; secuencia: V · D · D · D · D
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 12,2, a puerta 3,4, córners 3,8, amarillas 1,0
 
 **Le Mans:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 2E · 1D; secuencia: V · V · E · D · E
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 13,4, a puerta 4,2, córners 4,4, amarillas 2,6
+- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · V · E · D
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 11,6, a puerta 4,0, córners 4,4, amarillas 2,6
 
 ### Enfrentamientos previos
 - No disponibles en el histórico consultado
 
 ### Tres selecciones del modelo (experimentales)
-1. **Le Havre AC: menos de 2,5 goles** (Goles equipo): 86.4% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 4,5 goles** (Total goles): 85.9% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Le Mans +1,5** (Hándicap 2 vías (medio gol)): 85.8% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Le Mans +1,5** (Hándicap 2 vías (medio gol)): 86.4% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Le Mans: menos de 2,5 goles** (Goles equipo): 84.4% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 3,5 goles** (Total goles): 74.8% · cuota justa 1.34; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 32.0% / 30.9% / 37.1%. No sustituye al modelo principal.
@@ -4639,19 +4779,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 32.0% | 23.3% | 44.7% | 64.3% |
+| 32.6% | 23.3% | 44.1% | 64.5% |
 
 ### Forma, descanso y estadísticas
 
 **Nice:** posición 8 · 20 puntos.
-- Últimos partidos: 4V · 0E · 1D; secuencia: V · D · V · V · V
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 12,6, a puerta 5,6, córners 4,6, amarillas 2,6
+- Últimos partidos: 3V · 0E · 2D; secuencia: D · V · D · V · V
+- Días desde el último partido liguero registrado: 6
+- Medias recientes: Tiros 13,2, a puerta 6,0, córners 4,6, amarillas 2,2
 
 **Lens:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: V · E · D · D · V
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 14,2, a puerta 5,6, córners 4,6, amarillas 1,6
+- Últimos partidos: 1V · 1E · 3D; secuencia: D · V · E · D · D
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 17,4, a puerta 6,0, córners 5,2, amarillas 1,6
 
 ### Enfrentamientos previos
 - 2026-05-02: Nice 1-1 Lens
@@ -4661,9 +4801,9 @@
 - 2024-03-16: Lens 1-3 Nice
 
 ### Tres selecciones del modelo (experimentales)
-1. **Lens +1,5** (Hándicap 2 vías (medio gol)): 86.2% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Lens: más de 0,5 goles** (Goles equipo): 84.4% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 1,5 goles** (Total goles): 84.3% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Lens +1,5** (Hándicap 2 vías (medio gol)): 85.9% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Más de 1,5 goles** (Total goles): 84.4% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Lens: más de 0,5 goles** (Goles equipo): 84.3% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 45.8% / 24.6% / 29.6%. No sustituye al modelo principal.
@@ -4687,19 +4827,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 32.4% | 24.9% | 42.7% | 54.0% |
+| 33.2% | 24.9% | 41.8% | 54.2% |
 
 ### Forma, descanso y estadísticas
 
 **Lorient:** posición 10 · 19 puntos.
-- Últimos partidos: 1V · 2E · 2D; secuencia: D · E · V · D · E
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 9,8, a puerta 1,6, córners 5,2, amarillas 1,4
+- Últimos partidos: 2V · 1E · 2D; secuencia: V · D · E · V · D
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 10,0, a puerta 2,4, córners 4,4, amarillas 1,4
 
 **Lille:** posición 6 · 22 puntos.
-- Últimos partidos: 2V · 1E · 2D; secuencia: D · D · V · V · E
-- Días desde el último partido liguero registrado: 15
-- Medias recientes: Tiros 10,4, a puerta 4,0, córners 4,6, amarillas 2,6
+- Últimos partidos: 2V · 1E · 2D; secuencia: E · D · D · V · V
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 16,0, a puerta 4,6, córners 6,2, amarillas 2,2
 
 ### Enfrentamientos previos
 - 2026-03-08: Lille 1-1 Lorient
@@ -4708,9 +4848,9 @@
 - 2023-08-27: Lorient 4-1 Lille
 
 ### Tres selecciones del modelo (experimentales)
-1. **Lille +1,5** (Hándicap 2 vías (medio gol)): 85.6% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Lorient: menos de 2,5 goles** (Goles equipo): 85.3% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 4,5 goles** (Total goles): 84.1% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Lille +1,5** (Hándicap 2 vías (medio gol)): 85.4% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Lorient: menos de 2,5 goles** (Goles equipo): 85.1% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 4,5 goles** (Total goles): 84.0% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 30.0% / 28.3% / 41.7%. No sustituye al modelo principal.
@@ -4734,19 +4874,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 50.8% | 22.8% | 26.4% | 60.5% |
+| 51.3% | 22.3% | 26.4% | 63.6% |
 
 ### Forma, descanso y estadísticas
 
 **Stade Rennais:** posición 9 · 20 puntos.
-- Últimos partidos: 1V · 1E · 3D; secuencia: D · E · D · D · V
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 16,6, a puerta 5,2, córners 6,2, amarillas 1,8
+- Últimos partidos: 1V · 1E · 3D; secuencia: V · D · E · D · D
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 17,2, a puerta 5,8, córners 6,6, amarillas 2,0
 
 **AS Monaco:** posición 5 · 23 puntos.
-- Últimos partidos: 1V · 3E · 1D; secuencia: V · E · E · D · E
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 13,2, a puerta 4,2, córners 4,2, amarillas 1,4
+- Últimos partidos: 2V · 2E · 1D; secuencia: V · V · E · E · D
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 11,2, a puerta 3,8, córners 4,8, amarillas 1,0
 
 ### Enfrentamientos previos
 - 2026-01-31: Monaco 4-0 Rennes
@@ -4756,9 +4896,9 @@
 - 2024-04-07: Monaco 1-0 Rennes
 
 ### Tres selecciones del modelo (experimentales)
-1. **Stade Rennais: más de 0,5 goles** (Goles equipo): 86.0% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **AS Monaco +2,5** (Hándicap 2 vías (medio gol)): 84.1% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 1,5 goles** (Total goles): 81.9% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Más de 1,5 goles** (Total goles): 83.9% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **AS Monaco +2,5** (Hándicap 2 vías (medio gol)): 83.2% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 71.8% · cuota justa 1.39; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 56.4% / 20.7% / 22.9%. No sustituye al modelo principal.
@@ -4782,19 +4922,19 @@
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 44.8% | 25.0% | 30.3% | 52.6% |
+| 45.1% | 24.9% | 29.9% | 52.9% |
 
 ### Forma, descanso y estadísticas
 
 **Lyon:** posición 4 · 23 puntos.
-- Últimos partidos: 2V · 0E · 3D; secuencia: D · V · D · V · D
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 12,4, a puerta 4,0, córners 4,8, amarillas 1,2
+- Últimos partidos: 3V · 0E · 2D; secuencia: V · D · V · D · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 12,6, a puerta 3,8, córners 4,2, amarillas 1,4
 
 **Marseille:** posición 2 · 24 puntos.
-- Últimos partidos: 4V · 0E · 1D; secuencia: V · D · V · V · V
-- Días desde el último partido liguero registrado: 14
-- Medias recientes: Tiros 12,8, a puerta 4,6, córners 4,6, amarillas 1,6
+- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · D · V · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 14,4, a puerta 4,6, córners 4,6, amarillas 1,8
 
 ### Enfrentamientos previos
 - 2026-03-01: Marseille 3-2 Lyon
@@ -4804,9 +4944,9 @@
 - 2024-02-04: Lyon 1-0 Marseille
 
 ### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 85.1% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Lyon: menos de 2,5 goles** (Goles equipo): 79.4% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Marseille +1,5** (Hándicap 2 vías (medio gol)): 77.2% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Menos de 4,5 goles** (Total goles): 84.9% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Lyon: más de 0,5 goles** (Goles equipo): 79.2% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Marseille +1,5** (Hándicap 2 vías (medio gol)): 76.8% · cuota justa 1.30; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 47.3% / 23.9% / 28.9%. No sustituye al modelo principal.

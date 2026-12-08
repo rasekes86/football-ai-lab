@@ -1,18 +1,18 @@
 {
   "version": "market-prospective-0.8",
-  "calculado_utc": "2026-12-07T20:46:37.420144+00:00",
-  "registradas": 860,
-  "finalizadas": 543,
-  "pendientes": 317,
+  "calculado_utc": "2026-12-08T15:50:39.629307+00:00",
+  "registradas": 869,
+  "finalizadas": 549,
+  "pendientes": 320,
   "sin_resultado": 0,
   "sin_estadistica": 0,
   "excluidas": 0,
   "global": {
-    "muestra": 543,
-    "acierto_pct": 80.48,
-    "brier": 0.156775,
-    "logloss": 0.492866,
-    "ece": 0.021048,
+    "muestra": 549,
+    "acierto_pct": 79.78,
+    "brier": 0.161162,
+    "logloss": 0.503262,
+    "ece": 0.027828,
     "advertencia": "Resultados prospectivos descriptivos, no ganancia económica"
   },
   "por_mercado": {
@@ -25,11 +25,11 @@
       "advertencia": "Muestra pequeña: no permite inferir ventaja rentable"
     },
     "Goles equipo": {
-      "muestra": 197,
-      "acierto_pct": 78.68,
-      "brier": 0.169642,
-      "logloss": 0.524255,
-      "ece": 0.048167,
+      "muestra": 200,
+      "acierto_pct": 78.0,
+      "brier": 0.174412,
+      "logloss": 0.536035,
+      "ece": 0.05693,
       "advertencia": "Resultados prospectivos descriptivos, no ganancia económica"
     },
     "Tarjetas amarillas totales": {
@@ -49,19 +49,19 @@
       "advertencia": "Muestra pequeña: no permite inferir ventaja rentable"
     },
     "Hándicap 2 vías (medio gol)": {
-      "muestra": 107,
-      "acierto_pct": 80.37,
-      "brier": 0.156513,
-      "logloss": 0.491849,
-      "ece": 0.02803,
+      "muestra": 108,
+      "acierto_pct": 79.63,
+      "brier": 0.161029,
+      "logloss": 0.502321,
+      "ece": 0.035202,
       "advertencia": "Resultados prospectivos descriptivos, no ganancia económica"
     },
     "Total goles": {
-      "muestra": 130,
-      "acierto_pct": 79.23,
-      "brier": 0.163636,
-      "logloss": 0.508613,
-      "ece": 0.03623,
+      "muestra": 132,
+      "acierto_pct": 78.03,
+      "brier": 0.170564,
+      "logloss": 0.524489,
+      "ece": 0.047613,
       "advertencia": "Resultados prospectivos descriptivos, no ganancia económica"
     },
     "Doble oportunidad": {
@@ -75,11 +75,11 @@
   },
   "por_liga": {
     "LaLiga": {
-      "muestra": 77,
-      "acierto_pct": 87.01,
-      "brier": 0.113243,
-      "logloss": 0.386531,
-      "ece": 0.028881,
+      "muestra": 80,
+      "acierto_pct": 85.0,
+      "brier": 0.126676,
+      "logloss": 0.419002,
+      "ece": 0.011674,
       "advertencia": "Muestra pequeña: no permite inferir ventaja rentable"
     },
     "Premier League": {
@@ -99,11 +99,11 @@
       "advertencia": "Muestra pequeña: no permite inferir ventaja rentable"
     },
     "Serie A": {
-      "muestra": 85,
-      "acierto_pct": 78.82,
-      "brier": 0.168194,
-      "logloss": 0.52092,
-      "ece": 0.031317,
+      "muestra": 88,
+      "acierto_pct": 76.14,
+      "brier": 0.184446,
+      "logloss": 0.558926,
+      "ece": 0.057604,
       "advertencia": "Muestra pequeña: no permite inferir ventaja rentable"
     },
     "Ligue 1": {
@@ -133,11 +133,11 @@
       "advertencia": "Muestra pequeña: no permite inferir ventaja rentable"
     },
     "Poisson de goles": {
-      "muestra": 434,
-      "acierto_pct": 79.26,
-      "brier": 0.164606,
-      "logloss": 0.51158,
-      "ece": 0.035468,
+      "muestra": 440,
+      "acierto_pct": 78.41,
+      "brier": 0.169973,
+      "logloss": 0.524296,
+      "ece": 0.04373,
       "advertencia": "Resultados prospectivos descriptivos, no ganancia económica"
     },
     "Consenso Poisson/Elo": {
@@ -150,6 +150,6 @@
     }
   },
   "advertencia": "Solo las primeras selecciones guardadas ANTES del partido. Sin usar resultados retrospectivos como pronósticos reales.",
-  "top3_original_registradas": 867,
+  "top3_original_registradas": 876,
   "top3_promovidas_a_adicional": 7
 }

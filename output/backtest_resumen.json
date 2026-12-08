@@ -1,50 +1,50 @@
 {
   "LaLiga": {
-    "muestra": 97,
-    "brier_modelo": 0.1945,
-    "logloss_modelo": 0.98501,
-    "brier_base": 0.2224,
-    "logloss_base": 1.09587,
+    "muestra": 99,
+    "brier_modelo": 0.19445,
+    "logloss_modelo": 0.98492,
+    "brier_base": 0.22369,
+    "logloss_base": 1.10121,
     "modelo_mejor_brier": true
   },
   "Segunda División": {
-    "muestra": 101,
+    "muestra": 106,
     "brier_modelo": 0.20107,
-    "logloss_modelo": 1.00695,
-    "brier_base": 0.20901,
-    "logloss_base": 1.04056,
+    "logloss_modelo": 1.00762,
+    "brier_base": 0.20849,
+    "logloss_base": 1.04006,
     "modelo_mejor_brier": true
   },
   "Premier League": {
-    "muestra": 103,
-    "brier_modelo": 0.21252,
-    "logloss_modelo": 1.05492,
-    "brier_base": 0.22139,
-    "logloss_base": 1.09476,
+    "muestra": 104,
+    "brier_modelo": 0.21663,
+    "logloss_modelo": 1.07148,
+    "brier_base": 0.22129,
+    "logloss_base": 1.0943,
     "modelo_mejor_brier": true
   },
   "Bundesliga": {
     "muestra": 91,
-    "brier_modelo": 0.19256,
-    "logloss_modelo": 0.96708,
-    "brier_base": 0.21068,
-    "logloss_base": 1.04705,
+    "brier_modelo": 0.1938,
+    "logloss_modelo": 0.97237,
+    "brier_base": 0.21041,
+    "logloss_base": 1.04586,
     "modelo_mejor_brier": true
   },
   "Serie A": {
     "muestra": 120,
-    "brier_modelo": 0.17497,
-    "logloss_modelo": 0.9031,
-    "brier_base": 0.21076,
-    "logloss_base": 1.04469,
+    "brier_modelo": 0.18314,
+    "logloss_modelo": 0.93913,
+    "brier_base": 0.21229,
+    "logloss_base": 1.05299,
     "modelo_mejor_brier": true
   },
   "Ligue 1": {
     "muestra": 101,
-    "brier_modelo": 0.20502,
-    "logloss_modelo": 1.02555,
-    "brier_base": 0.21339,
-    "logloss_base": 1.05793,
+    "brier_modelo": 0.20131,
+    "logloss_modelo": 1.01161,
+    "brier_base": 0.21197,
+    "logloss_base": 1.05248,
     "modelo_mejor_brier": true
   },
   "_aviso": "Evaluación retrospectiva, no prueba prospectiva de rentabilidad. No usa cuotas."

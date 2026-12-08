@@ -1,16 +1,16 @@
 {
   "version": "postmatch-stats-1.0",
-  "calculado_utc": "2026-12-07T20:46:37.420144+00:00",
+  "calculado_utc": "2026-12-08T15:50:39.629307+00:00",
   "auditoria": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-07T20:46:37.420144+00:00",
+    "calculado_utc": "2026-12-08T15:50:39.629307+00:00",
     "objetivos_conteo": 58,
     "completos": 58,
     "incompletos": 0,
     "scoreboards_consultados": 2,
-    "summaries_consultados": 3,
-    "campos_recuperados": 36,
-    "campos_recuperados_cache": 878,
+    "summaries_consultados": 2,
+    "campos_recuperados": 4,
+    "campos_recuperados_cache": 364,
     "conflictos_marcador": 0,
     "fallos_fuente": 0,
     "objetivos_detalle": [
@@ -786,8 +786,8 @@
       "ESTADISTICAS_INCOMPLETAS": 0
     },
     "exploracion": {
-      "objetivos_conteo": 149,
-      "completos": 149,
+      "objetivos_conteo": 150,
+      "completos": 150,
       "incompletos": 0,
       "objetivos_detalle": [
         {
@@ -3123,6 +3123,22 @@
         {
           "liga_codigo": "I1",
           "fecha": "2026-12-07",
+          "local_normalizado": "fiorentina",
+          "visitante_normalizado": "cagliari",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "3-1"
+        },
+        {
+          "liga_codigo": "I1",
+          "fecha": "2026-12-07",
           "local_normalizado": "venezia",
           "visitante_normalizado": "sassuolo",
           "metricas_requeridas": [
@@ -3170,8 +3186,8 @@
         }
       ]
     },
-    "partidos_con_faltas": 182,
-    "objetivos_faltas": 182,
+    "partidos_con_faltas": 184,
+    "objetivos_faltas": 184,
     "limites": {
       "scoreboards": 24,
       "summaries": 32
@@ -7659,6 +7675,56 @@
         "away_yellow": 2,
         "away_red": 1,
         "away_fouls": 10
+      }
+    },
+    {
+      "liga_codigo": "I1",
+      "fecha": "2026-12-07",
+      "local": "Fiorentina",
+      "visitante": "Cagliari",
+      "goles_local": 3,
+      "goles_visitante": 1,
+      "event_id": "401875107",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875107",
+      "verificado_utc": "2026-12-08T15:50:39.629307+00:00",
+      "estadisticas": {
+        "home_shots": 27,
+        "home_on_target": 11,
+        "home_corners": 8,
+        "home_yellow": 1,
+        "home_red": 0,
+        "home_fouls": 13,
+        "away_shots": 5,
+        "away_on_target": 3,
+        "away_corners": 3,
+        "away_yellow": 2,
+        "away_red": 1,
+        "away_fouls": 11
+      }
+    },
+    {
+      "liga_codigo": "SP1",
+      "fecha": "2026-12-07",
+      "local": "Sevilla",
+      "visitante": "Málaga",
+      "goles_local": 6,
+      "goles_visitante": 1,
+      "event_id": "401882778",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882778",
+      "verificado_utc": "2026-12-08T15:50:39.629307+00:00",
+      "estadisticas": {
+        "home_shots": 17,
+        "home_on_target": 9,
+        "home_corners": 5,
+        "home_yellow": 2,
+        "home_red": 0,
+        "home_fouls": 18,
+        "away_shots": 9,
+        "away_on_target": 1,
+        "away_corners": 4,
+        "away_yellow": 3,
+        "away_red": 0,
+        "away_fouls": 11
       }
     },
     {
