@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 174 · **Finalizadas:** 150 · **Pendientes:** 24
+**Registradas:** 181 · **Finalizadas:** 150 · **Pendientes:** 31
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -180,6 +180,13 @@
 | Brighton & Hove Albion – Everton | No (OFRECIDA_API_REGISTRADA) | 54.5% | 2.05 | Pendiente | — |
 | Lazio – AS Roma | Menos de 9,5 córners totales (OFRECIDA_API_REGISTRADA) | 61.0% | 1.98 | Pendiente | — |
 | Brest – Troyes | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 52.3% | 2.00 | Pendiente | — |
+| Real Sociedad – Getafe | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 56.6% | 2.00 | Pendiente | — |
+| Granada – Girona | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 53.2% | 1.95 | Pendiente | — |
+| Crystal Palace – Manchester United | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 68.0% | 1.57 | Pendiente | — |
+| TSG Hoffenheim – Bayern Munich | Menos de 10,5 córners totales (OFRECIDA_API_REGISTRADA) | 58.4% | 1.90 | Pendiente | — |
+| Werder Bremen – Bayer Leverkusen | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 56.2% | 1.88 | Pendiente | — |
+| Internazionale – Torino | Menos de 9,5 córners totales (OFRECIDA_API_REGISTRADA) | 58.1% | 1.93 | Pendiente | — |
+| Le Havre AC – Le Mans | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 53.2% | 2.00 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
