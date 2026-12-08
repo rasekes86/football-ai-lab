@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 167 · **Finalizadas:** 148 · **Pendientes:** 19
+**Registradas:** 169 · **Finalizadas:** 148 · **Pendientes:** 21
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -173,6 +173,8 @@
 | Real Oviedo – Real Sociedad II | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 53.6% | 1.98 | Pendiente | — |
 | Lecce – Sassuolo | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.0% | 2.00 | Pendiente | — |
 | Paris Saint-Germain – Paris FC | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 74.5% | 1.67 | Pendiente | — |
+| Leganés – Ceuta | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 52.5% | 2.05 | Pendiente | — |
+| Como – Bologna | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 57.4% | 2.00 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
