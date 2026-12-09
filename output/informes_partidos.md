@@ -1,53 +1,5 @@
 # Football AI Lab — dossiers completos de la jornada
 
-## Rayo Vallecano – Athletic Club
-
-**LaLiga · 2026-12-09T19:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 49.4% | 25.0% | 25.6% | 45.8% |
-
-### Forma, descanso y estadísticas
-
-**Rayo Vallecano:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 3V · 0E · 2D; secuencia: V · V · D · D · V
-- Días desde el último partido liguero registrado: 4
-- Medias recientes: Tiros 16,6, a puerta 5,4, córners 6,0, amarillas 2,0
-
-**Athletic Club:** posición 8 · 20 puntos.
-- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · D · E · V
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 15,8, a puerta 5,2, córners 6,2, amarillas 3,0
-
-### Enfrentamientos previos
-- 2026-02-28: Vallecano 1-1 Ath Bilbao
-- 2025-08-25: Ath Bilbao 1-0 Vallecano
-- 2025-04-13: Ath Bilbao 3-1 Vallecano
-- 2024-12-01: Vallecano 1-2 Ath Bilbao
-- 2024-05-25: Vallecano 0-1 Ath Bilbao
-
-### Tres selecciones del modelo (experimentales)
-1. **Más de 6,5 tiros a puerta totales** (Tiros a puerta totales): 81.6% · cuota justa 1.23; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Rayo Vallecano: menos de 2,5 goles** (Goles equipo): 79.4% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 79.4% · cuota justa 1.26; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 39.8% / 28.4% / 31.8%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Elche – Sevilla
 
 **LaLiga · 2026-12-11T20:00:00+00:00 · modelo poisson70-elo30-0.2**
@@ -829,7 +781,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 59.3% / 20.6% / 20.1%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-08T19:28:51+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-09T18:04:18+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -873,7 +825,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 47.9% / 22.4% / 29.7%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-08T18:21:18+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-09T18:16:06+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -918,7 +870,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 44.7% / 33.1% / 22.2%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-09T18:18:03+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades

@@ -1,15 +1,14 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-08T19:31:34.078475+00:00
+**UTC:** 2026-12-09T18:19:40.072691+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 107
+**Próximos partidos con pronóstico:** 106
 **Descartados por insuficiencia de datos:** 6
 **Históricos evaluados:** 185
 **Brier 1X2 medio:** 0.2055
 
 | Liga | Fecha UTC | Partido | Local | Empate | Visitante |
 |---|---|---|---:|---:|---:|
-| LaLiga | 2026-12-09T19:00 | Rayo Vallecano - Athletic Club | 49.4% | 25.0% | 25.6% |
 | LaLiga | 2026-12-11T20:00 | Elche - Sevilla | 40.3% | 24.0% | 35.7% |
 | LaLiga | 2026-12-12T13:00 | Levante - Alavés | 43.2% | 24.2% | 32.6% |
 | LaLiga | 2026-12-12T15:15 | Villarreal - Rayo Vallecano | 62.9% | 20.5% | 16.6% |
@@ -140,7 +139,7 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 ## Cuotas externas
 
-Mercados comparados: **2** / 107. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **3** / 106. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
@@ -173,7 +172,7 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **185**; finalizadas: **150**; pendientes: **35**.
+Selecciones archivadas: **189**; finalizadas: **150**; pendientes: **39**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
 Seguimiento real del Top 3: **869** selecciones archivadas antes del partido; **549** resueltas.
