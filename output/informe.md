@@ -1,11 +1,11 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-09T18:19:40.072691+00:00
+**UTC:** 2026-12-09T22:26:56.424348+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 106
+**Próximos partidos con pronóstico:** 103
 **Descartados por insuficiencia de datos:** 6
-**Históricos evaluados:** 185
-**Brier 1X2 medio:** 0.2055
+**Históricos evaluados:** 189
+**Brier 1X2 medio:** 0.2061
 
 | Liga | Fecha UTC | Partido | Local | Empate | Visitante |
 |---|---|---|---:|---:|---:|
@@ -25,9 +25,6 @@
 | LaLiga | 2026-12-20T17:30 | Alavés - Elche | 48.7% | 24.4% | 27.0% |
 | LaLiga | 2026-12-20T17:30 | Getafe - Levante | 41.0% | 29.0% | 30.1% |
 | LaLiga | 2026-12-21T20:00 | Athletic Club - Real Betis | 35.9% | 25.8% | 38.3% |
-| Segunda División | 2026-12-09T20:00 | Castellón - Eibar | 53.5% | 24.9% | 21.6% |
-| Segunda División | 2026-12-09T20:00 | FC Andorra - Mallorca | 35.1% | 29.2% | 35.8% |
-| Segunda División | 2026-12-09T20:00 | Granada - Tenerife | 60.1% | 22.7% | 17.3% |
 | Segunda División | 2026-12-11T19:30 | Almería - Albacete | 57.9% | 23.2% | 18.9% |
 | Segunda División | 2026-12-12T13:00 | Leganés - Ceuta | 50.8% | 24.5% | 24.7% |
 | Segunda División | 2026-12-12T15:15 | Cádiz - CD Sabadell | 34.4% | 29.0% | 36.6% |
@@ -139,17 +136,17 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 ## Cuotas externas
 
-Mercados comparados: **3** / 106. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **2** / 103. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
 
 Pronósticos archivados: **292**
-Resultados reales verificados: **185**
+Resultados reales verificados: **189**
 Sin resultado en la fuente: **0**
 Excluidos por calidad/temporalidad: **0**
 Este apartado no incluye los backtests retrospectivos.
-Brier prospectivo: **0.20554**; log loss: **1.02904**. Acierto del favorito: **50.3%**.
+Brier prospectivo: **0.20614**; log loss: **1.03169**. Acierto del favorito: **50.3%**.
 
 ## Encuentros descartados
 
@@ -172,13 +169,13 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **189**; finalizadas: **150**; pendientes: **39**.
+Selecciones archivadas: **195**; finalizadas: **153**; pendientes: **42**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
-Seguimiento real del Top 3: **869** selecciones archivadas antes del partido; **549** resueltas.
+Seguimiento real del Top 3: **869** selecciones archivadas antes del partido; **561** resueltas.
 Informe completo de cada encuentro: output/informes_partidos.md.
 Líneas de córners/tiros/tarjetas aprobadas en backtest: **27**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
-Seguimiento futuro por mercados (FASE 4): 10326 líneas congeladas, 6554 evaluadas, independiente del Top 3.
+Seguimiento futuro por mercados (FASE 4): 10326 líneas congeladas, 6702 evaluadas, independiente del Top 3.
 Cuotas justas = valores matemáticos, NO precios ofrecidos.
 Tiros y goleadores individuales no disponibles.
 Ranking de valor vacío sin cuotas reales verificadas por mercado.

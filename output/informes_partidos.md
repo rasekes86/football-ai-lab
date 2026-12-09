@@ -102,7 +102,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Villarreal:** posición 7 · 21 puntos.
+**Villarreal:** posición 8 · 21 puntos.
 - Últimos partidos: 3V · 0E · 2D; secuencia: V · V · D · V · D
 - Días desde el último partido liguero registrado: 7
 - Medias recientes: Tiros 12,8, a puerta 4,4, córners 5,2, amarillas 3,6
@@ -242,7 +242,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Real Sociedad:** posición 6 · 22 puntos.
+**Real Sociedad:** posición 7 · 22 puntos.
 - Últimos partidos: 1V · 0E · 4D; secuencia: D · D · D · D · V
 - Días desde el último partido liguero registrado: 8
 - Medias recientes: Tiros 17,6, a puerta 4,8, córners 6,6, amarillas 1,8
@@ -437,7 +437,7 @@
 - Días desde el último partido liguero registrado: 13
 - Medias recientes: Tiros 12,6, a puerta 3,6, córners 3,6, amarillas 2,8
 
-**Villarreal:** posición 7 · 21 puntos.
+**Villarreal:** posición 8 · 21 puntos.
 - Últimos partidos: 3V · 0E · 2D; secuencia: V · V · D · V · D
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 12,8, a puerta 4,4, córners 5,2, amarillas 3,6
@@ -485,7 +485,7 @@
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 21,2, a puerta 7,6, córners 5,4, amarillas 1,8
 
-**Real Sociedad:** posición 6 · 22 puntos.
+**Real Sociedad:** posición 7 · 22 puntos.
 - Últimos partidos: 1V · 0E · 4D; secuencia: D · D · D · D · V
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 17,6, a puerta 4,8, córners 6,6, amarillas 1,8
@@ -710,7 +710,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Athletic Club:** posición 8 · 20 puntos.
+**Athletic Club:** posición 6 · 23 puntos.
 - Últimos partidos: 2V · 2E · 1D; secuencia: E · V · D · E · V
 - Días desde el último partido liguero registrado: 15
 - Medias recientes: Tiros 15,8, a puerta 5,2, córners 6,2, amarillas 3,0
@@ -735,142 +735,6 @@
 ### Comparación de modelos y fuentes
 - XGBoost para este encuentro: sin predicción reciente y verificada
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Castellón – Eibar
-
-**Segunda División · 2026-12-09T20:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 53.5% | 24.9% | 21.6% | 42.0% |
-
-### Forma, descanso y estadísticas
-
-**Castellón:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 3V · 2E · 0D; secuencia: V · E · V · V · E
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 12,0, a puerta 3,4, córners 5,4, amarillas 3,6
-
-**Eibar:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 3E · 1D; secuencia: E · V · D · E · E
-- Días desde el último partido liguero registrado: 4
-- Medias recientes: Tiros 15,2, a puerta 4,8, córners 3,8, amarillas 2,0
-
-### Enfrentamientos previos
-- 2026-05-31: Castellon 2-1 Eibar
-- 2025-10-12: Eibar 0-0 Castellon
-- 2025-02-15: Castellon 2-0 Eibar
-- 2024-08-17: Eibar 1-0 Castellon
-
-### Tres selecciones del modelo (experimentales)
-1. **Eibar: menos de 1,5 goles** (Goles equipo): 80.3% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Castellón: menos de 2,5 goles** (Goles equipo): 79.7% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 3,5 goles** (Total goles): 78.7% · cuota justa 1.27; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 59.3% / 20.6% / 20.1%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-09T18:04:18+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## FC Andorra – Mallorca
-
-**Segunda División · 2026-12-09T20:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 35.1% | 29.2% | 35.8% | 29.8% |
-
-### Forma, descanso y estadísticas
-
-**FC Andorra:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: V · D · D · D · E
-- Días desde el último partido liguero registrado: 4
-- Medias recientes: Tiros 15,6, a puerta 5,6, córners 5,6, amarillas 3,4
-
-**Mallorca:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 3E · 0D; secuencia: V · E · E · E · V
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 14,0, a puerta 3,4, córners 6,4, amarillas 2,4
-
-### Enfrentamientos previos
-- No disponibles en el histórico consultado
-
-### Tres selecciones del modelo (experimentales)
-1. **Más de 0,5 goles** (Total goles): 85.1% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Mallorca: menos de 1,5 goles** (Goles equipo): 75.9% · cuota justa 1.32; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **FC Andorra: menos de 1,5 goles** (Goles equipo): 74.7% · cuota justa 1.34; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 47.9% / 22.4% / 29.7%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-09T18:16:06+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Granada – Tenerife
-
-**Segunda División · 2026-12-09T20:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 60.1% | 22.7% | 17.3% | 46.7% |
-
-### Forma, descanso y estadísticas
-
-**Granada:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 3V · 2E · 0D; secuencia: E · V · E · V · V
-- Días desde el último partido liguero registrado: 3
-- Medias recientes: Tiros 10,6, a puerta 2,8, córners 1,6, amarillas 3,4
-
-**Tenerife:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 3E · 1D; secuencia: E · D · E · V · E
-- Días desde el último partido liguero registrado: 4
-- Medias recientes: Tiros 10,0, a puerta 3,4, córners 5,6, amarillas 3,2
-
-### Enfrentamientos previos
-- 2025-03-28: Tenerife 2-1 Granada
-- 2024-10-19: Granada 4-0 Tenerife
-
-### Tres selecciones del modelo (experimentales)
-1. **Granada: más de 0,5 goles** (Goles equipo): 83.5% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Tenerife: menos de 1,5 goles** (Goles equipo): 83.0% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Tenerife +2,5** (Hándicap 2 vías (medio gol)): 82.8% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 44.7% / 33.1% / 22.2%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-09T18:18:03+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -917,7 +781,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 54.7% / 23.9% / 21.4%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-09T22:20:48+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -3589,7 +3453,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 20.0% / 14.0% / 66.0%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-09T22:08:53+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades

@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 193 · **Finalizadas:** 150 · **Pendientes:** 43
+**Registradas:** 195 · **Finalizadas:** 153 · **Pendientes:** 42
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -155,10 +155,10 @@
 | CD Sabadell – Eibar | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 68.3% | 1.61 | Acertada | 0.615 |
 | Ceuta – Albacete | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.7% | 2.05 | Acertada | 1.050 |
 | Bayern Munich – SC Paderborn 07 | Menos de 4,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 1.73 | Acertada | 0.727 |
-| FC Andorra – Mallorca | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 67.6% | 1.90 | Pendiente | — |
-| Granada – Tenerife | Granada gana (OFRECIDA_API_REGISTRADA) | 60.2% | 1.80 | Pendiente | — |
+| FC Andorra – Mallorca | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 67.6% | 1.90 | Acertada | 0.900 |
+| Granada – Tenerife | Granada gana (OFRECIDA_API_REGISTRADA) | 60.2% | 1.80 | Fallada | -1.000 |
 | Castellón – Almería | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 59.2% | 1.75 | Fallada | -1.000 |
-| Castellón – Eibar | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.3% | 2.25 | Pendiente | — |
+| Castellón – Eibar | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.3% | 2.25 | Acertada | 1.250 |
 | Elche – Sevilla | Sí (OFRECIDA_API_REGISTRADA) | 61.7% | 1.80 | Pendiente | — |
 | Hamburg SV – Schalke 04 | Hamburg SV gana (OFRECIDA_API_REGISTRADA) | 50.5% | 2.20 | Pendiente | — |
 | Udinese – Frosinone | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 76.4% | 1.67 | Pendiente | — |
@@ -199,6 +199,8 @@
 | Cádiz – CD Sabadell | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 69.5% | 1.57 | Pendiente | — |
 | Hull City – Tottenham Hotspur | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 58.6% | 2.02 | Pendiente | — |
 | Juventus – Monza | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 65.5% | 1.73 | Pendiente | — |
+| Real Valladolid – Tenerife | Real Valladolid gana (OFRECIDA_API_REGISTRADA) | 53.1% | 2.00 | Pendiente | — |
+| Eldense – FC Andorra | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 59.2% | 1.85 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.

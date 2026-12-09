@@ -1,6 +1,179 @@
 {
-  "calculado_utc": "2026-12-09T18:19:40.072691+00:00",
+  "calculado_utc": "2026-12-09T22:26:56.424348+00:00",
   "partidos": [
+    {
+      "id": "401882849",
+      "liga": "SP1",
+      "fecha_utc": "2026-12-09T19:00:00+00:00",
+      "local": "Rayo Vallecano",
+      "visitante": "Athletic Club",
+      "version": "prepartido-history-0.5",
+      "fecha_corte": "2026-12-09",
+      "local_datos": {
+        "partidos": 5,
+        "v": 3,
+        "e": 0,
+        "d": 2,
+        "goles_favor": 6,
+        "goles_contra": 3,
+        "puntos": 9,
+        "dias_descanso": 4,
+        "ultimos": [
+          {
+            "fecha": "2026-12-05",
+            "local": "Vallecano",
+            "visitante": "Levante",
+            "marcador": "2-1",
+            "resultado": "V"
+          },
+          {
+            "fecha": "2026-11-28",
+            "local": "Betis",
+            "visitante": "Vallecano",
+            "marcador": "0-1",
+            "resultado": "V"
+          },
+          {
+            "fecha": "2026-11-21",
+            "local": "Vallecano",
+            "visitante": "Valencia",
+            "marcador": "0-1",
+            "resultado": "D"
+          },
+          {
+            "fecha": "2026-11-08",
+            "local": "Sociedad",
+            "visitante": "Vallecano",
+            "marcador": "1-0",
+            "resultado": "D"
+          },
+          {
+            "fecha": "2026-10-31",
+            "local": "Vallecano",
+            "visitante": "Celta",
+            "marcador": "3-0",
+            "resultado": "V"
+          }
+        ],
+        "medias": {
+          "tiros": 16.6,
+          "tiros_puerta": 5.4,
+          "corners": 6.0,
+          "amarillas": 2.0,
+          "rojas": 0.0
+        }
+      },
+      "visitante_datos": {
+        "partidos": 5,
+        "v": 2,
+        "e": 2,
+        "d": 1,
+        "goles_favor": 8,
+        "goles_contra": 7,
+        "puntos": 8,
+        "dias_descanso": 3,
+        "ultimos": [
+          {
+            "fecha": "2026-12-06",
+            "local": "Ath Bilbao",
+            "visitante": "Real Madrid",
+            "marcador": "1-1",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-11-28",
+            "local": "Malaga",
+            "visitante": "Ath Bilbao",
+            "marcador": "3-4",
+            "resultado": "V"
+          },
+          {
+            "fecha": "2026-11-20",
+            "local": "Ath Bilbao",
+            "visitante": "Espanol",
+            "marcador": "0-1",
+            "resultado": "D"
+          },
+          {
+            "fecha": "2026-11-07",
+            "local": "Osasuna",
+            "visitante": "Ath Bilbao",
+            "marcador": "1-1",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-11-01",
+            "local": "Ath Bilbao",
+            "visitante": "Sociedad",
+            "marcador": "2-1",
+            "resultado": "V"
+          }
+        ],
+        "medias": {
+          "tiros": 15.8,
+          "tiros_puerta": 5.2,
+          "corners": 6.2,
+          "amarillas": 3.0,
+          "rojas": 0.0
+        }
+      },
+      "enfrentamientos": [
+        {
+          "fecha": "2026-02-28",
+          "local": "Vallecano",
+          "visitante": "Ath Bilbao",
+          "marcador": "1-1"
+        },
+        {
+          "fecha": "2025-08-25",
+          "local": "Ath Bilbao",
+          "visitante": "Vallecano",
+          "marcador": "1-0"
+        },
+        {
+          "fecha": "2025-04-13",
+          "local": "Ath Bilbao",
+          "visitante": "Vallecano",
+          "marcador": "3-1"
+        },
+        {
+          "fecha": "2024-12-01",
+          "local": "Vallecano",
+          "visitante": "Ath Bilbao",
+          "marcador": "1-2"
+        },
+        {
+          "fecha": "2024-05-25",
+          "local": "Vallecano",
+          "visitante": "Ath Bilbao",
+          "marcador": "0-1"
+        }
+      ],
+      "calidad": {
+        "equipos": {
+          "local": {
+            "todos": 128,
+            "recinto": 64,
+            "identificado": true
+          },
+          "visitante": {
+            "todos": 128,
+            "recinto": 63,
+            "identificado": true
+          }
+        },
+        "motivos": [],
+        "suficiente_modelo_actual": true
+      },
+      "xg": {
+        "estado": "NO_DISPONIBLE_EN_CSV",
+        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
+      },
+      "lesiones": {
+        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
+        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
+      }
+    },
     {
       "id": "401882773",
       "liga": "SP1",
