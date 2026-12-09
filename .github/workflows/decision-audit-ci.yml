@@ -1,0 +1,29 @@
+name: Football AI Lab · auditoría V4 (PR)
+on:
+  pull_request:
+    paths:
+      - 'src/football_ai_lab/decision_audit.py'
+      - 'tests/test_decision_audit.py'
+      - '.github/workflows/decision-audit-ci.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit-v4:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compilar código del auditor
+        run: python -m py_compile src/football_ai_lab/decision_audit.py
+      - name: Unit tests de datos sintéticos prepartido
+        env:
+          PYTHONPATH: src
+        run: python -m unittest discover -s tests -p test_decision_audit.py -v
+      - name: Auditar histórico real en solo lectura
+        env:
+          PYTHONPATH: src
+        run: python -m football_ai_lab.decision_audit --output /tmp/football-decision-audit.json
