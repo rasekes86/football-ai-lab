@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 185 · **Finalizadas:** 150 · **Pendientes:** 35
+**Registradas:** 188 · **Finalizadas:** 150 · **Pendientes:** 38
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -191,6 +191,9 @@
 | Parma – Fiorentina | Menos de 9,5 córners totales (OFRECIDA_API_REGISTRADA) | 63.0% | 1.80 | Pendiente | — |
 | Nice – Lens | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 64.5% | 1.61 | Pendiente | — |
 | Lorient – Lille | Sí (OFRECIDA_API_REGISTRADA) | 57.4% | 1.95 | Pendiente | — |
+| Real Madrid – Osasuna | Menos de 10,5 córners totales (OFRECIDA_API_REGISTRADA) | 62.4% | 1.82 | Pendiente | — |
+| Napoli – AC Milan | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 2.00 | Pendiente | — |
+| Stade Rennais – AS Monaco | Stade Rennais gana (OFRECIDA_API_REGISTRADA) | 51.3% | 2.25 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
