@@ -1,16 +1,16 @@
 {
   "version": "postmatch-breakdown-1.0",
-  "calculado_utc": "2026-12-09T22:26:56.424348+00:00",
+  "calculado_utc": "2026-12-09T23:22:39.643444+00:00",
   "auditoria_estadisticas": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-09T22:26:56.424348+00:00",
+    "calculado_utc": "2026-12-09T23:22:39.643444+00:00",
     "objetivos_conteo": 60,
     "completos": 60,
     "incompletos": 0,
-    "scoreboards_consultados": 2,
-    "summaries_consultados": 4,
-    "campos_recuperados": 48,
-    "campos_recuperados_cache": 368,
+    "scoreboards_consultados": 0,
+    "summaries_consultados": 0,
+    "campos_recuperados": 0,
+    "campos_recuperados_cache": 386,
     "conflictos_marcador": 0,
     "fallos_fuente": 0,
     "objetivos_detalle": [
@@ -22807,7 +22807,7 @@
       "visitante": "Mallorca",
       "fecha_utc": "2026-12-09T20:00:00+00:00",
       "marcador": "1-0",
-      "fuente_marcador": "ESPN resultado final",
+      "fuente_marcador": "football-data.co.uk · histórico CSV",
       "estadisticas": {
         "shots": {
           "nombre": "Tiros totales",
@@ -22815,7 +22815,7 @@
           "visitante": 5,
           "total": 25,
           "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883122"
+            "football-data.co.uk · histórico CSV"
           ]
         },
         "on_target": {
@@ -22824,7 +22824,7 @@
           "visitante": 0,
           "total": 7,
           "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883122"
+            "football-data.co.uk · histórico CSV"
           ]
         },
         "corners": {
@@ -22833,7 +22833,7 @@
           "visitante": 4,
           "total": 9,
           "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883122"
+            "football-data.co.uk · histórico CSV"
           ]
         },
         "yellow": {
@@ -22842,7 +22842,7 @@
           "visitante": 3,
           "total": 5,
           "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883122"
+            "football-data.co.uk · histórico CSV"
           ]
         },
         "red": {
@@ -22851,7 +22851,7 @@
           "visitante": 1,
           "total": 1,
           "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883122"
+            "football-data.co.uk · histórico CSV"
           ]
         },
         "fouls": {
@@ -22873,7 +22873,7 @@
           "resultado": "1",
           "valor_real": "1",
           "fuentes": [
-            "ESPN resultado final"
+            "football-data.co.uk · histórico CSV"
           ],
           "explicacion": "ACIERTO: marcador final 1-0; resultado observado 1."
         },
@@ -22885,7 +22885,7 @@
           "resultado": "1",
           "valor_real": "-1",
           "fuentes": [
-            "ESPN resultado final"
+            "football-data.co.uk · histórico CSV"
           ],
           "explicacion": "ACIERTO: marcador final 1-0; resultado observado -1."
         },
@@ -22897,7 +22897,7 @@
           "resultado": "1",
           "valor_real": "0",
           "fuentes": [
-            "ESPN resultado final"
+            "football-data.co.uk · histórico CSV"
           ],
           "explicacion": "ACIERTO: marcador final 1-0; resultado observado 0."
         }
@@ -22912,7 +22912,7 @@
       "visitante": "Eibar",
       "fecha_utc": "2026-12-09T20:00:00+00:00",
       "marcador": "2-0",
-      "fuente_marcador": "ESPN resultado final",
+      "fuente_marcador": "football-data.co.uk · histórico CSV",
       "estadisticas": {
         "shots": {
           "nombre": "Tiros totales",
@@ -22920,7 +22920,7 @@
           "visitante": 7,
           "total": 18,
           "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883120"
+            "football-data.co.uk · histórico CSV"
           ]
         },
         "on_target": {
@@ -22929,7 +22929,7 @@
           "visitante": 2,
           "total": 6,
           "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883120"
+            "football-data.co.uk · histórico CSV"
           ]
         },
         "corners": {
@@ -22938,7 +22938,7 @@
           "visitante": 2,
           "total": 6,
           "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883120"
+            "football-data.co.uk · histórico CSV"
           ]
         },
         "yellow": {
@@ -22947,7 +22947,7 @@
           "visitante": 1,
           "total": 3,
           "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883120"
+            "football-data.co.uk · histórico CSV"
           ]
         },
         "red": {
@@ -22956,7 +22956,7 @@
           "visitante": 0,
           "total": 0,
           "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883120"
+            "football-data.co.uk · histórico CSV"
           ]
         },
         "fouls": {
@@ -22978,7 +22978,7 @@
           "resultado": "0",
           "valor_real": "18",
           "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883120"
+            "football-data.co.uk · histórico CSV"
           ],
           "explicacion": "FALLO: Tiros totales: 11 local + 7 visitante = 18; línea 19.5."
         },
@@ -22990,7 +22990,7 @@
           "resultado": "1",
           "valor_real": "2",
           "fuentes": [
-            "ESPN resultado final"
+            "football-data.co.uk · histórico CSV"
           ],
           "explicacion": "ACIERTO: marcador final 2-0; resultado observado 2."
         },
@@ -23002,7 +23002,7 @@
           "resultado": "1",
           "valor_real": "H",
           "fuentes": [
-            "ESPN resultado final"
+            "football-data.co.uk · histórico CSV"
           ],
           "explicacion": "ACIERTO: marcador final 2-0; resultado observado H."
         }
@@ -23017,7 +23017,7 @@
       "visitante": "Tenerife",
       "fecha_utc": "2026-12-09T20:00:00+00:00",
       "marcador": "0-2",
-      "fuente_marcador": "ESPN resultado final",
+      "fuente_marcador": "football-data.co.uk · histórico CSV",
       "estadisticas": {
         "shots": {
           "nombre": "Tiros totales",
@@ -23025,7 +23025,7 @@
           "visitante": 13,
           "total": 33,
           "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883142"
+            "football-data.co.uk · histórico CSV"
           ]
         },
         "on_target": {
@@ -23034,7 +23034,7 @@
           "visitante": 6,
           "total": 11,
           "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883142"
+            "football-data.co.uk · histórico CSV"
           ]
         },
         "corners": {
@@ -23043,7 +23043,7 @@
           "visitante": 6,
           "total": 11,
           "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883142"
+            "football-data.co.uk · histórico CSV"
           ]
         },
         "yellow": {
@@ -23052,7 +23052,7 @@
           "visitante": 4,
           "total": 5,
           "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883142"
+            "football-data.co.uk · histórico CSV"
           ]
         },
         "red": {
@@ -23061,7 +23061,7 @@
           "visitante": 0,
           "total": 0,
           "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883142"
+            "football-data.co.uk · histórico CSV"
           ]
         },
         "fouls": {
@@ -23083,7 +23083,7 @@
           "resultado": "1",
           "valor_real": "2",
           "fuentes": [
-            "ESPN resultado final"
+            "football-data.co.uk · histórico CSV"
           ],
           "explicacion": "ACIERTO: marcador final 0-2; resultado observado 2."
         },
@@ -23095,7 +23095,7 @@
           "resultado": "0",
           "valor_real": "2",
           "fuentes": [
-            "ESPN resultado final"
+            "football-data.co.uk · histórico CSV"
           ],
           "explicacion": "FALLO: marcador final 0-2; resultado observado 2."
         },
@@ -23107,7 +23107,7 @@
           "resultado": "0",
           "valor_real": "0",
           "fuentes": [
-            "ESPN resultado final"
+            "football-data.co.uk · histórico CSV"
           ],
           "explicacion": "FALLO: marcador final 0-2; resultado observado 0."
         }

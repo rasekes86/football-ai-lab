@@ -1,5 +1,5 @@
 {
-  "calculado_utc": "2026-12-09T22:26:56.424348+00:00",
+  "calculado_utc": "2026-12-09T23:22:39.643444+00:00",
   "partidos": [
     {
       "id": "401882849",
@@ -119,6 +119,12 @@
       },
       "enfrentamientos": [
         {
+          "fecha": "2026-10-10",
+          "local": "Vallecano",
+          "visitante": "Ath Bilbao",
+          "marcador": "0-5"
+        },
+        {
           "fecha": "2026-02-28",
           "local": "Vallecano",
           "visitante": "Ath Bilbao",
@@ -141,24 +147,18 @@
           "local": "Vallecano",
           "visitante": "Ath Bilbao",
           "marcador": "1-2"
-        },
-        {
-          "fecha": "2024-05-25",
-          "local": "Vallecano",
-          "visitante": "Ath Bilbao",
-          "marcador": "0-1"
         }
       ],
       "calidad": {
         "equipos": {
           "local": {
-            "todos": 128,
-            "recinto": 64,
+            "todos": 129,
+            "recinto": 65,
             "identificado": true
           },
           "visitante": {
-            "todos": 128,
-            "recinto": 63,
+            "todos": 129,
+            "recinto": 64,
             "identificado": true
           }
         },
@@ -640,7 +640,7 @@
             "identificado": true
           },
           "visitante": {
-            "todos": 128,
+            "todos": 129,
             "recinto": 64,
             "identificado": true
           }
@@ -1169,8 +1169,8 @@
             "identificado": false
           },
           "visitante": {
-            "todos": 128,
-            "recinto": 63,
+            "todos": 129,
+            "recinto": 64,
             "identificado": true
           }
         },
@@ -2442,8 +2442,8 @@
       "calidad": {
         "equipos": {
           "local": {
-            "todos": 128,
-            "recinto": 64,
+            "todos": 129,
+            "recinto": 65,
             "identificado": true
           },
           "visitante": {
@@ -3206,7 +3206,7 @@
       "calidad": {
         "equipos": {
           "local": {
-            "todos": 128,
+            "todos": 129,
             "recinto": 65,
             "identificado": true
           },
@@ -4451,13 +4451,20 @@
       "local_datos": {
         "partidos": 5,
         "v": 1,
-        "e": 3,
-        "d": 1,
-        "goles_favor": 6,
-        "goles_contra": 4,
-        "puntos": 6,
-        "dias_descanso": 8,
+        "e": 2,
+        "d": 2,
+        "goles_favor": 5,
+        "goles_contra": 5,
+        "puntos": 5,
+        "dias_descanso": 4,
         "ultimos": [
+          {
+            "fecha": "2026-12-09",
+            "local": "Castellon",
+            "visitante": "Eibar",
+            "marcador": "2-0",
+            "resultado": "D"
+          },
           {
             "fecha": "2026-12-05",
             "local": "Sabadell",
@@ -4485,20 +4492,13 @@
             "visitante": "Cadiz",
             "marcador": "1-1",
             "resultado": "E"
-          },
-          {
-            "fecha": "2026-10-31",
-            "local": "Eibar",
-            "visitante": "Almeria",
-            "marcador": "1-1",
-            "resultado": "E"
           }
         ],
         "medias": {
-          "tiros": 15.2,
-          "tiros_puerta": 4.8,
-          "corners": 3.8,
-          "amarillas": 2.0,
+          "tiros": 12.6,
+          "tiros_puerta": 4.4,
+          "corners": 3.2,
+          "amarillas": 1.6,
           "rojas": 0.0
         }
       },
@@ -4591,7 +4591,7 @@
       "calidad": {
         "equipos": {
           "local": {
-            "todos": 142,
+            "todos": 143,
             "recinto": 71,
             "identificado": true
           },
@@ -4623,14 +4623,21 @@
       "fecha_corte": "2026-12-13",
       "local_datos": {
         "partidos": 5,
-        "v": 3,
+        "v": 2,
         "e": 2,
-        "d": 0,
-        "goles_favor": 7,
-        "goles_contra": 2,
-        "puntos": 11,
-        "dias_descanso": 7,
+        "d": 1,
+        "goles_favor": 5,
+        "goles_contra": 4,
+        "puntos": 8,
+        "dias_descanso": 4,
         "ultimos": [
+          {
+            "fecha": "2026-12-09",
+            "local": "Granada",
+            "visitante": "Tenerife",
+            "marcador": "0-2",
+            "resultado": "D"
+          },
           {
             "fecha": "2026-12-06",
             "local": "Sp Gijon",
@@ -4658,19 +4665,12 @@
             "visitante": "Las Palmas",
             "marcador": "1-0",
             "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-01",
-            "local": "Eldense",
-            "visitante": "Granada",
-            "marcador": "0-2",
-            "resultado": "V"
           }
         ],
         "medias": {
-          "tiros": 10.6,
-          "tiros_puerta": 2.8,
-          "corners": 1.6,
+          "tiros": 13.0,
+          "tiros_puerta": 3.2,
+          "corners": 2.2,
           "amarillas": 3.4,
           "rojas": 0.0
         }
@@ -4733,8 +4733,8 @@
       "calidad": {
         "equipos": {
           "local": {
-            "todos": 100,
-            "recinto": 49,
+            "todos": 101,
+            "recinto": 50,
             "identificado": true
           },
           "visitante": {
@@ -4819,14 +4819,21 @@
       },
       "visitante_datos": {
         "partidos": 5,
-        "v": 3,
-        "e": 2,
+        "v": 4,
+        "e": 1,
         "d": 0,
-        "goles_favor": 6,
-        "goles_contra": 1,
-        "puntos": 11,
-        "dias_descanso": 7,
+        "goles_favor": 7,
+        "goles_contra": 0,
+        "puntos": 13,
+        "dias_descanso": 4,
         "ultimos": [
+          {
+            "fecha": "2026-12-09",
+            "local": "Castellon",
+            "visitante": "Eibar",
+            "marcador": "2-0",
+            "resultado": "V"
+          },
           {
             "fecha": "2026-12-06",
             "local": "Castellon",
@@ -4854,21 +4861,14 @@
             "visitante": "Castellon",
             "marcador": "0-1",
             "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-01",
-            "local": "Burgos",
-            "visitante": "Castellon",
-            "marcador": "1-1",
-            "resultado": "E"
           }
         ],
         "medias": {
-          "tiros": 12.0,
-          "tiros_puerta": 3.4,
-          "corners": 5.4,
-          "amarillas": 3.6,
-          "rojas": 0.2
+          "tiros": 13.2,
+          "tiros_puerta": 4.0,
+          "corners": 6.0,
+          "amarillas": 3.2,
+          "rojas": 0.0
         }
       },
       "enfrentamientos": [
@@ -4905,7 +4905,7 @@
             "identificado": true
           },
           "visitante": {
-            "todos": 100,
+            "todos": 101,
             "recinto": 51,
             "identificado": true
           }
@@ -4932,14 +4932,21 @@
       "fecha_corte": "2026-12-13",
       "local_datos": {
         "partidos": 5,
-        "v": 2,
+        "v": 1,
         "e": 3,
-        "d": 0,
-        "goles_favor": 6,
+        "d": 1,
+        "goles_favor": 4,
         "goles_contra": 4,
-        "puntos": 9,
-        "dias_descanso": 7,
+        "puntos": 6,
+        "dias_descanso": 4,
         "ultimos": [
+          {
+            "fecha": "2026-12-09",
+            "local": "Andorra",
+            "visitante": "Mallorca",
+            "marcador": "1-0",
+            "resultado": "D"
+          },
           {
             "fecha": "2026-12-06",
             "local": "Celta B",
@@ -4967,21 +4974,14 @@
             "visitante": "Cordoba",
             "marcador": "3-3",
             "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-02",
-            "local": "Mallorca",
-            "visitante": "Cadiz",
-            "marcador": "2-1",
-            "resultado": "V"
           }
         ],
         "medias": {
-          "tiros": 14.0,
-          "tiros_puerta": 3.4,
-          "corners": 6.4,
-          "amarillas": 2.4,
-          "rojas": 0.2
+          "tiros": 10.4,
+          "tiros_puerta": 2.2,
+          "corners": 5.2,
+          "amarillas": 2.6,
+          "rojas": 0.4
         }
       },
       "visitante_datos": {
@@ -5042,7 +5042,7 @@
       "calidad": {
         "equipos": {
           "local": {
-            "todos": 16,
+            "todos": 17,
             "recinto": 8,
             "identificado": true
           },
@@ -5128,14 +5128,21 @@
       },
       "visitante_datos": {
         "partidos": 5,
-        "v": 1,
-        "e": 3,
+        "v": 2,
+        "e": 2,
         "d": 1,
         "goles_favor": 5,
-        "goles_contra": 7,
-        "puntos": 6,
-        "dias_descanso": 8,
+        "goles_contra": 5,
+        "puntos": 8,
+        "dias_descanso": 4,
         "ultimos": [
+          {
+            "fecha": "2026-12-09",
+            "local": "Granada",
+            "visitante": "Tenerife",
+            "marcador": "0-2",
+            "resultado": "V"
+          },
           {
             "fecha": "2026-12-05",
             "local": "Tenerife",
@@ -5163,21 +5170,14 @@
             "visitante": "Ceuta",
             "marcador": "2-0",
             "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-02",
-            "local": "Tenerife",
-            "visitante": "Andorra",
-            "marcador": "2-2",
-            "resultado": "E"
           }
         ],
         "medias": {
-          "tiros": 10.0,
-          "tiros_puerta": 3.4,
-          "corners": 5.6,
+          "tiros": 11.6,
+          "tiros_puerta": 4.2,
+          "corners": 6.8,
           "amarillas": 3.2,
-          "rojas": 0.4
+          "rojas": 0.2
         }
       },
       "enfrentamientos": [
@@ -5202,8 +5202,8 @@
             "identificado": true
           },
           "visitante": {
-            "todos": 100,
-            "recinto": 49,
+            "todos": 101,
+            "recinto": 50,
             "identificado": true
           }
         },
@@ -5283,14 +5283,21 @@
       },
       "visitante_datos": {
         "partidos": 5,
-        "v": 1,
-        "e": 1,
+        "v": 2,
+        "e": 0,
         "d": 3,
-        "goles_favor": 6,
-        "goles_contra": 11,
-        "puntos": 4,
-        "dias_descanso": 9,
+        "goles_favor": 5,
+        "goles_contra": 9,
+        "puntos": 6,
+        "dias_descanso": 5,
         "ultimos": [
+          {
+            "fecha": "2026-12-09",
+            "local": "Andorra",
+            "visitante": "Mallorca",
+            "marcador": "1-0",
+            "resultado": "V"
+          },
           {
             "fecha": "2026-12-05",
             "local": "Andorra",
@@ -5318,21 +5325,14 @@
             "visitante": "Andorra",
             "marcador": "2-1",
             "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-02",
-            "local": "Tenerife",
-            "visitante": "Andorra",
-            "marcador": "2-2",
-            "resultado": "E"
           }
         ],
         "medias": {
-          "tiros": 15.6,
-          "tiros_puerta": 5.6,
-          "corners": 5.6,
-          "amarillas": 3.4,
-          "rojas": 0.8
+          "tiros": 17.4,
+          "tiros_puerta": 6.2,
+          "corners": 6.0,
+          "amarillas": 2.4,
+          "rojas": 0.4
         }
       },
       "enfrentamientos": [
@@ -5357,7 +5357,7 @@
             "identificado": true
           },
           "visitante": {
-            "todos": 100,
+            "todos": 101,
             "recinto": 50,
             "identificado": true
           }
@@ -5581,13 +5581,20 @@
       "visitante_datos": {
         "partidos": 5,
         "v": 1,
-        "e": 3,
-        "d": 1,
-        "goles_favor": 6,
-        "goles_contra": 4,
-        "puntos": 6,
-        "dias_descanso": 14,
+        "e": 2,
+        "d": 2,
+        "goles_favor": 5,
+        "goles_contra": 5,
+        "puntos": 5,
+        "dias_descanso": 10,
         "ultimos": [
+          {
+            "fecha": "2026-12-09",
+            "local": "Castellon",
+            "visitante": "Eibar",
+            "marcador": "2-0",
+            "resultado": "D"
+          },
           {
             "fecha": "2026-12-05",
             "local": "Sabadell",
@@ -5615,20 +5622,13 @@
             "visitante": "Cadiz",
             "marcador": "1-1",
             "resultado": "E"
-          },
-          {
-            "fecha": "2026-10-31",
-            "local": "Eibar",
-            "visitante": "Almeria",
-            "marcador": "1-1",
-            "resultado": "E"
           }
         ],
         "medias": {
-          "tiros": 15.2,
-          "tiros_puerta": 4.8,
-          "corners": 3.8,
-          "amarillas": 2.0,
+          "tiros": 12.6,
+          "tiros_puerta": 4.4,
+          "corners": 3.2,
+          "amarillas": 1.6,
           "rojas": 0.0
         }
       },
@@ -5654,8 +5654,8 @@
             "identificado": true
           },
           "visitante": {
-            "todos": 142,
-            "recinto": 71,
+            "todos": 143,
+            "recinto": 72,
             "identificado": true
           }
         },
@@ -6187,14 +6187,21 @@
       },
       "visitante_datos": {
         "partidos": 5,
-        "v": 2,
+        "v": 1,
         "e": 3,
-        "d": 0,
-        "goles_favor": 6,
+        "d": 1,
+        "goles_favor": 4,
         "goles_contra": 4,
-        "puntos": 9,
-        "dias_descanso": 14,
+        "puntos": 6,
+        "dias_descanso": 11,
         "ultimos": [
+          {
+            "fecha": "2026-12-09",
+            "local": "Andorra",
+            "visitante": "Mallorca",
+            "marcador": "1-0",
+            "resultado": "D"
+          },
           {
             "fecha": "2026-12-06",
             "local": "Celta B",
@@ -6222,21 +6229,14 @@
             "visitante": "Cordoba",
             "marcador": "3-3",
             "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-02",
-            "local": "Mallorca",
-            "visitante": "Cadiz",
-            "marcador": "2-1",
-            "resultado": "V"
           }
         ],
         "medias": {
-          "tiros": 14.0,
-          "tiros_puerta": 3.4,
-          "corners": 6.4,
-          "amarillas": 2.4,
-          "rojas": 0.2
+          "tiros": 10.4,
+          "tiros_puerta": 2.2,
+          "corners": 5.2,
+          "amarillas": 2.6,
+          "rojas": 0.4
         }
       },
       "enfrentamientos": [],
@@ -6248,8 +6248,8 @@
             "identificado": true
           },
           "visitante": {
-            "todos": 16,
-            "recinto": 8,
+            "todos": 17,
+            "recinto": 9,
             "identificado": true
           }
         },
@@ -6275,14 +6275,21 @@
       "fecha_corte": "2026-12-20",
       "local_datos": {
         "partidos": 5,
-        "v": 1,
-        "e": 3,
+        "v": 2,
+        "e": 2,
         "d": 1,
         "goles_favor": 5,
-        "goles_contra": 7,
-        "puntos": 6,
-        "dias_descanso": 15,
+        "goles_contra": 5,
+        "puntos": 8,
+        "dias_descanso": 11,
         "ultimos": [
+          {
+            "fecha": "2026-12-09",
+            "local": "Granada",
+            "visitante": "Tenerife",
+            "marcador": "0-2",
+            "resultado": "V"
+          },
           {
             "fecha": "2026-12-05",
             "local": "Tenerife",
@@ -6310,21 +6317,14 @@
             "visitante": "Ceuta",
             "marcador": "2-0",
             "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-02",
-            "local": "Tenerife",
-            "visitante": "Andorra",
-            "marcador": "2-2",
-            "resultado": "E"
           }
         ],
         "medias": {
-          "tiros": 10.0,
-          "tiros_puerta": 3.4,
-          "corners": 5.6,
+          "tiros": 11.6,
+          "tiros_puerta": 4.2,
+          "corners": 6.8,
           "amarillas": 3.2,
-          "rojas": 0.4
+          "rojas": 0.2
         }
       },
       "visitante_datos": {
@@ -6410,7 +6410,7 @@
       "calidad": {
         "equipos": {
           "local": {
-            "todos": 100,
+            "todos": 101,
             "recinto": 51,
             "identificado": true
           },
@@ -6442,14 +6442,21 @@
       "fecha_corte": "2026-12-20",
       "local_datos": {
         "partidos": 5,
-        "v": 1,
-        "e": 1,
+        "v": 2,
+        "e": 0,
         "d": 3,
-        "goles_favor": 6,
-        "goles_contra": 11,
-        "puntos": 4,
-        "dias_descanso": 15,
+        "goles_favor": 5,
+        "goles_contra": 9,
+        "puntos": 6,
+        "dias_descanso": 11,
         "ultimos": [
+          {
+            "fecha": "2026-12-09",
+            "local": "Andorra",
+            "visitante": "Mallorca",
+            "marcador": "1-0",
+            "resultado": "V"
+          },
           {
             "fecha": "2026-12-05",
             "local": "Andorra",
@@ -6477,21 +6484,14 @@
             "visitante": "Andorra",
             "marcador": "2-1",
             "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-02",
-            "local": "Tenerife",
-            "visitante": "Andorra",
-            "marcador": "2-2",
-            "resultado": "E"
           }
         ],
         "medias": {
-          "tiros": 15.6,
-          "tiros_puerta": 5.6,
-          "corners": 5.6,
-          "amarillas": 3.4,
-          "rojas": 0.8
+          "tiros": 17.4,
+          "tiros_puerta": 6.2,
+          "corners": 6.0,
+          "amarillas": 2.4,
+          "rojas": 0.4
         }
       },
       "visitante_datos": {
@@ -6565,8 +6565,8 @@
       "calidad": {
         "equipos": {
           "local": {
-            "todos": 100,
-            "recinto": 50,
+            "todos": 101,
+            "recinto": 51,
             "identificado": true
           },
           "visitante": {
@@ -6764,14 +6764,21 @@
       "fecha_corte": "2026-12-20",
       "local_datos": {
         "partidos": 5,
-        "v": 3,
-        "e": 2,
+        "v": 4,
+        "e": 1,
         "d": 0,
-        "goles_favor": 6,
-        "goles_contra": 1,
-        "puntos": 11,
-        "dias_descanso": 14,
+        "goles_favor": 7,
+        "goles_contra": 0,
+        "puntos": 13,
+        "dias_descanso": 11,
         "ultimos": [
+          {
+            "fecha": "2026-12-09",
+            "local": "Castellon",
+            "visitante": "Eibar",
+            "marcador": "2-0",
+            "resultado": "V"
+          },
           {
             "fecha": "2026-12-06",
             "local": "Castellon",
@@ -6799,33 +6806,33 @@
             "visitante": "Castellon",
             "marcador": "0-1",
             "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-01",
-            "local": "Burgos",
-            "visitante": "Castellon",
-            "marcador": "1-1",
-            "resultado": "E"
           }
         ],
         "medias": {
-          "tiros": 12.0,
-          "tiros_puerta": 3.4,
-          "corners": 5.4,
-          "amarillas": 3.6,
-          "rojas": 0.2
+          "tiros": 13.2,
+          "tiros_puerta": 4.0,
+          "corners": 6.0,
+          "amarillas": 3.2,
+          "rojas": 0.0
         }
       },
       "visitante_datos": {
         "partidos": 5,
-        "v": 3,
+        "v": 2,
         "e": 2,
-        "d": 0,
-        "goles_favor": 7,
-        "goles_contra": 2,
-        "puntos": 11,
-        "dias_descanso": 14,
+        "d": 1,
+        "goles_favor": 5,
+        "goles_contra": 4,
+        "puntos": 8,
+        "dias_descanso": 11,
         "ultimos": [
+          {
+            "fecha": "2026-12-09",
+            "local": "Granada",
+            "visitante": "Tenerife",
+            "marcador": "0-2",
+            "resultado": "D"
+          },
           {
             "fecha": "2026-12-06",
             "local": "Sp Gijon",
@@ -6853,19 +6860,12 @@
             "visitante": "Las Palmas",
             "marcador": "1-0",
             "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-01",
-            "local": "Eldense",
-            "visitante": "Granada",
-            "marcador": "0-2",
-            "resultado": "V"
           }
         ],
         "medias": {
-          "tiros": 10.6,
-          "tiros_puerta": 2.8,
-          "corners": 1.6,
+          "tiros": 13.0,
+          "tiros_puerta": 3.2,
+          "corners": 2.2,
           "amarillas": 3.4,
           "rojas": 0.0
         }
@@ -6899,12 +6899,12 @@
       "calidad": {
         "equipos": {
           "local": {
-            "todos": 100,
-            "recinto": 49,
+            "todos": 101,
+            "recinto": 50,
             "identificado": true
           },
           "visitante": {
-            "todos": 100,
+            "todos": 101,
             "recinto": 51,
             "identificado": true
           }

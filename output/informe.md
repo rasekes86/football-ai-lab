@@ -1,6 +1,6 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-09T22:26:56.424348+00:00
+**UTC:** 2026-12-09T23:22:39.643444+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
 **Próximos partidos con pronóstico:** 103
 **Descartados por insuficiencia de datos:** 6
@@ -9,44 +9,44 @@
 
 | Liga | Fecha UTC | Partido | Local | Empate | Visitante |
 |---|---|---|---:|---:|---:|
-| LaLiga | 2026-12-11T20:00 | Elche - Sevilla | 40.3% | 24.0% | 35.7% |
-| LaLiga | 2026-12-12T13:00 | Levante - Alavés | 43.2% | 24.2% | 32.6% |
-| LaLiga | 2026-12-12T15:15 | Villarreal - Rayo Vallecano | 62.9% | 20.5% | 16.6% |
-| LaLiga | 2026-12-12T17:30 | Málaga - Barcelona | 11.5% | 16.8% | 71.8% |
-| LaLiga | 2026-12-13T13:00 | Atlético Madrid - Valencia | 57.7% | 22.7% | 19.6% |
-| LaLiga | 2026-12-13T17:30 | Real Sociedad - Getafe | 52.5% | 24.9% | 22.5% |
-| LaLiga | 2026-12-13T20:00 | Real Madrid - Osasuna | 72.9% | 17.8% | 9.2% |
-| LaLiga | 2026-12-14T20:00 | Espanyol - Celta Vigo | 33.6% | 28.9% | 37.5% |
-| LaLiga | 2026-12-19T15:15 | Valencia - Espanyol | 35.4% | 25.9% | 38.7% |
-| LaLiga | 2026-12-19T17:30 | Osasuna - Villarreal | 36.2% | 25.5% | 38.4% |
-| LaLiga | 2026-12-19T20:00 | Barcelona - Real Sociedad | 74.9% | 16.1% | 9.0% |
-| LaLiga | 2026-12-20T13:00 | Rayo Vallecano - Málaga | 59.2% | 23.7% | 17.0% |
-| LaLiga | 2026-12-20T15:15 | Celta Vigo - Atlético Madrid | 31.1% | 24.7% | 44.3% |
-| LaLiga | 2026-12-20T17:30 | Alavés - Elche | 48.7% | 24.4% | 27.0% |
-| LaLiga | 2026-12-20T17:30 | Getafe - Levante | 41.0% | 29.0% | 30.1% |
-| LaLiga | 2026-12-21T20:00 | Athletic Club - Real Betis | 35.9% | 25.8% | 38.3% |
-| Segunda División | 2026-12-11T19:30 | Almería - Albacete | 57.9% | 23.2% | 18.9% |
-| Segunda División | 2026-12-12T13:00 | Leganés - Ceuta | 50.8% | 24.5% | 24.7% |
-| Segunda División | 2026-12-12T15:15 | Cádiz - CD Sabadell | 34.4% | 29.0% | 36.6% |
-| Segunda División | 2026-12-12T17:30 | Real Oviedo - Real Sociedad II | 51.5% | 24.9% | 23.6% |
-| Segunda División | 2026-12-12T20:00 | Las Palmas - RC Celta Fortuna | 59.7% | 22.7% | 17.7% |
-| Segunda División | 2026-12-13T13:00 | Eibar - Sporting Gijón | 50.9% | 24.5% | 24.6% |
-| Segunda División | 2026-12-13T15:15 | Granada - Girona | 44.7% | 25.4% | 30.0% |
-| Segunda División | 2026-12-13T17:30 | Córdoba - Castellón | 32.2% | 25.7% | 42.1% |
-| Segunda División | 2026-12-13T17:30 | Mallorca - Burgos | 46.4% | 26.2% | 27.4% |
-| Segunda División | 2026-12-13T20:00 | Real Valladolid - Tenerife | 53.1% | 24.0% | 22.9% |
-| Segunda División | 2026-12-14T19:30 | Eldense - FC Andorra | 39.0% | 23.7% | 37.2% |
-| Segunda División | 2026-12-19T13:00 | CD Sabadell - Las Palmas | 44.4% | 25.7% | 29.9% |
-| Segunda División | 2026-12-19T15:15 | Ceuta - Eibar | 29.5% | 27.1% | 43.3% |
-| Segunda División | 2026-12-19T17:30 | Burgos - Girona | 46.1% | 26.7% | 27.2% |
-| Segunda División | 2026-12-19T17:30 | Real Sociedad II - Córdoba | 30.7% | 22.9% | 46.4% |
-| Segunda División | 2026-12-19T20:00 | Almería - Real Valladolid | 66.2% | 19.2% | 14.6% |
-| Segunda División | 2026-12-20T13:00 | Albacete - Mallorca | 36.7% | 29.0% | 34.3% |
-| Segunda División | 2026-12-20T15:15 | Tenerife - Real Oviedo | 36.7% | 29.0% | 34.3% |
-| Segunda División | 2026-12-20T17:30 | FC Andorra - Cádiz | 46.4% | 24.2% | 29.4% |
-| Segunda División | 2026-12-20T17:30 | Sporting Gijón - Leganés | 51.4% | 25.7% | 22.9% |
-| Segunda División | 2026-12-20T20:00 | Castellón - Granada | 57.7% | 22.6% | 19.7% |
-| Segunda División | 2026-12-21T19:30 | RC Celta Fortuna - Eldense | 48.4% | 24.5% | 27.1% |
+| LaLiga | 2026-12-11T20:00 | Elche - Sevilla | 40.5% | 24.0% | 35.5% |
+| LaLiga | 2026-12-12T13:00 | Levante - Alavés | 43.3% | 24.2% | 32.4% |
+| LaLiga | 2026-12-12T15:15 | Villarreal - Rayo Vallecano | 63.2% | 20.5% | 16.3% |
+| LaLiga | 2026-12-12T17:30 | Málaga - Barcelona | 11.6% | 16.8% | 71.6% |
+| LaLiga | 2026-12-13T13:00 | Atlético Madrid - Valencia | 57.9% | 22.6% | 19.5% |
+| LaLiga | 2026-12-13T17:30 | Real Sociedad - Getafe | 52.7% | 24.9% | 22.4% |
+| LaLiga | 2026-12-13T20:00 | Real Madrid - Osasuna | 73.0% | 17.8% | 9.2% |
+| LaLiga | 2026-12-14T20:00 | Espanyol - Celta Vigo | 33.7% | 29.0% | 37.4% |
+| LaLiga | 2026-12-19T15:15 | Valencia - Espanyol | 35.5% | 25.9% | 38.6% |
+| LaLiga | 2026-12-19T17:30 | Osasuna - Villarreal | 36.3% | 25.5% | 38.2% |
+| LaLiga | 2026-12-19T20:00 | Barcelona - Real Sociedad | 75.1% | 16.0% | 8.9% |
+| LaLiga | 2026-12-20T13:00 | Rayo Vallecano - Málaga | 56.8% | 24.2% | 19.0% |
+| LaLiga | 2026-12-20T15:15 | Celta Vigo - Atlético Madrid | 31.2% | 24.7% | 44.1% |
+| LaLiga | 2026-12-20T17:30 | Alavés - Elche | 48.8% | 24.4% | 26.8% |
+| LaLiga | 2026-12-20T17:30 | Getafe - Levante | 41.1% | 29.0% | 30.0% |
+| LaLiga | 2026-12-21T20:00 | Athletic Club - Real Betis | 36.4% | 25.9% | 37.8% |
+| Segunda División | 2026-12-11T19:30 | Almería - Albacete | 58.0% | 23.1% | 18.9% |
+| Segunda División | 2026-12-12T13:00 | Leganés - Ceuta | 50.9% | 24.3% | 24.8% |
+| Segunda División | 2026-12-12T15:15 | Cádiz - CD Sabadell | 34.5% | 28.8% | 36.6% |
+| Segunda División | 2026-12-12T17:30 | Real Oviedo - Real Sociedad II | 51.6% | 24.8% | 23.7% |
+| Segunda División | 2026-12-12T20:00 | Las Palmas - RC Celta Fortuna | 59.8% | 22.5% | 17.7% |
+| Segunda División | 2026-12-13T13:00 | Eibar - Sporting Gijón | 50.8% | 24.4% | 24.8% |
+| Segunda División | 2026-12-13T15:15 | Granada - Girona | 41.7% | 26.0% | 32.3% |
+| Segunda División | 2026-12-13T17:30 | Córdoba - Castellón | 32.0% | 25.5% | 42.4% |
+| Segunda División | 2026-12-13T17:30 | Mallorca - Burgos | 46.1% | 26.0% | 27.8% |
+| Segunda División | 2026-12-13T20:00 | Real Valladolid - Tenerife | 51.3% | 24.3% | 24.5% |
+| Segunda División | 2026-12-14T19:30 | Eldense - FC Andorra | 38.8% | 23.6% | 37.7% |
+| Segunda División | 2026-12-19T13:00 | CD Sabadell - Las Palmas | 44.5% | 25.6% | 30.0% |
+| Segunda División | 2026-12-19T15:15 | Ceuta - Eibar | 29.7% | 27.3% | 42.9% |
+| Segunda División | 2026-12-19T17:30 | Burgos - Girona | 46.2% | 26.6% | 27.2% |
+| Segunda División | 2026-12-19T17:30 | Real Sociedad II - Córdoba | 30.7% | 22.7% | 46.6% |
+| Segunda División | 2026-12-19T20:00 | Almería - Real Valladolid | 66.3% | 19.1% | 14.6% |
+| Segunda División | 2026-12-20T13:00 | Albacete - Mallorca | 38.0% | 29.2% | 32.8% |
+| Segunda División | 2026-12-20T15:15 | Tenerife - Real Oviedo | 37.2% | 28.8% | 34.0% |
+| Segunda División | 2026-12-20T17:30 | FC Andorra - Cádiz | 47.3% | 23.9% | 28.8% |
+| Segunda División | 2026-12-20T17:30 | Sporting Gijón - Leganés | 51.5% | 25.5% | 23.0% |
+| Segunda División | 2026-12-20T20:00 | Castellón - Granada | 58.5% | 22.6% | 18.9% |
+| Segunda División | 2026-12-21T19:30 | RC Celta Fortuna - Eldense | 48.5% | 24.3% | 27.2% |
 | Premier League | 2026-12-12T15:00 | Fulham - Brentford | 41.3% | 26.7% | 32.0% |
 | Premier League | 2026-12-12T15:00 | Ipswich Town - Newcastle United | 23.2% | 26.4% | 50.4% |
 | Premier League | 2026-12-12T15:00 | Liverpool - Leeds United | 50.2% | 26.9% | 22.9% |
@@ -127,8 +127,8 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 | Liga | Muestra | Brier modelo | Brier base | Log loss modelo | Log loss base |
 |---|---:|---:|---:|---:|---:|
-| LaLiga | 99 | 0.19445 | 0.22369 | 0.98492 | 1.10121 |
-| Segunda División | 106 | 0.20107 | 0.20849 | 1.00762 | 1.04006 |
+| LaLiga | 99 | 0.19486 | 0.225 | 0.98681 | 1.10642 |
+| Segunda División | 107 | 0.20144 | 0.20793 | 1.00953 | 1.03778 |
 | Premier League | 104 | 0.21663 | 0.22129 | 1.07148 | 1.0943 |
 | Bundesliga | 91 | 0.1938 | 0.21041 | 0.97237 | 1.04586 |
 | Serie A | 120 | 0.18314 | 0.21229 | 0.93913 | 1.05299 |
@@ -163,9 +163,9 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 | Partido | Mercado | Selección | Prob. modelo | Cuota justa |
 |---|---|---|---:|---:|
-| FC Andorra – Cádiz | Hándicap 2 vías (medio gol) | FC Andorra +1,5 | 87.0% | 1.15 |
-| Cádiz – CD Sabadell | Total goles | Menos de 3,5 goles | 86.9% | 1.15 |
 | Mainz – FC Cologne | Hándicap 2 vías (medio gol) | Mainz +1,5 | 86.9% | 1.15 |
+| Cádiz – CD Sabadell | Total goles | Menos de 3,5 goles | 86.9% | 1.15 |
+| Almería – Albacete | Total goles | Menos de 4,5 goles | 86.9% | 1.15 |
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
@@ -174,7 +174,7 @@ Véase output/oportunidades_150.md para los resultados por partido. Precios conv
 
 Seguimiento real del Top 3: **869** selecciones archivadas antes del partido; **561** resueltas.
 Informe completo de cada encuentro: output/informes_partidos.md.
-Líneas de córners/tiros/tarjetas aprobadas en backtest: **27**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
+Líneas de córners/tiros/tarjetas aprobadas en backtest: **28**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
 Seguimiento futuro por mercados (FASE 4): 10326 líneas congeladas, 6702 evaluadas, independiente del Top 3.
 Cuotas justas = valores matemáticos, NO precios ofrecidos.
 Tiros y goleadores individuales no disponibles.

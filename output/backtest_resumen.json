@@ -1,18 +1,18 @@
 {
   "LaLiga": {
     "muestra": 99,
-    "brier_modelo": 0.19445,
-    "logloss_modelo": 0.98492,
-    "brier_base": 0.22369,
-    "logloss_base": 1.10121,
+    "brier_modelo": 0.19486,
+    "logloss_modelo": 0.98681,
+    "brier_base": 0.225,
+    "logloss_base": 1.10642,
     "modelo_mejor_brier": true
   },
   "Segunda División": {
-    "muestra": 106,
-    "brier_modelo": 0.20107,
-    "logloss_modelo": 1.00762,
-    "brier_base": 0.20849,
-    "logloss_base": 1.04006,
+    "muestra": 107,
+    "brier_modelo": 0.20144,
+    "logloss_modelo": 1.00953,
+    "brier_base": 0.20793,
+    "logloss_base": 1.03778,
     "modelo_mejor_brier": true
   },
   "Premier League": {
