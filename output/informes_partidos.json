@@ -1,6 +1,6 @@
 {
   "version": "dossier-0.8",
-  "calculado_utc": "2026-12-09T23:22:39.643444+00:00",
+  "calculado_utc": "2026-12-10T20:04:48.934295+00:00",
   "partidos": [
     {
       "version": "dossier-0.8",
@@ -9,7 +9,7 @@
       "liga": "LaLiga",
       "local": "Elche",
       "visitante": "Sevilla",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.40500",
@@ -218,9 +218,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "29.5%",
-        "empate": "32.2%",
-        "victoria_visitante": "38.3%",
+        "victoria_local": "26.0%",
+        "empate": "30.4%",
+        "victoria_visitante": "43.6%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -238,7 +238,7 @@
       "liga": "LaLiga",
       "local": "Levante",
       "visitante": "Alavés",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.43322",
@@ -447,9 +447,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "47.5%",
-        "empate": "25.9%",
-        "victoria_visitante": "26.5%",
+        "victoria_local": "47.2%",
+        "empate": "22.8%",
+        "victoria_visitante": "30.0%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -467,7 +467,7 @@
       "liga": "LaLiga",
       "local": "Villarreal",
       "visitante": "Rayo Vallecano",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.63244",
@@ -699,9 +699,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "51.4%",
-        "empate": "23.7%",
-        "victoria_visitante": "24.9%",
+        "victoria_local": "54.6%",
+        "empate": "22.3%",
+        "victoria_visitante": "23.0%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -719,7 +719,7 @@
       "liga": "LaLiga",
       "local": "Málaga",
       "visitante": "Barcelona",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.11570",
@@ -910,9 +910,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "9.6%",
-        "empate": "12.7%",
-        "victoria_visitante": "77.6%",
+        "victoria_local": "10.2%",
+        "empate": "15.3%",
+        "victoria_visitante": "74.5%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -930,7 +930,7 @@
       "liga": "LaLiga",
       "local": "Atlético Madrid",
       "visitante": "Valencia",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.57872",
@@ -1157,9 +1157,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "60.5%",
-        "empate": "24.7%",
-        "victoria_visitante": "14.9%",
+        "victoria_local": "60.3%",
+        "empate": "24.5%",
+        "victoria_visitante": "15.1%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -1177,7 +1177,7 @@
       "liga": "LaLiga",
       "local": "Real Sociedad",
       "visitante": "Getafe",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.52652",
@@ -1404,9 +1404,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "56.4%",
-        "empate": "27.3%",
-        "victoria_visitante": "16.3%",
+        "victoria_local": "54.0%",
+        "empate": "26.0%",
+        "victoria_visitante": "20.1%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -1424,7 +1424,7 @@
       "liga": "LaLiga",
       "local": "Real Madrid",
       "visitante": "Osasuna",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.73032",
@@ -1651,9 +1651,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "88.2%",
-        "empate": "5.9%",
-        "victoria_visitante": "5.9%",
+        "victoria_local": "83.7%",
+        "empate": "9.5%",
+        "victoria_visitante": "6.8%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -1671,7 +1671,7 @@
       "liga": "LaLiga",
       "local": "Espanyol",
       "visitante": "Celta Vigo",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.33663",
@@ -1888,9 +1888,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "38.8%",
-        "empate": "28.0%",
-        "victoria_visitante": "33.2%",
+        "victoria_local": "44.2%",
+        "empate": "25.6%",
+        "victoria_visitante": "30.3%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -1908,7 +1908,7 @@
       "liga": "LaLiga",
       "local": "Valencia",
       "visitante": "Espanyol",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.35487",
@@ -2130,9 +2130,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "32.0%",
-        "empate": "33.6%",
-        "victoria_visitante": "34.4%",
+        "victoria_local": "35.0%",
+        "empate": "31.0%",
+        "victoria_visitante": "34.0%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -2150,7 +2150,7 @@
       "liga": "LaLiga",
       "local": "Osasuna",
       "visitante": "Villarreal",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.36304",
@@ -2377,9 +2377,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "34.3%",
-        "empate": "28.1%",
-        "victoria_visitante": "37.6%",
+        "victoria_local": "28.7%",
+        "empate": "28.2%",
+        "victoria_visitante": "43.1%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -2397,7 +2397,7 @@
       "liga": "LaLiga",
       "local": "Barcelona",
       "visitante": "Real Sociedad",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.75051",
@@ -2628,9 +2628,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "77.0%",
-        "empate": "9.9%",
-        "victoria_visitante": "13.1%",
+        "victoria_local": "73.7%",
+        "empate": "12.9%",
+        "victoria_visitante": "13.4%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -2648,7 +2648,7 @@
       "liga": "LaLiga",
       "local": "Rayo Vallecano",
       "visitante": "Málaga",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.56815",
@@ -2835,9 +2835,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "59.0%",
-        "empate": "24.8%",
-        "victoria_visitante": "16.2%",
+        "victoria_local": "65.2%",
+        "empate": "22.9%",
+        "victoria_visitante": "11.9%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -2855,7 +2855,7 @@
       "liga": "LaLiga",
       "local": "Celta Vigo",
       "visitante": "Atlético Madrid",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.31195",
@@ -3082,9 +3082,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "25.2%",
-        "empate": "26.0%",
-        "victoria_visitante": "48.8%",
+        "victoria_local": "23.1%",
+        "empate": "22.2%",
+        "victoria_visitante": "54.7%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -3102,7 +3102,7 @@
       "liga": "LaLiga",
       "local": "Alavés",
       "visitante": "Elche",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.48823",
@@ -3316,9 +3316,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "43.4%",
-        "empate": "29.9%",
-        "victoria_visitante": "26.7%",
+        "victoria_local": "43.3%",
+        "empate": "30.9%",
+        "victoria_visitante": "25.8%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -3336,7 +3336,7 @@
       "liga": "LaLiga",
       "local": "Getafe",
       "visitante": "Levante",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.41074",
@@ -3541,9 +3541,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "31.3%",
-        "empate": "34.5%",
-        "victoria_visitante": "34.1%",
+        "victoria_local": "32.2%",
+        "empate": "36.0%",
+        "victoria_visitante": "31.7%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -3561,7 +3561,7 @@
       "liga": "LaLiga",
       "local": "Athletic Club",
       "visitante": "Real Betis",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.36360",
@@ -3791,7 +3791,12 @@
         "estado": "NO_DISPONIBLE_EN_CSV",
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
-      "ml": null,
+      "ml": {
+        "victoria_local": "36.8%",
+        "empate": "28.7%",
+        "victoria_visitante": "34.5%",
+        "aviso": "XGBoost experimental; no mezclado con el modelo principal"
+      },
       "mercado_referencias": [],
       "limitaciones": [
         "xG auténtico no integrado en las probabilidades",
@@ -3807,7 +3812,7 @@
       "liga": "Segunda División",
       "local": "Almería",
       "visitante": "Albacete",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.57959",
@@ -4019,15 +4024,15 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "54.7%",
-        "empate": "23.9%",
-        "victoria_visitante": "21.4%",
+        "victoria_local": "53.8%",
+        "empate": "24.6%",
+        "victoria_visitante": "21.6%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [
         {
           "proveedor": "InferSports (keyless)",
-          "fecha": "2026-12-09T22:20:48+00:00",
+          "fecha": "2026-12-10T19:56:16+00:00",
           "estado": "Referencia de mercado sin margen, no cuota ofrecida"
         }
       ],
@@ -4045,7 +4050,7 @@
       "liga": "Segunda División",
       "local": "Leganés",
       "visitante": "Ceuta",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.50903",
@@ -4245,9 +4250,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "52.8%",
-        "empate": "26.4%",
-        "victoria_visitante": "20.8%",
+        "victoria_local": "42.9%",
+        "empate": "27.9%",
+        "victoria_visitante": "29.2%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -4265,7 +4270,7 @@
       "liga": "Segunda División",
       "local": "Cádiz",
       "visitante": "CD Sabadell",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.34514",
@@ -4452,9 +4457,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "30.4%",
-        "empate": "31.4%",
-        "victoria_visitante": "38.2%",
+        "victoria_local": "35.9%",
+        "empate": "27.1%",
+        "victoria_visitante": "37.1%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -4472,7 +4477,7 @@
       "liga": "Segunda División",
       "local": "Real Oviedo",
       "visitante": "Real Sociedad II",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.51570",
@@ -4664,9 +4669,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "57.0%",
-        "empate": "24.7%",
-        "victoria_visitante": "18.3%",
+        "victoria_local": "48.3%",
+        "empate": "26.6%",
+        "victoria_visitante": "25.1%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -4684,7 +4689,7 @@
       "liga": "Segunda División",
       "local": "Las Palmas",
       "visitante": "RC Celta Fortuna",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.59797",
@@ -4871,9 +4876,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "59.7%",
-        "empate": "22.5%",
-        "victoria_visitante": "17.8%",
+        "victoria_local": "51.0%",
+        "empate": "28.0%",
+        "victoria_visitante": "21.0%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -4891,7 +4896,7 @@
       "liga": "Segunda División",
       "local": "Eibar",
       "visitante": "Sporting Gijón",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.50769",
@@ -5109,9 +5114,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "57.3%",
-        "empate": "23.7%",
-        "victoria_visitante": "19.0%",
+        "victoria_local": "48.1%",
+        "empate": "25.7%",
+        "victoria_visitante": "26.1%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -5129,7 +5134,7 @@
       "liga": "Segunda División",
       "local": "Granada",
       "visitante": "Girona",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.41670",
@@ -5316,9 +5321,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "44.3%",
-        "empate": "29.6%",
-        "victoria_visitante": "26.1%",
+        "victoria_local": "40.1%",
+        "empate": "28.8%",
+        "victoria_visitante": "31.1%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -5336,7 +5341,7 @@
       "liga": "Segunda División",
       "local": "Córdoba",
       "visitante": "Castellón",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.32050",
@@ -5553,9 +5558,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "40.9%",
-        "empate": "24.7%",
-        "victoria_visitante": "34.3%",
+        "victoria_local": "43.3%",
+        "empate": "26.2%",
+        "victoria_visitante": "30.5%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -5573,7 +5578,7 @@
       "liga": "Segunda División",
       "local": "Mallorca",
       "visitante": "Burgos",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.46146",
@@ -5760,9 +5765,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "50.4%",
-        "empate": "30.8%",
-        "victoria_visitante": "18.8%",
+        "victoria_local": "49.4%",
+        "empate": "26.7%",
+        "victoria_visitante": "23.9%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -5780,7 +5785,7 @@
       "liga": "Segunda División",
       "local": "Real Valladolid",
       "visitante": "Tenerife",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.51258",
@@ -5980,9 +5985,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "61.7%",
-        "empate": "23.5%",
-        "victoria_visitante": "14.7%",
+        "victoria_local": "54.3%",
+        "empate": "25.6%",
+        "victoria_visitante": "20.1%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -6000,7 +6005,7 @@
       "liga": "Segunda División",
       "local": "Eldense",
       "visitante": "FC Andorra",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.38761",
@@ -6200,9 +6205,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "50.3%",
-        "empate": "27.5%",
-        "victoria_visitante": "22.2%",
+        "victoria_local": "39.3%",
+        "empate": "32.7%",
+        "victoria_visitante": "27.9%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -6220,7 +6225,7 @@
       "liga": "Segunda División",
       "local": "CD Sabadell",
       "visitante": "Las Palmas",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.44451",
@@ -6407,9 +6412,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "35.5%",
-        "empate": "29.7%",
-        "victoria_visitante": "34.7%",
+        "victoria_local": "43.6%",
+        "empate": "29.6%",
+        "victoria_visitante": "26.7%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -6427,7 +6432,7 @@
       "liga": "Segunda División",
       "local": "Ceuta",
       "visitante": "Eibar",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.29749",
@@ -6627,9 +6632,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "22.9%",
-        "empate": "26.9%",
-        "victoria_visitante": "50.2%",
+        "victoria_local": "33.2%",
+        "empate": "28.4%",
+        "victoria_visitante": "38.4%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -6647,7 +6652,7 @@
       "liga": "Segunda División",
       "local": "Burgos",
       "visitante": "Girona",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.46187",
@@ -6834,9 +6839,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "46.6%",
-        "empate": "27.0%",
-        "victoria_visitante": "26.3%",
+        "victoria_local": "45.6%",
+        "empate": "26.9%",
+        "victoria_visitante": "27.6%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -6854,7 +6859,7 @@
       "liga": "Segunda División",
       "local": "Real Sociedad II",
       "visitante": "Córdoba",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.30691",
@@ -7054,9 +7059,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "20.9%",
-        "empate": "22.3%",
-        "victoria_visitante": "56.9%",
+        "victoria_local": "19.7%",
+        "empate": "22.6%",
+        "victoria_visitante": "57.7%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -7074,7 +7079,7 @@
       "liga": "Segunda División",
       "local": "Almería",
       "visitante": "Real Valladolid",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.66311",
@@ -7279,9 +7284,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "49.5%",
-        "empate": "29.5%",
-        "victoria_visitante": "21.1%",
+        "victoria_local": "48.5%",
+        "empate": "22.8%",
+        "victoria_visitante": "28.7%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -7299,7 +7304,7 @@
       "liga": "Segunda División",
       "local": "Albacete",
       "visitante": "Mallorca",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.37984",
@@ -7486,9 +7491,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "42.9%",
-        "empate": "29.6%",
-        "victoria_visitante": "27.5%",
+        "victoria_local": "52.6%",
+        "empate": "24.1%",
+        "victoria_visitante": "23.3%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -7506,7 +7511,7 @@
       "liga": "Segunda División",
       "local": "Tenerife",
       "visitante": "Real Oviedo",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.37205",
@@ -7718,9 +7723,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "32.7%",
-        "empate": "29.2%",
-        "victoria_visitante": "38.1%",
+        "victoria_local": "43.3%",
+        "empate": "27.6%",
+        "victoria_visitante": "29.2%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -7738,7 +7743,7 @@
       "liga": "Segunda División",
       "local": "FC Andorra",
       "visitante": "Cádiz",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.47350",
@@ -7938,9 +7943,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "52.9%",
-        "empate": "24.4%",
-        "victoria_visitante": "22.7%",
+        "victoria_local": "52.7%",
+        "empate": "24.1%",
+        "victoria_visitante": "23.2%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -7958,7 +7963,7 @@
       "liga": "Segunda División",
       "local": "Sporting Gijón",
       "visitante": "Leganés",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.51465",
@@ -8170,9 +8175,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "49.6%",
-        "empate": "25.7%",
-        "victoria_visitante": "24.7%",
+        "victoria_local": "53.8%",
+        "empate": "27.6%",
+        "victoria_visitante": "18.6%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -8190,7 +8195,7 @@
       "liga": "Segunda División",
       "local": "Castellón",
       "visitante": "Granada",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.58463",
@@ -8402,9 +8407,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "63.1%",
-        "empate": "18.9%",
-        "victoria_visitante": "18.0%",
+        "victoria_local": "57.1%",
+        "empate": "28.1%",
+        "victoria_visitante": "14.8%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -8422,7 +8427,7 @@
       "liga": "Segunda División",
       "local": "RC Celta Fortuna",
       "visitante": "Eldense",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.48480",
@@ -8608,7 +8613,12 @@
         "estado": "NO_DISPONIBLE_EN_CSV",
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
-      "ml": null,
+      "ml": {
+        "victoria_local": "32.7%",
+        "empate": "29.4%",
+        "victoria_visitante": "37.8%",
+        "aviso": "XGBoost experimental; no mezclado con el modelo principal"
+      },
       "mercado_referencias": [],
       "limitaciones": [
         "xG auténtico no integrado en las probabilidades",
@@ -8624,7 +8634,7 @@
       "liga": "Premier League",
       "local": "Fulham",
       "visitante": "Brentford",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.41285",
@@ -8846,9 +8856,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "33.4%",
-        "empate": "26.2%",
-        "victoria_visitante": "40.5%",
+        "victoria_local": "32.9%",
+        "empate": "26.5%",
+        "victoria_visitante": "40.7%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -8866,7 +8876,7 @@
       "liga": "Premier League",
       "local": "Ipswich Town",
       "visitante": "Newcastle United",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.23203",
@@ -9066,9 +9076,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "28.0%",
-        "empate": "29.1%",
-        "victoria_visitante": "42.9%",
+        "victoria_local": "27.3%",
+        "empate": "20.5%",
+        "victoria_visitante": "52.2%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -9086,7 +9096,7 @@
       "liga": "Premier League",
       "local": "Liverpool",
       "visitante": "Leeds United",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.50224",
@@ -9294,9 +9304,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "64.0%",
-        "empate": "17.6%",
-        "victoria_visitante": "18.4%",
+        "victoria_local": "58.9%",
+        "empate": "19.2%",
+        "victoria_visitante": "21.9%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -9314,7 +9324,7 @@
       "liga": "Premier League",
       "local": "Manchester City",
       "visitante": "Chelsea",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.58543",
@@ -9545,8 +9555,8 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "55.2%",
-        "empate": "23.9%",
+        "victoria_local": "54.1%",
+        "empate": "25.0%",
         "victoria_visitante": "20.9%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
@@ -9565,7 +9575,7 @@
       "liga": "Premier League",
       "local": "Arsenal",
       "visitante": "AFC Bournemouth",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.62999",
@@ -9791,9 +9801,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "50.2%",
-        "empate": "28.7%",
-        "victoria_visitante": "21.0%",
+        "victoria_local": "45.0%",
+        "empate": "30.7%",
+        "victoria_visitante": "24.4%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -9811,7 +9821,7 @@
       "liga": "Premier League",
       "local": "Brighton & Hove Albion",
       "visitante": "Everton",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.51566",
@@ -10033,9 +10043,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "65.5%",
-        "empate": "22.8%",
-        "victoria_visitante": "11.7%",
+        "victoria_local": "64.7%",
+        "empate": "23.3%",
+        "victoria_visitante": "12.0%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -10053,7 +10063,7 @@
       "liga": "Premier League",
       "local": "Sunderland",
       "visitante": "Nottingham Forest",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.37934",
@@ -10258,9 +10268,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "23.0%",
-        "empate": "35.2%",
-        "victoria_visitante": "41.8%",
+        "victoria_local": "23.7%",
+        "empate": "32.9%",
+        "victoria_visitante": "43.5%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -10278,7 +10288,7 @@
       "liga": "Premier League",
       "local": "Coventry City",
       "visitante": "Aston Villa",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.37775",
@@ -10465,9 +10475,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "36.0%",
-        "empate": "31.2%",
-        "victoria_visitante": "32.8%",
+        "victoria_local": "38.6%",
+        "empate": "26.1%",
+        "victoria_visitante": "35.3%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -10485,7 +10495,7 @@
       "liga": "Premier League",
       "local": "Crystal Palace",
       "visitante": "Manchester United",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.29943",
@@ -10703,9 +10713,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "37.0%",
-        "empate": "23.4%",
-        "victoria_visitante": "39.6%",
+        "victoria_local": "37.3%",
+        "empate": "22.8%",
+        "victoria_visitante": "39.9%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -10723,7 +10733,7 @@
       "liga": "Premier League",
       "local": "Hull City",
       "visitante": "Tottenham Hotspur",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.42223",
@@ -10918,9 +10928,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "41.0%",
-        "empate": "22.6%",
-        "victoria_visitante": "36.4%",
+        "victoria_local": "38.1%",
+        "empate": "26.3%",
+        "victoria_visitante": "35.7%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -10938,7 +10948,7 @@
       "liga": "Premier League",
       "local": "Brentford",
       "visitante": "Newcastle United",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.51650",
@@ -11160,9 +11170,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "53.9%",
-        "empate": "25.4%",
-        "victoria_visitante": "20.7%",
+        "victoria_local": "56.1%",
+        "empate": "26.2%",
+        "victoria_visitante": "17.6%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -11180,7 +11190,7 @@
       "liga": "Premier League",
       "local": "AFC Bournemouth",
       "visitante": "Coventry City",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.57447",
@@ -11371,9 +11381,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "55.3%",
-        "empate": "27.2%",
-        "victoria_visitante": "17.5%",
+        "victoria_local": "56.6%",
+        "empate": "23.9%",
+        "victoria_visitante": "19.5%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -11391,7 +11401,7 @@
       "liga": "Premier League",
       "local": "Leeds United",
       "visitante": "Fulham",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.50481",
@@ -11595,9 +11605,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "53.3%",
-        "empate": "30.4%",
-        "victoria_visitante": "16.3%",
+        "victoria_local": "53.5%",
+        "empate": "29.7%",
+        "victoria_visitante": "16.9%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -11615,7 +11625,7 @@
       "liga": "Premier League",
       "local": "Manchester City",
       "visitante": "Hull City",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.58314",
@@ -11810,9 +11820,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "60.0%",
-        "empate": "23.3%",
-        "victoria_visitante": "16.7%",
+        "victoria_local": "54.2%",
+        "empate": "25.3%",
+        "victoria_visitante": "20.5%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -11830,7 +11840,7 @@
       "liga": "Premier League",
       "local": "Liverpool",
       "visitante": "Tottenham Hotspur",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.46059",
@@ -12056,9 +12066,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "63.1%",
-        "empate": "19.0%",
-        "victoria_visitante": "17.9%",
+        "victoria_local": "59.6%",
+        "empate": "19.4%",
+        "victoria_visitante": "21.0%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -12076,7 +12086,7 @@
       "liga": "Premier League",
       "local": "Brighton & Hove Albion",
       "visitante": "Ipswich Town",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.63115",
@@ -12285,9 +12295,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "67.8%",
-        "empate": "21.8%",
-        "victoria_visitante": "10.5%",
+        "victoria_local": "68.0%",
+        "empate": "20.3%",
+        "victoria_visitante": "11.7%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -12305,7 +12315,7 @@
       "liga": "Premier League",
       "local": "Nottingham Forest",
       "visitante": "Everton",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.34833",
@@ -12528,9 +12538,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "39.8%",
-        "empate": "32.1%",
-        "victoria_visitante": "28.1%",
+        "victoria_local": "38.1%",
+        "empate": "30.8%",
+        "victoria_visitante": "31.1%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -12548,7 +12558,7 @@
       "liga": "Premier League",
       "local": "Sunderland",
       "visitante": "Crystal Palace",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.45751",
@@ -12748,9 +12758,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "45.6%",
-        "empate": "30.2%",
-        "victoria_visitante": "24.2%",
+        "victoria_local": "41.1%",
+        "empate": "28.8%",
+        "victoria_visitante": "30.1%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -12768,7 +12778,7 @@
       "liga": "Premier League",
       "local": "Arsenal",
       "visitante": "Manchester United",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.62520",
@@ -12990,9 +13000,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "63.2%",
-        "empate": "25.8%",
-        "victoria_visitante": "11.0%",
+        "victoria_local": "62.3%",
+        "empate": "22.5%",
+        "victoria_visitante": "15.2%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -13010,7 +13020,7 @@
       "liga": "Premier League",
       "local": "Chelsea",
       "visitante": "Aston Villa",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.39848",
@@ -13231,7 +13241,12 @@
         "estado": "NO_DISPONIBLE_EN_CSV",
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
-      "ml": null,
+      "ml": {
+        "victoria_local": "45.0%",
+        "empate": "25.8%",
+        "victoria_visitante": "29.2%",
+        "aviso": "XGBoost experimental; no mezclado con el modelo principal"
+      },
       "mercado_referencias": [],
       "limitaciones": [
         "xG auténtico no integrado en las probabilidades",
@@ -13247,7 +13262,7 @@
       "liga": "Bundesliga",
       "local": "Hamburg SV",
       "visitante": "Schalke 04",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.50904",
@@ -13434,9 +13449,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "41.9%",
-        "empate": "37.1%",
-        "victoria_visitante": "21.0%",
+        "victoria_local": "50.6%",
+        "empate": "31.3%",
+        "victoria_visitante": "18.1%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -13454,7 +13469,7 @@
       "liga": "Bundesliga",
       "local": "Borussia Dortmund",
       "visitante": "FC Augsburg",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.65868",
@@ -13680,9 +13695,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "56.1%",
-        "empate": "22.3%",
-        "victoria_visitante": "21.6%",
+        "victoria_local": "44.1%",
+        "empate": "27.7%",
+        "victoria_visitante": "28.3%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -13700,7 +13715,7 @@
       "liga": "Bundesliga",
       "local": "FC Cologne",
       "visitante": "RB Leipzig",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.37859",
@@ -13916,9 +13931,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "27.6%",
-        "empate": "26.2%",
-        "victoria_visitante": "46.2%",
+        "victoria_local": "29.0%",
+        "empate": "25.6%",
+        "victoria_visitante": "45.4%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -13936,7 +13951,7 @@
       "liga": "Bundesliga",
       "local": "VfB Stuttgart",
       "visitante": "1. FC Union Berlin",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.60793",
@@ -14154,9 +14169,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "63.2%",
-        "empate": "24.4%",
-        "victoria_visitante": "12.4%",
+        "victoria_local": "66.2%",
+        "empate": "21.0%",
+        "victoria_visitante": "12.8%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -14174,7 +14189,7 @@
       "liga": "Bundesliga",
       "local": "Borussia Mönchengladbach",
       "visitante": "Eintracht Frankfurt",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.33805",
@@ -14396,9 +14411,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "40.8%",
-        "empate": "24.4%",
-        "victoria_visitante": "34.7%",
+        "victoria_local": "35.8%",
+        "empate": "21.2%",
+        "victoria_visitante": "43.0%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -14416,7 +14431,7 @@
       "liga": "Bundesliga",
       "local": "Mainz",
       "visitante": "SC Freiburg",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.36446",
@@ -14642,9 +14657,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "32.8%",
-        "empate": "26.8%",
-        "victoria_visitante": "40.4%",
+        "victoria_local": "35.0%",
+        "empate": "28.8%",
+        "victoria_visitante": "36.2%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -14662,7 +14677,7 @@
       "liga": "Bundesliga",
       "local": "TSG Hoffenheim",
       "visitante": "Bayern Munich",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.16090",
@@ -14884,9 +14899,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "17.3%",
-        "empate": "21.1%",
-        "victoria_visitante": "61.7%",
+        "victoria_local": "18.2%",
+        "empate": "21.5%",
+        "victoria_visitante": "60.3%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -14904,7 +14919,7 @@
       "liga": "Bundesliga",
       "local": "Werder Bremen",
       "visitante": "Bayer Leverkusen",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.29731",
@@ -15130,9 +15145,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "51.4%",
-        "empate": "19.4%",
-        "victoria_visitante": "29.2%",
+        "victoria_local": "42.6%",
+        "empate": "23.2%",
+        "victoria_visitante": "34.2%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -15150,7 +15165,7 @@
       "liga": "Bundesliga",
       "local": "Bayern Munich",
       "visitante": "Werder Bremen",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.75833",
@@ -15376,9 +15391,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "61.1%",
-        "empate": "16.4%",
-        "victoria_visitante": "22.5%",
+        "victoria_local": "67.7%",
+        "empate": "14.1%",
+        "victoria_visitante": "18.1%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -15396,7 +15411,7 @@
       "liga": "Bundesliga",
       "local": "Bayer Leverkusen",
       "visitante": "Eintracht Frankfurt",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.58566",
@@ -15622,9 +15637,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "73.6%",
-        "empate": "12.7%",
-        "victoria_visitante": "13.8%",
+        "victoria_local": "69.8%",
+        "empate": "16.3%",
+        "victoria_visitante": "13.9%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -15642,7 +15657,7 @@
       "liga": "Bundesliga",
       "local": "FC Augsburg",
       "visitante": "SC Paderborn 07",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.49389",
@@ -15833,9 +15848,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "66.6%",
-        "empate": "16.1%",
-        "victoria_visitante": "17.2%",
+        "victoria_local": "69.3%",
+        "empate": "18.2%",
+        "victoria_visitante": "12.4%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -15853,7 +15868,7 @@
       "liga": "Bundesliga",
       "local": "Mainz",
       "visitante": "FC Cologne",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.46182",
@@ -16069,9 +16084,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "42.7%",
-        "empate": "31.8%",
-        "victoria_visitante": "25.5%",
+        "victoria_local": "43.1%",
+        "empate": "31.3%",
+        "victoria_visitante": "25.6%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -16089,7 +16104,7 @@
       "liga": "Bundesliga",
       "local": "RB Leipzig",
       "visitante": "Borussia Dortmund",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.39803",
@@ -16315,9 +16330,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "51.6%",
-        "empate": "16.7%",
-        "victoria_visitante": "31.8%",
+        "victoria_local": "57.8%",
+        "empate": "15.7%",
+        "victoria_visitante": "26.5%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -16335,7 +16350,7 @@
       "liga": "Bundesliga",
       "local": "SC Freiburg",
       "visitante": "VfB Stuttgart",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.43999",
@@ -16557,9 +16572,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "47.9%",
-        "empate": "24.4%",
-        "victoria_visitante": "27.7%",
+        "victoria_local": "50.7%",
+        "empate": "24.9%",
+        "victoria_visitante": "24.5%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -16577,7 +16592,7 @@
       "liga": "Bundesliga",
       "local": "1. FC Union Berlin",
       "visitante": "TSG Hoffenheim",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.32289",
@@ -16795,9 +16810,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "34.5%",
-        "empate": "30.5%",
-        "victoria_visitante": "35.0%",
+        "victoria_local": "26.5%",
+        "empate": "27.3%",
+        "victoria_visitante": "46.2%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -16815,7 +16830,7 @@
       "liga": "Bundesliga",
       "local": "Schalke 04",
       "visitante": "Borussia Mönchengladbach",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.43466",
@@ -17002,9 +17017,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "41.0%",
-        "empate": "30.7%",
-        "victoria_visitante": "28.2%",
+        "victoria_local": "44.2%",
+        "empate": "34.7%",
+        "victoria_visitante": "21.1%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -17022,7 +17037,7 @@
       "liga": "Serie A",
       "local": "Udinese",
       "visitante": "Frosinone",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.41435",
@@ -17226,15 +17241,15 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "20.0%",
-        "empate": "14.0%",
-        "victoria_visitante": "66.0%",
+        "victoria_local": "17.6%",
+        "empate": "13.2%",
+        "victoria_visitante": "69.2%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [
         {
           "proveedor": "InferSports (keyless)",
-          "fecha": "2026-12-09T22:08:53+00:00",
+          "fecha": "2026-12-10T20:05:25+00:00",
           "estado": "Referencia de mercado sin margen, no cuota ofrecida"
         }
       ],
@@ -17252,7 +17267,7 @@
       "liga": "Serie A",
       "local": "Cagliari",
       "visitante": "Venezia",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.51440",
@@ -17452,9 +17467,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "47.6%",
-        "empate": "31.8%",
-        "victoria_visitante": "20.5%",
+        "victoria_local": "38.0%",
+        "empate": "31.3%",
+        "victoria_visitante": "30.7%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -17472,7 +17487,7 @@
       "liga": "Serie A",
       "local": "Lecce",
       "visitante": "Sassuolo",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.33631",
@@ -17684,9 +17699,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "51.2%",
-        "empate": "23.7%",
-        "victoria_visitante": "25.2%",
+        "victoria_local": "58.0%",
+        "empate": "23.9%",
+        "victoria_visitante": "18.2%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -17704,7 +17719,7 @@
       "liga": "Serie A",
       "local": "Como",
       "visitante": "Bologna",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.49335",
@@ -17929,9 +17944,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "57.3%",
-        "empate": "27.0%",
-        "victoria_visitante": "15.7%",
+        "victoria_local": "52.2%",
+        "empate": "28.4%",
+        "victoria_visitante": "19.4%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -17949,7 +17964,7 @@
       "liga": "Serie A",
       "local": "Lazio",
       "visitante": "AS Roma",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.32492",
@@ -18175,9 +18190,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "24.9%",
-        "empate": "35.3%",
-        "victoria_visitante": "39.8%",
+        "victoria_local": "32.5%",
+        "empate": "23.7%",
+        "victoria_visitante": "43.8%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -18195,7 +18210,7 @@
       "liga": "Serie A",
       "local": "Internazionale",
       "visitante": "Torino",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.71814",
@@ -18417,9 +18432,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "70.2%",
-        "empate": "17.3%",
-        "victoria_visitante": "12.5%",
+        "victoria_local": "81.2%",
+        "empate": "9.5%",
+        "victoria_visitante": "9.3%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -18437,7 +18452,7 @@
       "liga": "Serie A",
       "local": "Parma",
       "visitante": "Fiorentina",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.33945",
@@ -18654,9 +18669,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "27.1%",
-        "empate": "24.2%",
-        "victoria_visitante": "48.7%",
+        "victoria_local": "23.7%",
+        "empate": "23.5%",
+        "victoria_visitante": "52.9%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -18674,7 +18689,7 @@
       "liga": "Serie A",
       "local": "Napoli",
       "visitante": "AC Milan",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.35126",
@@ -18905,9 +18920,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "45.0%",
-        "empate": "23.9%",
-        "victoria_visitante": "31.1%",
+        "victoria_local": "41.6%",
+        "empate": "23.8%",
+        "victoria_visitante": "34.6%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -18925,7 +18940,7 @@
       "liga": "Serie A",
       "local": "Atalanta",
       "visitante": "Genoa",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.51397",
@@ -19147,9 +19162,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "45.5%",
-        "empate": "24.8%",
-        "victoria_visitante": "29.6%",
+        "victoria_local": "54.2%",
+        "empate": "21.0%",
+        "victoria_visitante": "24.8%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -19167,7 +19182,7 @@
       "liga": "Serie A",
       "local": "Juventus",
       "visitante": "Monza",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.75046",
@@ -19383,9 +19398,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "60.1%",
-        "empate": "24.6%",
-        "victoria_visitante": "15.3%",
+        "victoria_local": "56.6%",
+        "empate": "26.0%",
+        "victoria_visitante": "17.4%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -19403,7 +19418,7 @@
       "liga": "Serie A",
       "local": "Frosinone",
       "visitante": "Lazio",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.29433",
@@ -19616,9 +19631,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "35.8%",
-        "empate": "31.7%",
-        "victoria_visitante": "32.4%",
+        "victoria_local": "43.8%",
+        "empate": "23.5%",
+        "victoria_visitante": "32.6%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -19636,7 +19651,7 @@
       "liga": "Serie A",
       "local": "Lecce",
       "visitante": "Internazionale",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.12610",
@@ -19858,9 +19873,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "13.2%",
-        "empate": "22.4%",
-        "victoria_visitante": "64.4%",
+        "victoria_local": "14.6%",
+        "empate": "20.4%",
+        "victoria_visitante": "64.9%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -19878,7 +19893,7 @@
       "liga": "Serie A",
       "local": "Sassuolo",
       "visitante": "Parma",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.43715",
@@ -20078,9 +20093,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "34.8%",
-        "empate": "30.7%",
-        "victoria_visitante": "34.5%",
+        "victoria_local": "36.4%",
+        "empate": "30.9%",
+        "victoria_visitante": "32.8%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -20098,7 +20113,7 @@
       "liga": "Serie A",
       "local": "AC Milan",
       "visitante": "Como",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.37321",
@@ -20323,9 +20338,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "31.7%",
-        "empate": "27.0%",
-        "victoria_visitante": "41.3%",
+        "victoria_local": "44.3%",
+        "empate": "27.8%",
+        "victoria_visitante": "27.9%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -20343,7 +20358,7 @@
       "liga": "Serie A",
       "local": "AS Roma",
       "visitante": "Juventus",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.56503",
@@ -20569,9 +20584,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "76.1%",
-        "empate": "12.7%",
-        "victoria_visitante": "11.1%",
+        "victoria_local": "74.7%",
+        "empate": "11.2%",
+        "victoria_visitante": "14.2%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -20589,7 +20604,7 @@
       "liga": "Serie A",
       "local": "Fiorentina",
       "visitante": "Bologna",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.29042",
@@ -20821,9 +20836,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "24.9%",
-        "empate": "18.8%",
-        "victoria_visitante": "56.4%",
+        "victoria_local": "29.6%",
+        "empate": "20.1%",
+        "victoria_visitante": "50.4%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -20841,7 +20856,7 @@
       "liga": "Serie A",
       "local": "Torino",
       "visitante": "Cagliari",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.46695",
@@ -21059,9 +21074,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "43.2%",
-        "empate": "32.0%",
-        "victoria_visitante": "24.7%",
+        "victoria_local": "45.4%",
+        "empate": "34.4%",
+        "victoria_visitante": "20.2%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -21079,7 +21094,7 @@
       "liga": "Serie A",
       "local": "Venezia",
       "visitante": "Monza",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.48550",
@@ -21284,9 +21299,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "37.5%",
-        "empate": "30.9%",
-        "victoria_visitante": "31.6%",
+        "victoria_local": "39.7%",
+        "empate": "28.9%",
+        "victoria_visitante": "31.4%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -21304,7 +21319,7 @@
       "liga": "Serie A",
       "local": "Genoa",
       "visitante": "Udinese",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.41087",
@@ -21522,9 +21537,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "42.0%",
-        "empate": "29.7%",
-        "victoria_visitante": "28.4%",
+        "victoria_local": "49.7%",
+        "empate": "31.8%",
+        "victoria_visitante": "18.4%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -21542,7 +21557,7 @@
       "liga": "Serie A",
       "local": "Atalanta",
       "visitante": "Napoli",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.38194",
@@ -21773,9 +21788,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "37.5%",
-        "empate": "27.2%",
-        "victoria_visitante": "35.2%",
+        "victoria_local": "42.8%",
+        "empate": "19.3%",
+        "victoria_visitante": "37.9%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -21793,7 +21808,7 @@
       "liga": "Ligue 1",
       "local": "AJ Auxerre",
       "visitante": "Toulouse",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.32347",
@@ -22010,9 +22025,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "29.5%",
-        "empate": "26.1%",
-        "victoria_visitante": "44.4%",
+        "victoria_local": "29.3%",
+        "empate": "27.5%",
+        "victoria_visitante": "43.2%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -22030,7 +22045,7 @@
       "liga": "Ligue 1",
       "local": "Paris Saint-Germain",
       "visitante": "Paris FC",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.61029",
@@ -22238,9 +22253,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "65.9%",
-        "empate": "16.9%",
-        "victoria_visitante": "17.2%",
+        "victoria_local": "68.1%",
+        "empate": "17.8%",
+        "victoria_visitante": "14.0%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -22258,7 +22273,7 @@
       "liga": "Ligue 1",
       "local": "Angers",
       "visitante": "Strasbourg",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.31282",
@@ -22470,9 +22485,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "26.2%",
-        "empate": "24.9%",
-        "victoria_visitante": "48.9%",
+        "victoria_local": "24.2%",
+        "empate": "21.5%",
+        "victoria_visitante": "54.3%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -22490,7 +22505,7 @@
       "liga": "Ligue 1",
       "local": "Brest",
       "visitante": "Troyes",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.54682",
@@ -22681,9 +22696,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "50.2%",
-        "empate": "31.3%",
-        "victoria_visitante": "18.5%",
+        "victoria_local": "50.0%",
+        "empate": "28.5%",
+        "victoria_visitante": "21.5%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -22701,7 +22716,7 @@
       "liga": "Ligue 1",
       "local": "Le Havre AC",
       "visitante": "Le Mans",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.32441",
@@ -22888,9 +22903,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "32.0%",
-        "empate": "30.9%",
-        "victoria_visitante": "37.1%",
+        "victoria_local": "34.3%",
+        "empate": "28.8%",
+        "victoria_visitante": "36.9%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -22908,7 +22923,7 @@
       "liga": "Ligue 1",
       "local": "Nice",
       "visitante": "Lens",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.32645",
@@ -23130,9 +23145,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "45.8%",
-        "empate": "24.6%",
-        "victoria_visitante": "29.6%",
+        "victoria_local": "43.9%",
+        "empate": "27.3%",
+        "victoria_visitante": "28.7%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -23150,7 +23165,7 @@
       "liga": "Ligue 1",
       "local": "Lorient",
       "visitante": "Lille",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.33218",
@@ -23370,9 +23385,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "30.0%",
-        "empate": "28.3%",
-        "victoria_visitante": "41.7%",
+        "victoria_local": "27.6%",
+        "empate": "27.9%",
+        "victoria_visitante": "44.5%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -23390,7 +23405,7 @@
       "liga": "Ligue 1",
       "local": "Stade Rennais",
       "visitante": "AS Monaco",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.51258",
@@ -23621,9 +23636,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "56.4%",
-        "empate": "20.7%",
-        "victoria_visitante": "22.9%",
+        "victoria_local": "64.0%",
+        "empate": "17.2%",
+        "victoria_visitante": "18.8%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],
@@ -23641,7 +23656,7 @@
       "liga": "Ligue 1",
       "local": "Lyon",
       "visitante": "Marseille",
-      "creado_utc": "2026-12-09T23:22:39.643444+00:00",
+      "creado_utc": "2026-12-10T20:04:48.934295+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.45143",
@@ -23867,9 +23882,9 @@
         "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
       },
       "ml": {
-        "victoria_local": "47.3%",
+        "victoria_local": "49.7%",
         "empate": "23.9%",
-        "victoria_visitante": "28.9%",
+        "victoria_visitante": "26.5%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
       "mercado_referencias": [],

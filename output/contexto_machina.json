@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-09T23:22:39.643444+00:00",
+  "timestamp_utc": "2026-12-10T20:04:48.934295+00:00",
   "fuente": "sports-skills / Machina Sports",
   "estado": "PARCIAL",
   "clasificaciones": {
@@ -444,10 +444,11 @@
     },
     {
       "equipo": "Liverpool",
-      "bajas_reportadas": 12,
+      "bajas_reportadas": 13,
       "estados": {
         "unavailable": 5,
         "injured": 5,
+        "doubtful": 1,
         "suspended": 2
       }
     },
@@ -472,9 +473,9 @@
       "equipo": "Newcastle",
       "bajas_reportadas": 8,
       "estados": {
-        "injured": 1,
-        "doubtful": 2,
+        "injured": 2,
         "unavailable": 4,
+        "doubtful": 1,
         "suspended": 1
       }
     },
@@ -488,9 +489,9 @@
     },
     {
       "equipo": "Spurs",
-      "bajas_reportadas": 14,
+      "bajas_reportadas": 13,
       "estados": {
-        "injured": 5,
+        "injured": 4,
         "unavailable": 9
       }
     },
