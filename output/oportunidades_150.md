@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 197 · **Finalizadas:** 153 · **Pendientes:** 44
+**Registradas:** 198 · **Finalizadas:** 153 · **Pendientes:** 45
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -203,6 +203,7 @@
 | Eldense – FC Andorra | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 59.2% | 1.85 | Pendiente | — |
 | Las Palmas – RC Celta Fortuna | No (OFRECIDA_API_REGISTRADA) | 54.0% | 2.10 | Pendiente | — |
 | Borussia Dortmund – FC Augsburg | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 54.5% | 1.93 | Pendiente | — |
+| Córdoba – Castellón | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 75.8% | 1.61 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
