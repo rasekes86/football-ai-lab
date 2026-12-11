@@ -1,50 +1,5 @@
 # Football AI Lab — dossiers completos de la jornada
 
-## Elche – Sevilla
-
-**LaLiga · 2026-12-11T20:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 40.5% | 24.0% | 35.5% | 58.7% |
-
-### Forma, descanso y estadísticas
-
-**Elche:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · E · D · D
-- Días desde el último partido liguero registrado: 5
-- Medias recientes: Tiros 11,6, a puerta 3,0, córners 6,4, amarillas 2,4
-
-**Sevilla:** posición 5 · 25 puntos.
-- Últimos partidos: 2V · 2E · 1D; secuencia: V · V · E · E · D
-- Días desde el último partido liguero registrado: 4
-- Medias recientes: Tiros 15,2, a puerta 5,8, córners 4,4, amarillas 3,4
-
-### Enfrentamientos previos
-- 2026-01-19: Elche 2-2 Sevilla
-- 2025-09-12: Sevilla 2-2 Elche
-
-### Tres selecciones del modelo (experimentales)
-1. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 84.1% · cuota justa 1.19; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Elche +1,5** (Hándicap 2 vías (medio gol)): 83.7% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Sevilla: menos de 2,5 goles** (Goles equipo): 82.0% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 26.0% / 30.4% / 43.6%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Levante – Alavés
 
 **LaLiga · 2026-12-12T13:00:00+00:00 · modelo poisson70-elo30-0.2**
@@ -78,7 +33,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 47.2% / 22.8% / 30.0%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-11T21:15:03+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -746,53 +701,6 @@
 
 ---
 
-## Almería – Albacete
-
-**Segunda División · 2026-12-11T19:30:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 58.0% | 23.1% | 18.9% | 49.6% |
-
-### Forma, descanso y estadísticas
-
-**Almería:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 4V · 0E · 1D; secuencia: D · V · V · V · V
-- Días desde el último partido liguero registrado: 5
-- Medias recientes: Tiros 8,6, a puerta 3,6, córners 2,2, amarillas 2,2
-
-**Albacete:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 3V · 1E · 1D; secuencia: E · V · D · V · V
-- Días desde el último partido liguero registrado: 5
-- Medias recientes: Tiros 15,0, a puerta 5,4, córners 5,4, amarillas 2,8
-
-### Enfrentamientos previos
-- 2026-02-27: Albacete 1-1 Almeria
-- 2025-08-18: Almeria 4-4 Albacete
-- 2025-01-26: Albacete 2-1 Almeria
-- 2024-10-24: Almeria 3-1 Albacete
-
-### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 86.9% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Albacete +2,5** (Hándicap 2 vías (medio gol)): 85.1% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Almería: más de 0,5 goles** (Goles equipo): 82.8% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 53.8% / 24.6% / 21.6%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-11T00:09:14+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Leganés – Ceuta
 
 **Segunda División · 2026-12-12T13:00:00+00:00 · modelo poisson70-elo30-0.2**
@@ -826,7 +734,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 42.9% / 27.9% / 29.2%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-11T20:41:41+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -2666,50 +2574,6 @@
 
 ---
 
-## Hamburg SV – Schalke 04
-
-**Bundesliga · 2026-12-11T19:30:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 50.9% | 23.5% | 25.6% | 57.4% |
-
-### Forma, descanso y estadísticas
-
-**Hamburg SV:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: V · E · D · V · D
-- Días desde el último partido liguero registrado: 6
-- Medias recientes: Tiros 14,0, a puerta 4,6, córners 5,4, amarillas 2,4
-
-**Schalke 04:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · E · D · D
-- Días desde el último partido liguero registrado: 5
-- Medias recientes: Tiros 14,6, a puerta 4,0, córners 3,2, amarillas 1,8
-
-### Enfrentamientos previos
-- No disponibles en el histórico consultado
-
-### Tres selecciones del modelo (experimentales)
-1. **Schalke 04 +2,5** (Hándicap 2 vías (medio gol)): 86.7% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Hamburg SV: más de 0,5 goles** (Goles equipo): 83.7% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 4,5 goles** (Total goles): 81.7% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 50.6% / 31.3% / 18.1%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Borussia Dortmund – FC Augsburg
 
 **Bundesliga · 2026-12-12T14:30:00+00:00 · modelo poisson70-elo30-0.2**
@@ -3420,51 +3284,6 @@
 
 ---
 
-## Udinese – Frosinone
-
-**Serie A · 2026-12-11T19:45:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 41.4% | 25.5% | 33.1% | 44.7% |
-
-### Forma, descanso y estadísticas
-
-**Udinese:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: D · V · E · D · D
-- Días desde el último partido liguero registrado: 5
-- Medias recientes: Tiros 11,4, a puerta 3,8, córners 4,2, amarillas 1,4
-
-**Frosinone:** posición 6 · 24 puntos.
-- Últimos partidos: 2V · 1E · 2D; secuencia: E · V · D · D · V
-- Días desde el último partido liguero registrado: 6
-- Medias recientes: Tiros 21,0, a puerta 7,8, córners 8,8, amarillas 1,6
-
-### Enfrentamientos previos
-- 2024-05-26: Frosinone 0-1 Udinese
-- 2023-09-02: Udinese 0-0 Frosinone
-
-### Tres selecciones del modelo (experimentales)
-1. **Udinese: menos de 2,5 goles** (Goles equipo): 84.8% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Frosinone +1,5** (Hándicap 2 vías (medio gol)): 80.8% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 3,5 goles** (Total goles): 76.5% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 17.6% / 13.2% / 69.2%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-10T23:56:23+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Cagliari – Venezia
 
 **Serie A · 2026-12-12T14:00:00+00:00 · modelo poisson70-elo30-0.2**
@@ -3498,7 +3317,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 38.0% / 31.3% / 30.7%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-11T21:13:20+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -4348,53 +4167,6 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 42.8% / 19.3% / 37.9%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## AJ Auxerre – Toulouse
-
-**Ligue 1 · 2026-12-11T19:45:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 32.3% | 27.5% | 40.1% | 38.8% |
-
-### Forma, descanso y estadísticas
-
-**AJ Auxerre:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 2E · 3D; secuencia: E · D · E · D · D
-- Días desde el último partido liguero registrado: 6
-- Medias recientes: Tiros 8,8, a puerta 2,6, córners 2,2, amarillas 3,2
-
-**Toulouse:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: D · V · E · V · D
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 10,0, a puerta 4,6, córners 4,4, amarillas 1,8
-
-### Enfrentamientos previos
-- 2026-02-01: Toulouse 0-0 Auxerre
-- 2025-09-21: Auxerre 1-0 Toulouse
-- 2025-02-09: Auxerre 2-2 Toulouse
-- 2024-12-01: Toulouse 2-0 Auxerre
-
-### Tres selecciones del modelo (experimentales)
-1. **AJ Auxerre +1,5** (Hándicap 2 vías (medio gol)): 81.8% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 81.1% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 76.9% · cuota justa 1.30; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 29.3% / 27.5% / 43.2%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar

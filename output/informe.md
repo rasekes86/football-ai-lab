@@ -1,15 +1,14 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-11T00:10:21.263446+00:00
+**UTC:** 2026-12-11T21:19:23.652384+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 103
+**Próximos partidos con pronóstico:** 98
 **Descartados por insuficiencia de datos:** 6
 **Históricos evaluados:** 189
 **Brier 1X2 medio:** 0.2061
 
 | Liga | Fecha UTC | Partido | Local | Empate | Visitante |
 |---|---|---|---:|---:|---:|
-| LaLiga | 2026-12-11T20:00 | Elche - Sevilla | 40.5% | 24.0% | 35.5% |
 | LaLiga | 2026-12-12T13:00 | Levante - Alavés | 43.3% | 24.2% | 32.4% |
 | LaLiga | 2026-12-12T15:15 | Villarreal - Rayo Vallecano | 63.2% | 20.5% | 16.3% |
 | LaLiga | 2026-12-12T17:30 | Málaga - Barcelona | 11.6% | 16.8% | 71.6% |
@@ -25,7 +24,6 @@
 | LaLiga | 2026-12-20T17:30 | Alavés - Elche | 48.8% | 24.4% | 26.8% |
 | LaLiga | 2026-12-20T17:30 | Getafe - Levante | 41.1% | 29.0% | 30.0% |
 | LaLiga | 2026-12-21T20:00 | Athletic Club - Real Betis | 36.4% | 25.9% | 37.8% |
-| Segunda División | 2026-12-11T19:30 | Almería - Albacete | 58.0% | 23.1% | 18.9% |
 | Segunda División | 2026-12-12T13:00 | Leganés - Ceuta | 50.9% | 24.3% | 24.8% |
 | Segunda División | 2026-12-12T15:15 | Cádiz - CD Sabadell | 34.5% | 28.8% | 36.6% |
 | Segunda División | 2026-12-12T17:30 | Real Oviedo - Real Sociedad II | 51.6% | 24.8% | 23.7% |
@@ -67,7 +65,6 @@
 | Premier League | 2026-12-20T14:00 | Sunderland - Crystal Palace | 45.8% | 28.1% | 26.2% |
 | Premier League | 2026-12-20T16:30 | Arsenal - Manchester United | 62.5% | 23.5% | 14.0% |
 | Premier League | 2026-12-21T20:00 | Chelsea - Aston Villa | 39.8% | 25.4% | 34.8% |
-| Bundesliga | 2026-12-11T19:30 | Hamburg SV - Schalke 04 | 50.9% | 23.5% | 25.6% |
 | Bundesliga | 2026-12-12T14:30 | Borussia Dortmund - FC Augsburg | 65.9% | 19.6% | 14.6% |
 | Bundesliga | 2026-12-12T14:30 | FC Cologne - RB Leipzig | 37.9% | 23.4% | 38.8% |
 | Bundesliga | 2026-12-12T14:30 | VfB Stuttgart - 1. FC Union Berlin | 60.8% | 22.7% | 16.5% |
@@ -83,7 +80,6 @@
 | Bundesliga | 2026-12-20T14:30 | SC Freiburg - VfB Stuttgart | 44.0% | 21.8% | 34.2% |
 | Bundesliga | 2026-12-20T16:30 | 1. FC Union Berlin - TSG Hoffenheim | 32.3% | 23.0% | 44.7% |
 | Bundesliga | 2026-12-20T18:30 | Schalke 04 - Borussia Mönchengladbach | 43.5% | 28.4% | 28.1% |
-| Serie A | 2026-12-11T19:45 | Udinese - Frosinone | 41.4% | 25.5% | 33.1% |
 | Serie A | 2026-12-12T14:00 | Cagliari - Venezia | 51.4% | 25.9% | 22.7% |
 | Serie A | 2026-12-12T17:00 | Lecce - Sassuolo | 33.6% | 26.5% | 39.9% |
 | Serie A | 2026-12-12T19:45 | Como - Bologna | 49.3% | 25.3% | 25.3% |
@@ -103,7 +99,6 @@
 | Serie A | 2026-12-20T14:00 | Venezia - Monza | 48.5% | 24.8% | 26.7% |
 | Serie A | 2026-12-20T17:00 | Genoa - Udinese | 41.1% | 23.6% | 35.4% |
 | Serie A | 2026-12-20T19:45 | Atalanta - Napoli | 38.2% | 25.9% | 35.9% |
-| Ligue 1 | 2026-12-11T19:45 | AJ Auxerre - Toulouse | 32.3% | 27.5% | 40.1% |
 | Ligue 1 | 2026-12-12T16:15 | Paris Saint-Germain - Paris FC | 61.0% | 23.4% | 15.5% |
 | Ligue 1 | 2026-12-12T19:45 | Angers - Strasbourg | 31.3% | 23.9% | 44.8% |
 | Ligue 1 | 2026-12-12T19:45 | Brest - Troyes | 54.7% | 24.2% | 21.1% |
@@ -136,7 +131,7 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 ## Cuotas externas
 
-Mercados comparados: **2** / 103. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **3** / 98. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
@@ -165,11 +160,11 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 |---|---|---|---:|---:|
 | Mainz – FC Cologne | Hándicap 2 vías (medio gol) | Mainz +1,5 | 86.9% | 1.15 |
 | Cádiz – CD Sabadell | Total goles | Menos de 3,5 goles | 86.9% | 1.15 |
-| Almería – Albacete | Total goles | Menos de 4,5 goles | 86.9% | 1.15 |
+| Lazio – AS Roma | Goles equipo | Lazio: menos de 2,5 goles | 86.8% | 1.15 |
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **196**; finalizadas: **153**; pendientes: **43**.
+Selecciones archivadas: **197**; finalizadas: **153**; pendientes: **44**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
 Seguimiento real del Top 3: **869** selecciones archivadas antes del partido; **561** resueltas.

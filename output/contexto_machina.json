@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-11T00:10:21.263446+00:00",
+  "timestamp_utc": "2026-12-11T21:19:23.652384+00:00",
   "fuente": "sports-skills / Machina Sports",
   "estado": "PARCIAL",
   "clasificaciones": {
@@ -334,16 +334,17 @@
       "equipo": "Arsenal",
       "bajas_reportadas": 7,
       "estados": {
-        "injured": 2,
-        "unavailable": 5
+        "injured": 1,
+        "unavailable": 5,
+        "doubtful": 1
       }
     },
     {
       "equipo": "Aston Villa",
-      "bajas_reportadas": 9,
+      "bajas_reportadas": 8,
       "estados": {
         "unavailable": 7,
-        "injured": 2
+        "injured": 1
       }
     },
     {
@@ -356,27 +357,28 @@
     },
     {
       "equipo": "Brentford",
-      "bajas_reportadas": 6,
+      "bajas_reportadas": 7,
       "estados": {
-        "injured": 6
+        "injured": 6,
+        "doubtful": 1
       }
     },
     {
       "equipo": "Brighton",
       "bajas_reportadas": 13,
       "estados": {
-        "injured": 6,
+        "injured": 5,
         "unavailable": 5,
-        "doubtful": 1,
+        "doubtful": 2,
         "suspended": 1
       }
     },
     {
       "equipo": "Chelsea",
-      "bajas_reportadas": 12,
+      "bajas_reportadas": 11,
       "estados": {
         "unavailable": 7,
-        "injured": 5
+        "injured": 4
       }
     },
     {
@@ -384,8 +386,8 @@
       "bajas_reportadas": 13,
       "estados": {
         "unavailable": 7,
-        "injured": 5,
-        "doubtful": 1
+        "injured": 4,
+        "doubtful": 2
       }
     },
     {
@@ -407,12 +409,11 @@
     },
     {
       "equipo": "Fulham",
-      "bajas_reportadas": 10,
+      "bajas_reportadas": 9,
       "estados": {
-        "injured": 4,
+        "injured": 6,
         "unavailable": 2,
-        "suspended": 1,
-        "doubtful": 3
+        "suspended": 1
       }
     },
     {
@@ -429,17 +430,16 @@
       "bajas_reportadas": 10,
       "estados": {
         "unavailable": 8,
-        "doubtful": 1,
-        "injured": 1
+        "injured": 2
       }
     },
     {
       "equipo": "Leeds",
-      "bajas_reportadas": 8,
+      "bajas_reportadas": 11,
       "estados": {
         "unavailable": 5,
-        "doubtful": 1,
-        "injured": 2
+        "doubtful": 3,
+        "injured": 3
       }
     },
     {
@@ -481,10 +481,11 @@
     },
     {
       "equipo": "Nott'm Forest",
-      "bajas_reportadas": 8,
+      "bajas_reportadas": 9,
       "estados": {
         "unavailable": 5,
-        "injured": 3
+        "injured": 3,
+        "doubtful": 1
       }
     },
     {
@@ -497,11 +498,11 @@
     },
     {
       "equipo": "Sunderland",
-      "bajas_reportadas": 14,
+      "bajas_reportadas": 15,
       "estados": {
         "unavailable": 5,
         "injured": 4,
-        "doubtful": 4,
+        "doubtful": 5,
         "suspended": 1
       }
     }
