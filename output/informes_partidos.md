@@ -33,7 +33,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 47.2% / 22.8% / 30.0%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-11T21:15:03+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-11T23:11:40+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -734,7 +734,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 42.9% / 27.9% / 29.2%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-11T20:41:41+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-12T00:21:05+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -3317,7 +3317,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 38.0% / 31.3% / 30.7%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-11T21:13:20+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-12T00:01:09+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -3721,7 +3721,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Frosinone:** posición 6 · 24 puntos.
+**Frosinone:** posición 6 · 27 puntos.
 - Últimos partidos: 2V · 1E · 2D; secuencia: E · V · D · D · V
 - Días desde el último partido liguero registrado: 13
 - Medias recientes: Tiros 21,0, a puerta 7,8, córners 8,8, amarillas 1,6

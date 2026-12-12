@@ -1,11 +1,10 @@
 {
-  "calculado_utc": "2026-12-11T21:19:23.652384+00:00",
+  "calculado_utc": "2026-12-12T00:30:06.629943+00:00",
   "estado": "SIN_XG_VERIFICADO",
   "partidos": [],
-  "consultas_xg": 5,
+  "consultas_xg": 4,
   "errores": [
     "SP1: Match not found on Understat",
-    "E0: Match not found on Understat",
     "D1: Match not found on Understat",
     "I1: Match not found on Understat",
     "F1: Match not found on Understat"
@@ -14,45 +13,36 @@
   "diagnosticos": [
     {
       "liga": "SP1",
-      "evento": "401882849",
-      "local": "Rayo Vallecano",
-      "visitante": "Athletic Club",
-      "motivo": "Match not found on Understat",
-      "fuente_declarada": "",
-      "n_equipos_xg": 0
-    },
-    {
-      "liga": "E0",
-      "evento": "401879209",
-      "local": "Tottenham Hotspur",
-      "visitante": "Arsenal",
+      "evento": "401882778",
+      "local": "Sevilla",
+      "visitante": "Málaga",
       "motivo": "Match not found on Understat",
       "fuente_declarada": "",
       "n_equipos_xg": 0
     },
     {
       "liga": "D1",
-      "evento": "401884710",
-      "local": "SV Elversberg",
-      "visitante": "VfB Stuttgart",
+      "evento": "401884718",
+      "local": "Bayern Munich",
+      "visitante": "SC Paderborn 07",
       "motivo": "Match not found on Understat",
       "fuente_declarada": "",
       "n_equipos_xg": 0
     },
     {
       "liga": "I1",
-      "evento": "401874995",
-      "local": "AC Milan",
-      "visitante": "Parma",
+      "evento": "401875107",
+      "local": "Fiorentina",
+      "visitante": "Cagliari",
       "motivo": "Match not found on Understat",
       "fuente_declarada": "",
       "n_equipos_xg": 0
     },
     {
       "liga": "F1",
-      "evento": "401876383",
-      "local": "Marseille",
-      "visitante": "Nice",
+      "evento": "401876378",
+      "local": "Toulouse",
+      "visitante": "Paris Saint-Germain",
       "motivo": "Match not found on Understat",
       "fuente_declarada": "",
       "n_equipos_xg": 0

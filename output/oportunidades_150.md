@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 198 · **Finalizadas:** 153 · **Pendientes:** 45
+**Registradas:** 198 · **Finalizadas:** 157 · **Pendientes:** 41
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -159,10 +159,10 @@
 | Granada – Tenerife | Granada gana (OFRECIDA_API_REGISTRADA) | 60.2% | 1.80 | Fallada | -1.000 |
 | Castellón – Almería | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 59.2% | 1.75 | Fallada | -1.000 |
 | Castellón – Eibar | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.3% | 2.25 | Acertada | 1.250 |
-| Elche – Sevilla | Sí (OFRECIDA_API_REGISTRADA) | 61.7% | 1.80 | Pendiente | — |
-| Hamburg SV – Schalke 04 | Hamburg SV gana (OFRECIDA_API_REGISTRADA) | 50.5% | 2.20 | Pendiente | — |
-| Udinese – Frosinone | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 76.4% | 1.67 | Pendiente | — |
-| AJ Auxerre – Toulouse | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 61.3% | 2.10 | Pendiente | — |
+| Elche – Sevilla | Sí (OFRECIDA_API_REGISTRADA) | 61.7% | 1.80 | Fallada | -1.000 |
+| Hamburg SV – Schalke 04 | Hamburg SV gana (OFRECIDA_API_REGISTRADA) | 50.5% | 2.20 | Fallada | -1.000 |
+| Udinese – Frosinone | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 76.4% | 1.67 | Fallada | -1.000 |
+| AJ Auxerre – Toulouse | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 61.3% | 2.10 | Acertada | 1.100 |
 | Villarreal – Rayo Vallecano | Menos de 10,5 córners totales (OFRECIDA_API_REGISTRADA) | 54.7% | 1.95 | Pendiente | — |
 | Ipswich Town – Newcastle United | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 52.1% | 2.30 | Pendiente | — |
 | Liverpool – Leeds United | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 53.3% | 2.10 | Pendiente | — |

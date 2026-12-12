@@ -1,11 +1,11 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-11T21:19:23.652384+00:00
+**UTC:** 2026-12-12T00:30:06.629943+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
 **Próximos partidos con pronóstico:** 98
 **Descartados por insuficiencia de datos:** 6
-**Históricos evaluados:** 189
-**Brier 1X2 medio:** 0.2061
+**Históricos evaluados:** 194
+**Brier 1X2 medio:** 0.2078
 
 | Liga | Fecha UTC | Partido | Local | Empate | Visitante |
 |---|---|---|---:|---:|---:|
@@ -137,11 +137,11 @@ The Odds API se desactiva sin clave y autorización. InferSports usa el acceso s
 ## Seguimiento prospectivo real
 
 Pronósticos archivados: **292**
-Resultados reales verificados: **189**
+Resultados reales verificados: **194**
 Sin resultado en la fuente: **0**
 Excluidos por calidad/temporalidad: **0**
 Este apartado no incluye los backtests retrospectivos.
-Brier prospectivo: **0.20614**; log loss: **1.03169**. Acierto del favorito: **50.3%**.
+Brier prospectivo: **0.2078**; log loss: **1.03851**. Acierto del favorito: **49.0%**.
 
 ## Encuentros descartados
 
@@ -164,13 +164,13 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **197**; finalizadas: **153**; pendientes: **44**.
+Selecciones archivadas: **198**; finalizadas: **157**; pendientes: **41**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
-Seguimiento real del Top 3: **869** selecciones archivadas antes del partido; **561** resueltas.
+Seguimiento real del Top 3: **869** selecciones archivadas antes del partido; **575** resueltas.
 Informe completo de cada encuentro: output/informes_partidos.md.
 Líneas de córners/tiros/tarjetas aprobadas en backtest: **28**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
-Seguimiento futuro por mercados (FASE 4): 10326 líneas congeladas, 6702 evaluadas, independiente del Top 3.
+Seguimiento futuro por mercados (FASE 4): 10326 líneas congeladas, 6884 evaluadas, independiente del Top 3.
 Cuotas justas = valores matemáticos, NO precios ofrecidos.
 Tiros y goleadores individuales no disponibles.
 Ranking de valor vacío sin cuotas reales verificadas por mercado.
