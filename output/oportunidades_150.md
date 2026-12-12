@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 199 · **Finalizadas:** 171 · **Pendientes:** 28
+**Registradas:** 199 · **Finalizadas:** 177 · **Pendientes:** 22
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -174,22 +174,22 @@
 | Lecce – Sassuolo | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.0% | 2.00 | Acertada | 1.000 |
 | Paris Saint-Germain – Paris FC | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 74.5% | 1.67 | Acertada | 0.667 |
 | Leganés – Ceuta | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 52.5% | 2.05 | Fallada | -1.000 |
-| Como – Bologna | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 57.4% | 2.00 | Pendiente | — |
+| Como – Bologna | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 57.4% | 2.00 | Fallada | -1.000 |
 | Atlético Madrid – Valencia | Sí (OFRECIDA_API_REGISTRADA) | 55.0% | 2.10 | Pendiente | — |
 | Arsenal – AFC Bournemouth | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 61.7% | 1.73 | Pendiente | — |
 | Brighton & Hove Albion – Everton | No (OFRECIDA_API_REGISTRADA) | 54.5% | 2.05 | Pendiente | — |
 | Lazio – AS Roma | Menos de 9,5 córners totales (OFRECIDA_API_REGISTRADA) | 61.0% | 1.98 | Pendiente | — |
-| Brest – Troyes | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 52.3% | 2.00 | Pendiente | — |
+| Brest – Troyes | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 52.3% | 2.00 | Acertada | 1.000 |
 | Real Sociedad – Getafe | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 56.6% | 2.00 | Pendiente | — |
 | Granada – Girona | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 53.2% | 1.95 | Pendiente | — |
 | Crystal Palace – Manchester United | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 68.0% | 1.57 | Pendiente | — |
 | TSG Hoffenheim – Bayern Munich | Menos de 10,5 córners totales (OFRECIDA_API_REGISTRADA) | 58.4% | 1.90 | Pendiente | — |
 | Werder Bremen – Bayer Leverkusen | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 56.2% | 1.88 | Pendiente | — |
 | Internazionale – Torino | Menos de 9,5 córners totales (OFRECIDA_API_REGISTRADA) | 58.1% | 1.93 | Pendiente | — |
-| Le Havre AC – Le Mans | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 53.2% | 2.00 | Pendiente | — |
+| Le Havre AC – Le Mans | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 53.2% | 2.00 | Acertada | 1.000 |
 | Borussia Mönchengladbach – Eintracht Frankfurt | Más de 3,5 goles (OFRECIDA_API_REGISTRADA) | 51.6% | 2.00 | Acertada | 1.000 |
 | Parma – Fiorentina | Menos de 9,5 córners totales (OFRECIDA_API_REGISTRADA) | 63.0% | 1.80 | Pendiente | — |
-| Nice – Lens | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 64.5% | 1.61 | Pendiente | — |
+| Nice – Lens | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 64.5% | 1.61 | Acertada | 0.615 |
 | Lorient – Lille | Sí (OFRECIDA_API_REGISTRADA) | 57.4% | 1.95 | Pendiente | — |
 | Real Madrid – Osasuna | Menos de 10,5 córners totales (OFRECIDA_API_REGISTRADA) | 62.4% | 1.82 | Pendiente | — |
 | Napoli – AC Milan | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 2.00 | Pendiente | — |
@@ -201,10 +201,10 @@
 | Juventus – Monza | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 65.5% | 1.73 | Pendiente | — |
 | Real Valladolid – Tenerife | Real Valladolid gana (OFRECIDA_API_REGISTRADA) | 53.1% | 2.00 | Pendiente | — |
 | Eldense – FC Andorra | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 59.2% | 1.85 | Pendiente | — |
-| Las Palmas – RC Celta Fortuna | No (OFRECIDA_API_REGISTRADA) | 54.0% | 2.10 | Pendiente | — |
+| Las Palmas – RC Celta Fortuna | No (OFRECIDA_API_REGISTRADA) | 54.0% | 2.10 | Fallada | -1.000 |
 | Borussia Dortmund – FC Augsburg | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 54.5% | 1.93 | Fallada | -1.000 |
 | Córdoba – Castellón | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 75.8% | 1.61 | Pendiente | — |
-| Angers – Strasbourg | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 1.73 | Pendiente | — |
+| Angers – Strasbourg | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 1.73 | Fallada | -1.000 |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.

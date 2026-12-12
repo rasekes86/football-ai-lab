@@ -533,7 +533,7 @@
 - Días desde el último partido liguero registrado: 15
 - Medias recientes: Tiros 15,8, a puerta 5,2, córners 6,2, amarillas 3,0
 
-**Real Betis:** posición 4 · 30 puntos.
+**Real Betis:** posición 4 · 31 puntos.
 - Últimos partidos: 3V · 1E · 1D; secuencia: V · D · E · V · V
 - Días desde el último partido liguero registrado: 15
 - Medias recientes: Tiros 15,0, a puerta 6,4, córners 6,4, amarillas 2,4
@@ -1322,6 +1322,239 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 32.7% / 29.4% / 37.8%. No sustituye al modelo principal.
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Arsenal – AFC Bournemouth
+
+**Premier League · 2026-12-13T14:00:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 63.0% | 22.2% | 14.8% | 61.7% |
+
+### Forma, descanso y estadísticas
+
+**Arsenal:** posición 1 · 31 puntos.
+- Últimos partidos: 1V · 4E · 0D; secuencia: E · E · E · E · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 14,8, a puerta 5,8, córners 4,4, amarillas 2,4
+
+**AFC Bournemouth:** posición 8 · 22 puntos.
+- Últimos partidos: 3V · 1E · 1D; secuencia: D · E · V · V · V
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 16,4, a puerta 5,8, córners 5,8, amarillas 2,2
+
+### Enfrentamientos previos
+- 2026-04-11: Arsenal 1-2 Bournemouth
+- 2026-01-03: Bournemouth 2-3 Arsenal
+- 2025-05-03: Arsenal 1-2 Bournemouth
+- 2024-10-19: Bournemouth 2-0 Arsenal
+- 2024-05-04: Arsenal 3-0 Bournemouth
+
+### Tres selecciones del modelo (experimentales)
+1. **1X: Arsenal o empate** (Doble oportunidad): 85.2% · cuota justa 1.17; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+2. **Más de 1,5 goles** (Total goles): 82.7% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **AFC Bournemouth: menos de 1,5 goles** (Goles equipo): 76.2% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost experimental: 45.0% / 30.7% / 24.4%. No sustituye al modelo principal.
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Brighton & Hove Albion – Everton
+
+**Premier League · 2026-12-13T14:00:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 51.6% | 27.1% | 21.4% | 43.5% |
+
+### Forma, descanso y estadísticas
+
+**Brighton & Hove Albion:** posición 5 · 24 puntos.
+- Últimos partidos: 1V · 2E · 2D; secuencia: E · E · D · D · V
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 18,4, a puerta 5,2, córners 5,0, amarillas 3,0
+
+**Everton:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 2E · 2D; secuencia: E · D · E · D · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 13,4, a puerta 4,4, córners 5,4, amarillas 1,8
+
+### Enfrentamientos previos
+- 2026-01-31: Brighton 1-1 Everton
+- 2025-08-24: Everton 2-0 Brighton
+- 2025-01-25: Brighton 0-1 Everton
+- 2024-08-17: Everton 0-3 Brighton
+- 2024-02-24: Brighton 1-1 Everton
+
+### Tres selecciones del modelo (experimentales)
+1. **Brighton & Hove Albion: menos de 2,5 goles** (Goles equipo): 79.3% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Everton: menos de 1,5 goles** (Goles equipo): 78.8% · cuota justa 1.27; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **1X: Brighton & Hove Albion o empate** (Doble oportunidad): 78.6% · cuota justa 1.27; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost experimental: 64.7% / 23.3% / 12.0%. No sustituye al modelo principal.
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Sunderland – Nottingham Forest
+
+**Premier League · 2026-12-13T14:00:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 37.9% | 28.6% | 33.4% | 42.8% |
+
+### Forma, descanso y estadísticas
+
+**Sunderland:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 2V · 1E · 2D; secuencia: V · D · D · E · V
+- Días desde el último partido liguero registrado: 7
+- Medias recientes: Tiros 7,6, a puerta 1,8, córners 1,4, amarillas 2,6
+
+**Nottingham Forest:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 2V · 2E · 1D; secuencia: E · E · V · D · V
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 13,0, a puerta 3,8, córners 3,0, amarillas 1,4
+
+### Enfrentamientos previos
+- 2026-04-24: Sunderland 0-5 Nott'm Forest
+- 2025-09-27: Nott'm Forest 0-1 Sunderland
+
+### Tres selecciones del modelo (experimentales)
+1. **Sunderland +1,5** (Hándicap 2 vías (medio gol)): 85.2% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 3,5 goles** (Total goles): 78.0% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 76.4% · cuota justa 1.31; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+
+### Comparación de modelos y fuentes
+- XGBoost experimental: 23.7% / 32.9% / 43.5%. No sustituye al modelo principal.
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Coventry City – Aston Villa
+
+**Premier League · 2026-12-13T16:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 37.8% | 25.7% | 36.5% | 61.0% |
+
+### Forma, descanso y estadísticas
+
+**Coventry City:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 2V · 0E · 3D; secuencia: D · V · D · V · D
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 13,0, a puerta 5,6, córners 3,6, amarillas 1,0
+
+**Aston Villa:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 4E · 0D; secuencia: E · V · E · E · E
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 17,6, a puerta 6,4, córners 7,2, amarillas 2,4
+
+### Enfrentamientos previos
+- No disponibles en el histórico consultado
+
+### Tres selecciones del modelo (experimentales)
+1. **Coventry City +1,5** (Hándicap 2 vías (medio gol)): 83.2% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Más de 1,5 goles** (Total goles): 82.2% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Aston Villa: menos de 2,5 goles** (Goles equipo): 80.7% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost experimental: 38.6% / 26.1% / 35.3%. No sustituye al modelo principal.
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Crystal Palace – Manchester United
+
+**Premier League · 2026-12-13T19:00:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 29.9% | 26.4% | 43.6% | 54.3% |
+
+### Forma, descanso y estadísticas
+
+**Crystal Palace:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 0V · 1E · 4D; secuencia: E · D · D · D · D
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 11,2, a puerta 4,4, córners 3,2, amarillas 2,8
+
+**Manchester United:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 1E · 3D; secuencia: V · D · D · D · E
+- Días desde el último partido liguero registrado: 8
+- Medias recientes: Tiros 19,8, a puerta 6,6, córners 5,0, amarillas 1,6
+
+### Enfrentamientos previos
+- 2026-03-01: Man United 2-1 Crystal Palace
+- 2025-11-30: Crystal Palace 1-2 Man United
+- 2025-02-02: Man United 0-2 Crystal Palace
+- 2024-09-21: Crystal Palace 0-0 Man United
+- 2024-05-06: Crystal Palace 4-0 Man United
+
+### Tres selecciones del modelo (experimentales)
+1. **Menos de 4,5 goles** (Total goles): 83.9% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Manchester United: más de 0,5 goles** (Goles equipo): 80.0% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Crystal Palace +1,5** (Hándicap 2 vías (medio gol)): 76.3% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost experimental: 37.3% / 22.8% / 39.9%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2801,7 +3034,7 @@
 - Días desde el último partido liguero registrado: 13
 - Medias recientes: Tiros 11,6, a puerta 4,4, córners 4,6, amarillas 1,6
 
-**Como:** posición 5 · 29 puntos.
+**Como:** posición 5 · 32 puntos.
 - Últimos partidos: 3V · 0E · 2D; secuencia: D · V · V · D · V
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 13,2, a puerta 4,4, córners 5,8, amarillas 0,6
@@ -3128,7 +3361,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Lorient:** posición 10 · 19 puntos.
+**Lorient:** clasificación no disponible en datos recuperados.
 - Últimos partidos: 2V · 1E · 2D; secuencia: V · D · E · V · D
 - Días desde el último partido liguero registrado: 8
 - Medias recientes: Tiros 10,0, a puerta 2,4, córners 4,4, amarillas 1,4
@@ -3175,7 +3408,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Stade Rennais:** posición 9 · 20 puntos.
+**Stade Rennais:** posición 10 · 20 puntos.
 - Últimos partidos: 1V · 1E · 3D; secuencia: V · D · E · D · D
 - Días desde el último partido liguero registrado: 7
 - Medias recientes: Tiros 17,2, a puerta 5,8, córners 6,6, amarillas 2,0

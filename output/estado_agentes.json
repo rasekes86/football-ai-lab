@@ -1,108 +1,108 @@
 {
-  "utc": "2026-12-12T20:00:09.606841+00:00",
+  "utc": "2026-12-12T23:05:57.154446+00:00",
   "modo": "automatización Python — sin LLM en cada ejecución",
   "agentes": [
     {
       "agente": "datos",
       "estado": "OK",
-      "detalle": "6 ligas; 99 encuentros en 14 días",
-      "utc": "2026-12-12T20:00:09.606841+00:00",
+      "detalle": "6 ligas; 104 encuentros en 14 días",
+      "utc": "2026-12-12T23:05:57.154446+00:00",
       "registros": 7486
     },
     {
       "agente": "marcadores_finales",
       "estado": "OK",
-      "detalle": "Oficiales: 0; ESPN: 23; sin marcador: 0",
-      "utc": "2026-12-12T20:00:09.606841+00:00",
-      "registros": 210
+      "detalle": "Oficiales: 0; ESPN: 29; sin marcador: 0",
+      "utc": "2026-12-12T23:05:57.154446+00:00",
+      "registros": 216
     },
     {
       "agente": "estadisticas_finales",
       "estado": "OK",
-      "detalle": "Conteos 3+1: 65/65; exploración: 172/172; campos recuperados: 204",
-      "utc": "2026-12-12T20:00:09.606841+00:00",
+      "detalle": "Conteos 3+1: 65/65; exploración: 175/175; campos recuperados: 72",
+      "utc": "2026-12-12T23:05:57.154446+00:00",
       "registros": 65
     },
     {
       "agente": "contexto",
       "estado": "PARCIAL",
       "detalle": "Machina Sports: 5 ligas; lesiones sólo Premier si disponibles",
-      "utc": "2026-12-12T20:00:09.606841+00:00"
+      "utc": "2026-12-12T23:05:57.154446+00:00"
     },
     {
       "agente": "jugadores",
       "estado": "CON_HISTORICO_PARCIAL",
       "detalle": "6000 registros; 4347 participaciones verificadas; sin apuestas individuales",
-      "utc": "2026-12-12T20:00:09.606841+00:00"
+      "utc": "2026-12-12T23:05:57.154446+00:00"
     },
     {
       "agente": "predictor",
       "estado": "OK",
       "detalle": "Ensemble Poisson 70% / Elo 30%. Descartados: 4",
-      "utc": "2026-12-12T20:00:09.606841+00:00",
-      "registros": 70
+      "utc": "2026-12-12T23:05:57.154446+00:00",
+      "registros": 75
     },
     {
       "agente": "cuotas_reales",
       "estado": "CON_CUOTAS",
-      "detalle": "Proveedor opt-in: []; 71 comparaciones verificadas. Sin clave no se fabrican precios.",
-      "utc": "2026-12-12T20:00:09.606841+00:00",
-      "registros": 107
+      "detalle": "Proveedor opt-in: []; 84 comparaciones verificadas. Sin clave no se fabrican precios.",
+      "utc": "2026-12-12T23:05:57.154446+00:00",
+      "registros": 130
     },
     {
       "agente": "auditoria_mercados_futuros",
       "estado": "OK",
-      "detalle": "Archivo propio: 0 nuevas líneas, 7492/10326 evaluadas; no modifica el Top 3 original",
-      "utc": "2026-12-12T20:00:09.606841+00:00",
+      "detalle": "Archivo propio: 0 nuevas líneas, 7656/10326 evaluadas; no modifica el Top 3 original",
+      "utc": "2026-12-12T23:05:57.154446+00:00",
       "registros": 10326
     },
     {
       "agente": "oportunidades_150",
       "estado": "OK",
-      "detalle": "199 cotizaciones archivadas; 171 mercados liquidados; API prepartido: 192; referencias indicativas: 5; nuevas adicionales de API: 0; sin opcion valida: 4",
-      "utc": "2026-12-12T20:00:09.606841+00:00",
+      "detalle": "199 cotizaciones archivadas; 177 mercados liquidados; API prepartido: 192; referencias indicativas: 5; nuevas adicionales de API: 0; sin opcion valida: 6",
+      "utc": "2026-12-12T23:05:57.154446+00:00",
       "registros": 199
     },
     {
       "agente": "selector",
       "estado": "OK",
-      "detalle": "70 partidos; 28 líneas de conteos aptas retrospectivamente; jugadores no habilitados",
-      "utc": "2026-12-12T20:00:09.606841+00:00",
-      "registros": 210
+      "detalle": "75 partidos; 28 líneas de conteos aptas retrospectivamente; jugadores no habilitados",
+      "utc": "2026-12-12T23:05:57.154446+00:00",
+      "registros": 225
     },
     {
       "agente": "mercado",
       "estado": "SIN_REFERENCIAS",
       "detalle": "InferSports keyless: 0 coincidencias (máximo tres consultas); The Odds API: sin clave",
-      "utc": "2026-12-12T20:00:09.606841+00:00",
+      "utc": "2026-12-12T23:05:57.154446+00:00",
       "registros": 0
     },
     {
       "agente": "auditor",
       "estado": "OK",
       "detalle": "Walk-forward: solo resultados anteriores a cada partido, comparación con baseline",
-      "utc": "2026-12-12T20:00:09.606841+00:00",
+      "utc": "2026-12-12T23:05:57.154446+00:00",
       "registros": 622
     },
     {
       "agente": "evaluador",
       "estado": "OK",
-      "detalle": "211 finales verificados, 81 pendientes",
-      "utc": "2026-12-12T20:00:09.606841+00:00",
+      "detalle": "217 finales verificados, 75 pendientes",
+      "utc": "2026-12-12T23:05:57.154446+00:00",
       "registros": 292
     },
     {
       "agente": "mercados_prospectivos",
       "estado": "OK",
-      "detalle": "626 selecciones terminadas, 243 pendientes; no confundir con backtest",
-      "utc": "2026-12-12T20:00:09.606841+00:00",
+      "detalle": "644 selecciones terminadas, 225 pendientes; no confundir con backtest",
+      "utc": "2026-12-12T23:05:57.154446+00:00",
       "registros": 876
     },
     {
       "agente": "publicador",
       "estado": "OK",
       "detalle": "Archivos de salida escritos en output",
-      "utc": "2026-12-12T20:00:09.606841+00:00"
+      "utc": "2026-12-12T23:05:57.154446+00:00"
     }
   ]
 }

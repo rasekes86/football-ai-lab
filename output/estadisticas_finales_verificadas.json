@@ -1,16 +1,16 @@
 {
   "version": "postmatch-stats-1.0",
-  "calculado_utc": "2026-12-12T20:00:09.606841+00:00",
+  "calculado_utc": "2026-12-12T23:05:57.154446+00:00",
   "auditoria": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-12T20:00:09.606841+00:00",
+    "calculado_utc": "2026-12-12T23:05:57.154446+00:00",
     "objetivos_conteo": 65,
     "completos": 65,
     "incompletos": 0,
-    "scoreboards_consultados": 6,
-    "summaries_consultados": 17,
-    "campos_recuperados": 204,
-    "campos_recuperados_cache": 446,
+    "scoreboards_consultados": 3,
+    "summaries_consultados": 6,
+    "campos_recuperados": 72,
+    "campos_recuperados_cache": 650,
     "conflictos_marcador": 0,
     "fallos_fuente": 0,
     "objetivos_detalle": [
@@ -880,8 +880,8 @@
       "ESTADISTICAS_INCOMPLETAS": 0
     },
     "exploracion": {
-      "objetivos_conteo": 172,
-      "completos": 172,
+      "objetivos_conteo": 175,
+      "completos": 175,
       "incompletos": 0,
       "objetivos_detalle": [
         {
@@ -3521,6 +3521,38 @@
         {
           "liga_codigo": "F1",
           "fecha": "2026-12-12",
+          "local_normalizado": "angers",
+          "visitante_normalizado": "strasbourg",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "1-0"
+        },
+        {
+          "liga_codigo": "F1",
+          "fecha": "2026-12-12",
+          "local_normalizado": "nice",
+          "visitante_normalizado": "lens",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "1-2"
+        },
+        {
+          "liga_codigo": "F1",
+          "fecha": "2026-12-12",
           "local_normalizado": "paris sg",
           "visitante_normalizado": "paris fc",
           "metricas_requeridas": [
@@ -3549,6 +3581,22 @@
           "motivo": "COMPLETO",
           "marcador_verificado": true,
           "marcador": "0-0"
+        },
+        {
+          "liga_codigo": "I1",
+          "fecha": "2026-12-12",
+          "local_normalizado": "como",
+          "visitante_normalizado": "bologna",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "2-1"
         },
         {
           "liga_codigo": "I1",
@@ -3632,8 +3680,8 @@
         }
       ]
     },
-    "partidos_con_faltas": 210,
-    "objetivos_faltas": 210,
+    "partidos_con_faltas": 216,
+    "objetivos_faltas": 216,
     "limites": {
       "scoreboards": 24,
       "summaries": 32
@@ -8674,6 +8722,106 @@
       }
     },
     {
+      "liga_codigo": "F1",
+      "fecha": "2026-12-12",
+      "local": "Brest",
+      "visitante": "Troyes",
+      "goles_local": 0,
+      "goles_visitante": 1,
+      "event_id": "401876374",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/summary?event=401876374",
+      "verificado_utc": "2026-12-12T23:05:57.154446+00:00",
+      "estadisticas": {
+        "home_shots": 13,
+        "home_on_target": 7,
+        "home_corners": 2,
+        "home_yellow": 4,
+        "home_red": 0,
+        "home_fouls": 17,
+        "away_shots": 11,
+        "away_on_target": 2,
+        "away_corners": 5,
+        "away_yellow": 3,
+        "away_red": 0,
+        "away_fouls": 9
+      }
+    },
+    {
+      "liga_codigo": "F1",
+      "fecha": "2026-12-12",
+      "local": "Le Havre AC",
+      "visitante": "Le Mans",
+      "goles_local": 2,
+      "goles_visitante": 0,
+      "event_id": "401876373",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/summary?event=401876373",
+      "verificado_utc": "2026-12-12T23:05:57.154446+00:00",
+      "estadisticas": {
+        "home_shots": 10,
+        "home_on_target": 5,
+        "home_corners": 3,
+        "home_yellow": 2,
+        "home_red": 0,
+        "home_fouls": 13,
+        "away_shots": 14,
+        "away_on_target": 3,
+        "away_corners": 11,
+        "away_yellow": 3,
+        "away_red": 0,
+        "away_fouls": 21
+      }
+    },
+    {
+      "liga_codigo": "F1",
+      "fecha": "2026-12-12",
+      "local": "Nice",
+      "visitante": "Lens",
+      "goles_local": 1,
+      "goles_visitante": 2,
+      "event_id": "401876371",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/summary?event=401876371",
+      "verificado_utc": "2026-12-12T23:05:57.154446+00:00",
+      "estadisticas": {
+        "home_shots": 16,
+        "home_on_target": 3,
+        "home_corners": 3,
+        "home_yellow": 1,
+        "home_red": 0,
+        "home_fouls": 9,
+        "away_shots": 14,
+        "away_on_target": 5,
+        "away_corners": 7,
+        "away_yellow": 1,
+        "away_red": 0,
+        "away_fouls": 12
+      }
+    },
+    {
+      "liga_codigo": "F1",
+      "fecha": "2026-12-12",
+      "local": "Angers",
+      "visitante": "Strasbourg",
+      "goles_local": 1,
+      "goles_visitante": 0,
+      "event_id": "401876376",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/summary?event=401876376",
+      "verificado_utc": "2026-12-12T23:05:57.154446+00:00",
+      "estadisticas": {
+        "home_shots": 2,
+        "home_on_target": 2,
+        "home_corners": 5,
+        "home_yellow": 4,
+        "home_red": 0,
+        "home_fouls": 19,
+        "away_shots": 15,
+        "away_on_target": 5,
+        "away_corners": 9,
+        "away_yellow": 3,
+        "away_red": 0,
+        "away_fouls": 9
+      }
+    },
+    {
       "liga_codigo": "I1",
       "fecha": "2026-12-12",
       "local": "Lecce",
@@ -8721,6 +8869,31 @@
         "away_yellow": 2,
         "away_red": 0,
         "away_fouls": 10
+      }
+    },
+    {
+      "liga_codigo": "I1",
+      "fecha": "2026-12-12",
+      "local": "Como",
+      "visitante": "Bologna",
+      "goles_local": 2,
+      "goles_visitante": 1,
+      "event_id": "401874821",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874821",
+      "verificado_utc": "2026-12-12T23:05:57.154446+00:00",
+      "estadisticas": {
+        "home_shots": 15,
+        "home_on_target": 5,
+        "home_corners": 7,
+        "home_yellow": 1,
+        "home_red": 0,
+        "home_fouls": 14,
+        "away_shots": 12,
+        "away_on_target": 3,
+        "away_corners": 3,
+        "away_yellow": 3,
+        "away_red": 0,
+        "away_fouls": 16
       }
     },
     {
@@ -8871,6 +9044,31 @@
         "away_yellow": 1,
         "away_red": 0,
         "away_fouls": 7
+      }
+    },
+    {
+      "liga_codigo": "SP2",
+      "fecha": "2026-12-12",
+      "local": "Las Palmas",
+      "visitante": "RC Celta Fortuna",
+      "goles_local": 1,
+      "goles_visitante": 1,
+      "event_id": "401883301",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883301",
+      "verificado_utc": "2026-12-12T23:05:57.154446+00:00",
+      "estadisticas": {
+        "home_shots": 17,
+        "home_on_target": 4,
+        "home_corners": 6,
+        "home_yellow": 2,
+        "home_red": 0,
+        "home_fouls": 8,
+        "away_shots": 17,
+        "away_on_target": 4,
+        "away_corners": 6,
+        "away_yellow": 3,
+        "away_red": 0,
+        "away_fouls": 19
       }
     }
   ]

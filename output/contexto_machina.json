@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-12T20:00:09.606841+00:00",
+  "timestamp_utc": "2026-12-12T23:05:57.154446+00:00",
   "fuente": "sports-skills / Machina Sports",
   "estado": "PARCIAL",
   "clasificaciones": {
@@ -92,8 +92,8 @@
         {
           "nombre": "Real Betis",
           "posicion": 4,
-          "puntos": 30,
-          "jugados": 15
+          "puntos": 31,
+          "jugados": 16
         },
         {
           "nombre": "Sevilla",
@@ -128,8 +128,8 @@
         {
           "nombre": "Racing Santander",
           "posicion": 10,
-          "puntos": 20,
-          "jugados": 15
+          "puntos": 21,
+          "jugados": 16
         }
       ]
     },
@@ -228,8 +228,8 @@
         {
           "nombre": "Como",
           "posicion": 5,
-          "puntos": 29,
-          "jugados": 14
+          "puntos": 32,
+          "jugados": 15
         },
         {
           "nombre": "Frosinone",
@@ -247,7 +247,7 @@
           "nombre": "Bologna",
           "posicion": 8,
           "puntos": 22,
-          "jugados": 14
+          "jugados": 15
         },
         {
           "nombre": "Napoli",
@@ -306,24 +306,24 @@
           "nombre": "Brest",
           "posicion": 7,
           "puntos": 21,
-          "jugados": 13
+          "jugados": 14
+        },
+        {
+          "nombre": "Lens",
+          "posicion": 8,
+          "puntos": 20,
+          "jugados": 14
         },
         {
           "nombre": "Nice",
-          "posicion": 8,
+          "posicion": 9,
           "puntos": 20,
-          "jugados": 13
+          "jugados": 14
         },
         {
           "nombre": "Stade Rennais",
-          "posicion": 9,
-          "puntos": 20,
-          "jugados": 13
-        },
-        {
-          "nombre": "Lorient",
           "posicion": 10,
-          "puntos": 19,
+          "puntos": 20,
           "jugados": 13
         }
       ]
@@ -469,10 +469,11 @@
     },
     {
       "equipo": "Newcastle",
-      "bajas_reportadas": 6,
+      "bajas_reportadas": 8,
       "estados": {
         "injured": 2,
-        "unavailable": 4
+        "unavailable": 4,
+        "doubtful": 2
       }
     },
     {

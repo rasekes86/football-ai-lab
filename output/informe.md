@@ -1,11 +1,11 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-12T20:00:09.606841+00:00
+**UTC:** 2026-12-12T23:05:57.154446+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 70
+**Próximos partidos con pronóstico:** 75
 **Descartados por insuficiencia de datos:** 4
-**Históricos evaluados:** 211
-**Brier 1X2 medio:** 0.2066
+**Históricos evaluados:** 217
+**Brier 1X2 medio:** 0.2072
 
 | Liga | Fecha UTC | Partido | Local | Empate | Visitante |
 |---|---|---|---:|---:|---:|
@@ -38,6 +38,11 @@
 | Segunda División | 2026-12-20T17:30 | Sporting Gijón - Leganés | 51.5% | 25.5% | 23.0% |
 | Segunda División | 2026-12-20T20:00 | Castellón - Granada | 58.5% | 22.6% | 18.9% |
 | Segunda División | 2026-12-21T19:30 | RC Celta Fortuna - Eldense | 48.5% | 24.3% | 27.2% |
+| Premier League | 2026-12-13T14:00 | Arsenal - AFC Bournemouth | 63.0% | 22.2% | 14.8% |
+| Premier League | 2026-12-13T14:00 | Brighton & Hove Albion - Everton | 51.6% | 27.1% | 21.4% |
+| Premier League | 2026-12-13T14:00 | Sunderland - Nottingham Forest | 37.9% | 28.6% | 33.4% |
+| Premier League | 2026-12-13T16:30 | Coventry City - Aston Villa | 37.8% | 25.7% | 36.5% |
+| Premier League | 2026-12-13T19:00 | Crystal Palace - Manchester United | 29.9% | 26.4% | 43.6% |
 | Premier League | 2026-12-14T20:00 | Hull City - Tottenham Hotspur | 42.2% | 28.8% | 29.0% |
 | Premier League | 2026-12-19T12:30 | Brentford - Newcastle United | 51.6% | 26.6% | 21.8% |
 | Premier League | 2026-12-19T15:00 | AFC Bournemouth - Coventry City | 57.4% | 25.3% | 17.2% |
@@ -103,17 +108,17 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 ## Cuotas externas
 
-Mercados comparados: **0** / 70. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **0** / 75. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
 
 Pronósticos archivados: **292**
-Resultados reales verificados: **211**
+Resultados reales verificados: **217**
 Sin resultado en la fuente: **0**
 Excluidos por calidad/temporalidad: **0**
 Este apartado no incluye los backtests retrospectivos.
-Brier prospectivo: **0.20663**; log loss: **1.03349**. Acierto del favorito: **48.8%**.
+Brier prospectivo: **0.20719**; log loss: **1.03538**. Acierto del favorito: **48.4%**.
 
 ## Encuentros descartados
 
@@ -134,13 +139,13 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **199**; finalizadas: **171**; pendientes: **28**.
+Selecciones archivadas: **199**; finalizadas: **177**; pendientes: **22**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
-Seguimiento real del Top 3: **869** selecciones archivadas antes del partido; **626** resueltas.
+Seguimiento real del Top 3: **869** selecciones archivadas antes del partido; **644** resueltas.
 Informe completo de cada encuentro: output/informes_partidos.md.
 Líneas de córners/tiros/tarjetas aprobadas en backtest: **28**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
-Seguimiento futuro por mercados (FASE 4): 10326 líneas congeladas, 7492 evaluadas, independiente del Top 3.
+Seguimiento futuro por mercados (FASE 4): 10326 líneas congeladas, 7656 evaluadas, independiente del Top 3.
 Cuotas justas = valores matemáticos, NO precios ofrecidos.
 Tiros y goleadores individuales no disponibles.
 Ranking de valor vacío sin cuotas reales verificadas por mercado.
