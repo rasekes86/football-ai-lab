@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-12T00:30:06.629943+00:00",
+  "timestamp_utc": "2026-12-12T20:00:09.606841+00:00",
   "fuente": "sports-skills / Machina Sports",
   "estado": "PARCIAL",
   "clasificaciones": {
@@ -15,38 +15,38 @@
         {
           "nombre": "Manchester City",
           "posicion": 2,
-          "puntos": 27,
-          "jugados": 14
+          "puntos": 28,
+          "jugados": 15
         },
         {
           "nombre": "Liverpool",
           "posicion": 3,
+          "puntos": 26,
+          "jugados": 15
+        },
+        {
+          "nombre": "Brentford",
+          "posicion": 4,
           "puntos": 25,
-          "jugados": 14
+          "jugados": 15
         },
         {
           "nombre": "Brighton & Hove Albion",
-          "posicion": 4,
+          "posicion": 5,
           "puntos": 24,
           "jugados": 14
         },
         {
           "nombre": "Leeds United",
-          "posicion": 5,
-          "puntos": 23,
-          "jugados": 14
-        },
-        {
-          "nombre": "Brentford",
           "posicion": 6,
-          "puntos": 22,
-          "jugados": 14
+          "puntos": 24,
+          "jugados": 15
         },
         {
           "nombre": "Chelsea",
           "posicion": 7,
-          "puntos": 22,
-          "jugados": 14
+          "puntos": 23,
+          "jugados": 15
         },
         {
           "nombre": "AFC Bournemouth",
@@ -55,15 +55,15 @@
           "jugados": 14
         },
         {
-          "nombre": "Hull City",
+          "nombre": "Newcastle United",
           "posicion": 9,
-          "puntos": 21,
-          "jugados": 14
+          "puntos": 22,
+          "jugados": 15
         },
         {
-          "nombre": "Tottenham Hotspur",
+          "nombre": "Hull City",
           "posicion": 10,
-          "puntos": 20,
+          "puntos": 21,
           "jugados": 14
         }
       ]
@@ -74,8 +74,8 @@
         {
           "nombre": "Barcelona",
           "posicion": 1,
-          "puntos": 45,
-          "jugados": 16
+          "puntos": 48,
+          "jugados": 17
         },
         {
           "nombre": "Real Madrid",
@@ -102,28 +102,28 @@
           "jugados": 16
         },
         {
-          "nombre": "Athletic Club",
+          "nombre": "Villarreal",
           "posicion": 6,
+          "puntos": 24,
+          "jugados": 16
+        },
+        {
+          "nombre": "Athletic Club",
+          "posicion": 7,
           "puntos": 23,
           "jugados": 15
         },
         {
           "nombre": "Real Sociedad",
-          "posicion": 7,
+          "posicion": 8,
           "puntos": 22,
           "jugados": 16
         },
         {
-          "nombre": "Villarreal",
-          "posicion": 8,
-          "puntos": 21,
-          "jugados": 15
-        },
-        {
           "nombre": "Alavés",
           "posicion": 9,
-          "puntos": 20,
-          "jugados": 15
+          "puntos": 21,
+          "jugados": 16
         },
         {
           "nombre": "Racing Santander",
@@ -139,8 +139,8 @@
         {
           "nombre": "Borussia Dortmund",
           "posicion": 1,
-          "puntos": 27,
-          "jugados": 12
+          "puntos": 30,
+          "jugados": 13
         },
         {
           "nombre": "Bayern Munich",
@@ -164,37 +164,37 @@
           "nombre": "RB Leipzig",
           "posicion": 5,
           "puntos": 22,
-          "jugados": 12
-        },
-        {
-          "nombre": "Werder Bremen",
-          "posicion": 6,
-          "puntos": 19,
-          "jugados": 12
+          "jugados": 13
         },
         {
           "nombre": "Eintracht Frankfurt",
+          "posicion": 6,
+          "puntos": 20,
+          "jugados": 13
+        },
+        {
+          "nombre": "Werder Bremen",
           "posicion": 7,
           "puntos": 19,
           "jugados": 12
         },
         {
-          "nombre": "FC Augsburg",
-          "posicion": 8,
-          "puntos": 18,
-          "jugados": 12
-        },
-        {
-          "nombre": "Mainz",
-          "posicion": 9,
-          "puntos": 16,
-          "jugados": 12
-        },
-        {
           "nombre": "SV Elversberg",
+          "posicion": 8,
+          "puntos": 19,
+          "jugados": 13
+        },
+        {
+          "nombre": "FC Augsburg",
+          "posicion": 9,
+          "puntos": 18,
+          "jugados": 13
+        },
+        {
+          "nombre": "VfB Stuttgart",
           "posicion": 10,
-          "puntos": 16,
-          "jugados": 12
+          "puntos": 17,
+          "jugados": 13
         }
       ]
     },
@@ -269,8 +269,8 @@
         {
           "nombre": "Paris Saint-Germain",
           "posicion": 1,
-          "puntos": 32,
-          "jugados": 13
+          "puntos": 35,
+          "jugados": 14
         },
         {
           "nombre": "Marseille",
@@ -282,7 +282,7 @@
           "nombre": "Paris FC",
           "posicion": 3,
           "puntos": 24,
-          "jugados": 13
+          "jugados": 14
         },
         {
           "nombre": "Lyon",
@@ -357,10 +357,10 @@
     },
     {
       "equipo": "Brentford",
-      "bajas_reportadas": 7,
+      "bajas_reportadas": 8,
       "estados": {
-        "injured": 6,
-        "doubtful": 1
+        "injured": 5,
+        "doubtful": 3
       }
     },
     {
@@ -375,10 +375,11 @@
     },
     {
       "equipo": "Chelsea",
-      "bajas_reportadas": 11,
+      "bajas_reportadas": 12,
       "estados": {
         "unavailable": 7,
-        "injured": 4
+        "injured": 4,
+        "doubtful": 1
       }
     },
     {
@@ -409,11 +410,10 @@
     },
     {
       "equipo": "Fulham",
-      "bajas_reportadas": 9,
+      "bajas_reportadas": 8,
       "estados": {
         "injured": 6,
-        "unavailable": 2,
-        "suspended": 1
+        "unavailable": 2
       }
     },
     {
@@ -435,21 +435,19 @@
     },
     {
       "equipo": "Leeds",
-      "bajas_reportadas": 11,
+      "bajas_reportadas": 8,
       "estados": {
         "unavailable": 5,
-        "doubtful": 3,
         "injured": 3
       }
     },
     {
       "equipo": "Liverpool",
-      "bajas_reportadas": 13,
+      "bajas_reportadas": 11,
       "estados": {
         "unavailable": 5,
         "injured": 5,
-        "doubtful": 1,
-        "suspended": 2
+        "doubtful": 1
       }
     },
     {
@@ -471,12 +469,10 @@
     },
     {
       "equipo": "Newcastle",
-      "bajas_reportadas": 8,
+      "bajas_reportadas": 6,
       "estados": {
         "injured": 2,
-        "unavailable": 4,
-        "doubtful": 1,
-        "suspended": 1
+        "unavailable": 4
       }
     },
     {
