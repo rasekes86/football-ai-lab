@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 198 · **Finalizadas:** 157 · **Pendientes:** 41
+**Registradas:** 199 · **Finalizadas:** 157 · **Pendientes:** 42
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -204,6 +204,7 @@
 | Las Palmas – RC Celta Fortuna | No (OFRECIDA_API_REGISTRADA) | 54.0% | 2.10 | Pendiente | — |
 | Borussia Dortmund – FC Augsburg | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 54.5% | 1.93 | Pendiente | — |
 | Córdoba – Castellón | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 75.8% | 1.61 | Pendiente | — |
+| Angers – Strasbourg | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 1.73 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
