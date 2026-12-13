@@ -1,584 +1,6 @@
 {
-  "calculado_utc": "2026-12-12T23:05:57.154446+00:00",
+  "calculado_utc": "2026-12-13T19:27:17.183890+00:00",
   "partidos": [
-    {
-      "id": "401882771",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-12T13:00:00+00:00",
-      "local": "Levante",
-      "visitante": "Alavés",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
-      "local_datos": {
-        "partidos": 5,
-        "v": 0,
-        "e": 2,
-        "d": 3,
-        "goles_favor": 3,
-        "goles_contra": 8,
-        "puntos": 2,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Vallecano",
-            "visitante": "Levante",
-            "marcador": "2-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-27",
-            "local": "Levante",
-            "visitante": "Santander",
-            "marcador": "1-3",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-23",
-            "local": "Levante",
-            "visitante": "Elche",
-            "marcador": "1-1",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-08",
-            "local": "Celta",
-            "visitante": "Levante",
-            "marcador": "0-0",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-10-31",
-            "local": "Levante",
-            "visitante": "Ath Madrid",
-            "marcador": "0-2",
-            "resultado": "D"
-          }
-        ],
-        "medias": {
-          "tiros": 16.2,
-          "tiros_puerta": 2.6,
-          "corners": 5.2,
-          "amarillas": 1.6,
-          "rojas": 0.0
-        }
-      },
-      "visitante_datos": {
-        "partidos": 5,
-        "v": 2,
-        "e": 2,
-        "d": 1,
-        "goles_favor": 8,
-        "goles_contra": 10,
-        "puntos": 8,
-        "dias_descanso": 8,
-        "ultimos": [
-          {
-            "fecha": "2026-12-04",
-            "local": "Alaves",
-            "visitante": "Espanol",
-            "marcador": "2-2",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Real Madrid",
-            "visitante": "Alaves",
-            "marcador": "1-2",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Alaves",
-            "visitante": "La Coruna",
-            "marcador": "3-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-06",
-            "local": "Sevilla",
-            "visitante": "Alaves",
-            "marcador": "0-0",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-10-31",
-            "local": "Barcelona",
-            "visitante": "Alaves",
-            "marcador": "6-1",
-            "resultado": "D"
-          }
-        ],
-        "medias": {
-          "tiros": 12.8,
-          "tiros_puerta": 4.0,
-          "corners": 5.0,
-          "amarillas": 3.4,
-          "rojas": 0.0
-        }
-      },
-      "enfrentamientos": [
-        {
-          "fecha": "2026-02-27",
-          "local": "Levante",
-          "visitante": "Alaves",
-          "marcador": "2-0"
-        },
-        {
-          "fecha": "2025-08-16",
-          "local": "Alaves",
-          "visitante": "Levante",
-          "marcador": "2-1"
-        }
-      ],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 53,
-            "recinto": 26,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 129,
-            "recinto": 64,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
-      "id": "401882767",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-12T15:15:00+00:00",
-      "local": "Villarreal",
-      "visitante": "Rayo Vallecano",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
-      "local_datos": {
-        "partidos": 5,
-        "v": 3,
-        "e": 0,
-        "d": 2,
-        "goles_favor": 9,
-        "goles_contra": 6,
-        "puntos": 9,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Villarreal",
-            "visitante": "Sociedad",
-            "marcador": "3-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-29",
-            "local": "Celta",
-            "visitante": "Villarreal",
-            "marcador": "1-2",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-22",
-            "local": "Barcelona",
-            "visitante": "Villarreal",
-            "marcador": "3-2",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-08",
-            "local": "Villarreal",
-            "visitante": "Getafe",
-            "marcador": "2-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-10-30",
-            "local": "Villarreal",
-            "visitante": "Espanol",
-            "marcador": "0-1",
-            "resultado": "D"
-          }
-        ],
-        "medias": {
-          "tiros": 12.8,
-          "tiros_puerta": 4.4,
-          "corners": 5.2,
-          "amarillas": 3.6,
-          "rojas": 0.2
-        }
-      },
-      "visitante_datos": {
-        "partidos": 5,
-        "v": 3,
-        "e": 0,
-        "d": 2,
-        "goles_favor": 6,
-        "goles_contra": 3,
-        "puntos": 9,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Vallecano",
-            "visitante": "Levante",
-            "marcador": "2-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Betis",
-            "visitante": "Vallecano",
-            "marcador": "0-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Vallecano",
-            "visitante": "Valencia",
-            "marcador": "0-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-08",
-            "local": "Sociedad",
-            "visitante": "Vallecano",
-            "marcador": "1-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-10-31",
-            "local": "Vallecano",
-            "visitante": "Celta",
-            "marcador": "3-0",
-            "resultado": "V"
-          }
-        ],
-        "medias": {
-          "tiros": 16.6,
-          "tiros_puerta": 5.4,
-          "corners": 6.0,
-          "amarillas": 2.0,
-          "rojas": 0.0
-        }
-      },
-      "enfrentamientos": [
-        {
-          "fecha": "2026-05-17",
-          "local": "Vallecano",
-          "visitante": "Villarreal",
-          "marcador": "2-0"
-        },
-        {
-          "fecha": "2025-11-01",
-          "local": "Villarreal",
-          "visitante": "Vallecano",
-          "marcador": "4-0"
-        },
-        {
-          "fecha": "2025-02-22",
-          "local": "Vallecano",
-          "visitante": "Villarreal",
-          "marcador": "0-1"
-        },
-        {
-          "fecha": "2024-12-18",
-          "local": "Villarreal",
-          "visitante": "Vallecano",
-          "marcador": "1-1"
-        },
-        {
-          "fecha": "2024-04-28",
-          "local": "Villarreal",
-          "visitante": "Vallecano",
-          "marcador": "3-0"
-        }
-      ],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 129,
-            "recinto": 64,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 129,
-            "recinto": 64,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
-      "id": "401882770",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-12T17:30:00+00:00",
-      "local": "Málaga",
-      "visitante": "Barcelona",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
-      "local_datos": {
-        "partidos": 5,
-        "v": 0,
-        "e": 0,
-        "d": 5,
-        "goles_favor": 6,
-        "goles_contra": 15,
-        "puntos": 0,
-        "dias_descanso": 5,
-        "ultimos": [
-          {
-            "fecha": "2026-12-07",
-            "local": "Sevilla",
-            "visitante": "Malaga",
-            "marcador": "6-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Malaga",
-            "visitante": "Ath Bilbao",
-            "marcador": "3-4",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-22",
-            "local": "Osasuna",
-            "visitante": "Malaga",
-            "marcador": "1-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "Malaga",
-            "visitante": "Santander",
-            "marcador": "1-2",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-10-31",
-            "local": "Betis",
-            "visitante": "Malaga",
-            "marcador": "2-1",
-            "resultado": "D"
-          }
-        ],
-        "medias": {
-          "tiros": 11.6,
-          "tiros_puerta": 3.8,
-          "corners": 4.6,
-          "amarillas": 2.4,
-          "rojas": 0.2
-        }
-      },
-      "visitante_datos": {
-        "partidos": 5,
-        "v": 5,
-        "e": 0,
-        "d": 0,
-        "goles_favor": 16,
-        "goles_contra": 6,
-        "puntos": 15,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Barcelona",
-            "visitante": "Celta",
-            "marcador": "4-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-12-02",
-            "local": "Barcelona",
-            "visitante": "Ath Madrid",
-            "marcador": "2-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-29",
-            "local": "La Coruna",
-            "visitante": "Barcelona",
-            "marcador": "1-5",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-22",
-            "local": "Barcelona",
-            "visitante": "Villarreal",
-            "marcador": "3-2",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-08",
-            "local": "Ath Madrid",
-            "visitante": "Barcelona",
-            "marcador": "1-2",
-            "resultado": "V"
-          }
-        ],
-        "medias": {
-          "tiros": 21.2,
-          "tiros_puerta": 7.6,
-          "corners": 5.4,
-          "amarillas": 1.8,
-          "rojas": 0.2
-        }
-      },
-      "enfrentamientos": [],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 15,
-            "recinto": 7,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 130,
-            "recinto": 64,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
-      "id": "401882775",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-12T20:00:00+00:00",
-      "local": "Real Betis",
-      "visitante": "Racing Santander",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
-      "local_datos": {
-        "partidos": 5,
-        "v": 3,
-        "e": 1,
-        "d": 1,
-        "goles_favor": 11,
-        "goles_contra": 8,
-        "puntos": 10,
-        "dias_descanso": 6,
-        "ultimos": [
-          {
-            "fecha": "2026-12-06",
-            "local": "Ath Madrid",
-            "visitante": "Betis",
-            "marcador": "5-6",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Betis",
-            "visitante": "Vallecano",
-            "marcador": "0-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Sevilla",
-            "visitante": "Betis",
-            "marcador": "1-1",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-08",
-            "local": "Elche",
-            "visitante": "Betis",
-            "marcador": "0-2",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-10-31",
-            "local": "Betis",
-            "visitante": "Malaga",
-            "marcador": "2-1",
-            "resultado": "V"
-          }
-        ],
-        "medias": {
-          "tiros": 15.0,
-          "tiros_puerta": 6.4,
-          "corners": 6.4,
-          "amarillas": 2.4,
-          "rojas": 0.0
-        }
-      },
-      "visitante_datos": {
-        "partidos": 0,
-        "v": 0,
-        "e": 0,
-        "d": 0,
-        "goles_favor": 0,
-        "goles_contra": 0,
-        "puntos": 0,
-        "dias_descanso": null,
-        "ultimos": [],
-        "medias": {
-          "tiros": null,
-          "tiros_puerta": null,
-          "corners": null,
-          "amarillas": null,
-          "rojas": null
-        }
-      },
-      "enfrentamientos": [],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 129,
-            "recinto": 64,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 0,
-            "recinto": 0,
-            "identificado": false
-          }
-        },
-        "motivos": [
-          "visitante: nombre o club sin histórico de primera división"
-        ],
-        "suficiente_modelo_actual": false
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
     {
       "id": "401882776",
       "liga": "SP1",
@@ -2885,587 +2307,6 @@
           "visitante": {
             "todos": 129,
             "recinto": 65,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
-      "id": "401883089",
-      "liga": "SP2",
-      "fecha_utc": "2026-12-12T13:00:00+00:00",
-      "local": "Leganés",
-      "visitante": "Ceuta",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
-      "local_datos": {
-        "partidos": 5,
-        "v": 2,
-        "e": 1,
-        "d": 2,
-        "goles_favor": 7,
-        "goles_contra": 7,
-        "puntos": 7,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Sociedad B",
-            "visitante": "Leganes",
-            "marcador": "2-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-27",
-            "local": "Leganes",
-            "visitante": "Sabadell",
-            "marcador": "0-0",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-20",
-            "local": "Andorra",
-            "visitante": "Leganes",
-            "marcador": "1-3",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-13",
-            "local": "Leganes",
-            "visitante": "Burgos",
-            "marcador": "3-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "Leganes",
-            "visitante": "Albacete",
-            "marcador": "1-3",
-            "resultado": "D"
-          }
-        ],
-        "medias": {
-          "tiros": 9.8,
-          "tiros_puerta": 3.8,
-          "corners": 4.6,
-          "amarillas": 4.0,
-          "rojas": 0.4
-        }
-      },
-      "visitante_datos": {
-        "partidos": 5,
-        "v": 0,
-        "e": 1,
-        "d": 4,
-        "goles_favor": 3,
-        "goles_contra": 11,
-        "puntos": 1,
-        "dias_descanso": 6,
-        "ultimos": [
-          {
-            "fecha": "2026-12-06",
-            "local": "Ceuta",
-            "visitante": "Albacete",
-            "marcador": "0-0",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-29",
-            "local": "Granada",
-            "visitante": "Ceuta",
-            "marcador": "3-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-23",
-            "local": "Ceuta",
-            "visitante": "Almeria",
-            "marcador": "2-3",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-15",
-            "local": "Tenerife",
-            "visitante": "Ceuta",
-            "marcador": "2-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "Cordoba",
-            "visitante": "Ceuta",
-            "marcador": "3-0",
-            "resultado": "D"
-          }
-        ],
-        "medias": {
-          "tiros": 12.0,
-          "tiros_puerta": 3.4,
-          "corners": 6.0,
-          "amarillas": 3.2,
-          "rojas": 0.2
-        }
-      },
-      "enfrentamientos": [
-        {
-          "fecha": "2026-03-21",
-          "local": "Leganes",
-          "visitante": "Ceuta",
-          "marcador": "5-2"
-        },
-        {
-          "fecha": "2025-11-16",
-          "local": "Ceuta",
-          "visitante": "Leganes",
-          "marcador": "1-2"
-        }
-      ],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 101,
-            "recinto": 50,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 59,
-            "recinto": 29,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
-      "id": "401883093",
-      "liga": "SP2",
-      "fecha_utc": "2026-12-12T15:15:00+00:00",
-      "local": "Cádiz",
-      "visitante": "CD Sabadell",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
-      "local_datos": {
-        "partidos": 5,
-        "v": 1,
-        "e": 1,
-        "d": 3,
-        "goles_favor": 9,
-        "goles_contra": 10,
-        "puntos": 4,
-        "dias_descanso": 5,
-        "ultimos": [
-          {
-            "fecha": "2026-12-07",
-            "local": "Burgos",
-            "visitante": "Cadiz",
-            "marcador": "4-3",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-29",
-            "local": "Cadiz",
-            "visitante": "Cordoba",
-            "marcador": "1-3",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Sociedad B",
-            "visitante": "Cadiz",
-            "marcador": "0-3",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-15",
-            "local": "Eibar",
-            "visitante": "Cadiz",
-            "marcador": "1-1",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "Cadiz",
-            "visitante": "Oviedo",
-            "marcador": "1-2",
-            "resultado": "D"
-          }
-        ],
-        "medias": {
-          "tiros": 12.4,
-          "tiros_puerta": 4.2,
-          "corners": 3.0,
-          "amarillas": 2.8,
-          "rojas": 0.0
-        }
-      },
-      "visitante_datos": {
-        "partidos": 5,
-        "v": 0,
-        "e": 4,
-        "d": 1,
-        "goles_favor": 1,
-        "goles_contra": 3,
-        "puntos": 4,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Sabadell",
-            "visitante": "Eibar",
-            "marcador": "0-0",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-27",
-            "local": "Leganes",
-            "visitante": "Sabadell",
-            "marcador": "0-0",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Sabadell",
-            "visitante": "Granada",
-            "marcador": "1-1",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-15",
-            "local": "Eldense",
-            "visitante": "Sabadell",
-            "marcador": "2-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-09",
-            "local": "Sabadell",
-            "visitante": "Sociedad B",
-            "marcador": "0-0",
-            "resultado": "E"
-          }
-        ],
-        "medias": {
-          "tiros": 12.6,
-          "tiros_puerta": 2.8,
-          "corners": 7.2,
-          "amarillas": 2.0,
-          "rojas": 0.4
-        }
-      },
-      "enfrentamientos": [],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 101,
-            "recinto": 51,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 17,
-            "recinto": 9,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
-      "id": "401882288",
-      "liga": "SP2",
-      "fecha_utc": "2026-12-12T17:30:00+00:00",
-      "local": "Real Oviedo",
-      "visitante": "Real Sociedad II",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
-      "local_datos": {
-        "partidos": 5,
-        "v": 1,
-        "e": 1,
-        "d": 3,
-        "goles_favor": 5,
-        "goles_contra": 9,
-        "puntos": 4,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Andorra",
-            "visitante": "Oviedo",
-            "marcador": "1-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-30",
-            "local": "Oviedo",
-            "visitante": "Celta B",
-            "marcador": "2-2",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-22",
-            "local": "Cordoba",
-            "visitante": "Oviedo",
-            "marcador": "3-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-14",
-            "local": "Oviedo",
-            "visitante": "Girona",
-            "marcador": "1-2",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "Cadiz",
-            "visitante": "Oviedo",
-            "marcador": "1-2",
-            "resultado": "V"
-          }
-        ],
-        "medias": {
-          "tiros": 10.4,
-          "tiros_puerta": 3.6,
-          "corners": 4.8,
-          "amarillas": 3.8,
-          "rojas": 0.0
-        }
-      },
-      "visitante_datos": {
-        "partidos": 5,
-        "v": 1,
-        "e": 2,
-        "d": 2,
-        "goles_favor": 5,
-        "goles_contra": 8,
-        "puntos": 5,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Sociedad B",
-            "visitante": "Leganes",
-            "marcador": "2-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Valladolid",
-            "visitante": "Sociedad B",
-            "marcador": "3-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Sociedad B",
-            "visitante": "Cadiz",
-            "marcador": "0-3",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-14",
-            "local": "Sociedad B",
-            "visitante": "Sp Gijon",
-            "marcador": "2-2",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-09",
-            "local": "Sabadell",
-            "visitante": "Sociedad B",
-            "marcador": "0-0",
-            "resultado": "E"
-          }
-        ],
-        "medias": {
-          "tiros": 14.2,
-          "tiros_puerta": 3.6,
-          "corners": 5.0,
-          "amarillas": 3.2,
-          "rojas": 0.4
-        }
-      },
-      "enfrentamientos": [],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 101,
-            "recinto": 50,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 59,
-            "recinto": 29,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
-      "id": "401883301",
-      "liga": "SP2",
-      "fecha_utc": "2026-12-12T20:00:00+00:00",
-      "local": "Las Palmas",
-      "visitante": "RC Celta Fortuna",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
-      "local_datos": {
-        "partidos": 5,
-        "v": 3,
-        "e": 0,
-        "d": 2,
-        "goles_favor": 9,
-        "goles_contra": 6,
-        "puntos": 9,
-        "dias_descanso": 5,
-        "ultimos": [
-          {
-            "fecha": "2026-12-07",
-            "local": "Cordoba",
-            "visitante": "Las Palmas",
-            "marcador": "4-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Las Palmas",
-            "visitante": "Andorra",
-            "marcador": "4-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-22",
-            "local": "Sp Gijon",
-            "visitante": "Las Palmas",
-            "marcador": "0-2",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-15",
-            "local": "Granada",
-            "visitante": "Las Palmas",
-            "marcador": "1-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-09",
-            "local": "Las Palmas",
-            "visitante": "Eldense",
-            "marcador": "2-0",
-            "resultado": "V"
-          }
-        ],
-        "medias": {
-          "tiros": 12.4,
-          "tiros_puerta": 5.8,
-          "corners": 4.6,
-          "amarillas": 2.8,
-          "rojas": 0.2
-        }
-      },
-      "visitante_datos": {
-        "partidos": 5,
-        "v": 0,
-        "e": 2,
-        "d": 3,
-        "goles_favor": 4,
-        "goles_contra": 7,
-        "puntos": 2,
-        "dias_descanso": 6,
-        "ultimos": [
-          {
-            "fecha": "2026-12-06",
-            "local": "Celta B",
-            "visitante": "Mallorca",
-            "marcador": "0-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-30",
-            "local": "Oviedo",
-            "visitante": "Celta B",
-            "marcador": "2-2",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-22",
-            "local": "Celta B",
-            "visitante": "Valladolid",
-            "marcador": "1-1",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-16",
-            "local": "Albacete",
-            "visitante": "Celta B",
-            "marcador": "1-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "Burgos",
-            "visitante": "Celta B",
-            "marcador": "2-1",
-            "resultado": "D"
-          }
-        ],
-        "medias": {
-          "tiros": 11.2,
-          "tiros_puerta": 4.2,
-          "corners": 4.2,
-          "amarillas": 3.0,
-          "rojas": 0.0
-        }
-      },
-      "enfrentamientos": [],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 59,
-            "recinto": 29,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 17,
-            "recinto": 8,
             "identificado": true
           }
         },
@@ -6105,662 +4946,6 @@
       }
     },
     {
-      "id": "401879206",
-      "liga": "E0",
-      "fecha_utc": "2026-12-12T15:00:00+00:00",
-      "local": "Fulham",
-      "visitante": "Brentford",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
-      "local_datos": {
-        "partidos": 5,
-        "v": 0,
-        "e": 4,
-        "d": 1,
-        "goles_favor": 6,
-        "goles_contra": 7,
-        "puntos": 4,
-        "dias_descanso": 6,
-        "ultimos": [
-          {
-            "fecha": "2026-12-06",
-            "local": "Everton",
-            "visitante": "Fulham",
-            "marcador": "2-2",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-12-03",
-            "local": "Tottenham",
-            "visitante": "Fulham",
-            "marcador": "1-1",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-29",
-            "local": "Fulham",
-            "visitante": "Bournemouth",
-            "marcador": "1-2",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Man City",
-            "visitante": "Fulham",
-            "marcador": "1-1",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "Fulham",
-            "visitante": "Newcastle",
-            "marcador": "1-1",
-            "resultado": "E"
-          }
-        ],
-        "medias": {
-          "tiros": 9.6,
-          "tiros_puerta": 4.0,
-          "corners": 3.6,
-          "amarillas": 1.8,
-          "rojas": 0.0
-        }
-      },
-      "visitante_datos": {
-        "partidos": 5,
-        "v": 2,
-        "e": 2,
-        "d": 1,
-        "goles_favor": 10,
-        "goles_contra": 4,
-        "puntos": 8,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Brentford",
-            "visitante": "Man City",
-            "marcador": "1-1",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-12-02",
-            "local": "Brentford",
-            "visitante": "Arsenal",
-            "marcador": "1-1",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Man United",
-            "visitante": "Brentford",
-            "marcador": "0-4",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-23",
-            "local": "Brentford",
-            "visitante": "Everton",
-            "marcador": "4-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-08",
-            "local": "Brighton",
-            "visitante": "Brentford",
-            "marcador": "2-0",
-            "resultado": "D"
-          }
-        ],
-        "medias": {
-          "tiros": 13.0,
-          "tiros_puerta": 3.8,
-          "corners": 4.8,
-          "amarillas": 1.0,
-          "rojas": 0.2
-        }
-      },
-      "enfrentamientos": [
-        {
-          "fecha": "2026-04-18",
-          "local": "Brentford",
-          "visitante": "Fulham",
-          "marcador": "0-0"
-        },
-        {
-          "fecha": "2025-09-20",
-          "local": "Fulham",
-          "visitante": "Brentford",
-          "marcador": "3-1"
-        },
-        {
-          "fecha": "2025-05-18",
-          "local": "Brentford",
-          "visitante": "Fulham",
-          "marcador": "2-3"
-        },
-        {
-          "fecha": "2024-11-04",
-          "local": "Fulham",
-          "visitante": "Brentford",
-          "marcador": "2-1"
-        },
-        {
-          "fecha": "2024-05-04",
-          "local": "Brentford",
-          "visitante": "Fulham",
-          "marcador": "0-0"
-        }
-      ],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 128,
-            "recinto": 63,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 128,
-            "recinto": 63,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
-      "id": "401878744",
-      "liga": "E0",
-      "fecha_utc": "2026-12-12T15:00:00+00:00",
-      "local": "Ipswich Town",
-      "visitante": "Newcastle United",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
-      "local_datos": {
-        "partidos": 5,
-        "v": 0,
-        "e": 1,
-        "d": 4,
-        "goles_favor": 4,
-        "goles_contra": 10,
-        "puntos": 1,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Leeds",
-            "visitante": "Ipswich",
-            "marcador": "2-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-12-01",
-            "local": "Coventry",
-            "visitante": "Ipswich",
-            "marcador": "2-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Ipswich",
-            "visitante": "Aston Villa",
-            "marcador": "2-2",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Tottenham",
-            "visitante": "Ipswich",
-            "marcador": "2-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-08",
-            "local": "Ipswich",
-            "visitante": "Bournemouth",
-            "marcador": "1-2",
-            "resultado": "D"
-          }
-        ],
-        "medias": {
-          "tiros": 10.8,
-          "tiros_puerta": 2.6,
-          "corners": 4.2,
-          "amarillas": 2.0,
-          "rojas": 0.0
-        }
-      },
-      "visitante_datos": {
-        "partidos": 5,
-        "v": 2,
-        "e": 2,
-        "d": 1,
-        "goles_favor": 6,
-        "goles_contra": 5,
-        "puntos": 8,
-        "dias_descanso": 6,
-        "ultimos": [
-          {
-            "fecha": "2026-12-06",
-            "local": "Newcastle",
-            "visitante": "Sunderland",
-            "marcador": "0-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-12-02",
-            "local": "Newcastle",
-            "visitante": "Man United",
-            "marcador": "2-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-29",
-            "local": "Brighton",
-            "visitante": "Newcastle",
-            "marcador": "0-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Newcastle",
-            "visitante": "Arsenal",
-            "marcador": "2-2",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "Fulham",
-            "visitante": "Newcastle",
-            "marcador": "1-1",
-            "resultado": "E"
-          }
-        ],
-        "medias": {
-          "tiros": 11.8,
-          "tiros_puerta": 3.8,
-          "corners": 6.8,
-          "amarillas": 3.6,
-          "rojas": 0.2
-        }
-      },
-      "enfrentamientos": [
-        {
-          "fecha": "2025-04-26",
-          "local": "Newcastle",
-          "visitante": "Ipswich",
-          "marcador": "3-0"
-        },
-        {
-          "fecha": "2024-12-21",
-          "local": "Ipswich",
-          "visitante": "Newcastle",
-          "marcador": "0-4"
-        }
-      ],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 52,
-            "recinto": 25,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 128,
-            "recinto": 63,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
-      "id": "401878743",
-      "liga": "E0",
-      "fecha_utc": "2026-12-12T15:00:00+00:00",
-      "local": "Liverpool",
-      "visitante": "Leeds United",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
-      "local_datos": {
-        "partidos": 5,
-        "v": 3,
-        "e": 1,
-        "d": 1,
-        "goles_favor": 10,
-        "goles_contra": 6,
-        "puntos": 10,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Chelsea",
-            "visitante": "Liverpool",
-            "marcador": "3-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-12-02",
-            "local": "Liverpool",
-            "visitante": "Sunderland",
-            "marcador": "2-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-29",
-            "local": "Everton",
-            "visitante": "Liverpool",
-            "marcador": "1-1",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-22",
-            "local": "Liverpool",
-            "visitante": "Man United",
-            "marcador": "4-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-08",
-            "local": "Crystal Palace",
-            "visitante": "Liverpool",
-            "marcador": "1-3",
-            "resultado": "V"
-          }
-        ],
-        "medias": {
-          "tiros": 21.0,
-          "tiros_puerta": 6.2,
-          "corners": 8.8,
-          "amarillas": 2.4,
-          "rojas": 0.2
-        }
-      },
-      "visitante_datos": {
-        "partidos": 5,
-        "v": 4,
-        "e": 0,
-        "d": 1,
-        "goles_favor": 10,
-        "goles_contra": 4,
-        "puntos": 12,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Leeds",
-            "visitante": "Ipswich",
-            "marcador": "2-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-12-02",
-            "local": "Man City",
-            "visitante": "Leeds",
-            "marcador": "2-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Leeds",
-            "visitante": "Coventry",
-            "marcador": "3-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Chelsea",
-            "visitante": "Leeds",
-            "marcador": "1-4",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "Leeds",
-            "visitante": "Tottenham",
-            "marcador": "1-0",
-            "resultado": "V"
-          }
-        ],
-        "medias": {
-          "tiros": 15.6,
-          "tiros_puerta": 4.4,
-          "corners": 5.0,
-          "amarillas": 1.4,
-          "rojas": 0.0
-        }
-      },
-      "enfrentamientos": [
-        {
-          "fecha": "2026-01-01",
-          "local": "Liverpool",
-          "visitante": "Leeds",
-          "marcador": "0-0"
-        },
-        {
-          "fecha": "2025-12-06",
-          "local": "Leeds",
-          "visitante": "Liverpool",
-          "marcador": "3-3"
-        }
-      ],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 128,
-            "recinto": 64,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 52,
-            "recinto": 26,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
-      "id": "401878742",
-      "liga": "E0",
-      "fecha_utc": "2026-12-12T17:30:00+00:00",
-      "local": "Manchester City",
-      "visitante": "Chelsea",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
-      "local_datos": {
-        "partidos": 5,
-        "v": 1,
-        "e": 3,
-        "d": 1,
-        "goles_favor": 7,
-        "goles_contra": 7,
-        "puntos": 6,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Brentford",
-            "visitante": "Man City",
-            "marcador": "1-1",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-12-02",
-            "local": "Man City",
-            "visitante": "Leeds",
-            "marcador": "2-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-29",
-            "local": "Arsenal",
-            "visitante": "Man City",
-            "marcador": "2-2",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Man City",
-            "visitante": "Fulham",
-            "marcador": "1-1",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "Nott'm Forest",
-            "visitante": "Man City",
-            "marcador": "3-1",
-            "resultado": "D"
-          }
-        ],
-        "medias": {
-          "tiros": 14.0,
-          "tiros_puerta": 4.4,
-          "corners": 5.4,
-          "amarillas": 1.6,
-          "rojas": 0.0
-        }
-      },
-      "visitante_datos": {
-        "partidos": 5,
-        "v": 2,
-        "e": 0,
-        "d": 3,
-        "goles_favor": 8,
-        "goles_contra": 9,
-        "puntos": 6,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Chelsea",
-            "visitante": "Liverpool",
-            "marcador": "3-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-12-02",
-            "local": "Chelsea",
-            "visitante": "Crystal Palace",
-            "marcador": "2-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-27",
-            "local": "Nott'm Forest",
-            "visitante": "Chelsea",
-            "marcador": "3-2",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Chelsea",
-            "visitante": "Leeds",
-            "marcador": "1-4",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-08",
-            "local": "Sunderland",
-            "visitante": "Chelsea",
-            "marcador": "1-0",
-            "resultado": "D"
-          }
-        ],
-        "medias": {
-          "tiros": 16.0,
-          "tiros_puerta": 6.0,
-          "corners": 5.2,
-          "amarillas": 2.6,
-          "rojas": 0.0
-        }
-      },
-      "enfrentamientos": [
-        {
-          "fecha": "2026-04-12",
-          "local": "Chelsea",
-          "visitante": "Man City",
-          "marcador": "0-3"
-        },
-        {
-          "fecha": "2026-01-04",
-          "local": "Man City",
-          "visitante": "Chelsea",
-          "marcador": "1-1"
-        },
-        {
-          "fecha": "2025-01-25",
-          "local": "Man City",
-          "visitante": "Chelsea",
-          "marcador": "3-1"
-        },
-        {
-          "fecha": "2024-08-18",
-          "local": "Chelsea",
-          "visitante": "Man City",
-          "marcador": "0-2"
-        },
-        {
-          "fecha": "2024-02-17",
-          "local": "Man City",
-          "visitante": "Chelsea",
-          "marcador": "1-1"
-        }
-      ],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 128,
-            "recinto": 64,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 128,
-            "recinto": 63,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
       "id": "401878746",
       "liga": "E0",
       "fecha_utc": "2026-12-13T14:00:00+00:00",
@@ -9333,163 +7518,145 @@
       }
     },
     {
-      "id": "401884709",
-      "liga": "D1",
-      "fecha_utc": "2026-12-12T14:30:00+00:00",
-      "local": "Borussia Dortmund",
-      "visitante": "FC Augsburg",
+      "id": "401878737",
+      "liga": "E0",
+      "fecha_utc": "2026-12-26T12:30:00+00:00",
+      "local": "Aston Villa",
+      "visitante": "Leeds United",
       "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
+      "fecha_corte": "2026-12-26",
       "local_datos": {
         "partidos": 5,
-        "v": 3,
-        "e": 1,
-        "d": 1,
-        "goles_favor": 7,
-        "goles_contra": 5,
-        "puntos": 10,
-        "dias_descanso": 6,
+        "v": 1,
+        "e": 4,
+        "d": 0,
+        "goles_favor": 11,
+        "goles_contra": 10,
+        "puntos": 7,
+        "dias_descanso": 21,
         "ultimos": [
           {
-            "fecha": "2026-12-06",
-            "local": "Schalke 04",
-            "visitante": "Dortmund",
-            "marcador": "0-1",
-            "resultado": "V"
+            "fecha": "2026-12-05",
+            "local": "Aston Villa",
+            "visitante": "Crystal Palace",
+            "marcador": "3-3",
+            "resultado": "E"
           },
           {
-            "fecha": "2026-11-29",
-            "local": "Dortmund",
-            "visitante": "Leverkusen",
-            "marcador": "1-2",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "M'gladbach",
-            "visitante": "Dortmund",
-            "marcador": "0-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "Dortmund",
-            "visitante": "Elversberg",
+            "fecha": "2026-12-02",
+            "local": "Aston Villa",
+            "visitante": "Everton",
             "marcador": "2-1",
             "resultado": "V"
           },
           {
-            "fecha": "2026-10-31",
-            "local": "Bayern Munich",
-            "visitante": "Dortmund",
+            "fecha": "2026-11-28",
+            "local": "Ipswich",
+            "visitante": "Aston Villa",
             "marcador": "2-2",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-11-21",
+            "local": "Aston Villa",
+            "visitante": "Sunderland",
+            "marcador": "0-0",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-11-08",
+            "local": "Man United",
+            "visitante": "Aston Villa",
+            "marcador": "4-4",
             "resultado": "E"
           }
         ],
         "medias": {
-          "tiros": 14.8,
-          "tiros_puerta": 4.6,
-          "corners": 4.2,
-          "amarillas": 1.2,
+          "tiros": 17.6,
+          "tiros_puerta": 6.4,
+          "corners": 7.2,
+          "amarillas": 2.4,
           "rojas": 0.0
         }
       },
       "visitante_datos": {
         "partidos": 5,
-        "v": 3,
+        "v": 4,
         "e": 0,
-        "d": 2,
-        "goles_favor": 12,
-        "goles_contra": 8,
-        "puntos": 9,
-        "dias_descanso": 7,
+        "d": 1,
+        "goles_favor": 10,
+        "goles_contra": 4,
+        "puntos": 12,
+        "dias_descanso": 21,
         "ultimos": [
           {
             "fecha": "2026-12-05",
-            "local": "Augsburg",
-            "visitante": "FC Koln",
+            "local": "Leeds",
+            "visitante": "Ipswich",
+            "marcador": "2-1",
+            "resultado": "V"
+          },
+          {
+            "fecha": "2026-12-02",
+            "local": "Man City",
+            "visitante": "Leeds",
             "marcador": "2-0",
+            "resultado": "D"
+          },
+          {
+            "fecha": "2026-11-28",
+            "local": "Leeds",
+            "visitante": "Coventry",
+            "marcador": "3-0",
             "resultado": "V"
           },
           {
-            "fecha": "2026-11-29",
-            "local": "Hoffenheim",
-            "visitante": "Augsburg",
-            "marcador": "0-4",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-22",
-            "local": "Augsburg",
-            "visitante": "Mainz",
-            "marcador": "3-1",
+            "fecha": "2026-11-21",
+            "local": "Chelsea",
+            "visitante": "Leeds",
+            "marcador": "1-4",
             "resultado": "V"
           },
           {
             "fecha": "2026-11-07",
-            "local": "RB Leipzig",
-            "visitante": "Augsburg",
-            "marcador": "5-2",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-10-31",
-            "local": "Augsburg",
-            "visitante": "Freiburg",
-            "marcador": "1-2",
-            "resultado": "D"
+            "local": "Leeds",
+            "visitante": "Tottenham",
+            "marcador": "1-0",
+            "resultado": "V"
           }
         ],
         "medias": {
-          "tiros": 17.2,
-          "tiros_puerta": 7.4,
-          "corners": 4.6,
-          "amarillas": 1.6,
-          "rojas": 0.2
+          "tiros": 15.6,
+          "tiros_puerta": 4.4,
+          "corners": 5.0,
+          "amarillas": 1.4,
+          "rojas": 0.0
         }
       },
       "enfrentamientos": [
         {
-          "fecha": "2026-03-14",
-          "local": "Dortmund",
-          "visitante": "Augsburg",
-          "marcador": "2-0"
+          "fecha": "2026-02-21",
+          "local": "Aston Villa",
+          "visitante": "Leeds",
+          "marcador": "1-1"
         },
         {
-          "fecha": "2025-10-31",
-          "local": "Augsburg",
-          "visitante": "Dortmund",
-          "marcador": "0-1"
-        },
-        {
-          "fecha": "2025-03-08",
-          "local": "Dortmund",
-          "visitante": "Augsburg",
-          "marcador": "0-1"
-        },
-        {
-          "fecha": "2024-10-26",
-          "local": "Augsburg",
-          "visitante": "Dortmund",
-          "marcador": "2-1"
-        },
-        {
-          "fecha": "2024-05-04",
-          "local": "Dortmund",
-          "visitante": "Augsburg",
-          "marcador": "5-1"
+          "fecha": "2025-11-23",
+          "local": "Leeds",
+          "visitante": "Aston Villa",
+          "marcador": "1-2"
         }
       ],
       "calidad": {
         "equipos": {
           "local": {
-            "todos": 114,
-            "recinto": 57,
+            "todos": 128,
+            "recinto": 65,
             "identificado": true
           },
           "visitante": {
-            "todos": 114,
-            "recinto": 56,
+            "todos": 52,
+            "recinto": 26,
             "identificado": true
           }
         },
@@ -9506,63 +7673,719 @@
       }
     },
     {
-      "id": "401884703",
-      "liga": "D1",
-      "fecha_utc": "2026-12-12T14:30:00+00:00",
-      "local": "FC Cologne",
-      "visitante": "RB Leipzig",
+      "id": "401879197",
+      "liga": "E0",
+      "fecha_utc": "2026-12-26T15:00:00+00:00",
+      "local": "Everton",
+      "visitante": "Sunderland",
       "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
+      "fecha_corte": "2026-12-26",
       "local_datos": {
         "partidos": 5,
         "v": 1,
         "e": 2,
         "d": 2,
-        "goles_favor": 8,
-        "goles_contra": 6,
+        "goles_favor": 7,
+        "goles_contra": 10,
         "puntos": 5,
-        "dias_descanso": 7,
+        "dias_descanso": 20,
         "ultimos": [
           {
-            "fecha": "2026-12-05",
-            "local": "Augsburg",
-            "visitante": "FC Koln",
-            "marcador": "2-0",
+            "fecha": "2026-12-06",
+            "local": "Everton",
+            "visitante": "Fulham",
+            "marcador": "2-2",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-12-02",
+            "local": "Aston Villa",
+            "visitante": "Everton",
+            "marcador": "2-1",
             "resultado": "D"
           },
           {
-            "fecha": "2026-11-28",
-            "local": "FC Koln",
-            "visitante": "Elversberg",
-            "marcador": "5-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-20",
-            "local": "Bayern Munich",
-            "visitante": "FC Koln",
+            "fecha": "2026-11-29",
+            "local": "Everton",
+            "visitante": "Liverpool",
             "marcador": "1-1",
             "resultado": "E"
           },
           {
+            "fecha": "2026-11-23",
+            "local": "Brentford",
+            "visitante": "Everton",
+            "marcador": "4-0",
+            "resultado": "D"
+          },
+          {
+            "fecha": "2026-11-06",
+            "local": "Everton",
+            "visitante": "Coventry",
+            "marcador": "3-1",
+            "resultado": "V"
+          }
+        ],
+        "medias": {
+          "tiros": 13.4,
+          "tiros_puerta": 4.4,
+          "corners": 5.4,
+          "amarillas": 1.8,
+          "rojas": 0.2
+        }
+      },
+      "visitante_datos": {
+        "partidos": 5,
+        "v": 2,
+        "e": 1,
+        "d": 2,
+        "goles_favor": 3,
+        "goles_contra": 4,
+        "puntos": 7,
+        "dias_descanso": 20,
+        "ultimos": [
+          {
+            "fecha": "2026-12-06",
+            "local": "Newcastle",
+            "visitante": "Sunderland",
+            "marcador": "0-1",
+            "resultado": "V"
+          },
+          {
+            "fecha": "2026-12-02",
+            "local": "Liverpool",
+            "visitante": "Sunderland",
+            "marcador": "2-1",
+            "resultado": "D"
+          },
+          {
+            "fecha": "2026-11-29",
+            "local": "Sunderland",
+            "visitante": "Tottenham",
+            "marcador": "0-2",
+            "resultado": "D"
+          },
+          {
+            "fecha": "2026-11-21",
+            "local": "Aston Villa",
+            "visitante": "Sunderland",
+            "marcador": "0-0",
+            "resultado": "E"
+          },
+          {
             "fecha": "2026-11-08",
-            "local": "FC Koln",
-            "visitante": "Leverkusen",
+            "local": "Sunderland",
+            "visitante": "Chelsea",
+            "marcador": "1-0",
+            "resultado": "V"
+          }
+        ],
+        "medias": {
+          "tiros": 7.6,
+          "tiros_puerta": 1.8,
+          "corners": 1.4,
+          "amarillas": 2.6,
+          "rojas": 0.2
+        }
+      },
+      "enfrentamientos": [
+        {
+          "fecha": "2026-05-17",
+          "local": "Everton",
+          "visitante": "Sunderland",
+          "marcador": "1-3"
+        },
+        {
+          "fecha": "2025-11-03",
+          "local": "Sunderland",
+          "visitante": "Everton",
+          "marcador": "1-1"
+        }
+      ],
+      "calidad": {
+        "equipos": {
+          "local": {
+            "todos": 128,
+            "recinto": 64,
+            "identificado": true
+          },
+          "visitante": {
+            "todos": 52,
+            "recinto": 27,
+            "identificado": true
+          }
+        },
+        "motivos": [],
+        "suficiente_modelo_actual": true
+      },
+      "xg": {
+        "estado": "NO_DISPONIBLE_EN_CSV",
+        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
+      },
+      "lesiones": {
+        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
+        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
+      }
+    },
+    {
+      "id": "401878734",
+      "liga": "E0",
+      "fecha_utc": "2026-12-26T15:00:00+00:00",
+      "local": "Fulham",
+      "visitante": "Brighton & Hove Albion",
+      "version": "prepartido-history-0.5",
+      "fecha_corte": "2026-12-26",
+      "local_datos": {
+        "partidos": 5,
+        "v": 0,
+        "e": 4,
+        "d": 1,
+        "goles_favor": 6,
+        "goles_contra": 7,
+        "puntos": 4,
+        "dias_descanso": 20,
+        "ultimos": [
+          {
+            "fecha": "2026-12-06",
+            "local": "Everton",
+            "visitante": "Fulham",
+            "marcador": "2-2",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-12-03",
+            "local": "Tottenham",
+            "visitante": "Fulham",
+            "marcador": "1-1",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-11-29",
+            "local": "Fulham",
+            "visitante": "Bournemouth",
             "marcador": "1-2",
             "resultado": "D"
           },
           {
-            "fecha": "2026-11-01",
-            "local": "Union Berlin",
-            "visitante": "FC Koln",
+            "fecha": "2026-11-21",
+            "local": "Man City",
+            "visitante": "Fulham",
+            "marcador": "1-1",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-11-07",
+            "local": "Fulham",
+            "visitante": "Newcastle",
             "marcador": "1-1",
             "resultado": "E"
           }
         ],
         "medias": {
-          "tiros": 11.8,
-          "tiros_puerta": 4.2,
-          "corners": 3.0,
+          "tiros": 9.6,
+          "tiros_puerta": 4.0,
+          "corners": 3.6,
+          "amarillas": 1.8,
+          "rojas": 0.0
+        }
+      },
+      "visitante_datos": {
+        "partidos": 5,
+        "v": 1,
+        "e": 2,
+        "d": 2,
+        "goles_favor": 2,
+        "goles_contra": 3,
+        "puntos": 5,
+        "dias_descanso": 21,
+        "ultimos": [
+          {
+            "fecha": "2026-12-05",
+            "local": "Nott'm Forest",
+            "visitante": "Brighton",
+            "marcador": "0-0",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-12-02",
+            "local": "Bournemouth",
+            "visitante": "Brighton",
+            "marcador": "0-0",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-11-29",
+            "local": "Brighton",
+            "visitante": "Newcastle",
+            "marcador": "0-1",
+            "resultado": "D"
+          },
+          {
+            "fecha": "2026-11-22",
+            "local": "Hull",
+            "visitante": "Brighton",
+            "marcador": "2-0",
+            "resultado": "D"
+          },
+          {
+            "fecha": "2026-11-08",
+            "local": "Brighton",
+            "visitante": "Brentford",
+            "marcador": "2-0",
+            "resultado": "V"
+          }
+        ],
+        "medias": {
+          "tiros": 18.4,
+          "tiros_puerta": 5.2,
+          "corners": 5.0,
+          "amarillas": 3.0,
+          "rojas": 0.2
+        }
+      },
+      "enfrentamientos": [
+        {
+          "fecha": "2026-01-24",
+          "local": "Fulham",
+          "visitante": "Brighton",
+          "marcador": "2-1"
+        },
+        {
+          "fecha": "2025-08-16",
+          "local": "Brighton",
+          "visitante": "Fulham",
+          "marcador": "1-1"
+        },
+        {
+          "fecha": "2025-03-08",
+          "local": "Brighton",
+          "visitante": "Fulham",
+          "marcador": "2-1"
+        },
+        {
+          "fecha": "2024-12-05",
+          "local": "Fulham",
+          "visitante": "Brighton",
+          "marcador": "3-1"
+        },
+        {
+          "fecha": "2024-03-02",
+          "local": "Fulham",
+          "visitante": "Brighton",
+          "marcador": "3-0"
+        }
+      ],
+      "calidad": {
+        "equipos": {
+          "local": {
+            "todos": 128,
+            "recinto": 63,
+            "identificado": true
+          },
+          "visitante": {
+            "todos": 128,
+            "recinto": 65,
+            "identificado": true
+          }
+        },
+        "motivos": [],
+        "suficiente_modelo_actual": true
+      },
+      "xg": {
+        "estado": "NO_DISPONIBLE_EN_CSV",
+        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
+      },
+      "lesiones": {
+        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
+        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
+      }
+    },
+    {
+      "id": "401879196",
+      "liga": "E0",
+      "fecha_utc": "2026-12-26T15:00:00+00:00",
+      "local": "Ipswich Town",
+      "visitante": "Brentford",
+      "version": "prepartido-history-0.5",
+      "fecha_corte": "2026-12-26",
+      "local_datos": {
+        "partidos": 5,
+        "v": 0,
+        "e": 1,
+        "d": 4,
+        "goles_favor": 4,
+        "goles_contra": 10,
+        "puntos": 1,
+        "dias_descanso": 21,
+        "ultimos": [
+          {
+            "fecha": "2026-12-05",
+            "local": "Leeds",
+            "visitante": "Ipswich",
+            "marcador": "2-1",
+            "resultado": "D"
+          },
+          {
+            "fecha": "2026-12-01",
+            "local": "Coventry",
+            "visitante": "Ipswich",
+            "marcador": "2-0",
+            "resultado": "D"
+          },
+          {
+            "fecha": "2026-11-28",
+            "local": "Ipswich",
+            "visitante": "Aston Villa",
+            "marcador": "2-2",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-11-21",
+            "local": "Tottenham",
+            "visitante": "Ipswich",
+            "marcador": "2-0",
+            "resultado": "D"
+          },
+          {
+            "fecha": "2026-11-08",
+            "local": "Ipswich",
+            "visitante": "Bournemouth",
+            "marcador": "1-2",
+            "resultado": "D"
+          }
+        ],
+        "medias": {
+          "tiros": 10.8,
+          "tiros_puerta": 2.6,
+          "corners": 4.2,
+          "amarillas": 2.0,
+          "rojas": 0.0
+        }
+      },
+      "visitante_datos": {
+        "partidos": 5,
+        "v": 2,
+        "e": 2,
+        "d": 1,
+        "goles_favor": 10,
+        "goles_contra": 4,
+        "puntos": 8,
+        "dias_descanso": 21,
+        "ultimos": [
+          {
+            "fecha": "2026-12-05",
+            "local": "Brentford",
+            "visitante": "Man City",
+            "marcador": "1-1",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-12-02",
+            "local": "Brentford",
+            "visitante": "Arsenal",
+            "marcador": "1-1",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-11-28",
+            "local": "Man United",
+            "visitante": "Brentford",
+            "marcador": "0-4",
+            "resultado": "V"
+          },
+          {
+            "fecha": "2026-11-23",
+            "local": "Brentford",
+            "visitante": "Everton",
+            "marcador": "4-0",
+            "resultado": "V"
+          },
+          {
+            "fecha": "2026-11-08",
+            "local": "Brighton",
+            "visitante": "Brentford",
+            "marcador": "2-0",
+            "resultado": "D"
+          }
+        ],
+        "medias": {
+          "tiros": 13.0,
+          "tiros_puerta": 3.8,
+          "corners": 4.8,
+          "amarillas": 1.0,
+          "rojas": 0.2
+        }
+      },
+      "enfrentamientos": [
+        {
+          "fecha": "2025-05-10",
+          "local": "Ipswich",
+          "visitante": "Brentford",
+          "marcador": "0-1"
+        },
+        {
+          "fecha": "2024-10-26",
+          "local": "Brentford",
+          "visitante": "Ipswich",
+          "marcador": "4-3"
+        }
+      ],
+      "calidad": {
+        "equipos": {
+          "local": {
+            "todos": 52,
+            "recinto": 25,
+            "identificado": true
+          },
+          "visitante": {
+            "todos": 128,
+            "recinto": 63,
+            "identificado": true
+          }
+        },
+        "motivos": [],
+        "suficiente_modelo_actual": true
+      },
+      "xg": {
+        "estado": "NO_DISPONIBLE_EN_CSV",
+        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
+      },
+      "lesiones": {
+        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
+        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
+      }
+    },
+    {
+      "id": "401878731",
+      "liga": "E0",
+      "fecha_utc": "2026-12-26T15:00:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "AFC Bournemouth",
+      "version": "prepartido-history-0.5",
+      "fecha_corte": "2026-12-26",
+      "local_datos": {
+        "partidos": 5,
+        "v": 2,
+        "e": 2,
+        "d": 1,
+        "goles_favor": 6,
+        "goles_contra": 3,
+        "puntos": 8,
+        "dias_descanso": 20,
+        "ultimos": [
+          {
+            "fecha": "2026-12-06",
+            "local": "Tottenham",
+            "visitante": "Arsenal",
+            "marcador": "1-1",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-12-03",
+            "local": "Tottenham",
+            "visitante": "Fulham",
+            "marcador": "1-1",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-11-29",
+            "local": "Sunderland",
+            "visitante": "Tottenham",
+            "marcador": "0-2",
+            "resultado": "V"
+          },
+          {
+            "fecha": "2026-11-21",
+            "local": "Tottenham",
+            "visitante": "Ipswich",
+            "marcador": "2-0",
+            "resultado": "V"
+          },
+          {
+            "fecha": "2026-11-07",
+            "local": "Leeds",
+            "visitante": "Tottenham",
+            "marcador": "1-0",
+            "resultado": "D"
+          }
+        ],
+        "medias": {
+          "tiros": 12.0,
+          "tiros_puerta": 4.4,
+          "corners": 5.0,
+          "amarillas": 2.2,
+          "rojas": 0.0
+        }
+      },
+      "visitante_datos": {
+        "partidos": 5,
+        "v": 3,
+        "e": 1,
+        "d": 1,
+        "goles_favor": 6,
+        "goles_contra": 4,
+        "puntos": 10,
+        "dias_descanso": 21,
+        "ultimos": [
+          {
+            "fecha": "2026-12-05",
+            "local": "Bournemouth",
+            "visitante": "Hull",
+            "marcador": "0-2",
+            "resultado": "D"
+          },
+          {
+            "fecha": "2026-12-02",
+            "local": "Bournemouth",
+            "visitante": "Brighton",
+            "marcador": "0-0",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-11-29",
+            "local": "Fulham",
+            "visitante": "Bournemouth",
+            "marcador": "1-2",
+            "resultado": "V"
+          },
+          {
+            "fecha": "2026-11-21",
+            "local": "Bournemouth",
+            "visitante": "Nott'm Forest",
+            "marcador": "2-0",
+            "resultado": "V"
+          },
+          {
+            "fecha": "2026-11-08",
+            "local": "Ipswich",
+            "visitante": "Bournemouth",
+            "marcador": "1-2",
+            "resultado": "V"
+          }
+        ],
+        "medias": {
+          "tiros": 16.4,
+          "tiros_puerta": 5.8,
+          "corners": 5.8,
+          "amarillas": 2.2,
+          "rojas": 0.2
+        }
+      },
+      "enfrentamientos": [
+        {
+          "fecha": "2026-01-07",
+          "local": "Bournemouth",
+          "visitante": "Tottenham",
+          "marcador": "3-2"
+        },
+        {
+          "fecha": "2025-08-30",
+          "local": "Tottenham",
+          "visitante": "Bournemouth",
+          "marcador": "0-1"
+        },
+        {
+          "fecha": "2025-03-09",
+          "local": "Tottenham",
+          "visitante": "Bournemouth",
+          "marcador": "2-2"
+        },
+        {
+          "fecha": "2024-12-05",
+          "local": "Bournemouth",
+          "visitante": "Tottenham",
+          "marcador": "1-0"
+        },
+        {
+          "fecha": "2023-12-31",
+          "local": "Tottenham",
+          "visitante": "Bournemouth",
+          "marcador": "3-1"
+        }
+      ],
+      "calidad": {
+        "equipos": {
+          "local": {
+            "todos": 128,
+            "recinto": 65,
+            "identificado": true
+          },
+          "visitante": {
+            "todos": 128,
+            "recinto": 63,
+            "identificado": true
+          }
+        },
+        "motivos": [],
+        "suficiente_modelo_actual": true
+      },
+      "xg": {
+        "estado": "NO_DISPONIBLE_EN_CSV",
+        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
+      },
+      "lesiones": {
+        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
+        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
+      }
+    },
+    {
+      "id": "401878733",
+      "liga": "E0",
+      "fecha_utc": "2026-12-26T17:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Liverpool",
+      "version": "prepartido-history-0.5",
+      "fecha_corte": "2026-12-26",
+      "local_datos": {
+        "partidos": 5,
+        "v": 3,
+        "e": 1,
+        "d": 1,
+        "goles_favor": 8,
+        "goles_contra": 4,
+        "puntos": 10,
+        "dias_descanso": 21,
+        "ultimos": [
+          {
+            "fecha": "2026-12-05",
+            "local": "Bournemouth",
+            "visitante": "Hull",
+            "marcador": "0-2",
+            "resultado": "V"
+          },
+          {
+            "fecha": "2026-12-02",
+            "local": "Hull",
+            "visitante": "Nott'm Forest",
+            "marcador": "1-1",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-11-29",
+            "local": "Crystal Palace",
+            "visitante": "Hull",
+            "marcador": "2-3",
+            "resultado": "V"
+          },
+          {
+            "fecha": "2026-11-22",
+            "local": "Hull",
+            "visitante": "Brighton",
+            "marcador": "2-0",
+            "resultado": "V"
+          },
+          {
+            "fecha": "2026-11-07",
+            "local": "Arsenal",
+            "visitante": "Hull",
+            "marcador": "1-0",
+            "resultado": "D"
+          }
+        ],
+        "medias": {
+          "tiros": 10.4,
+          "tiros_puerta": 4.4,
+          "corners": 4.4,
           "amarillas": 2.8,
           "rojas": 0.0
         }
@@ -9572,372 +8395,66 @@
         "v": 3,
         "e": 1,
         "d": 1,
-        "goles_favor": 15,
-        "goles_contra": 8,
+        "goles_favor": 10,
+        "goles_contra": 6,
         "puntos": 10,
-        "dias_descanso": 7,
+        "dias_descanso": 21,
         "ultimos": [
           {
             "fecha": "2026-12-05",
-            "local": "RB Leipzig",
-            "visitante": "Mainz",
-            "marcador": "1-3",
+            "local": "Chelsea",
+            "visitante": "Liverpool",
+            "marcador": "3-0",
             "resultado": "D"
+          },
+          {
+            "fecha": "2026-12-02",
+            "local": "Liverpool",
+            "visitante": "Sunderland",
+            "marcador": "2-1",
+            "resultado": "V"
           },
           {
             "fecha": "2026-11-29",
-            "local": "Freiburg",
-            "visitante": "RB Leipzig",
-            "marcador": "2-2",
+            "local": "Everton",
+            "visitante": "Liverpool",
+            "marcador": "1-1",
             "resultado": "E"
           },
           {
-            "fecha": "2026-11-21",
-            "local": "Union Berlin",
-            "visitante": "RB Leipzig",
-            "marcador": "1-5",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "RB Leipzig",
-            "visitante": "Augsburg",
-            "marcador": "5-2",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-10-31",
-            "local": "Schalke 04",
-            "visitante": "RB Leipzig",
-            "marcador": "0-2",
-            "resultado": "V"
-          }
-        ],
-        "medias": {
-          "tiros": 20.2,
-          "tiros_puerta": 7.8,
-          "corners": 5.4,
-          "amarillas": 1.2,
-          "rojas": 0.0
-        }
-      },
-      "enfrentamientos": [
-        {
-          "fecha": "2026-02-08",
-          "local": "FC Koln",
-          "visitante": "RB Leipzig",
-          "marcador": "1-2"
-        },
-        {
-          "fecha": "2025-09-20",
-          "local": "RB Leipzig",
-          "visitante": "FC Koln",
-          "marcador": "3-1"
-        },
-        {
-          "fecha": "2024-03-15",
-          "local": "FC Koln",
-          "visitante": "RB Leipzig",
-          "marcador": "1-5"
-        },
-        {
-          "fecha": "2023-10-28",
-          "local": "RB Leipzig",
-          "visitante": "FC Koln",
-          "marcador": "6-0"
-        }
-      ],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 80,
-            "recinto": 40,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 114,
-            "recinto": 57,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
-      "id": "401884701",
-      "liga": "D1",
-      "fecha_utc": "2026-12-12T14:30:00+00:00",
-      "local": "SC Paderborn 07",
-      "visitante": "SV Elversberg",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
-      "local_datos": {
-        "partidos": 5,
-        "v": 1,
-        "e": 2,
-        "d": 2,
-        "goles_favor": 10,
-        "goles_contra": 8,
-        "puntos": 5,
-        "dias_descanso": 8,
-        "ultimos": [
-          {
-            "fecha": "2026-12-04",
-            "local": "Bayern Munich",
-            "visitante": "Paderborn",
-            "marcador": "1-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Paderborn",
-            "visitante": "Schalke 04",
-            "marcador": "8-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Leverkusen",
-            "visitante": "Paderborn",
+            "fecha": "2026-11-22",
+            "local": "Liverpool",
+            "visitante": "Man United",
             "marcador": "4-0",
-            "resultado": "D"
+            "resultado": "V"
           },
           {
-            "fecha": "2026-11-07",
-            "local": "Paderborn",
-            "visitante": "Ein Frankfurt",
-            "marcador": "2-2",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-10-31",
-            "local": "M'gladbach",
-            "visitante": "Paderborn",
-            "marcador": "0-0",
-            "resultado": "E"
+            "fecha": "2026-11-08",
+            "local": "Crystal Palace",
+            "visitante": "Liverpool",
+            "marcador": "1-3",
+            "resultado": "V"
           }
         ],
         "medias": {
-          "tiros": 14.8,
-          "tiros_puerta": 5.0,
-          "corners": 3.6,
-          "amarillas": 0.8,
-          "rojas": 0.0
-        }
-      },
-      "visitante_datos": {
-        "partidos": 0,
-        "v": 0,
-        "e": 0,
-        "d": 0,
-        "goles_favor": 0,
-        "goles_contra": 0,
-        "puntos": 0,
-        "dias_descanso": null,
-        "ultimos": [],
-        "medias": {
-          "tiros": null,
-          "tiros_puerta": null,
-          "corners": null,
-          "amarillas": null,
-          "rojas": null
+          "tiros": 21.0,
+          "tiros_puerta": 6.2,
+          "corners": 8.8,
+          "amarillas": 2.4,
+          "rojas": 0.2
         }
       },
       "enfrentamientos": [],
       "calidad": {
         "equipos": {
           "local": {
-            "todos": 12,
-            "recinto": 6,
+            "todos": 14,
+            "recinto": 7,
             "identificado": true
           },
           "visitante": {
-            "todos": 0,
-            "recinto": 0,
-            "identificado": false
-          }
-        },
-        "motivos": [
-          "visitante: nombre o club sin histórico de primera división"
-        ],
-        "suficiente_modelo_actual": false
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
-      "id": "401884708",
-      "liga": "D1",
-      "fecha_utc": "2026-12-12T14:30:00+00:00",
-      "local": "VfB Stuttgart",
-      "visitante": "1. FC Union Berlin",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
-      "local_datos": {
-        "partidos": 5,
-        "v": 2,
-        "e": 2,
-        "d": 1,
-        "goles_favor": 9,
-        "goles_contra": 9,
-        "puntos": 8,
-        "dias_descanso": 6,
-        "ultimos": [
-          {
-            "fecha": "2026-12-06",
-            "local": "Elversberg",
-            "visitante": "Stuttgart",
-            "marcador": "5-2",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Stuttgart",
-            "visitante": "Ein Frankfurt",
-            "marcador": "2-2",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Schalke 04",
-            "visitante": "Stuttgart",
-            "marcador": "0-0",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "Stuttgart",
-            "visitante": "Werder Bremen",
-            "marcador": "1-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-10-31",
-            "local": "Leverkusen",
-            "visitante": "Stuttgart",
-            "marcador": "2-4",
-            "resultado": "V"
-          }
-        ],
-        "medias": {
-          "tiros": 16.6,
-          "tiros_puerta": 5.0,
-          "corners": 5.0,
-          "amarillas": 2.4,
-          "rojas": 0.0
-        }
-      },
-      "visitante_datos": {
-        "partidos": 5,
-        "v": 0,
-        "e": 1,
-        "d": 4,
-        "goles_favor": 4,
-        "goles_contra": 12,
-        "puntos": 1,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Union Berlin",
-            "visitante": "Hamburg",
-            "marcador": "1-2",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Mainz",
-            "visitante": "Union Berlin",
-            "marcador": "2-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Union Berlin",
-            "visitante": "RB Leipzig",
-            "marcador": "1-5",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-08",
-            "local": "Freiburg",
-            "visitante": "Union Berlin",
-            "marcador": "2-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-01",
-            "local": "Union Berlin",
-            "visitante": "FC Koln",
-            "marcador": "1-1",
-            "resultado": "E"
-          }
-        ],
-        "medias": {
-          "tiros": 11.0,
-          "tiros_puerta": 3.6,
-          "corners": 2.8,
-          "amarillas": 2.2,
-          "rojas": 0.0
-        }
-      },
-      "enfrentamientos": [
-        {
-          "fecha": "2026-01-18",
-          "local": "Stuttgart",
-          "visitante": "Union Berlin",
-          "marcador": "1-1"
-        },
-        {
-          "fecha": "2025-08-23",
-          "local": "Union Berlin",
-          "visitante": "Stuttgart",
-          "marcador": "2-1"
-        },
-        {
-          "fecha": "2025-04-19",
-          "local": "Union Berlin",
-          "visitante": "Stuttgart",
-          "marcador": "4-4"
-        },
-        {
-          "fecha": "2024-12-06",
-          "local": "Stuttgart",
-          "visitante": "Union Berlin",
-          "marcador": "3-2"
-        },
-        {
-          "fecha": "2024-03-08",
-          "local": "Stuttgart",
-          "visitante": "Union Berlin",
-          "marcador": "2-0"
-        }
-      ],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 114,
-            "recinto": 56,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 114,
-            "recinto": 56,
+            "todos": 128,
+            "recinto": 64,
             "identificado": true
           }
         },
@@ -9954,163 +8471,163 @@
       }
     },
     {
-      "id": "401884705",
-      "liga": "D1",
-      "fecha_utc": "2026-12-12T17:30:00+00:00",
-      "local": "Borussia Mönchengladbach",
-      "visitante": "Eintracht Frankfurt",
+      "id": "401878732",
+      "liga": "E0",
+      "fecha_utc": "2026-12-26T20:00:00+00:00",
+      "local": "Newcastle United",
+      "visitante": "Manchester City",
       "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
+      "fecha_corte": "2026-12-26",
       "local_datos": {
         "partidos": 5,
-        "v": 0,
+        "v": 2,
         "e": 2,
-        "d": 3,
-        "goles_favor": 5,
-        "goles_contra": 10,
-        "puntos": 2,
-        "dias_descanso": 7,
+        "d": 1,
+        "goles_favor": 6,
+        "goles_contra": 5,
+        "puntos": 8,
+        "dias_descanso": 20,
         "ultimos": [
           {
-            "fecha": "2026-12-05",
-            "local": "Leverkusen",
-            "visitante": "M'gladbach",
-            "marcador": "3-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-27",
-            "local": "Werder Bremen",
-            "visitante": "M'gladbach",
-            "marcador": "3-3",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "M'gladbach",
-            "visitante": "Dortmund",
+            "fecha": "2026-12-06",
+            "local": "Newcastle",
+            "visitante": "Sunderland",
             "marcador": "0-1",
             "resultado": "D"
           },
           {
-            "fecha": "2026-11-06",
-            "local": "Hamburg",
-            "visitante": "M'gladbach",
-            "marcador": "3-1",
-            "resultado": "D"
+            "fecha": "2026-12-02",
+            "local": "Newcastle",
+            "visitante": "Man United",
+            "marcador": "2-1",
+            "resultado": "V"
           },
           {
-            "fecha": "2026-10-31",
-            "local": "M'gladbach",
-            "visitante": "Paderborn",
-            "marcador": "0-0",
+            "fecha": "2026-11-29",
+            "local": "Brighton",
+            "visitante": "Newcastle",
+            "marcador": "0-1",
+            "resultado": "V"
+          },
+          {
+            "fecha": "2026-11-21",
+            "local": "Newcastle",
+            "visitante": "Arsenal",
+            "marcador": "2-2",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-11-07",
+            "local": "Fulham",
+            "visitante": "Newcastle",
+            "marcador": "1-1",
             "resultado": "E"
           }
         ],
         "medias": {
-          "tiros": 14.2,
-          "tiros_puerta": 4.6,
-          "corners": 4.0,
-          "amarillas": 2.2,
+          "tiros": 11.8,
+          "tiros_puerta": 3.8,
+          "corners": 6.8,
+          "amarillas": 3.6,
           "rojas": 0.2
         }
       },
       "visitante_datos": {
         "partidos": 5,
-        "v": 3,
-        "e": 2,
-        "d": 0,
-        "goles_favor": 10,
-        "goles_contra": 6,
-        "puntos": 11,
-        "dias_descanso": 7,
+        "v": 1,
+        "e": 3,
+        "d": 1,
+        "goles_favor": 7,
+        "goles_contra": 7,
+        "puntos": 6,
+        "dias_descanso": 21,
         "ultimos": [
           {
             "fecha": "2026-12-05",
-            "local": "Ein Frankfurt",
-            "visitante": "Werder Bremen",
-            "marcador": "2-1",
+            "local": "Brentford",
+            "visitante": "Man City",
+            "marcador": "1-1",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-12-02",
+            "local": "Man City",
+            "visitante": "Leeds",
+            "marcador": "2-0",
             "resultado": "V"
           },
           {
-            "fecha": "2026-11-28",
-            "local": "Stuttgart",
-            "visitante": "Ein Frankfurt",
+            "fecha": "2026-11-29",
+            "local": "Arsenal",
+            "visitante": "Man City",
             "marcador": "2-2",
             "resultado": "E"
           },
           {
             "fecha": "2026-11-21",
-            "local": "Ein Frankfurt",
-            "visitante": "Hoffenheim",
-            "marcador": "1-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "Paderborn",
-            "visitante": "Ein Frankfurt",
-            "marcador": "2-2",
+            "local": "Man City",
+            "visitante": "Fulham",
+            "marcador": "1-1",
             "resultado": "E"
           },
           {
-            "fecha": "2026-11-01",
-            "local": "Ein Frankfurt",
-            "visitante": "Hamburg",
+            "fecha": "2026-11-07",
+            "local": "Nott'm Forest",
+            "visitante": "Man City",
             "marcador": "3-1",
-            "resultado": "V"
+            "resultado": "D"
           }
         ],
         "medias": {
-          "tiros": 19.8,
-          "tiros_puerta": 6.0,
-          "corners": 8.4,
-          "amarillas": 1.4,
+          "tiros": 14.0,
+          "tiros_puerta": 4.4,
+          "corners": 5.4,
+          "amarillas": 1.6,
           "rojas": 0.0
         }
       },
       "enfrentamientos": [
         {
-          "fecha": "2026-02-14",
-          "local": "Ein Frankfurt",
-          "visitante": "M'gladbach",
-          "marcador": "3-0"
+          "fecha": "2026-02-21",
+          "local": "Man City",
+          "visitante": "Newcastle",
+          "marcador": "2-1"
         },
         {
-          "fecha": "2025-09-27",
-          "local": "M'gladbach",
-          "visitante": "Ein Frankfurt",
-          "marcador": "4-6"
+          "fecha": "2025-11-22",
+          "local": "Newcastle",
+          "visitante": "Man City",
+          "marcador": "2-1"
         },
         {
-          "fecha": "2025-02-08",
-          "local": "M'gladbach",
-          "visitante": "Ein Frankfurt",
+          "fecha": "2025-02-15",
+          "local": "Man City",
+          "visitante": "Newcastle",
+          "marcador": "4-0"
+        },
+        {
+          "fecha": "2024-09-28",
+          "local": "Newcastle",
+          "visitante": "Man City",
           "marcador": "1-1"
         },
         {
-          "fecha": "2024-09-21",
-          "local": "Ein Frankfurt",
-          "visitante": "M'gladbach",
-          "marcador": "2-0"
-        },
-        {
-          "fecha": "2024-05-11",
-          "local": "M'gladbach",
-          "visitante": "Ein Frankfurt",
-          "marcador": "1-1"
+          "fecha": "2024-01-13",
+          "local": "Newcastle",
+          "visitante": "Man City",
+          "marcador": "2-3"
         }
       ],
       "calidad": {
         "equipos": {
           "local": {
-            "todos": 114,
-            "recinto": 56,
+            "todos": 128,
+            "recinto": 65,
             "identificado": true
           },
           "visitante": {
-            "todos": 114,
-            "recinto": 57,
+            "todos": 128,
+            "recinto": 64,
             "identificado": true
           }
         },
@@ -12054,495 +10571,6 @@
           "visitante": {
             "todos": 114,
             "recinto": 58,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
-      "id": "401874820",
-      "liga": "I1",
-      "fecha_utc": "2026-12-12T14:00:00+00:00",
-      "local": "Cagliari",
-      "visitante": "Venezia",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
-      "local_datos": {
-        "partidos": 5,
-        "v": 1,
-        "e": 0,
-        "d": 4,
-        "goles_favor": 3,
-        "goles_contra": 8,
-        "puntos": 3,
-        "dias_descanso": 5,
-        "ultimos": [
-          {
-            "fecha": "2026-12-07",
-            "local": "Fiorentina",
-            "visitante": "Cagliari",
-            "marcador": "3-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-30",
-            "local": "Cagliari",
-            "visitante": "Milan",
-            "marcador": "0-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Como",
-            "visitante": "Cagliari",
-            "marcador": "2-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "Cagliari",
-            "visitante": "Frosinone",
-            "marcador": "1-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-01",
-            "local": "Lazio",
-            "visitante": "Cagliari",
-            "marcador": "2-1",
-            "resultado": "D"
-          }
-        ],
-        "medias": {
-          "tiros": 9.4,
-          "tiros_puerta": 2.8,
-          "corners": 2.6,
-          "amarillas": 1.8,
-          "rojas": 0.4
-        }
-      },
-      "visitante_datos": {
-        "partidos": 5,
-        "v": 2,
-        "e": 1,
-        "d": 2,
-        "goles_favor": 4,
-        "goles_contra": 7,
-        "puntos": 7,
-        "dias_descanso": 5,
-        "ultimos": [
-          {
-            "fecha": "2026-12-07",
-            "local": "Venezia",
-            "visitante": "Sassuolo",
-            "marcador": "2-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-27",
-            "local": "Venezia",
-            "visitante": "Bologna",
-            "marcador": "0-0",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-22",
-            "local": "Juventus",
-            "visitante": "Venezia",
-            "marcador": "4-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-06",
-            "local": "Venezia",
-            "visitante": "Udinese",
-            "marcador": "2-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-01",
-            "local": "Como",
-            "visitante": "Venezia",
-            "marcador": "1-0",
-            "resultado": "D"
-          }
-        ],
-        "medias": {
-          "tiros": 15.8,
-          "tiros_puerta": 3.8,
-          "corners": 3.4,
-          "amarillas": 2.2,
-          "rojas": 0.0
-        }
-      },
-      "enfrentamientos": [
-        {
-          "fecha": "2025-05-18",
-          "local": "Cagliari",
-          "visitante": "Venezia",
-          "marcador": "3-0"
-        },
-        {
-          "fecha": "2024-12-22",
-          "local": "Venezia",
-          "visitante": "Cagliari",
-          "marcador": "2-1"
-        }
-      ],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 128,
-            "recinto": 63,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 52,
-            "recinto": 25,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
-      "id": "401874982",
-      "liga": "I1",
-      "fecha_utc": "2026-12-12T17:00:00+00:00",
-      "local": "Lecce",
-      "visitante": "Sassuolo",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
-      "local_datos": {
-        "partidos": 5,
-        "v": 1,
-        "e": 1,
-        "d": 3,
-        "goles_favor": 4,
-        "goles_contra": 8,
-        "puntos": 4,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Napoli",
-            "visitante": "Lecce",
-            "marcador": "0-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-30",
-            "local": "Lecce",
-            "visitante": "Atalanta",
-            "marcador": "1-2",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Lazio",
-            "visitante": "Lecce",
-            "marcador": "3-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "Torino",
-            "visitante": "Lecce",
-            "marcador": "1-1",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-01",
-            "local": "Lecce",
-            "visitante": "Genoa",
-            "marcador": "1-2",
-            "resultado": "D"
-          }
-        ],
-        "medias": {
-          "tiros": 11.8,
-          "tiros_puerta": 4.2,
-          "corners": 5.4,
-          "amarillas": 2.2,
-          "rojas": 0.0
-        }
-      },
-      "visitante_datos": {
-        "partidos": 5,
-        "v": 0,
-        "e": 1,
-        "d": 4,
-        "goles_favor": 3,
-        "goles_contra": 11,
-        "puntos": 1,
-        "dias_descanso": 5,
-        "ultimos": [
-          {
-            "fecha": "2026-12-07",
-            "local": "Venezia",
-            "visitante": "Sassuolo",
-            "marcador": "2-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-29",
-            "local": "Sassuolo",
-            "visitante": "Napoli",
-            "marcador": "0-0",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-22",
-            "local": "Sassuolo",
-            "visitante": "Genoa",
-            "marcador": "0-2",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "Roma",
-            "visitante": "Sassuolo",
-            "marcador": "3-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-02",
-            "local": "Sassuolo",
-            "visitante": "Fiorentina",
-            "marcador": "2-4",
-            "resultado": "D"
-          }
-        ],
-        "medias": {
-          "tiros": 11.8,
-          "tiros_puerta": 2.8,
-          "corners": 3.0,
-          "amarillas": 1.8,
-          "rojas": 0.2
-        }
-      },
-      "enfrentamientos": [
-        {
-          "fecha": "2026-05-17",
-          "local": "Sassuolo",
-          "visitante": "Lecce",
-          "marcador": "2-3"
-        },
-        {
-          "fecha": "2025-10-18",
-          "local": "Lecce",
-          "visitante": "Sassuolo",
-          "marcador": "0-0"
-        },
-        {
-          "fecha": "2024-04-21",
-          "local": "Sassuolo",
-          "visitante": "Lecce",
-          "marcador": "0-3"
-        },
-        {
-          "fecha": "2023-10-06",
-          "local": "Lecce",
-          "visitante": "Sassuolo",
-          "marcador": "1-1"
-        }
-      ],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 128,
-            "recinto": 63,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 90,
-            "recinto": 45,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
-      "id": "401874821",
-      "liga": "I1",
-      "fecha_utc": "2026-12-12T19:45:00+00:00",
-      "local": "Como",
-      "visitante": "Bologna",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
-      "local_datos": {
-        "partidos": 5,
-        "v": 3,
-        "e": 0,
-        "d": 2,
-        "goles_favor": 6,
-        "goles_contra": 4,
-        "puntos": 9,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Monza",
-            "visitante": "Como",
-            "marcador": "2-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-29",
-            "local": "Como",
-            "visitante": "Juventus",
-            "marcador": "3-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Como",
-            "visitante": "Cagliari",
-            "marcador": "2-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-08",
-            "local": "Inter",
-            "visitante": "Como",
-            "marcador": "2-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-01",
-            "local": "Como",
-            "visitante": "Venezia",
-            "marcador": "1-0",
-            "resultado": "V"
-          }
-        ],
-        "medias": {
-          "tiros": 13.2,
-          "tiros_puerta": 4.4,
-          "corners": 5.8,
-          "amarillas": 0.6,
-          "rojas": 0.0
-        }
-      },
-      "visitante_datos": {
-        "partidos": 5,
-        "v": 3,
-        "e": 2,
-        "d": 0,
-        "goles_favor": 6,
-        "goles_contra": 3,
-        "puntos": 11,
-        "dias_descanso": 8,
-        "ultimos": [
-          {
-            "fecha": "2026-12-04",
-            "local": "Bologna",
-            "visitante": "Roma",
-            "marcador": "1-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-27",
-            "local": "Venezia",
-            "visitante": "Bologna",
-            "marcador": "0-0",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-22",
-            "local": "Bologna",
-            "visitante": "Udinese",
-            "marcador": "1-1",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "Parma",
-            "visitante": "Bologna",
-            "marcador": "1-2",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-10-31",
-            "local": "Bologna",
-            "visitante": "Monza",
-            "marcador": "2-1",
-            "resultado": "V"
-          }
-        ],
-        "medias": {
-          "tiros": 17.4,
-          "tiros_puerta": 6.4,
-          "corners": 7.4,
-          "amarillas": 2.2,
-          "rojas": 0.0
-        }
-      },
-      "enfrentamientos": [
-        {
-          "fecha": "2026-01-10",
-          "local": "Como",
-          "visitante": "Bologna",
-          "marcador": "1-1"
-        },
-        {
-          "fecha": "2025-08-30",
-          "local": "Bologna",
-          "visitante": "Como",
-          "marcador": "1-0"
-        },
-        {
-          "fecha": "2025-02-01",
-          "local": "Bologna",
-          "visitante": "Como",
-          "marcador": "2-0"
-        },
-        {
-          "fecha": "2024-09-14",
-          "local": "Como",
-          "visitante": "Bologna",
-          "marcador": "2-2"
-        }
-      ],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 90,
-            "recinto": 44,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 128,
-            "recinto": 64,
             "identificado": true
           }
         },
@@ -15239,785 +13267,6 @@
           "visitante": {
             "todos": 128,
             "recinto": 64,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
-      "id": "401876370",
-      "liga": "F1",
-      "fecha_utc": "2026-12-12T16:15:00+00:00",
-      "local": "Paris Saint-Germain",
-      "visitante": "Paris FC",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
-      "local_datos": {
-        "partidos": 5,
-        "v": 5,
-        "e": 0,
-        "d": 0,
-        "goles_favor": 13,
-        "goles_contra": 3,
-        "puntos": 15,
-        "dias_descanso": 8,
-        "ultimos": [
-          {
-            "fecha": "2026-12-04",
-            "local": "Toulouse",
-            "visitante": "Paris SG",
-            "marcador": "0-2",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Paris SG",
-            "visitante": "Lorient",
-            "marcador": "2-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Nice",
-            "visitante": "Paris SG",
-            "marcador": "2-3",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "Paris SG",
-            "visitante": "Troyes",
-            "marcador": "1-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-10-30",
-            "local": "Le Havre",
-            "visitante": "Paris SG",
-            "marcador": "1-5",
-            "resultado": "V"
-          }
-        ],
-        "medias": {
-          "tiros": 17.6,
-          "tiros_puerta": 7.8,
-          "corners": 6.2,
-          "amarillas": 1.4,
-          "rojas": 0.2
-        }
-      },
-      "visitante_datos": {
-        "partidos": 5,
-        "v": 3,
-        "e": 1,
-        "d": 1,
-        "goles_favor": 8,
-        "goles_contra": 2,
-        "puntos": 10,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Paris FC",
-            "visitante": "Le Mans",
-            "marcador": "0-0",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-27",
-            "local": "Brest",
-            "visitante": "Paris FC",
-            "marcador": "1-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-22",
-            "local": "Paris FC",
-            "visitante": "Angers",
-            "marcador": "4-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "Auxerre",
-            "visitante": "Paris FC",
-            "marcador": "0-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-01",
-            "local": "Paris FC",
-            "visitante": "Monaco",
-            "marcador": "3-1",
-            "resultado": "V"
-          }
-        ],
-        "medias": {
-          "tiros": 16.6,
-          "tiros_puerta": 7.8,
-          "corners": 5.6,
-          "amarillas": 2.4,
-          "rojas": 0.0
-        }
-      },
-      "enfrentamientos": [
-        {
-          "fecha": "2026-05-17",
-          "local": "Paris FC",
-          "visitante": "Paris SG",
-          "marcador": "2-1"
-        },
-        {
-          "fecha": "2026-01-04",
-          "local": "Paris SG",
-          "visitante": "Paris FC",
-          "marcador": "2-1"
-        }
-      ],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 115,
-            "recinto": 56,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 47,
-            "recinto": 23,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
-      "id": "401876376",
-      "liga": "F1",
-      "fecha_utc": "2026-12-12T19:45:00+00:00",
-      "local": "Angers",
-      "visitante": "Strasbourg",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
-      "local_datos": {
-        "partidos": 5,
-        "v": 0,
-        "e": 0,
-        "d": 5,
-        "goles_favor": 3,
-        "goles_contra": 15,
-        "puntos": 0,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Monaco",
-            "visitante": "Angers",
-            "marcador": "2-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Angers",
-            "visitante": "Lens",
-            "marcador": "2-5",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-22",
-            "local": "Paris FC",
-            "visitante": "Angers",
-            "marcador": "4-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-08",
-            "local": "Angers",
-            "visitante": "Nice",
-            "marcador": "0-2",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-01",
-            "local": "Lyon",
-            "visitante": "Angers",
-            "marcador": "2-0",
-            "resultado": "D"
-          }
-        ],
-        "medias": {
-          "tiros": 9.6,
-          "tiros_puerta": 3.0,
-          "corners": 3.0,
-          "amarillas": 1.6,
-          "rojas": 0.0
-        }
-      },
-      "visitante_datos": {
-        "partidos": 5,
-        "v": 2,
-        "e": 0,
-        "d": 3,
-        "goles_favor": 9,
-        "goles_contra": 8,
-        "puntos": 6,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Strasbourg",
-            "visitante": "Lorient",
-            "marcador": "0-2",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Le Havre",
-            "visitante": "Strasbourg",
-            "marcador": "1-3",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Strasbourg",
-            "visitante": "Brest",
-            "marcador": "0-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-06",
-            "local": "Toulouse",
-            "visitante": "Strasbourg",
-            "marcador": "3-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-01",
-            "local": "Strasbourg",
-            "visitante": "Auxerre",
-            "marcador": "5-1",
-            "resultado": "V"
-          }
-        ],
-        "medias": {
-          "tiros": 17.8,
-          "tiros_puerta": 6.8,
-          "corners": 5.4,
-          "amarillas": 1.6,
-          "rojas": 0.0
-        }
-      },
-      "enfrentamientos": [
-        {
-          "fecha": "2026-05-10",
-          "local": "Angers",
-          "visitante": "Strasbourg",
-          "marcador": "1-1"
-        },
-        {
-          "fecha": "2025-10-05",
-          "local": "Strasbourg",
-          "visitante": "Angers",
-          "marcador": "5-0"
-        },
-        {
-          "fecha": "2025-05-10",
-          "local": "Angers",
-          "visitante": "Strasbourg",
-          "marcador": "2-1"
-        },
-        {
-          "fecha": "2024-09-15",
-          "local": "Strasbourg",
-          "visitante": "Angers",
-          "marcador": "1-1"
-        }
-      ],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 81,
-            "recinto": 41,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 115,
-            "recinto": 58,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
-      "id": "401876374",
-      "liga": "F1",
-      "fecha_utc": "2026-12-12T19:45:00+00:00",
-      "local": "Brest",
-      "visitante": "Troyes",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
-      "local_datos": {
-        "partidos": 5,
-        "v": 4,
-        "e": 0,
-        "d": 1,
-        "goles_favor": 9,
-        "goles_contra": 4,
-        "puntos": 12,
-        "dias_descanso": 6,
-        "ultimos": [
-          {
-            "fecha": "2026-12-06",
-            "local": "Rennes",
-            "visitante": "Brest",
-            "marcador": "4-3",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-27",
-            "local": "Brest",
-            "visitante": "Paris FC",
-            "marcador": "1-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Strasbourg",
-            "visitante": "Brest",
-            "marcador": "0-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-08",
-            "local": "Brest",
-            "visitante": "Lyon",
-            "marcador": "2-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-02",
-            "local": "Lorient",
-            "visitante": "Brest",
-            "marcador": "0-2",
-            "resultado": "V"
-          }
-        ],
-        "medias": {
-          "tiros": 13.8,
-          "tiros_puerta": 3.6,
-          "corners": 2.0,
-          "amarillas": 1.2,
-          "rojas": 0.0
-        }
-      },
-      "visitante_datos": {
-        "partidos": 5,
-        "v": 2,
-        "e": 0,
-        "d": 3,
-        "goles_favor": 7,
-        "goles_contra": 8,
-        "puntos": 6,
-        "dias_descanso": 6,
-        "ultimos": [
-          {
-            "fecha": "2026-12-06",
-            "local": "Troyes",
-            "visitante": "Lyon",
-            "marcador": "1-2",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Nice",
-            "visitante": "Troyes",
-            "marcador": "4-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-20",
-            "local": "Troyes",
-            "visitante": "Le Havre",
-            "marcador": "3-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "Paris SG",
-            "visitante": "Troyes",
-            "marcador": "1-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-10-31",
-            "local": "Troyes",
-            "visitante": "Le Mans",
-            "marcador": "2-0",
-            "resultado": "V"
-          }
-        ],
-        "medias": {
-          "tiros": 13.8,
-          "tiros_puerta": 5.0,
-          "corners": 5.2,
-          "amarillas": 1.4,
-          "rojas": 0.0
-        }
-      },
-      "enfrentamientos": [],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 115,
-            "recinto": 57,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 13,
-            "recinto": 6,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
-      "id": "401876373",
-      "liga": "F1",
-      "fecha_utc": "2026-12-12T19:45:00+00:00",
-      "local": "Le Havre AC",
-      "visitante": "Le Mans",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
-      "local_datos": {
-        "partidos": 5,
-        "v": 1,
-        "e": 0,
-        "d": 4,
-        "goles_favor": 4,
-        "goles_contra": 13,
-        "puntos": 3,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Lens",
-            "visitante": "Le Havre",
-            "marcador": "0-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Le Havre",
-            "visitante": "Strasbourg",
-            "marcador": "1-3",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-20",
-            "local": "Troyes",
-            "visitante": "Le Havre",
-            "marcador": "3-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-08",
-            "local": "Le Havre",
-            "visitante": "Lorient",
-            "marcador": "0-2",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-10-30",
-            "local": "Le Havre",
-            "visitante": "Paris SG",
-            "marcador": "1-5",
-            "resultado": "D"
-          }
-        ],
-        "medias": {
-          "tiros": 12.2,
-          "tiros_puerta": 3.4,
-          "corners": 3.8,
-          "amarillas": 1.0,
-          "rojas": 0.4
-        }
-      },
-      "visitante_datos": {
-        "partidos": 5,
-        "v": 2,
-        "e": 2,
-        "d": 1,
-        "goles_favor": 6,
-        "goles_contra": 6,
-        "puntos": 8,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Paris FC",
-            "visitante": "Le Mans",
-            "marcador": "0-0",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Le Mans",
-            "visitante": "Lille",
-            "marcador": "2-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-22",
-            "local": "Marseille",
-            "visitante": "Le Mans",
-            "marcador": "2-3",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-08",
-            "local": "Le Mans",
-            "visitante": "Monaco",
-            "marcador": "1-1",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-10-31",
-            "local": "Troyes",
-            "visitante": "Le Mans",
-            "marcador": "2-0",
-            "resultado": "D"
-          }
-        ],
-        "medias": {
-          "tiros": 11.6,
-          "tiros_puerta": 4.0,
-          "corners": 4.4,
-          "amarillas": 2.6,
-          "rojas": 0.0
-        }
-      },
-      "enfrentamientos": [],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 115,
-            "recinto": 58,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 13,
-            "recinto": 7,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
-      "id": "401876371",
-      "liga": "F1",
-      "fecha_utc": "2026-12-12T19:45:00+00:00",
-      "local": "Nice",
-      "visitante": "Lens",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-12",
-      "local_datos": {
-        "partidos": 5,
-        "v": 3,
-        "e": 0,
-        "d": 2,
-        "goles_favor": 13,
-        "goles_contra": 7,
-        "puntos": 9,
-        "dias_descanso": 6,
-        "ultimos": [
-          {
-            "fecha": "2026-12-06",
-            "local": "Marseille",
-            "visitante": "Nice",
-            "marcador": "1-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Nice",
-            "visitante": "Troyes",
-            "marcador": "4-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Nice",
-            "visitante": "Paris SG",
-            "marcador": "2-3",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-08",
-            "local": "Angers",
-            "visitante": "Nice",
-            "marcador": "0-2",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-10-30",
-            "local": "Nice",
-            "visitante": "Rennes",
-            "marcador": "5-2",
-            "resultado": "V"
-          }
-        ],
-        "medias": {
-          "tiros": 13.2,
-          "tiros_puerta": 6.0,
-          "corners": 4.6,
-          "amarillas": 2.2,
-          "rojas": 0.0
-        }
-      },
-      "visitante_datos": {
-        "partidos": 5,
-        "v": 1,
-        "e": 1,
-        "d": 3,
-        "goles_favor": 7,
-        "goles_contra": 7,
-        "puntos": 4,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-05",
-            "local": "Lens",
-            "visitante": "Le Havre",
-            "marcador": "0-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Angers",
-            "visitante": "Lens",
-            "marcador": "2-5",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Lens",
-            "visitante": "Toulouse",
-            "marcador": "1-1",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-08",
-            "local": "Lens",
-            "visitante": "Marseille",
-            "marcador": "1-2",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-10-30",
-            "local": "Lille",
-            "visitante": "Lens",
-            "marcador": "1-0",
-            "resultado": "D"
-          }
-        ],
-        "medias": {
-          "tiros": 17.4,
-          "tiros_puerta": 6.0,
-          "corners": 5.2,
-          "amarillas": 1.6,
-          "rojas": 0.0
-        }
-      },
-      "enfrentamientos": [
-        {
-          "fecha": "2026-05-02",
-          "local": "Nice",
-          "visitante": "Lens",
-          "marcador": "1-1"
-        },
-        {
-          "fecha": "2025-12-14",
-          "local": "Lens",
-          "visitante": "Nice",
-          "marcador": "2-0"
-        },
-        {
-          "fecha": "2025-02-08",
-          "local": "Nice",
-          "visitante": "Lens",
-          "marcador": "2-0"
-        },
-        {
-          "fecha": "2024-09-28",
-          "local": "Lens",
-          "visitante": "Nice",
-          "marcador": "0-0"
-        },
-        {
-          "fecha": "2024-03-16",
-          "local": "Lens",
-          "visitante": "Nice",
-          "marcador": "1-3"
-        }
-      ],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 115,
-            "recinto": 58,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 115,
-            "recinto": 57,
             "identificado": true
           }
         },
