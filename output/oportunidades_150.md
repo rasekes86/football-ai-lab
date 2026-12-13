@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 200 · **Finalizadas:** 187 · **Pendientes:** 13
+**Registradas:** 201 · **Finalizadas:** 187 · **Pendientes:** 14
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -206,6 +206,7 @@
 | Córdoba – Castellón | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 75.8% | 1.61 | Pendiente | — |
 | Angers – Strasbourg | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 1.73 | Fallada | -1.000 |
 | Frosinone – Lazio | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 74.5% | 1.93 | Pendiente | — |
+| Lecce – Internazionale | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 64.8% | 1.85 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
