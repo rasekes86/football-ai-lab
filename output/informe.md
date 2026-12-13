@@ -1,15 +1,14 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-13T19:27:17.183890+00:00
+**UTC:** 2026-12-13T22:51:19.700987+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 63
+**Próximos partidos con pronóstico:** 59
 **Descartados por insuficiencia de datos:** 3
-**Históricos evaluados:** 231
-**Brier 1X2 medio:** 0.2091
+**Históricos evaluados:** 240
+**Brier 1X2 medio:** 0.2075
 
 | Liga | Fecha UTC | Partido | Local | Empate | Visitante |
 |---|---|---|---:|---:|---:|
-| LaLiga | 2026-12-13T20:00 | Real Madrid - Osasuna | 73.0% | 17.8% | 9.2% |
 | LaLiga | 2026-12-14T20:00 | Espanyol - Celta Vigo | 33.7% | 29.0% | 37.4% |
 | LaLiga | 2026-12-19T15:15 | Valencia - Espanyol | 35.5% | 25.9% | 38.6% |
 | LaLiga | 2026-12-19T17:30 | Osasuna - Villarreal | 36.3% | 25.5% | 38.2% |
@@ -19,7 +18,6 @@
 | LaLiga | 2026-12-20T17:30 | Alavés - Elche | 48.8% | 24.4% | 26.8% |
 | LaLiga | 2026-12-20T17:30 | Getafe - Levante | 41.1% | 29.0% | 30.0% |
 | LaLiga | 2026-12-21T20:00 | Athletic Club - Real Betis | 36.4% | 25.9% | 37.8% |
-| Segunda División | 2026-12-13T20:00 | Real Valladolid - Tenerife | 51.3% | 24.3% | 24.5% |
 | Segunda División | 2026-12-14T19:30 | Eldense - FC Andorra | 38.8% | 23.6% | 37.7% |
 | Segunda División | 2026-12-19T13:00 | CD Sabadell - Las Palmas | 44.5% | 25.6% | 30.0% |
 | Segunda División | 2026-12-19T15:15 | Ceuta - Eibar | 29.7% | 27.3% | 42.9% |
@@ -58,7 +56,6 @@
 | Bundesliga | 2026-12-20T14:30 | SC Freiburg - VfB Stuttgart | 44.0% | 21.8% | 34.2% |
 | Bundesliga | 2026-12-20T16:30 | 1. FC Union Berlin - TSG Hoffenheim | 32.3% | 23.0% | 44.7% |
 | Bundesliga | 2026-12-20T18:30 | Schalke 04 - Borussia Mönchengladbach | 43.5% | 28.4% | 28.1% |
-| Serie A | 2026-12-13T19:45 | Napoli - AC Milan | 35.1% | 26.5% | 38.4% |
 | Serie A | 2026-12-14T17:30 | Atalanta - Genoa | 51.4% | 24.8% | 23.8% |
 | Serie A | 2026-12-14T19:45 | Juventus - Monza | 75.0% | 16.3% | 8.7% |
 | Serie A | 2026-12-18T17:30 | Frosinone - Lazio | 29.4% | 24.9% | 45.7% |
@@ -71,7 +68,6 @@
 | Serie A | 2026-12-20T14:00 | Venezia - Monza | 48.5% | 24.8% | 26.7% |
 | Serie A | 2026-12-20T17:00 | Genoa - Udinese | 41.1% | 23.6% | 35.4% |
 | Serie A | 2026-12-20T19:45 | Atalanta - Napoli | 38.2% | 25.9% | 35.9% |
-| Ligue 1 | 2026-12-13T19:45 | Lyon - Marseille | 45.1% | 24.9% | 29.9% |
 
 ## Avisos
 
@@ -96,17 +92,17 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 ## Cuotas externas
 
-Mercados comparados: **3** / 63. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **3** / 59. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
 
 Pronósticos archivados: **299**
-Resultados reales verificados: **231**
+Resultados reales verificados: **240**
 Sin resultado en la fuente: **0**
 Excluidos por calidad/temporalidad: **0**
 Este apartado no incluye los backtests retrospectivos.
-Brier prospectivo: **0.20913**; log loss: **1.04261**. Acierto del favorito: **47.6%**.
+Brier prospectivo: **0.20746**; log loss: **1.03558**. Acierto del favorito: **48.3%**.
 
 ## Encuentros descartados
 
@@ -126,13 +122,13 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **200**; finalizadas: **187**; pendientes: **13**.
+Selecciones archivadas: **201**; finalizadas: **194**; pendientes: **7**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
-Seguimiento real del Top 3: **890** selecciones archivadas antes del partido; **686** resueltas.
+Seguimiento real del Top 3: **890** selecciones archivadas antes del partido; **713** resueltas.
 Informe completo de cada encuentro: output/informes_partidos.md.
 Líneas de córners/tiros/tarjetas aprobadas en backtest: **28**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
-Seguimiento futuro por mercados (FASE 4): 10570 líneas congeladas, 8160 evaluadas, independiente del Top 3.
+Seguimiento futuro por mercados (FASE 4): 10570 líneas congeladas, 8486 evaluadas, independiente del Top 3.
 Cuotas justas = valores matemáticos, NO precios ofrecidos.
 Tiros y goleadores individuales no disponibles.
 Ranking de valor vacío sin cuotas reales verificadas por mercado.

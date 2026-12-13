@@ -1,53 +1,5 @@
 # Football AI Lab — dossiers completos de la jornada
 
-## Real Madrid – Osasuna
-
-**LaLiga · 2026-12-13T20:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 73.0% | 17.8% | 9.2% | 62.8% |
-
-### Forma, descanso y estadísticas
-
-**Real Madrid:** posición 2 · 37 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: E · V · D · V · V
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 18,4, a puerta 7,4, córners 8,4, amarillas 2,2
-
-**Osasuna:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 2E · 1D; secuencia: V · E · V · E · D
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 12,6, a puerta 3,6, córners 3,6, amarillas 2,8
-
-### Enfrentamientos previos
-- 2026-02-21: Osasuna 2-1 Real Madrid
-- 2025-08-19: Real Madrid 1-0 Osasuna
-- 2025-02-15: Osasuna 1-1 Real Madrid
-- 2024-11-09: Real Madrid 4-0 Osasuna
-- 2024-03-16: Osasuna 2-4 Real Madrid
-
-### Tres selecciones del modelo (experimentales)
-1. **Más de 6,5 tiros a puerta totales** (Tiros a puerta totales): 84.5% · cuota justa 1.18; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-2. **Osasuna: menos de 1,5 goles** (Goles equipo): 83.4% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 1,5 goles** (Total goles): 83.4% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 83.7% / 9.5% / 6.8%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-13T19:27:37+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Espanyol – Celta Vigo
 
 **LaLiga · 2026-12-14T20:00:00+00:00 · modelo poisson70-elo30-0.2**
@@ -159,7 +111,7 @@
 - Días desde el último partido liguero registrado: 13
 - Medias recientes: Tiros 12,6, a puerta 3,6, córners 3,6, amarillas 2,8
 
-**Villarreal:** posición 7 · 24 puntos.
+**Villarreal:** posición 8 · 24 puntos.
 - Últimos partidos: 3V · 0E · 2D; secuencia: V · V · D · V · D
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 12,8, a puerta 4,4, córners 5,2, amarillas 3,6
@@ -207,7 +159,7 @@
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 21,2, a puerta 7,6, córners 5,4, amarillas 1,8
 
-**Real Sociedad:** posición 8 · 22 puntos.
+**Real Sociedad:** posición 6 · 25 puntos.
 - Últimos partidos: 1V · 0E · 4D; secuencia: D · D · D · D · V
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 17,6, a puerta 4,8, córners 6,6, amarillas 1,8
@@ -432,7 +384,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Athletic Club:** posición 6 · 24 puntos.
+**Athletic Club:** posición 7 · 24 puntos.
 - Últimos partidos: 2V · 2E · 1D; secuencia: E · V · D · E · V
 - Días desde el último partido liguero registrado: 15
 - Medias recientes: Tiros 15,8, a puerta 5,2, córners 6,2, amarillas 3,0
@@ -456,51 +408,6 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 36.8% / 28.7% / 34.5%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Real Valladolid – Tenerife
-
-**Segunda División · 2026-12-13T20:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 51.3% | 24.3% | 24.5% | 46.5% |
-
-### Forma, descanso y estadísticas
-
-**Real Valladolid:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: D · V · E · D · V
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 12,4, a puerta 5,0, córners 6,8, amarillas 3,0
-
-**Tenerife:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 2E · 1D; secuencia: V · E · D · E · V
-- Días desde el último partido liguero registrado: 4
-- Medias recientes: Tiros 11,6, a puerta 4,2, córners 6,8, amarillas 3,2
-
-### Enfrentamientos previos
-- 2024-06-02: Tenerife 2-1 Valladolid
-- 2023-11-04: Valladolid 2-0 Tenerife
-
-### Tres selecciones del modelo (experimentales)
-1. **Real Valladolid: más de 0,5 goles** (Goles equipo): 79.9% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Tenerife: menos de 1,5 goles** (Goles equipo): 76.2% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **12: gana uno de los dos** (Doble oportunidad): 75.7% · cuota justa 1.32; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 54.3% / 25.6% / 20.1%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -546,7 +453,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 39.3% / 32.7% / 27.9%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-13T22:46:49+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -1897,7 +1804,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Bayern Munich:** posición 3 · 26 puntos.
+**Bayern Munich:** posición 4 · 26 puntos.
 - Últimos partidos: 2V · 3E · 0D; secuencia: V · E · E · V · E
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 20,0, a puerta 4,6, córners 5,8, amarillas 1,2
@@ -1945,7 +1852,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Bayer Leverkusen:** posición 4 · 25 puntos.
+**Bayer Leverkusen:** posición 2 · 28 puntos.
 - Últimos partidos: 4V · 0E · 1D; secuencia: V · V · V · V · D
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 22,0, a puerta 8,6, córners 9,0, amarillas 2,6
@@ -2132,7 +2039,7 @@
 
 ### Forma, descanso y estadísticas
 
-**SC Freiburg:** posición 2 · 27 puntos.
+**SC Freiburg:** posición 3 · 27 puntos.
 - Últimos partidos: 3V · 2E · 0D; secuencia: E · E · V · V · V
 - Días desde el último partido liguero registrado: 15
 - Medias recientes: Tiros 13,2, a puerta 4,4, córners 3,4, amarillas 2,2
@@ -2260,54 +2167,6 @@
 
 ---
 
-## Napoli – AC Milan
-
-**Serie A · 2026-12-13T19:45:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 35.1% | 26.5% | 38.4% | 39.9% |
-
-### Forma, descanso y estadísticas
-
-**Napoli:** posición 9 · 19 puntos.
-- Últimos partidos: 1V · 2E · 2D; secuencia: D · E · V · E · D
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 18,0, a puerta 5,8, córners 8,0, amarillas 1,8
-
-**AC Milan:** posición 3 · 33 puntos.
-- Últimos partidos: 5V · 0E · 0D; secuencia: V · V · V · V · V
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 11,6, a puerta 4,4, córners 4,6, amarillas 1,6
-
-### Enfrentamientos previos
-- 2026-04-06: Napoli 1-0 Milan
-- 2025-09-28: Milan 2-1 Napoli
-- 2025-03-30: Napoli 2-1 Milan
-- 2024-10-29: Milan 0-2 Napoli
-- 2024-02-11: Milan 1-0 Napoli
-
-### Tres selecciones del modelo (experimentales)
-1. **Napoli +1,5** (Hándicap 2 vías (medio gol)): 83.3% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 80.3% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 11,5 córners totales** (Córners totales): 80.0% · cuota justa 1.25; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 41.6% / 23.8% / 34.6%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-13T19:26:16+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Atalanta – Genoa
 
 **Serie A · 2026-12-14T17:30:00+00:00 · modelo poisson70-elo30-0.2**
@@ -2344,7 +2203,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 54.2% / 21.0% / 24.8%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-13T22:11:33+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -2391,7 +2250,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 56.6% / 26.0% / 17.4%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-13T22:30:41+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -2553,7 +2412,7 @@
 
 ### Forma, descanso y estadísticas
 
-**AC Milan:** posición 3 · 33 puntos.
+**AC Milan:** posición 3 · 34 puntos.
 - Últimos partidos: 5V · 0E · 0D; secuencia: V · V · V · V · V
 - Días desde el último partido liguero registrado: 13
 - Medias recientes: Tiros 11,6, a puerta 4,4, córners 4,6, amarillas 1,6
@@ -2842,7 +2701,7 @@
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 14,0, a puerta 7,0, córners 4,0, amarillas 1,8
 
-**Napoli:** posición 9 · 19 puntos.
+**Napoli:** posición 9 · 20 puntos.
 - Últimos partidos: 1V · 2E · 2D; secuencia: D · E · V · E · D
 - Días desde el último partido liguero registrado: 15
 - Medias recientes: Tiros 18,0, a puerta 5,8, córners 8,0, amarillas 1,8
@@ -2862,54 +2721,6 @@
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 42.8% / 19.3% / 37.9%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Lyon – Marseille
-
-**Ligue 1 · 2026-12-13T19:45:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 45.1% | 24.9% | 29.9% | 52.9% |
-
-### Forma, descanso y estadísticas
-
-**Lyon:** posición 4 · 23 puntos.
-- Últimos partidos: 3V · 0E · 2D; secuencia: V · D · V · D · V
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 12,6, a puerta 3,8, córners 4,2, amarillas 1,4
-
-**Marseille:** posición 2 · 24 puntos.
-- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · D · V · V
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 14,4, a puerta 4,6, córners 4,6, amarillas 1,8
-
-### Enfrentamientos previos
-- 2026-03-01: Marseille 3-2 Lyon
-- 2025-08-31: Lyon 1-0 Marseille
-- 2025-02-02: Marseille 3-2 Lyon
-- 2024-09-22: Lyon 2-3 Marseille
-- 2024-02-04: Lyon 1-0 Marseille
-
-### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 84.9% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Lyon: más de 0,5 goles** (Goles equipo): 79.2% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Marseille +1,5** (Hándicap 2 vías (medio gol)): 76.8% · cuota justa 1.30; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 49.7% / 23.9% / 26.5%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-13T19:26:09+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades

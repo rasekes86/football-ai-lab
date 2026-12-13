@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-13T19:27:17.183890+00:00",
+  "timestamp_utc": "2026-12-13T22:51:19.700987+00:00",
   "fuente": "sports-skills / Machina Sports",
   "estado": "PARCIAL",
   "clasificaciones": {
@@ -80,8 +80,8 @@
         {
           "nombre": "Real Madrid",
           "posicion": 2,
-          "puntos": 37,
-          "jugados": 16
+          "puntos": 40,
+          "jugados": 17
         },
         {
           "nombre": "Atlético Madrid",
@@ -102,21 +102,21 @@
           "jugados": 16
         },
         {
-          "nombre": "Athletic Club",
+          "nombre": "Real Sociedad",
           "posicion": 6,
-          "puntos": 24,
-          "jugados": 16
+          "puntos": 25,
+          "jugados": 17
         },
         {
-          "nombre": "Villarreal",
+          "nombre": "Athletic Club",
           "posicion": 7,
           "puntos": 24,
           "jugados": 16
         },
         {
-          "nombre": "Real Sociedad",
+          "nombre": "Villarreal",
           "posicion": 8,
-          "puntos": 22,
+          "puntos": 24,
           "jugados": 16
         },
         {
@@ -143,22 +143,22 @@
           "jugados": 13
         },
         {
-          "nombre": "SC Freiburg",
+          "nombre": "Bayer Leverkusen",
           "posicion": 2,
+          "puntos": 28,
+          "jugados": 13
+        },
+        {
+          "nombre": "SC Freiburg",
+          "posicion": 3,
           "puntos": 27,
           "jugados": 13
         },
         {
           "nombre": "Bayern Munich",
-          "posicion": 3,
+          "posicion": 4,
           "puntos": 26,
           "jugados": 13
-        },
-        {
-          "nombre": "Bayer Leverkusen",
-          "posicion": 4,
-          "puntos": 25,
-          "jugados": 12
         },
         {
           "nombre": "RB Leipzig",
@@ -176,7 +176,7 @@
           "nombre": "Werder Bremen",
           "posicion": 7,
           "puntos": 19,
-          "jugados": 12
+          "jugados": 13
         },
         {
           "nombre": "SV Elversberg",
@@ -216,8 +216,8 @@
         {
           "nombre": "AC Milan",
           "posicion": 3,
-          "puntos": 33,
-          "jugados": 14
+          "puntos": 34,
+          "jugados": 15
         },
         {
           "nombre": "AS Roma",
@@ -252,8 +252,8 @@
         {
           "nombre": "Napoli",
           "posicion": 9,
-          "puntos": 19,
-          "jugados": 14
+          "puntos": 20,
+          "jugados": 15
         },
         {
           "nombre": "Atalanta",
@@ -275,8 +275,8 @@
         {
           "nombre": "Marseille",
           "posicion": 2,
-          "puntos": 24,
-          "jugados": 13
+          "puntos": 27,
+          "jugados": 14
         },
         {
           "nombre": "Paris FC",
@@ -288,7 +288,7 @@
           "nombre": "Lyon",
           "posicion": 4,
           "puntos": 23,
-          "jugados": 13
+          "jugados": 14
         },
         {
           "nombre": "AS Monaco",
@@ -393,9 +393,9 @@
     },
     {
       "equipo": "Crystal Palace",
-      "bajas_reportadas": 10,
+      "bajas_reportadas": 11,
       "estados": {
-        "doubtful": 1,
+        "doubtful": 2,
         "unavailable": 7,
         "injured": 2
       }
