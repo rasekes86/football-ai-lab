@@ -1,52 +1,5 @@
 # Football AI Lab — dossiers completos de la jornada
 
-## Espanyol – Celta Vigo
-
-**LaLiga · 2026-12-14T20:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 33.7% | 29.0% | 37.4% | 31.2% |
-
-### Forma, descanso y estadísticas
-
-**Espanyol:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 3E · 0D; secuencia: E · E · V · E · V
-- Días desde el último partido liguero registrado: 10
-- Medias recientes: Tiros 9,8, a puerta 3,6, córners 5,0, amarillas 2,6
-
-**Celta Vigo:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · D · E · D
-- Días desde el último partido liguero registrado: 9
-- Medias recientes: Tiros 12,2, a puerta 4,0, córners 3,6, amarillas 2,0
-
-### Enfrentamientos previos
-- 2026-02-14: Espanol 2-2 Celta
-- 2025-11-30: Celta 0-1 Espanol
-- 2025-04-12: Celta 0-2 Espanol
-- 2024-11-30: Espanol 3-1 Celta
-
-### Tres selecciones del modelo (experimentales)
-1. **Menos de 3,5 goles** (Total goles): 86.5% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 85.2% · cuota justa 1.17; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-3. **Espanyol +1,5** (Hándicap 2 vías (medio gol)): 84.6% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 44.2% / 25.6% / 30.3%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Valencia – Espanyol
 
 **LaLiga · 2026-12-19T15:15:00+00:00 · modelo poisson70-elo30-0.2**
@@ -409,51 +362,6 @@
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 36.8% / 28.7% / 34.5%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Eldense – FC Andorra
-
-**Segunda División · 2026-12-14T19:30:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 38.8% | 23.6% | 37.7% | 59.2% |
-
-### Forma, descanso y estadísticas
-
-**Eldense:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: E · V · D · V · D
-- Días desde el último partido liguero registrado: 9
-- Medias recientes: Tiros 13,4, a puerta 4,6, córners 3,4, amarillas 4,0
-
-**FC Andorra:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 0E · 3D; secuencia: V · V · D · D · D
-- Días desde el último partido liguero registrado: 5
-- Medias recientes: Tiros 17,4, a puerta 6,2, córners 6,0, amarillas 2,4
-
-### Enfrentamientos previos
-- 2024-04-06: Eldense 0-2 Andorra
-- 2023-11-12: Andorra 1-3 Eldense
-
-### Tres selecciones del modelo (experimentales)
-1. **FC Andorra +1,5** (Hándicap 2 vías (medio gol)): 82.8% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Más de 1,5 goles** (Total goles): 81.1% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Eldense: menos de 2,5 goles** (Goles equipo): 81.0% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 39.3% / 32.7% / 27.9%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-13T22:46:49+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -950,50 +858,6 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 32.7% / 29.4% / 37.8%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Hull City – Tottenham Hotspur
-
-**Premier League · 2026-12-14T20:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 42.2% | 28.8% | 29.0% | 41.4% |
-
-### Forma, descanso y estadísticas
-
-**Hull City:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 3V · 1E · 1D; secuencia: V · E · V · V · D
-- Días desde el último partido liguero registrado: 9
-- Medias recientes: Tiros 10,4, a puerta 4,4, córners 4,4, amarillas 2,8
-
-**Tottenham Hotspur:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 2E · 1D; secuencia: E · E · V · V · D
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 12,0, a puerta 4,4, córners 5,0, amarillas 2,2
-
-### Enfrentamientos previos
-- No disponibles en el histórico consultado
-
-### Tres selecciones del modelo (experimentales)
-1. **Hull City: menos de 2,5 goles** (Goles equipo): 86.4% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Tottenham Hotspur +1,5** (Hándicap 2 vías (medio gol)): 81.6% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Menos de 3,5 goles** (Total goles): 79.2% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 38.1% / 26.3% / 35.7%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1792,6 +1656,146 @@
 
 ---
 
+## Coventry City – Chelsea
+
+**Premier League · 2026-12-27T14:00:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 35.6% | 25.3% | 39.1% | 64.6% |
+
+### Forma, descanso y estadísticas
+
+**Coventry City:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 2V · 0E · 3D; secuencia: D · V · D · V · D
+- Días desde el último partido liguero registrado: 22
+- Medias recientes: Tiros 13,0, a puerta 5,6, córners 3,6, amarillas 1,0
+
+**Chelsea:** posición 7 · 23 puntos.
+- Últimos partidos: 2V · 0E · 3D; secuencia: V · V · D · D · D
+- Días desde el último partido liguero registrado: 22
+- Medias recientes: Tiros 16,0, a puerta 6,0, córners 5,2, amarillas 2,6
+
+### Enfrentamientos previos
+- No disponibles en el histórico consultado
+
+### Tres selecciones del modelo (experimentales)
+1. **Más de 1,5 goles** (Total goles): 84.5% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Chelsea +1,5** (Hándicap 2 vías (medio gol)): 82.0% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Chelsea: más de 0,5 goles** (Goles equipo): 82.0% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Manchester United – Nottingham Forest
+
+**Premier League · 2026-12-27T16:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 46.0% | 24.3% | 29.7% | 69.7% |
+
+### Forma, descanso y estadísticas
+
+**Manchester United:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 1E · 3D; secuencia: V · D · D · D · E
+- Días desde el último partido liguero registrado: 22
+- Medias recientes: Tiros 19,8, a puerta 6,6, córners 5,0, amarillas 1,6
+
+**Nottingham Forest:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 2V · 2E · 1D; secuencia: E · E · V · D · V
+- Días desde el último partido liguero registrado: 22
+- Medias recientes: Tiros 13,0, a puerta 3,8, córners 3,0, amarillas 1,4
+
+### Enfrentamientos previos
+- 2026-05-17: Man United 3-2 Nott'm Forest
+- 2025-11-01: Nott'm Forest 2-2 Man United
+- 2025-04-01: Nott'm Forest 1-0 Man United
+- 2024-12-07: Man United 2-3 Nott'm Forest
+- 2023-12-30: Nott'm Forest 2-1 Man United
+
+### Tres selecciones del modelo (experimentales)
+1. **Manchester United: más de 0,5 goles** (Goles equipo): 86.3% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Manchester United +1,5** (Hándicap 2 vías (medio gol)): 84.8% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Nottingham Forest: más de 0,5 goles** (Goles equipo): 80.0% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Crystal Palace – Arsenal
+
+**Premier League · 2026-12-27T19:00:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 16.6% | 25.5% | 57.9% | 47.9% |
+
+### Forma, descanso y estadísticas
+
+**Crystal Palace:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 0V · 1E · 4D; secuencia: E · D · D · D · D
+- Días desde el último partido liguero registrado: 22
+- Medias recientes: Tiros 11,2, a puerta 4,4, córners 3,2, amarillas 2,8
+
+**Arsenal:** posición 1 · 34 puntos.
+- Últimos partidos: 1V · 4E · 0D; secuencia: E · E · E · E · V
+- Días desde el último partido liguero registrado: 21
+- Medias recientes: Tiros 14,8, a puerta 5,8, córners 4,4, amarillas 2,4
+
+### Enfrentamientos previos
+- 2026-05-24: Crystal Palace 1-2 Arsenal
+- 2025-10-26: Arsenal 1-0 Crystal Palace
+- 2025-04-23: Arsenal 2-2 Crystal Palace
+- 2024-12-21: Crystal Palace 1-5 Arsenal
+- 2024-01-20: Arsenal 5-0 Crystal Palace
+
+### Tres selecciones del modelo (experimentales)
+1. **Crystal Palace +2,5** (Hándicap 2 vías (medio gol)): 84.5% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Arsenal: más de 0,5 goles** (Goles equipo): 82.8% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Crystal Palace: menos de 1,5 goles** (Goles equipo): 79.8% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
 ## Bayern Munich – Werder Bremen
 
 **Bundesliga · 2026-12-18T19:30:00+00:00 · modelo poisson70-elo30-0.2**
@@ -2167,101 +2171,6 @@
 
 ---
 
-## Atalanta – Genoa
-
-**Serie A · 2026-12-14T17:30:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 51.4% | 24.8% | 23.8% | 44.9% |
-
-### Forma, descanso y estadísticas
-
-**Atalanta:** posición 10 · 19 puntos.
-- Últimos partidos: 2V · 2E · 1D; secuencia: E · V · E · V · D
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 14,0, a puerta 7,0, córners 4,0, amarillas 1,8
-
-**Genoa:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: E · D · V · D · V
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 12,8, a puerta 3,8, córners 4,2, amarillas 1,0
-
-### Enfrentamientos previos
-- 2026-05-02: Atalanta 0-0 Genoa
-- 2025-12-21: Genoa 0-1 Atalanta
-- 2025-05-17: Genoa 2-3 Atalanta
-- 2024-10-05: Atalanta 5-1 Genoa
-- 2024-02-11: Genoa 1-4 Atalanta
-
-### Tres selecciones del modelo (experimentales)
-1. **Atalanta: menos de 2,5 goles** (Goles equipo): 80.8% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 76.3% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **1X: Atalanta o empate** (Doble oportunidad): 76.2% · cuota justa 1.31; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 54.2% / 21.0% / 24.8%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-13T22:11:33+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Juventus – Monza
-
-**Serie A · 2026-12-14T19:45:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 75.0% | 16.3% | 8.7% | 65.5% |
-
-### Forma, descanso y estadísticas
-
-**Juventus:** posición 7 · 24 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: V · D · V · E · V
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 14,0, a puerta 5,0, córners 8,6, amarillas 1,2
-
-**Monza:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 0E · 3D; secuencia: V · D · V · D · D
-- Días desde el último partido liguero registrado: 9
-- Medias recientes: Tiros 13,4, a puerta 4,6, córners 3,4, amarillas 1,8
-
-### Enfrentamientos previos
-- 2025-04-27: Juventus 2-0 Monza
-- 2024-12-22: Monza 1-2 Juventus
-- 2024-05-25: Juventus 2-0 Monza
-- 2023-12-01: Monza 1-2 Juventus
-
-### Tres selecciones del modelo (experimentales)
-1. **Más de 1,5 goles** (Total goles): 85.0% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **12: gana uno de los dos** (Doble oportunidad): 83.7% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-3. **Monza: menos de 1,5 goles** (Goles equipo): 83.5% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 56.6% / 26.0% / 17.4%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-13T22:30:41+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Frosinone – Lazio
 
 **Serie A · 2026-12-18T17:30:00+00:00 · modelo poisson70-elo30-0.2**
@@ -2343,7 +2252,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 14.6% / 20.4% / 64.9%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-14T19:49:15+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -2696,12 +2605,12 @@
 
 ### Forma, descanso y estadísticas
 
-**Atalanta:** posición 10 · 19 puntos.
+**Atalanta:** posición 9 · 22 puntos.
 - Últimos partidos: 2V · 2E · 1D; secuencia: E · V · E · V · D
 - Días desde el último partido liguero registrado: 14
 - Medias recientes: Tiros 14,0, a puerta 7,0, córners 4,0, amarillas 1,8
 
-**Napoli:** posición 9 · 20 puntos.
+**Napoli:** posición 10 · 20 puntos.
 - Últimos partidos: 1V · 2E · 2D; secuencia: D · E · V · E · D
 - Días desde el último partido liguero registrado: 15
 - Medias recientes: Tiros 18,0, a puerta 5,8, córners 8,0, amarillas 1,8

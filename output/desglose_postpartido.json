@@ -1,16 +1,16 @@
 {
   "version": "postmatch-breakdown-1.0",
-  "calculado_utc": "2026-12-13T22:51:19.700987+00:00",
+  "calculado_utc": "2026-12-14T21:29:26.325067+00:00",
   "auditoria_estadisticas": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-13T22:51:19.700987+00:00",
+    "calculado_utc": "2026-12-14T21:29:26.325067+00:00",
     "objetivos_conteo": 76,
     "completos": 76,
     "incompletos": 0,
-    "scoreboards_consultados": 6,
-    "summaries_consultados": 9,
-    "campos_recuperados": 108,
-    "campos_recuperados_cache": 890,
+    "scoreboards_consultados": 1,
+    "summaries_consultados": 1,
+    "campos_recuperados": 12,
+    "campos_recuperados_cache": 998,
     "conflictos_marcador": 0,
     "fallos_fuente": 0,
     "objetivos_detalle": [
@@ -1026,8 +1026,8 @@
       "ESTADISTICAS_INCOMPLETAS": 0
     },
     "exploracion": {
-      "objetivos_conteo": 195,
-      "completos": 195,
+      "objetivos_conteo": 196,
+      "completos": 196,
       "incompletos": 0,
       "objetivos_detalle": [
         {
@@ -4143,11 +4143,27 @@
           "motivo": "COMPLETO",
           "marcador_verificado": true,
           "marcador": "2-1"
+        },
+        {
+          "liga_codigo": "I1",
+          "fecha": "2026-12-14",
+          "local_normalizado": "atalanta",
+          "visitante_normalizado": "genoa",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "3-0"
         }
       ]
     },
-    "partidos_con_faltas": 239,
-    "objetivos_faltas": 239,
+    "partidos_con_faltas": 240,
+    "objetivos_faltas": 240,
     "limites": {
       "scoreboards": 24,
       "summaries": 32
@@ -29361,43 +29377,104 @@
       "local": "Atalanta",
       "visitante": "Genoa",
       "fecha_utc": "2026-12-14T17:30:00+00:00",
-      "marcador": null,
-      "fuente_marcador": "",
-      "estadisticas": {},
+      "marcador": "3-0",
+      "fuente_marcador": "ESPN resultado final",
+      "estadisticas": {
+        "shots": {
+          "nombre": "Tiros totales",
+          "local": 20,
+          "visitante": 12,
+          "total": 32,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875032"
+          ]
+        },
+        "on_target": {
+          "nombre": "Tiros a puerta",
+          "local": 8,
+          "visitante": 3,
+          "total": 11,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875032"
+          ]
+        },
+        "corners": {
+          "nombre": "Córners",
+          "local": 5,
+          "visitante": 3,
+          "total": 8,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875032"
+          ]
+        },
+        "yellow": {
+          "nombre": "Tarjetas amarillas",
+          "local": 1,
+          "visitante": 1,
+          "total": 2,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875032"
+          ]
+        },
+        "red": {
+          "nombre": "Tarjetas rojas",
+          "local": 0,
+          "visitante": 0,
+          "total": 0,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875032"
+          ]
+        },
+        "fouls": {
+          "nombre": "Faltas cometidas",
+          "local": 10,
+          "visitante": 11,
+          "total": 21,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875032"
+          ]
+        }
+      },
       "selecciones": [
         {
           "clave": "I1|202612141730|atalanta|genoa|Goles equipo|Atalanta: menos de 2,5 goles",
           "mercado": "Goles equipo",
           "seleccion": "Atalanta: menos de 2,5 goles",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "0",
+          "valor_real": "3",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "FALLO: marcador final 3-0; resultado observado 3."
         },
         {
           "clave": "I1|202612141730|atalanta|genoa|Total goles|Menos de 3,5 goles",
           "mercado": "Total goles",
           "seleccion": "Menos de 3,5 goles",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "1",
+          "valor_real": "3",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "ACIERTO: marcador final 3-0; resultado observado 3."
         },
         {
           "clave": "I1|202612141730|atalanta|genoa|Doble oportunidad|1X: Atalanta o empate",
           "mercado": "Doble oportunidad",
           "seleccion": "1X: Atalanta o empate",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "1",
+          "valor_real": "H",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "ACIERTO: marcador final 3-0; resultado observado H."
         }
       ],
-      "evaluadas": 0,
-      "aciertos": 0
+      "evaluadas": 3,
+      "aciertos": 2
     },
     {
       "id": "SP2|202612141930|eldense|andorra",
@@ -31941,6 +32018,138 @@
           "clave": "E0|202612262000|newcastle|man city|Total goles|Más de 1,5 goles",
           "mercado": "Total goles",
           "seleccion": "Más de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202612271400|coventry|chelsea",
+      "liga": "Premier League",
+      "local": "Coventry City",
+      "visitante": "Chelsea",
+      "fecha_utc": "2026-12-27T14:00:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202612271400|coventry|chelsea|Total goles|Más de 1,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Más de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612271400|coventry|chelsea|Hándicap 2 vías (medio gol)|Chelsea +1,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Chelsea +1,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612271400|coventry|chelsea|Goles equipo|Chelsea: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Chelsea: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202612271630|man united|nott m forest",
+      "liga": "Premier League",
+      "local": "Manchester United",
+      "visitante": "Nottingham Forest",
+      "fecha_utc": "2026-12-27T16:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202612271630|man united|nott m forest|Goles equipo|Manchester United: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Manchester United: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612271630|man united|nott m forest|Hándicap 2 vías (medio gol)|Manchester United +1,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Manchester United +1,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612271630|man united|nott m forest|Goles equipo|Nottingham Forest: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Nottingham Forest: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202612271900|crystal palace|arsenal",
+      "liga": "Premier League",
+      "local": "Crystal Palace",
+      "visitante": "Arsenal",
+      "fecha_utc": "2026-12-27T19:00:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202612271900|crystal palace|arsenal|Hándicap 2 vías (medio gol)|Crystal Palace +2,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Crystal Palace +2,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612271900|crystal palace|arsenal|Goles equipo|Arsenal: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Arsenal: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612271900|crystal palace|arsenal|Goles equipo|Crystal Palace: menos de 1,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Crystal Palace: menos de 1,5 goles",
           "estado": "PENDIENTE",
           "resultado": "",
           "valor_real": "",

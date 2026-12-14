@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 201 · **Finalizadas:** 194 · **Pendientes:** 7
+**Registradas:** 207 · **Finalizadas:** 195 · **Pendientes:** 12
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -194,7 +194,7 @@
 | Real Madrid – Osasuna | Menos de 10,5 córners totales (OFRECIDA_API_REGISTRADA) | 62.4% | 1.82 | Acertada | 0.825 |
 | Napoli – AC Milan | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 2.00 | Acertada | 1.000 |
 | Stade Rennais – AS Monaco | Stade Rennais gana (OFRECIDA_API_REGISTRADA) | 51.3% | 2.25 | Acertada | 1.250 |
-| Atalanta – Genoa | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 55.1% | 2.20 | Pendiente | — |
+| Atalanta – Genoa | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 55.1% | 2.20 | Fallada | -1.000 |
 | Espanyol – Celta Vigo | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 68.7% | 1.73 | Pendiente | — |
 | Cádiz – CD Sabadell | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 69.5% | 1.57 | Fallada | -1.000 |
 | Hull City – Tottenham Hotspur | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 58.6% | 2.02 | Pendiente | — |
@@ -207,6 +207,12 @@
 | Angers – Strasbourg | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 1.73 | Fallada | -1.000 |
 | Frosinone – Lazio | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 74.5% | 1.93 | Pendiente | — |
 | Lecce – Internazionale | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 64.8% | 1.85 | Pendiente | — |
+| Osasuna – Villarreal | Menos de 9,5 córners totales (OFRECIDA_API_REGISTRADA) | 57.6% | 1.98 | Pendiente | — |
+| Brentford – Newcastle United | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 75.6% | 1.53 | Pendiente | — |
+| AFC Bournemouth – Coventry City | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 74.5% | 1.61 | Pendiente | — |
+| FC Augsburg – SC Paderborn 07 | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 73.8% | 1.93 | Pendiente | — |
+| Sassuolo – Parma | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 2.00 | Pendiente | — |
+| AC Milan – Como | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 52.3% | 2.10 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.

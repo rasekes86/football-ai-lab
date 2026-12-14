@@ -1,18 +1,18 @@
 {
   "version": "prospectivo-0.5",
-  "calculado_utc": "2026-12-13T22:51:19.700987+00:00",
+  "calculado_utc": "2026-12-14T21:29:26.325067+00:00",
   "proporcion": "1X2 prepartido archivado; Brier dividido entre 3",
-  "registrados": 299,
-  "finalizados_validos": 240,
-  "pendientes": 59,
+  "registrados": 302,
+  "finalizados_validos": 241,
+  "pendientes": 61,
   "sin_resultado": 0,
   "excluidos": 0,
   "global": {
-    "muestra": 240,
-    "brier_medio": 0.20746,
-    "logloss_medio": 1.03558,
-    "acierto_favorito_pct": 48.3,
-    "ece": 0.0156,
+    "muestra": 241,
+    "brier_medio": 0.20709,
+    "logloss_medio": 1.03404,
+    "acierto_favorito_pct": 48.5,
+    "ece": 0.01419,
     "calibracion": [
       {
         "intervalo": "0-20%",
@@ -22,15 +22,15 @@
       },
       {
         "intervalo": "20-40%",
-        "observaciones": 435,
-        "probabilidad_media": 0.2717,
-        "frecuencia_observada": 0.2805
+        "observaciones": 437,
+        "probabilidad_media": 0.2715,
+        "frecuencia_observada": 0.2792
       },
       {
         "intervalo": "40-60%",
-        "observaciones": 180,
-        "probabilidad_media": 0.4878,
-        "frecuencia_observada": 0.4611
+        "observaciones": 181,
+        "probabilidad_media": 0.488,
+        "frecuencia_observada": 0.4641
       },
       {
         "intervalo": "60-80%",
@@ -153,11 +153,11 @@
       ]
     },
     "Serie A": {
-      "muestra": 38,
-      "brier_medio": 0.19943,
-      "logloss_medio": 1.00408,
-      "acierto_favorito_pct": 47.4,
-      "ece": 0.02246,
+      "muestra": 39,
+      "brier_medio": 0.19734,
+      "logloss_medio": 0.9954,
+      "acierto_favorito_pct": 48.7,
+      "ece": 0.01357,
       "calibracion": [
         {
           "intervalo": "0-20%",
@@ -167,15 +167,15 @@
         },
         {
           "intervalo": "20-40%",
-          "observaciones": 64,
-          "probabilidad_media": 0.2701,
-          "frecuencia_observada": 0.2812
+          "observaciones": 66,
+          "probabilidad_media": 0.2693,
+          "frecuencia_observada": 0.2727
         },
         {
           "intervalo": "40-60%",
-          "observaciones": 25,
-          "probabilidad_media": 0.489,
-          "frecuencia_observada": 0.44
+          "observaciones": 26,
+          "probabilidad_media": 0.4899,
+          "frecuencia_observada": 0.4615
         },
         {
           "intervalo": "60-80%",
@@ -275,11 +275,11 @@
       ]
     },
     "poisson70-elo30-0.2": {
-      "muestra": 239,
-      "brier_medio": 0.20728,
-      "logloss_medio": 1.03485,
-      "acierto_favorito_pct": 48.5,
-      "ece": 0.01447,
+      "muestra": 240,
+      "brier_medio": 0.20691,
+      "logloss_medio": 1.03332,
+      "acierto_favorito_pct": 48.8,
+      "ece": 0.01306,
       "calibracion": [
         {
           "intervalo": "0-20%",
@@ -289,15 +289,15 @@
         },
         {
           "intervalo": "20-40%",
-          "observaciones": 433,
-          "probabilidad_media": 0.2716,
-          "frecuencia_observada": 0.2794
+          "observaciones": 435,
+          "probabilidad_media": 0.2715,
+          "frecuencia_observada": 0.2782
         },
         {
           "intervalo": "40-60%",
-          "observaciones": 179,
-          "probabilidad_media": 0.4882,
-          "frecuencia_observada": 0.4637
+          "observaciones": 180,
+          "probabilidad_media": 0.4883,
+          "frecuencia_observada": 0.4667
         },
         {
           "intervalo": "60-80%",
