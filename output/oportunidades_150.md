@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 207 · **Finalizadas:** 195 · **Pendientes:** 12
+**Registradas:** 213 · **Finalizadas:** 199 · **Pendientes:** 14
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -195,12 +195,12 @@
 | Napoli – AC Milan | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 2.00 | Acertada | 1.000 |
 | Stade Rennais – AS Monaco | Stade Rennais gana (OFRECIDA_API_REGISTRADA) | 51.3% | 2.25 | Acertada | 1.250 |
 | Atalanta – Genoa | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 55.1% | 2.20 | Fallada | -1.000 |
-| Espanyol – Celta Vigo | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 68.7% | 1.73 | Pendiente | — |
+| Espanyol – Celta Vigo | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 68.7% | 1.73 | Acertada | 0.727 |
 | Cádiz – CD Sabadell | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 69.5% | 1.57 | Fallada | -1.000 |
-| Hull City – Tottenham Hotspur | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 58.6% | 2.02 | Pendiente | — |
-| Juventus – Monza | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 65.5% | 1.73 | Pendiente | — |
+| Hull City – Tottenham Hotspur | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 58.6% | 2.02 | Acertada | 1.025 |
+| Juventus – Monza | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 65.5% | 1.73 | Acertada | 0.727 |
 | Real Valladolid – Tenerife | Real Valladolid gana (OFRECIDA_API_REGISTRADA) | 53.1% | 2.00 | Acertada | 1.000 |
-| Eldense – FC Andorra | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 59.2% | 1.85 | Pendiente | — |
+| Eldense – FC Andorra | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 59.2% | 1.85 | Acertada | 0.850 |
 | Las Palmas – RC Celta Fortuna | No (OFRECIDA_API_REGISTRADA) | 54.0% | 2.10 | Fallada | -1.000 |
 | Borussia Dortmund – FC Augsburg | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 54.5% | 1.93 | Fallada | -1.000 |
 | Córdoba – Castellón | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 75.8% | 1.61 | Fallada | -1.000 |
@@ -213,6 +213,12 @@
 | FC Augsburg – SC Paderborn 07 | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 73.8% | 1.93 | Pendiente | — |
 | Sassuolo – Parma | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 2.00 | Pendiente | — |
 | AC Milan – Como | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 52.3% | 2.10 | Pendiente | — |
+| Barcelona – Real Sociedad | Menos de 4,5 goles (OFRECIDA_API_REGISTRADA) | 60.4% | 1.93 | Pendiente | — |
+| Leeds United – Fulham | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 57.5% | 1.85 | Pendiente | — |
+| Manchester City – Hull City | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 66.4% | 1.85 | Pendiente | — |
+| Mainz – FC Cologne | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 68.9% | 1.61 | Pendiente | — |
+| RB Leipzig – Borussia Dortmund | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 59.5% | 1.98 | Pendiente | — |
+| AS Roma – Juventus | No (OFRECIDA_API_REGISTRADA) | 55.9% | 2.10 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.

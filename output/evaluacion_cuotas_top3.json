@@ -1,23 +1,23 @@
 {
   "version": "top3-bookmaker-prices-1.0",
-  "calculado_utc": "2026-12-14T21:29:26.325067+00:00",
+  "calculado_utc": "2026-12-15T03:36:47.499803+00:00",
   "selecciones_originales": 906,
-  "con_cuota_observada": 158,
-  "sin_cuota_observada": 748,
-  "pendientes_con_cuota": 8,
+  "con_cuota_observada": 162,
+  "sin_cuota_observada": 744,
+  "pendientes_con_cuota": 9,
   "solapadas_adicional": 7,
   "global": {
-    "cotizadas": 151,
-    "liquidadas": 143,
-    "aciertos": 119,
+    "cotizadas": 155,
+    "liquidadas": 146,
+    "aciertos": 122,
     "fallos": 24,
-    "acierto_pct": 83.22,
-    "beneficio_hipotetico_unidades": 3.11,
-    "roi_hipotetico_pct": 2.17
+    "acierto_pct": 83.56,
+    "beneficio_hipotetico_unidades": 3.803,
+    "roi_hipotetico_pct": 2.6
   },
   "por_liga": {
     "Bundesliga": {
-      "cotizadas": 18,
+      "cotizadas": 20,
       "liquidadas": 16,
       "aciertos": 13,
       "fallos": 3,
@@ -27,12 +27,12 @@
     },
     "LaLiga": {
       "cotizadas": 22,
-      "liquidadas": 19,
-      "aciertos": 15,
+      "liquidadas": 20,
+      "aciertos": 16,
       "fallos": 4,
-      "acierto_pct": 78.95,
-      "beneficio_hipotetico_unidades": -1.303,
-      "roi_hipotetico_pct": -6.86
+      "acierto_pct": 80.0,
+      "beneficio_hipotetico_unidades": -1.232,
+      "roi_hipotetico_pct": -6.16
     },
     "Ligue 1": {
       "cotizadas": 24,
@@ -44,13 +44,13 @@
       "roi_hipotetico_pct": 6.67
     },
     "Premier League": {
-      "cotizadas": 32,
-      "liquidadas": 30,
-      "aciertos": 25,
+      "cotizadas": 34,
+      "liquidadas": 31,
+      "aciertos": 26,
       "fallos": 5,
-      "acierto_pct": 83.33,
-      "beneficio_hipotetico_unidades": 1.228,
-      "roi_hipotetico_pct": 4.09
+      "acierto_pct": 83.87,
+      "beneficio_hipotetico_unidades": 1.628,
+      "roi_hipotetico_pct": 5.25
     },
     "Segunda División": {
       "cotizadas": 25,
@@ -63,23 +63,23 @@
     },
     "Serie A": {
       "cotizadas": 37,
-      "liquidadas": 30,
-      "aciertos": 26,
+      "liquidadas": 31,
+      "aciertos": 27,
       "fallos": 4,
-      "acierto_pct": 86.67,
-      "beneficio_hipotetico_unidades": 3.181,
-      "roi_hipotetico_pct": 10.6
+      "acierto_pct": 87.1,
+      "beneficio_hipotetico_unidades": 3.403,
+      "roi_hipotetico_pct": 10.98
     }
   },
   "por_mercado": {
     "Total goles": {
-      "cotizadas": 158,
-      "liquidadas": 143,
-      "aciertos": 119,
+      "cotizadas": 162,
+      "liquidadas": 146,
+      "aciertos": 122,
       "fallos": 24,
-      "acierto_pct": 83.22,
-      "beneficio_hipotetico_unidades": 3.11,
-      "roi_hipotetico_pct": 2.17
+      "acierto_pct": 83.56,
+      "beneficio_hipotetico_unidades": 3.803,
+      "roi_hipotetico_pct": 2.6
     }
   },
   "cobertura_contratos": {
@@ -127,16 +127,16 @@
     },
     "Total goles": {
       "originales": 225,
-      "capturadas": 158,
+      "capturadas": 162,
       "no_equivalentes": 0,
-      "futuras_sin_captura": 36,
+      "futuras_sin_captura": 32,
       "sin_prueba_prepartido": 31
     }
   },
   "cobertura_nota": "Sin captura no confirma que se haya consultado; ningún mercado se sustituye por otro.",
   "por_dia": {
     "2026-12-19": {
-      "cotizadas": 4,
+      "cotizadas": 8,
       "liquidadas": 0,
       "aciertos": 0,
       "fallos": 0,
@@ -155,12 +155,12 @@
     },
     "2026-12-14": {
       "cotizadas": 4,
-      "liquidadas": 1,
-      "aciertos": 1,
+      "liquidadas": 4,
+      "aciertos": 4,
       "fallos": 0,
       "acierto_pct": 100.0,
-      "beneficio_hipotetico_unidades": 0.444,
-      "roi_hipotetico_pct": 44.4
+      "beneficio_hipotetico_unidades": 1.137,
+      "roi_hipotetico_pct": 28.43
     },
     "2026-12-13": {
       "cotizadas": 18,

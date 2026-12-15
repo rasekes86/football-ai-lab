@@ -1,50 +1,50 @@
 {
   "LaLiga": {
-    "muestra": 99,
-    "brier_modelo": 0.19486,
-    "logloss_modelo": 0.98681,
-    "brier_base": 0.225,
-    "logloss_base": 1.10642,
+    "muestra": 102,
+    "brier_modelo": 0.19463,
+    "logloss_modelo": 0.98626,
+    "brier_base": 0.22708,
+    "logloss_base": 1.11646,
     "modelo_mejor_brier": true
   },
   "Segunda División": {
-    "muestra": 107,
-    "brier_modelo": 0.20144,
-    "logloss_modelo": 1.00953,
-    "brier_base": 0.20793,
-    "logloss_base": 1.03778,
+    "muestra": 109,
+    "brier_modelo": 0.20562,
+    "logloss_modelo": 1.02686,
+    "brier_base": 0.21356,
+    "logloss_base": 1.06342,
     "modelo_mejor_brier": true
   },
   "Premier League": {
-    "muestra": 104,
-    "brier_modelo": 0.21663,
-    "logloss_modelo": 1.07148,
-    "brier_base": 0.22129,
-    "logloss_base": 1.0943,
+    "muestra": 106,
+    "brier_modelo": 0.21382,
+    "logloss_modelo": 1.05818,
+    "brier_base": 0.21919,
+    "logloss_base": 1.08502,
     "modelo_mejor_brier": true
   },
   "Bundesliga": {
     "muestra": 91,
-    "brier_modelo": 0.1938,
-    "logloss_modelo": 0.97237,
-    "brier_base": 0.21041,
-    "logloss_base": 1.04586,
+    "brier_modelo": 0.19423,
+    "logloss_modelo": 0.97566,
+    "brier_base": 0.20998,
+    "logloss_base": 1.04356,
     "modelo_mejor_brier": true
   },
   "Serie A": {
     "muestra": 120,
-    "brier_modelo": 0.18314,
-    "logloss_modelo": 0.93913,
-    "brier_base": 0.21229,
-    "logloss_base": 1.05299,
+    "brier_modelo": 0.18825,
+    "logloss_modelo": 0.96128,
+    "brier_base": 0.21238,
+    "logloss_base": 1.05353,
     "modelo_mejor_brier": true
   },
   "Ligue 1": {
-    "muestra": 101,
-    "brier_modelo": 0.20131,
-    "logloss_modelo": 1.01161,
-    "brier_base": 0.21197,
-    "logloss_base": 1.05248,
+    "muestra": 103,
+    "brier_modelo": 0.20145,
+    "logloss_modelo": 1.0117,
+    "brier_base": 0.21163,
+    "logloss_base": 1.05014,
     "modelo_mejor_brier": true
   },
   "_aviso": "Evaluación retrospectiva, no prueba prospectiva de rentabilidad. No usa cuotas."
