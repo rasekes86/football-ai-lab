@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 225 · **Finalizadas:** 199 · **Pendientes:** 26
+**Registradas:** 230 · **Finalizadas:** 199 · **Pendientes:** 31
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -231,6 +231,11 @@
 | Schalke 04 – Borussia Mönchengladbach | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 84.7% | 1.57 | Pendiente | — |
 | Torino – Cagliari | Sí (OFRECIDA_API_REGISTRADA) | 58.9% | 1.91 | Pendiente | — |
 | Venezia – Monza | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.5% | 2.00 | Pendiente | — |
+| Ceuta – Eibar | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 63.8% | 2.00 | Pendiente | — |
+| FC Andorra – Cádiz | Sí (OFRECIDA_API_REGISTRADA) | 57.5% | 1.80 | Pendiente | — |
+| Bayer Leverkusen – Eintracht Frankfurt | Menos de 10,5 córners totales (OFRECIDA_API_REGISTRADA) | 57.0% | 1.85 | Pendiente | — |
+| Genoa – Udinese | Sí (OFRECIDA_API_REGISTRADA) | 60.1% | 1.95 | Pendiente | — |
+| Atalanta – Napoli | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 79.0% | 1.73 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
