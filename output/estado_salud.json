@@ -1,19 +1,13 @@
 {
   "version": 1,
-  "comprobado_utc": "2026-12-15T19:40:21.363248+00:00",
-  "estado": "INCIDENCIAS",
-  "incidencias": [
-    {
-      "codigo": "CUOTAS_SIN_ACTUALIZAR",
-      "severidad": "ALTA",
-      "descripcion": "Hay partidos próximos, pero el refresco de cuotas lleva más de 9 horas sin actualizarse."
-    }
-  ],
+  "comprobado_utc": "2026-12-16T00:43:04.246487+00:00",
+  "estado": "CORRECTO",
+  "incidencias": [],
   "detalle": {
-    "analisis_utc": "2026-12-15T03:36:47.499803+00:00",
-    "partidos_proximos": 42,
-    "cuotas_utc": "2026-12-15T07:56:32.105965+00:00",
-    "consultas_utc": "2026-12-15T07:56:51.556252+00:00",
+    "analisis_utc": "2026-12-16T00:41:00.781381+00:00",
+    "partidos_proximos": 44,
+    "cuotas_utc": "2026-12-16T00:41:00.781381+00:00",
+    "consultas_utc": "2026-12-16T00:42:39.453155+00:00",
     "errores_calendario_ultima_ronda": 0,
     "errores_totales_proveedor_ultima_ronda": 0,
     "racha_calendario": 0,
@@ -21,13 +15,11 @@
     "partidos_sin_liquidar_10h": 0,
     "partidos_sin_liquidar_48h": 0
   },
-  "ultima_captura_revisada": "2026-12-15T07:56:32.105965+00:00",
+  "ultima_captura_revisada": "2026-12-16T00:41:00.781381+00:00",
   "racha_calendario": 0,
   "racha_proveedor": 0,
   "fallos_workflow": {},
-  "notificadas": [
-    "CUOTAS_SIN_ACTUALIZAR"
-  ],
-  "ultima_entrega_utc": "2026-12-15T19:40:21.363248+00:00",
+  "notificadas": [],
+  "ultima_entrega_utc": "2026-12-16T00:43:04.246487+00:00",
   "envio": "ENTREGADO"
 }
