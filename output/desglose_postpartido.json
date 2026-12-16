@@ -1,16 +1,16 @@
 {
   "version": "postmatch-breakdown-1.0",
-  "calculado_utc": "2026-12-15T03:36:47.499803+00:00",
+  "calculado_utc": "2026-12-16T00:41:00.781381+00:00",
   "auditoria_estadisticas": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-15T03:36:47.499803+00:00",
+    "calculado_utc": "2026-12-16T00:41:00.781381+00:00",
     "objetivos_conteo": 78,
     "completos": 78,
     "incompletos": 0,
-    "scoreboards_consultados": 4,
-    "summaries_consultados": 4,
-    "campos_recuperados": 8,
-    "campos_recuperados_cache": 490,
+    "scoreboards_consultados": 0,
+    "summaries_consultados": 0,
+    "campos_recuperados": 0,
+    "campos_recuperados_cache": 498,
     "conflictos_marcador": 0,
     "fallos_fuente": 0,
     "objetivos_detalle": [
@@ -32469,6 +32469,138 @@
           "clave": "E0|202612271900|crystal palace|arsenal|Goles equipo|Crystal Palace: menos de 1,5 goles",
           "mercado": "Goles equipo",
           "seleccion": "Crystal Palace: menos de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202612291930|hull|leeds",
+      "liga": "Premier League",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202612291930|hull|leeds|Goles equipo|Hull City: menos de 2,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Hull City: menos de 2,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612291930|hull|leeds|Total goles|Menos de 3,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Menos de 3,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612291930|hull|leeds|Goles equipo|Leeds United: menos de 1,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Leeds United: menos de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202612291930|tottenham|brighton",
+      "liga": "Premier League",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202612291930|tottenham|brighton|Goles equipo|Brighton & Hove Albion: menos de 2,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Brighton & Hove Albion: menos de 2,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612291930|tottenham|brighton|Tarjetas amarillas totales|Más de 2,5 tarjetas amarillas totales",
+          "mercado": "Tarjetas amarillas totales",
+          "seleccion": "Más de 2,5 tarjetas amarillas totales",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612291930|tottenham|brighton|Hándicap 2 vías (medio gol)|Tottenham Hotspur +1,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Tottenham Hotspur +1,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202612292015|everton|man city",
+      "liga": "Premier League",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202612292015|everton|man city|Total goles|Menos de 4,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Menos de 4,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612292015|everton|man city|Goles equipo|Manchester City: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Manchester City: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612292015|everton|man city|Doble oportunidad|12: gana uno de los dos",
+          "mercado": "Doble oportunidad",
+          "seleccion": "12: gana uno de los dos",
           "estado": "PENDIENTE",
           "resultado": "",
           "valor_real": "",

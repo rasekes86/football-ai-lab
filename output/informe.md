@@ -1,8 +1,8 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-15T03:36:47.499803+00:00
+**UTC:** 2026-12-16T00:41:00.781381+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 57
+**Próximos partidos con pronóstico:** 60
 **Descartados por insuficiencia de datos:** 3
 **Históricos evaluados:** 245
 **Brier 1X2 medio:** 0.2081
@@ -48,6 +48,9 @@
 | Premier League | 2026-12-27T14:00 | Coventry City - Chelsea | 31.4% | 24.4% | 44.2% |
 | Premier League | 2026-12-27T16:30 | Manchester United - Nottingham Forest | 44.3% | 24.4% | 31.3% |
 | Premier League | 2026-12-27T19:00 | Crystal Palace - Arsenal | 17.2% | 25.6% | 57.1% |
+| Premier League | 2026-12-29T19:30 | Hull City - Leeds United | 47.2% | 27.7% | 25.1% |
+| Premier League | 2026-12-29T19:30 | Tottenham Hotspur - Brighton & Hove Albion | 28.3% | 27.4% | 44.4% |
+| Premier League | 2026-12-29T20:15 | Everton - Manchester City | 26.2% | 26.0% | 47.8% |
 | Bundesliga | 2026-12-18T19:30 | Bayern Munich - Werder Bremen | 75.8% | 15.6% | 8.6% |
 | Bundesliga | 2026-12-19T14:30 | Bayer Leverkusen - Eintracht Frankfurt | 58.9% | 20.0% | 21.0% |
 | Bundesliga | 2026-12-19T14:30 | FC Augsburg - SC Paderborn 07 | 49.6% | 24.9% | 25.4% |
@@ -90,12 +93,12 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 ## Cuotas externas
 
-Mercados comparados: **2** / 57. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **0** / 60. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
 
-Pronósticos archivados: **302**
+Pronósticos archivados: **305**
 Resultados reales verificados: **245**
 Sin resultado en la fuente: **0**
 Excluidos por calidad/temporalidad: **0**
@@ -120,13 +123,13 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **213**; finalizadas: **199**; pendientes: **14**.
+Selecciones archivadas: **220**; finalizadas: **199**; pendientes: **21**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
-Seguimiento real del Top 3: **899** selecciones archivadas antes del partido; **728** resueltas.
+Seguimiento real del Top 3: **908** selecciones archivadas antes del partido; **728** resueltas.
 Informe completo de cada encuentro: output/informes_partidos.md.
 Líneas de córners/tiros/tarjetas aprobadas en backtest: **30**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
-Seguimiento futuro por mercados (FASE 4): 10662 líneas congeladas, 8666 evaluadas, independiente del Top 3.
+Seguimiento futuro por mercados (FASE 4): 10754 líneas congeladas, 8666 evaluadas, independiente del Top 3.
 Cuotas justas = valores matemáticos, NO precios ofrecidos.
 Tiros y goleadores individuales no disponibles.
 Ranking de valor vacío sin cuotas reales verificadas por mercado.

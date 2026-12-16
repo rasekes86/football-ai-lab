@@ -1796,6 +1796,146 @@
 
 ---
 
+## Hull City – Leeds United
+
+**Premier League · 2026-12-29T19:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 47.2% | 27.7% | 25.1% | 42.5% |
+
+### Forma, descanso y estadísticas
+
+**Hull City:** posición 6 · 24 puntos.
+- Últimos partidos: 4V · 1E · 0D; secuencia: V · V · E · V · V
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 11,2, a puerta 5,0, córners 4,6, amarillas 3,0
+
+**Leeds United:** posición 7 · 24 puntos.
+- Últimos partidos: 3V · 1E · 1D; secuencia: E · V · D · V · V
+- Días desde el último partido liguero registrado: 17
+- Medias recientes: Tiros 14,8, a puerta 3,8, córners 4,4, amarillas 1,4
+
+### Enfrentamientos previos
+- No disponibles en el histórico consultado
+
+### Tres selecciones del modelo (experimentales)
+1. **Hull City: menos de 2,5 goles** (Goles equipo): 81.3% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 3,5 goles** (Total goles): 78.3% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Leeds United: menos de 1,5 goles** (Goles equipo): 77.3% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Tottenham Hotspur – Brighton & Hove Albion
+
+**Premier League · 2026-12-29T19:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 28.3% | 27.4% | 44.4% | 47.4% |
+
+### Forma, descanso y estadísticas
+
+**Tottenham Hotspur:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 2V · 2E · 1D; secuencia: D · E · E · V · V
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 14,8, a puerta 4,8, córners 6,6, amarillas 2,4
+
+**Brighton & Hove Albion:** posición 3 · 27 puntos.
+- Últimos partidos: 1V · 2E · 2D; secuencia: V · E · E · D · D
+- Días desde el último partido liguero registrado: 16
+- Medias recientes: Tiros 18,0, a puerta 5,2, córners 3,8, amarillas 2,6
+
+### Enfrentamientos previos
+- 2026-04-18: Tottenham 2-2 Brighton
+- 2025-09-20: Brighton 2-2 Tottenham
+- 2025-05-25: Tottenham 1-4 Brighton
+- 2024-10-06: Brighton 3-2 Tottenham
+- 2024-02-10: Tottenham 2-1 Brighton
+
+### Tres selecciones del modelo (experimentales)
+1. **Brighton & Hove Albion: menos de 2,5 goles** (Goles equipo): 81.1% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 77.7% · cuota justa 1.29; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+3. **Tottenham Hotspur +1,5** (Hándicap 2 vías (medio gol)): 76.7% · cuota justa 1.30; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Everton – Manchester City
+
+**Premier League · 2026-12-29T20:15:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 26.2% | 26.0% | 47.8% | 55.5% |
+
+### Forma, descanso y estadísticas
+
+**Everton:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 0V · 2E · 3D; secuencia: D · E · D · E · D
+- Días desde el último partido liguero registrado: 16
+- Medias recientes: Tiros 13,0, a puerta 3,6, córners 6,2, amarillas 2,0
+
+**Manchester City:** posición 2 · 28 puntos.
+- Últimos partidos: 1V · 4E · 0D; secuencia: E · E · V · E · E
+- Días desde el último partido liguero registrado: 17
+- Medias recientes: Tiros 14,6, a puerta 4,8, córners 6,6, amarillas 1,6
+
+### Enfrentamientos previos
+- 2026-05-04: Everton 3-3 Man City
+- 2025-10-18: Man City 2-0 Everton
+- 2025-04-19: Everton 0-2 Man City
+- 2024-12-26: Man City 1-1 Everton
+- 2024-02-10: Man City 2-0 Everton
+
+### Tres selecciones del modelo (experimentales)
+1. **Menos de 4,5 goles** (Total goles): 83.1% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Manchester City: más de 0,5 goles** (Goles equipo): 81.7% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **12: gana uno de los dos** (Doble oportunidad): 74.0% · cuota justa 1.35; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
 ## Bayern Munich – Werder Bremen
 
 **Bundesliga · 2026-12-18T19:30:00+00:00 · modelo poisson70-elo30-0.2**
@@ -2204,7 +2344,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 40.8% / 22.2% / 37.0%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-15T03:01:21+00:00)
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -2252,7 +2392,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 18.3% / 20.2% / 61.5%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-15T03:01:21+00:00)
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
