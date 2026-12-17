@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 234 · **Finalizadas:** 199 · **Pendientes:** 35
+**Registradas:** 235 · **Finalizadas:** 199 · **Pendientes:** 36
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -240,6 +240,7 @@
 | Almería – Real Valladolid | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 67.7% | 1.70 | Pendiente | — |
 | Athletic Club – Real Betis | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 53.3% | 2.10 | Pendiente | — |
 | Chelsea – Aston Villa | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 67.1% | 1.57 | Pendiente | — |
+| Tenerife – Real Oviedo | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 69.7% | 1.61 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
