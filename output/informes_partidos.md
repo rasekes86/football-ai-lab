@@ -1936,6 +1936,332 @@
 
 ---
 
+## Coventry City – Brentford
+
+**Premier League · 2026-12-30T19:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 31.1% | 25.4% | 43.5% | 62.5% |
+
+### Forma, descanso y estadísticas
+
+**Coventry City:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 2V · 0E · 3D; secuencia: D · D · V · D · V
+- Días desde el último partido liguero registrado: 17
+- Medias recientes: Tiros 12,8, a puerta 4,8, córners 4,0, amarillas 1,2
+
+**Brentford:** posición 5 · 25 puntos.
+- Últimos partidos: 3V · 2E · 0D; secuencia: V · E · E · V · V
+- Días desde el último partido liguero registrado: 18
+- Medias recientes: Tiros 14,6, a puerta 4,6, córners 4,6, amarillas 0,8
+
+### Enfrentamientos previos
+- No disponibles en el histórico consultado
+
+### Tres selecciones del modelo (experimentales)
+1. **Brentford +1,5** (Hándicap 2 vías (medio gol)): 85.4% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Más de 1,5 goles** (Total goles): 83.2% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Brentford: más de 0,5 goles** (Goles equipo): 83.0% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Crystal Palace – AFC Bournemouth
+
+**Premier League · 2026-12-30T19:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 30.2% | 25.4% | 44.4% | 62.1% |
+
+### Forma, descanso y estadísticas
+
+**Crystal Palace:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 1E · 3D; secuencia: V · E · D · D · D
+- Días desde el último partido liguero registrado: 17
+- Medias recientes: Tiros 9,2, a puerta 3,8, córners 2,4, amarillas 2,8
+
+**AFC Bournemouth:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 2V · 1E · 2D; secuencia: D · D · E · V · V
+- Días desde el último partido liguero registrado: 17
+- Medias recientes: Tiros 17,0, a puerta 5,6, córners 5,6, amarillas 1,8
+
+### Enfrentamientos previos
+- 2026-05-03: Bournemouth 3-0 Crystal Palace
+- 2025-10-18: Crystal Palace 3-3 Bournemouth
+- 2025-04-19: Crystal Palace 0-0 Bournemouth
+- 2024-12-26: Bournemouth 0-0 Crystal Palace
+- 2024-04-02: Bournemouth 1-0 Crystal Palace
+
+### Tres selecciones del modelo (experimentales)
+1. **AFC Bournemouth +1,5** (Hándicap 2 vías (medio gol)): 86.0% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **AFC Bournemouth: más de 0,5 goles** (Goles equipo): 83.1% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Más de 1,5 goles** (Total goles): 83.0% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Fulham – Arsenal
+
+**Premier League · 2026-12-30T19:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 23.9% | 27.7% | 48.4% | 45.0% |
+
+### Forma, descanso y estadísticas
+
+**Fulham:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 0V · 3E · 2D; secuencia: D · E · E · D · E
+- Días desde el último partido liguero registrado: 18
+- Medias recientes: Tiros 11,8, a puerta 4,4, córners 4,6, amarillas 2,4
+
+**Arsenal:** posición 1 · 34 puntos.
+- Últimos partidos: 1V · 4E · 0D; secuencia: V · E · E · E · E
+- Días desde el último partido liguero registrado: 17
+- Medias recientes: Tiros 13,2, a puerta 5,4, córners 4,0, amarillas 2,0
+
+### Enfrentamientos previos
+- 2026-05-02: Arsenal 3-0 Fulham
+- 2025-10-18: Fulham 0-1 Arsenal
+- 2025-04-01: Arsenal 2-1 Fulham
+- 2024-12-08: Fulham 1-1 Arsenal
+- 2023-12-31: Fulham 2-1 Arsenal
+
+### Tres selecciones del modelo (experimentales)
+1. **Arsenal: menos de 2,5 goles** (Goles equipo): 81.9% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Fulham +1,5** (Hándicap 2 vías (medio gol)): 76.6% · cuota justa 1.30; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 3,5 goles** (Total goles): 76.3% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Manchester United – Sunderland
+
+**Premier League · 2026-12-30T19:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 52.1% | 24.0% | 23.9% | 64.8% |
+
+### Forma, descanso y estadísticas
+
+**Manchester United:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 0E · 4D; secuencia: D · V · D · D · D
+- Días desde el último partido liguero registrado: 17
+- Medias recientes: Tiros 19,6, a puerta 6,4, córners 5,4, amarillas 1,6
+
+**Sunderland:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 2E · 2D; secuencia: E · V · D · D · E
+- Días desde el último partido liguero registrado: 17
+- Medias recientes: Tiros 8,4, a puerta 2,0, córners 1,6, amarillas 2,0
+
+### Enfrentamientos previos
+- 2026-05-09: Sunderland 0-0 Man United
+- 2025-10-04: Man United 2-0 Sunderland
+
+### Tres selecciones del modelo (experimentales)
+1. **Sunderland: menos de 2,5 goles** (Goles equipo): 86.4% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Más de 1,5 goles** (Total goles): 84.6% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Sunderland +2,5** (Hándicap 2 vías (medio gol)): 83.3% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Newcastle United – Nottingham Forest
+
+**Premier League · 2026-12-30T19:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 40.6% | 25.3% | 34.0% | 64.4% |
+
+### Forma, descanso y estadísticas
+
+**Newcastle United:** posición 10 · 22 puntos.
+- Últimos partidos: 3V · 1E · 1D; secuencia: V · D · V · V · E
+- Días desde el último partido liguero registrado: 18
+- Medias recientes: Tiros 12,4, a puerta 3,4, córners 7,0, amarillas 3,0
+
+**Nottingham Forest:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 3E · 1D; secuencia: E · E · E · V · D
+- Días desde el último partido liguero registrado: 17
+- Medias recientes: Tiros 13,4, a puerta 3,8, córners 2,8, amarillas 2,0
+
+### Enfrentamientos previos
+- 2026-05-10: Nott'm Forest 1-1 Newcastle
+- 2025-10-05: Newcastle 2-0 Nott'm Forest
+- 2025-02-23: Newcastle 4-3 Nott'm Forest
+- 2024-11-10: Nott'm Forest 1-3 Newcastle
+- 2024-02-10: Nott'm Forest 2-3 Newcastle
+
+### Tres selecciones del modelo (experimentales)
+1. **Más de 1,5 goles** (Total goles): 84.3% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 81.8% · cuota justa 1.22; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+3. **Newcastle United: más de 0,5 goles** (Goles equipo): 81.3% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Aston Villa – Liverpool
+
+**Premier League · 2026-12-30T20:15:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 43.1% | 25.7% | 31.2% | 60.0% |
+
+### Forma, descanso y estadísticas
+
+**Aston Villa:** posición 9 · 22 puntos.
+- Últimos partidos: 2V · 3E · 0D; secuencia: V · E · V · E · E
+- Días desde el último partido liguero registrado: 17
+- Medias recientes: Tiros 18,6, a puerta 6,8, córners 8,2, amarillas 2,6
+
+**Liverpool:** posición 4 · 26 puntos.
+- Últimos partidos: 2V · 2E · 1D; secuencia: E · D · V · E · V
+- Días desde el último partido liguero registrado: 18
+- Medias recientes: Tiros 20,6, a puerta 6,0, córners 9,2, amarillas 2,0
+
+### Enfrentamientos previos
+- 2026-05-15: Aston Villa 4-2 Liverpool
+- 2025-11-01: Liverpool 2-0 Aston Villa
+- 2025-02-19: Aston Villa 2-2 Liverpool
+- 2024-11-09: Liverpool 2-0 Aston Villa
+- 2024-05-13: Aston Villa 3-3 Liverpool
+
+### Tres selecciones del modelo (experimentales)
+1. **Aston Villa +1,5** (Hándicap 2 vías (medio gol)): 86.0% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Liverpool: menos de 2,5 goles** (Goles equipo): 83.5% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Aston Villa: más de 0,5 goles** (Goles equipo): 81.9% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Ipswich Town – Chelsea
+
+**Premier League · 2026-12-30T20:15:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 18.8% | 22.5% | 58.6% | 65.2% |
+
+### Forma, descanso y estadísticas
+
+**Ipswich Town:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · D · E · D
+- Días desde el último partido liguero registrado: 18
+- Medias recientes: Tiros 11,4, a puerta 2,6, córners 4,8, amarillas 2,4
+
+**Chelsea:** posición 8 · 23 puntos.
+- Últimos partidos: 2V · 1E · 2D; secuencia: E · V · V · D · D
+- Días desde el último partido liguero registrado: 18
+- Medias recientes: Tiros 15,4, a puerta 5,8, córners 5,8, amarillas 2,6
+
+### Enfrentamientos previos
+- 2025-04-13: Chelsea 2-2 Ipswich
+- 2024-12-30: Ipswich 2-0 Chelsea
+
+### Tres selecciones del modelo (experimentales)
+1. **Más de 1,5 goles** (Total goles): 84.8% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **X2: empate o Chelsea** (Doble oportunidad): 81.2% · cuota justa 1.23; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 79.0% · cuota justa 1.27; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
 ## Bayern Munich – Werder Bremen
 
 **Bundesliga · 2026-12-18T19:30:00+00:00 · modelo poisson70-elo30-0.2**
@@ -2344,7 +2670,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 40.8% / 22.2% / 37.0%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-16T17:34:29+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-17T10:50:29+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -2392,7 +2718,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 18.3% / 20.2% / 61.5%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-17T09:17:21+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades

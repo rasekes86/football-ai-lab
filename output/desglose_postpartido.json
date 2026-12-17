@@ -1,9 +1,9 @@
 {
   "version": "postmatch-breakdown-1.0",
-  "calculado_utc": "2026-12-16T17:57:32.513756+00:00",
+  "calculado_utc": "2026-12-17T11:13:26.635517+00:00",
   "auditoria_estadisticas": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-16T17:57:32.513756+00:00",
+    "calculado_utc": "2026-12-17T11:13:26.635517+00:00",
     "objetivos_conteo": 78,
     "completos": 78,
     "incompletos": 0,
@@ -32601,6 +32601,314 @@
           "clave": "E0|202612292015|everton|man city|Doble oportunidad|12: gana uno de los dos",
           "mercado": "Doble oportunidad",
           "seleccion": "12: gana uno de los dos",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202612301930|coventry|brentford",
+      "liga": "Premier League",
+      "local": "Coventry City",
+      "visitante": "Brentford",
+      "fecha_utc": "2026-12-30T19:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202612301930|coventry|brentford|Hándicap 2 vías (medio gol)|Brentford +1,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Brentford +1,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612301930|coventry|brentford|Total goles|Más de 1,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Más de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612301930|coventry|brentford|Goles equipo|Brentford: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Brentford: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202612301930|crystal palace|bournemouth",
+      "liga": "Premier League",
+      "local": "Crystal Palace",
+      "visitante": "AFC Bournemouth",
+      "fecha_utc": "2026-12-30T19:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202612301930|crystal palace|bournemouth|Hándicap 2 vías (medio gol)|AFC Bournemouth +1,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "AFC Bournemouth +1,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612301930|crystal palace|bournemouth|Goles equipo|AFC Bournemouth: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "AFC Bournemouth: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612301930|crystal palace|bournemouth|Total goles|Más de 1,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Más de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202612301930|fulham|arsenal",
+      "liga": "Premier League",
+      "local": "Fulham",
+      "visitante": "Arsenal",
+      "fecha_utc": "2026-12-30T19:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202612301930|fulham|arsenal|Goles equipo|Arsenal: menos de 2,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Arsenal: menos de 2,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612301930|fulham|arsenal|Hándicap 2 vías (medio gol)|Fulham +1,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Fulham +1,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612301930|fulham|arsenal|Total goles|Menos de 3,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Menos de 3,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202612301930|man united|sunderland",
+      "liga": "Premier League",
+      "local": "Manchester United",
+      "visitante": "Sunderland",
+      "fecha_utc": "2026-12-30T19:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202612301930|man united|sunderland|Goles equipo|Sunderland: menos de 2,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Sunderland: menos de 2,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612301930|man united|sunderland|Total goles|Más de 1,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Más de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612301930|man united|sunderland|Hándicap 2 vías (medio gol)|Sunderland +2,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Sunderland +2,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202612301930|newcastle|nott m forest",
+      "liga": "Premier League",
+      "local": "Newcastle United",
+      "visitante": "Nottingham Forest",
+      "fecha_utc": "2026-12-30T19:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202612301930|newcastle|nott m forest|Total goles|Más de 1,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Más de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612301930|newcastle|nott m forest|Tarjetas amarillas totales|Más de 2,5 tarjetas amarillas totales",
+          "mercado": "Tarjetas amarillas totales",
+          "seleccion": "Más de 2,5 tarjetas amarillas totales",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612301930|newcastle|nott m forest|Goles equipo|Newcastle United: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Newcastle United: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202612302015|aston villa|liverpool",
+      "liga": "Premier League",
+      "local": "Aston Villa",
+      "visitante": "Liverpool",
+      "fecha_utc": "2026-12-30T20:15:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202612302015|aston villa|liverpool|Hándicap 2 vías (medio gol)|Aston Villa +1,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Aston Villa +1,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612302015|aston villa|liverpool|Goles equipo|Liverpool: menos de 2,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Liverpool: menos de 2,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612302015|aston villa|liverpool|Goles equipo|Aston Villa: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Aston Villa: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202612302015|ipswich|chelsea",
+      "liga": "Premier League",
+      "local": "Ipswich Town",
+      "visitante": "Chelsea",
+      "fecha_utc": "2026-12-30T20:15:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202612302015|ipswich|chelsea|Total goles|Más de 1,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Más de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612302015|ipswich|chelsea|Doble oportunidad|X2: empate o Chelsea",
+          "mercado": "Doble oportunidad",
+          "seleccion": "X2: empate o Chelsea",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202612302015|ipswich|chelsea|Tarjetas amarillas totales|Más de 2,5 tarjetas amarillas totales",
+          "mercado": "Tarjetas amarillas totales",
+          "seleccion": "Más de 2,5 tarjetas amarillas totales",
           "estado": "PENDIENTE",
           "resultado": "",
           "valor_real": "",

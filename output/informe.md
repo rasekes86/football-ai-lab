@@ -1,8 +1,8 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-16T17:57:32.513756+00:00
+**UTC:** 2026-12-17T11:13:26.635517+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 60
+**Próximos partidos con pronóstico:** 67
 **Descartados por insuficiencia de datos:** 3
 **Históricos evaluados:** 245
 **Brier 1X2 medio:** 0.2081
@@ -51,6 +51,13 @@
 | Premier League | 2026-12-29T19:30 | Hull City - Leeds United | 47.2% | 27.7% | 25.1% |
 | Premier League | 2026-12-29T19:30 | Tottenham Hotspur - Brighton & Hove Albion | 28.3% | 27.4% | 44.4% |
 | Premier League | 2026-12-29T20:15 | Everton - Manchester City | 26.2% | 26.0% | 47.8% |
+| Premier League | 2026-12-30T19:30 | Coventry City - Brentford | 31.1% | 25.4% | 43.5% |
+| Premier League | 2026-12-30T19:30 | Crystal Palace - AFC Bournemouth | 30.2% | 25.4% | 44.4% |
+| Premier League | 2026-12-30T19:30 | Fulham - Arsenal | 23.9% | 27.7% | 48.4% |
+| Premier League | 2026-12-30T19:30 | Manchester United - Sunderland | 52.1% | 24.0% | 23.9% |
+| Premier League | 2026-12-30T19:30 | Newcastle United - Nottingham Forest | 40.6% | 25.3% | 34.0% |
+| Premier League | 2026-12-30T20:15 | Aston Villa - Liverpool | 43.1% | 25.7% | 31.2% |
+| Premier League | 2026-12-30T20:15 | Ipswich Town - Chelsea | 18.8% | 22.5% | 58.6% |
 | Bundesliga | 2026-12-18T19:30 | Bayern Munich - Werder Bremen | 75.8% | 15.6% | 8.6% |
 | Bundesliga | 2026-12-19T14:30 | Bayer Leverkusen - Eintracht Frankfurt | 58.9% | 20.0% | 21.0% |
 | Bundesliga | 2026-12-19T14:30 | FC Augsburg - SC Paderborn 07 | 49.6% | 24.9% | 25.4% |
@@ -93,12 +100,12 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 ## Cuotas externas
 
-Mercados comparados: **1** / 60. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **2** / 67. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
 
-Pronósticos archivados: **305**
+Pronósticos archivados: **312**
 Resultados reales verificados: **245**
 Sin resultado en la fuente: **0**
 Excluidos por calidad/temporalidad: **0**
@@ -123,13 +130,13 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **232**; finalizadas: **199**; pendientes: **33**.
+Selecciones archivadas: **235**; finalizadas: **199**; pendientes: **36**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
-Seguimiento real del Top 3: **906** selecciones archivadas antes del partido; **728** resueltas.
+Seguimiento real del Top 3: **927** selecciones archivadas antes del partido; **728** resueltas.
 Informe completo de cada encuentro: output/informes_partidos.md.
 Líneas de córners/tiros/tarjetas aprobadas en backtest: **30**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
-Seguimiento futuro por mercados (FASE 4): 10754 líneas congeladas, 8666 evaluadas, independiente del Top 3.
+Seguimiento futuro por mercados (FASE 4): 10998 líneas congeladas, 8666 evaluadas, independiente del Top 3.
 Cuotas justas = valores matemáticos, NO precios ofrecidos.
 Tiros y goleadores individuales no disponibles.
 Ranking de valor vacío sin cuotas reales verificadas por mercado.
