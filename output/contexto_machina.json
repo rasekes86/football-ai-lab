@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-18T10:45:42.343845+00:00",
+  "timestamp_utc": "2026-12-18T13:52:04.270614+00:00",
   "fuente": "sports-skills / Machina Sports",
   "estado": "PARCIAL",
   "clasificaciones": {
@@ -402,10 +402,11 @@
     },
     {
       "equipo": "Everton",
-      "bajas_reportadas": 4,
+      "bajas_reportadas": 5,
       "estados": {
         "injured": 1,
-        "unavailable": 3
+        "unavailable": 3,
+        "doubtful": 1
       }
     },
     {
@@ -457,7 +458,7 @@
       "bajas_reportadas": 8,
       "estados": {
         "unavailable": 7,
-        "doubtful": 1
+        "injured": 1
       }
     },
     {
@@ -502,8 +503,8 @@
       "bajas_reportadas": 15,
       "estados": {
         "unavailable": 5,
-        "injured": 6,
-        "doubtful": 4
+        "injured": 5,
+        "doubtful": 5
       }
     }
   ],

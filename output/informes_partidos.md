@@ -2670,7 +2670,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 40.8% / 22.2% / 37.0%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-18T10:44:35+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-18T13:51:59+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -2718,7 +2718,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 18.3% / 20.2% / 61.5%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-18T10:41:19+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-18T13:51:37+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades

@@ -1,6 +1,6 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-18T10:45:42.343845+00:00
+**UTC:** 2026-12-18T13:52:04.270614+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
 **Próximos partidos con pronóstico:** 67
 **Descartados por insuficiencia de datos:** 3
