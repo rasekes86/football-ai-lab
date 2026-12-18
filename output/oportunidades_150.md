@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 237 · **Finalizadas:** 199 · **Pendientes:** 38
+**Registradas:** 238 · **Finalizadas:** 199 · **Pendientes:** 39
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -243,6 +243,7 @@
 | Tenerife – Real Oviedo | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 69.7% | 1.61 | Pendiente | — |
 | Sporting Gijón – Leganés | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.3% | 1.75 | Pendiente | — |
 | Bayern Munich – Werder Bremen | Más de 3,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 1.80 | Pendiente | — |
+| Sunderland – Crystal Palace | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 56.0% | 1.85 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
