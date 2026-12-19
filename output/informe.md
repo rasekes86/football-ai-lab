@@ -1,9 +1,9 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-19T10:15:55.510966+00:00
+**UTC:** 2026-12-19T13:14:23.492175+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 65
-**Descartados por insuficiencia de datos:** 3
+**Próximos partidos con pronóstico:** 63
+**Descartados por insuficiencia de datos:** 2
 **Históricos evaluados:** 248
 **Brier 1X2 medio:** 0.2066
 
@@ -17,7 +17,6 @@
 | LaLiga | 2026-12-20T17:30 | Alavés - Elche | 48.7% | 24.7% | 26.6% |
 | LaLiga | 2026-12-20T17:30 | Getafe - Levante | 40.7% | 29.3% | 29.9% |
 | LaLiga | 2026-12-21T20:00 | Athletic Club - Real Betis | 36.5% | 26.2% | 37.3% |
-| Segunda División | 2026-12-19T13:00 | CD Sabadell - Las Palmas | 44.5% | 25.8% | 29.7% |
 | Segunda División | 2026-12-19T15:15 | Ceuta - Eibar | 30.0% | 27.6% | 42.5% |
 | Segunda División | 2026-12-19T17:30 | Burgos - Girona | 45.1% | 27.6% | 27.3% |
 | Segunda División | 2026-12-19T17:30 | Real Sociedad II - Córdoba | 30.9% | 23.0% | 46.1% |
@@ -28,7 +27,6 @@
 | Segunda División | 2026-12-20T17:30 | Sporting Gijón - Leganés | 51.6% | 25.7% | 22.7% |
 | Segunda División | 2026-12-20T20:00 | Castellón - Granada | 58.7% | 22.8% | 18.5% |
 | Segunda División | 2026-12-21T19:30 | RC Celta Fortuna - Eldense | 48.9% | 24.6% | 26.5% |
-| Premier League | 2026-12-19T12:30 | Brentford - Newcastle United | 50.6% | 26.5% | 22.9% |
 | Premier League | 2026-12-19T15:00 | AFC Bournemouth - Coventry City | 57.6% | 25.3% | 17.1% |
 | Premier League | 2026-12-19T15:00 | Leeds United - Fulham | 51.0% | 27.4% | 21.6% |
 | Premier League | 2026-12-19T15:00 | Manchester City - Hull City | 56.5% | 24.7% | 18.8% |
@@ -98,7 +96,7 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 ## Cuotas externas
 
-Mercados comparados: **3** / 65. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **2** / 63. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
@@ -112,7 +110,6 @@ Brier prospectivo: **0.20658**; log loss: **1.03297**. Acierto del favorito: **4
 
 ## Encuentros descartados
 
-- Sevilla - Racing Santander: historial insuficiente o nombre desconocido
 - Deportivo - Real Madrid: historial insuficiente o nombre desconocido
 - SV Elversberg - Hamburg SV: historial insuficiente o nombre desconocido
 

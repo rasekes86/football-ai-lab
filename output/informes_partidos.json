@@ -1,6 +1,6 @@
 {
   "version": "dossier-0.8",
-  "calculado_utc": "2026-12-19T10:15:55.510966+00:00",
+  "calculado_utc": "2026-12-19T13:14:23.492175+00:00",
   "partidos": [
     {
       "version": "dossier-0.8",
@@ -9,7 +9,7 @@
       "liga": "LaLiga",
       "local": "Valencia",
       "visitante": "Espanyol",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.35575",
@@ -251,7 +251,7 @@
       "liga": "LaLiga",
       "local": "Osasuna",
       "visitante": "Villarreal",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.36003",
@@ -498,7 +498,7 @@
       "liga": "LaLiga",
       "local": "Barcelona",
       "visitante": "Real Sociedad",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.74759",
@@ -749,7 +749,7 @@
       "liga": "LaLiga",
       "local": "Rayo Vallecano",
       "visitante": "Málaga",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.56491",
@@ -956,7 +956,7 @@
       "liga": "LaLiga",
       "local": "Celta Vigo",
       "visitante": "Atlético Madrid",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.31385",
@@ -1203,7 +1203,7 @@
       "liga": "LaLiga",
       "local": "Alavés",
       "visitante": "Elche",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.48742",
@@ -1437,7 +1437,7 @@
       "liga": "LaLiga",
       "local": "Getafe",
       "visitante": "Levante",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.40742",
@@ -1662,7 +1662,7 @@
       "liga": "LaLiga",
       "local": "Athletic Club",
       "visitante": "Real Betis",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.36496",
@@ -1908,225 +1908,12 @@
     },
     {
       "version": "dossier-0.8",
-      "id": "SP2|202612191300|sabadell|las palmas",
-      "fecha_utc": "2026-12-19T13:00:00+00:00",
-      "liga": "Segunda División",
-      "local": "CD Sabadell",
-      "visitante": "Las Palmas",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
-      "modelo": "poisson70-elo30-0.2",
-      "probabilidades": {
-        "local": "0.44489",
-        "empate": "0.25787",
-        "visitante": "0.29724",
-        "mas_2_5": "0.43165"
-      },
-      "goles_estimados": {
-        "local": "1.422",
-        "visitante": "0.983"
-      },
-      "equipos": {
-        "local": {
-          "clasificacion": null,
-          "reciente": {
-            "partidos": 5,
-            "v": 0,
-            "e": 4,
-            "d": 1,
-            "goles_favor": 3,
-            "goles_contra": 5,
-            "puntos": 4,
-            "dias_descanso": 7,
-            "ultimos": [
-              {
-                "fecha": "2026-12-12",
-                "local": "Cadiz",
-                "visitante": "Sabadell",
-                "marcador": "2-2",
-                "resultado": "E"
-              },
-              {
-                "fecha": "2026-12-05",
-                "local": "Sabadell",
-                "visitante": "Eibar",
-                "marcador": "0-0",
-                "resultado": "E"
-              },
-              {
-                "fecha": "2026-11-27",
-                "local": "Leganes",
-                "visitante": "Sabadell",
-                "marcador": "0-0",
-                "resultado": "E"
-              },
-              {
-                "fecha": "2026-11-21",
-                "local": "Sabadell",
-                "visitante": "Granada",
-                "marcador": "1-1",
-                "resultado": "E"
-              },
-              {
-                "fecha": "2026-11-15",
-                "local": "Eldense",
-                "visitante": "Sabadell",
-                "marcador": "2-0",
-                "resultado": "D"
-              }
-            ],
-            "medias": {
-              "tiros": 11.8,
-              "tiros_puerta": 2.6,
-              "corners": 7.4,
-              "amarillas": 1.8,
-              "rojas": 0.4
-            }
-          }
-        },
-        "visitante": {
-          "clasificacion": null,
-          "reciente": {
-            "partidos": 5,
-            "v": 2,
-            "e": 1,
-            "d": 2,
-            "goles_favor": 8,
-            "goles_contra": 7,
-            "puntos": 7,
-            "dias_descanso": 7,
-            "ultimos": [
-              {
-                "fecha": "2026-12-12",
-                "local": "Las Palmas",
-                "visitante": "Celta B",
-                "marcador": "1-1",
-                "resultado": "E"
-              },
-              {
-                "fecha": "2026-12-07",
-                "local": "Cordoba",
-                "visitante": "Las Palmas",
-                "marcador": "4-1",
-                "resultado": "D"
-              },
-              {
-                "fecha": "2026-11-28",
-                "local": "Las Palmas",
-                "visitante": "Andorra",
-                "marcador": "4-1",
-                "resultado": "V"
-              },
-              {
-                "fecha": "2026-11-22",
-                "local": "Sp Gijon",
-                "visitante": "Las Palmas",
-                "marcador": "0-2",
-                "resultado": "V"
-              },
-              {
-                "fecha": "2026-11-15",
-                "local": "Granada",
-                "visitante": "Las Palmas",
-                "marcador": "1-0",
-                "resultado": "D"
-              }
-            ],
-            "medias": {
-              "tiros": 13.4,
-              "tiros_puerta": 5.6,
-              "corners": 4.8,
-              "amarillas": 2.8,
-              "rojas": 0.2
-            }
-          }
-        }
-      },
-      "cara_a_cara": [],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 18,
-            "recinto": 8,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 60,
-            "recinto": 30,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "top_3": [
-        {
-          "mercado": "Goles equipo",
-          "seleccion": "CD Sabadell: menos de 2,5 goles",
-          "familia": "goles_local",
-          "probabilidad": 0.828156,
-          "cuota_justa": 1.208,
-          "origen": "Poisson de goles",
-          "nivel": "MODELO_NO_CALIBRADO",
-          "motivo": "Goles esperados del equipo",
-          "posicion": 1
-        },
-        {
-          "mercado": "Total goles",
-          "seleccion": "Menos de 3,5 goles",
-          "familia": "total_goles",
-          "probabilidad": 0.777677,
-          "cuota_justa": 1.286,
-          "origen": "Poisson de goles",
-          "nivel": "MODELO_NO_CALIBRADO",
-          "motivo": "Distribución conjunta de goles del modelo",
-          "posicion": 2
-        },
-        {
-          "mercado": "Hándicap 2 vías (medio gol)",
-          "seleccion": "Las Palmas +1,5",
-          "familia": "resultado",
-          "probabilidad": 0.770112,
-          "cuota_justa": 1.299,
-          "origen": "Poisson de goles",
-          "nivel": "MODELO_NO_CALIBRADO",
-          "motivo": "Hándicap de medio gol: sin posibilidad de devolución",
-          "posicion": 3
-        }
-      ],
-      "conteos_aprobados_retro": 0,
-      "valor_comparado": [],
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "ml": {
-        "victoria_local": "36.6%",
-        "empate": "30.8%",
-        "victoria_visitante": "32.6%",
-        "aviso": "XGBoost experimental; no mezclado con el modelo principal"
-      },
-      "mercado_referencias": [
-        {
-          "proveedor": "InferSports (keyless)",
-          "fecha": "2026-12-19T10:14:36+00:00",
-          "estado": "Referencia de mercado sin margen, no cuota ofrecida"
-        }
-      ],
-      "limitaciones": [
-        "xG auténtico no integrado en las probabilidades",
-        "Lesiones y alineaciones no incorporadas al predictor",
-        "No se ha demostrado ventaja frente a cuotas reales"
-      ],
-      "aviso": "Estudio estadístico experimental, no recomendación ni apuesta automática."
-    },
-    {
-      "version": "dossier-0.8",
       "id": "SP2|202612191515|ceuta|eibar",
       "fecha_utc": "2026-12-19T15:15:00+00:00",
       "liga": "Segunda División",
       "local": "Ceuta",
       "visitante": "Eibar",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.29955",
@@ -2346,7 +2133,7 @@
       "liga": "Segunda División",
       "local": "Burgos",
       "visitante": "Girona",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.45116",
@@ -2553,7 +2340,7 @@
       "liga": "Segunda División",
       "local": "Real Sociedad II",
       "visitante": "Córdoba",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.30876",
@@ -2773,7 +2560,7 @@
       "liga": "Segunda División",
       "local": "Almería",
       "visitante": "Real Valladolid",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.65549",
@@ -2998,7 +2785,7 @@
       "liga": "Segunda División",
       "local": "Albacete",
       "visitante": "Mallorca",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.37724",
@@ -3205,7 +2992,7 @@
       "liga": "Segunda División",
       "local": "Tenerife",
       "visitante": "Real Oviedo",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.36760",
@@ -3437,7 +3224,7 @@
       "liga": "Segunda División",
       "local": "FC Andorra",
       "visitante": "Cádiz",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.47664",
@@ -3657,7 +3444,7 @@
       "liga": "Segunda División",
       "local": "Sporting Gijón",
       "visitante": "Leganés",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.51614",
@@ -3889,7 +3676,7 @@
       "liga": "Segunda División",
       "local": "Castellón",
       "visitante": "Granada",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.58696",
@@ -4121,7 +3908,7 @@
       "liga": "Segunda División",
       "local": "RC Celta Fortuna",
       "visitante": "Eldense",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.48931",
@@ -4323,264 +4110,12 @@
     },
     {
       "version": "dossier-0.8",
-      "id": "E0|202612191230|brentford|newcastle",
-      "fecha_utc": "2026-12-19T12:30:00+00:00",
-      "liga": "Premier League",
-      "local": "Brentford",
-      "visitante": "Newcastle United",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
-      "modelo": "poisson70-elo30-0.2",
-      "probabilidades": {
-        "local": "0.50567",
-        "empate": "0.26547",
-        "visitante": "0.22887",
-        "mas_2_5": "0.47759"
-      },
-      "goles_estimados": {
-        "local": "1.629",
-        "visitante": "0.955"
-      },
-      "equipos": {
-        "local": {
-          "clasificacion": {
-            "posicion": 5,
-            "puntos": 25,
-            "jugados": 15
-          },
-          "reciente": {
-            "partidos": 5,
-            "v": 3,
-            "e": 2,
-            "d": 0,
-            "goles_favor": 12,
-            "goles_contra": 2,
-            "puntos": 11,
-            "dias_descanso": 7,
-            "ultimos": [
-              {
-                "fecha": "2026-12-12",
-                "local": "Fulham",
-                "visitante": "Brentford",
-                "marcador": "0-2",
-                "resultado": "V"
-              },
-              {
-                "fecha": "2026-12-05",
-                "local": "Brentford",
-                "visitante": "Man City",
-                "marcador": "1-1",
-                "resultado": "E"
-              },
-              {
-                "fecha": "2026-12-02",
-                "local": "Brentford",
-                "visitante": "Arsenal",
-                "marcador": "1-1",
-                "resultado": "E"
-              },
-              {
-                "fecha": "2026-11-28",
-                "local": "Man United",
-                "visitante": "Brentford",
-                "marcador": "0-4",
-                "resultado": "V"
-              },
-              {
-                "fecha": "2026-11-23",
-                "local": "Brentford",
-                "visitante": "Everton",
-                "marcador": "4-0",
-                "resultado": "V"
-              }
-            ],
-            "medias": {
-              "tiros": 14.6,
-              "tiros_puerta": 4.6,
-              "corners": 4.6,
-              "amarillas": 0.8,
-              "rojas": 0.0
-            }
-          }
-        },
-        "visitante": {
-          "clasificacion": {
-            "posicion": 10,
-            "puntos": 22,
-            "jugados": 15
-          },
-          "reciente": {
-            "partidos": 5,
-            "v": 3,
-            "e": 1,
-            "d": 1,
-            "goles_favor": 8,
-            "goles_contra": 4,
-            "puntos": 10,
-            "dias_descanso": 7,
-            "ultimos": [
-              {
-                "fecha": "2026-12-12",
-                "local": "Ipswich",
-                "visitante": "Newcastle",
-                "marcador": "0-3",
-                "resultado": "V"
-              },
-              {
-                "fecha": "2026-12-06",
-                "local": "Newcastle",
-                "visitante": "Sunderland",
-                "marcador": "0-1",
-                "resultado": "D"
-              },
-              {
-                "fecha": "2026-12-02",
-                "local": "Newcastle",
-                "visitante": "Man United",
-                "marcador": "2-1",
-                "resultado": "V"
-              },
-              {
-                "fecha": "2026-11-29",
-                "local": "Brighton",
-                "visitante": "Newcastle",
-                "marcador": "0-1",
-                "resultado": "V"
-              },
-              {
-                "fecha": "2026-11-21",
-                "local": "Newcastle",
-                "visitante": "Arsenal",
-                "marcador": "2-2",
-                "resultado": "E"
-              }
-            ],
-            "medias": {
-              "tiros": 12.4,
-              "tiros_puerta": 3.4,
-              "corners": 7.0,
-              "amarillas": 3.0,
-              "rojas": 0.2
-            }
-          }
-        }
-      },
-      "cara_a_cara": [
-        {
-          "fecha": "2026-02-07",
-          "local": "Newcastle",
-          "visitante": "Brentford",
-          "marcador": "2-3"
-        },
-        {
-          "fecha": "2025-11-09",
-          "local": "Brentford",
-          "visitante": "Newcastle",
-          "marcador": "3-1"
-        },
-        {
-          "fecha": "2025-04-02",
-          "local": "Newcastle",
-          "visitante": "Brentford",
-          "marcador": "2-1"
-        },
-        {
-          "fecha": "2024-12-07",
-          "local": "Brentford",
-          "visitante": "Newcastle",
-          "marcador": "4-2"
-        },
-        {
-          "fecha": "2024-05-19",
-          "local": "Brentford",
-          "visitante": "Newcastle",
-          "marcador": "2-4"
-        }
-      ],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 129,
-            "recinto": 65,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 129,
-            "recinto": 64,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "top_3": [
-        {
-          "mercado": "Goles equipo",
-          "seleccion": "Brentford: más de 0,5 goles",
-          "familia": "goles_local",
-          "probabilidad": 0.803874,
-          "cuota_justa": 1.244,
-          "origen": "Poisson de goles",
-          "nivel": "MODELO_NO_CALIBRADO",
-          "motivo": "Goles esperados del equipo",
-          "posicion": 1
-        },
-        {
-          "mercado": "Doble oportunidad",
-          "seleccion": "1X: Brentford o empate",
-          "familia": "resultado",
-          "probabilidad": 0.77114,
-          "cuota_justa": 1.297,
-          "origen": "Consenso Poisson/Elo",
-          "nivel": "MODELO_NO_CALIBRADO",
-          "motivo": "Suma de probabilidades de local y empate",
-          "posicion": 2
-        },
-        {
-          "mercado": "Goles equipo",
-          "seleccion": "Newcastle United: menos de 1,5 goles",
-          "familia": "goles_visitante",
-          "probabilidad": 0.752308,
-          "cuota_justa": 1.329,
-          "origen": "Poisson de goles",
-          "nivel": "MODELO_NO_CALIBRADO",
-          "motivo": "Goles esperados del equipo",
-          "posicion": 3
-        }
-      ],
-      "conteos_aprobados_retro": 6,
-      "valor_comparado": [],
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "ml": {
-        "victoria_local": "56.8%",
-        "empate": "26.8%",
-        "victoria_visitante": "16.4%",
-        "aviso": "XGBoost experimental; no mezclado con el modelo principal"
-      },
-      "mercado_referencias": [
-        {
-          "proveedor": "InferSports (keyless)",
-          "fecha": "2026-12-19T10:16:24+00:00",
-          "estado": "Referencia de mercado sin margen, no cuota ofrecida"
-        }
-      ],
-      "limitaciones": [
-        "xG auténtico no integrado en las probabilidades",
-        "Lesiones y alineaciones no incorporadas al predictor",
-        "No se ha demostrado ventaja frente a cuotas reales"
-      ],
-      "aviso": "Estudio estadístico experimental, no recomendación ni apuesta automática."
-    },
-    {
-      "version": "dossier-0.8",
       "id": "E0|202612191500|bournemouth|coventry",
       "fecha_utc": "2026-12-19T15:00:00+00:00",
       "liga": "Premier League",
       "local": "AFC Bournemouth",
       "visitante": "Coventry City",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.57589",
@@ -4787,7 +4322,7 @@
       "liga": "Premier League",
       "local": "Leeds United",
       "visitante": "Fulham",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.51011",
@@ -5011,7 +4546,7 @@
       "liga": "Premier League",
       "local": "Manchester City",
       "visitante": "Hull City",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.56549",
@@ -5226,7 +4761,7 @@
       "liga": "Premier League",
       "local": "Liverpool",
       "visitante": "Tottenham Hotspur",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.47864",
@@ -5468,7 +5003,7 @@
       "liga": "Premier League",
       "local": "Brighton & Hove Albion",
       "visitante": "Ipswich Town",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.64088",
@@ -5697,7 +5232,7 @@
       "liga": "Premier League",
       "local": "Nottingham Forest",
       "visitante": "Everton",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.36069",
@@ -5935,7 +5470,7 @@
       "liga": "Premier League",
       "local": "Sunderland",
       "visitante": "Crystal Palace",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.43987",
@@ -6155,7 +5690,7 @@
       "liga": "Premier League",
       "local": "Arsenal",
       "visitante": "Manchester United",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.61054",
@@ -6397,7 +5932,7 @@
       "liga": "Premier League",
       "local": "Chelsea",
       "visitante": "Aston Villa",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.36613",
@@ -6643,7 +6178,7 @@
       "liga": "Premier League",
       "local": "Aston Villa",
       "visitante": "Leeds United",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.48295",
@@ -6876,7 +6411,7 @@
       "liga": "Premier League",
       "local": "Everton",
       "visitante": "Sunderland",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.44253",
@@ -7096,7 +6631,7 @@
       "liga": "Premier League",
       "local": "Fulham",
       "visitante": "Brighton & Hove Albion",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.34919",
@@ -7338,7 +6873,7 @@
       "liga": "Premier League",
       "local": "Ipswich Town",
       "visitante": "Brentford",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.18783",
@@ -7567,7 +7102,7 @@
       "liga": "Premier League",
       "local": "Tottenham Hotspur",
       "visitante": "AFC Bournemouth",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.31876",
@@ -7805,7 +7340,7 @@
       "liga": "Premier League",
       "local": "Hull City",
       "visitante": "Liverpool",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.42467",
@@ -8020,7 +7555,7 @@
       "liga": "Premier League",
       "local": "Newcastle United",
       "visitante": "Manchester City",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.28978",
@@ -8266,7 +7801,7 @@
       "liga": "Premier League",
       "local": "Coventry City",
       "visitante": "Chelsea",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.31417",
@@ -8477,7 +8012,7 @@
       "liga": "Premier League",
       "local": "Manchester United",
       "visitante": "Nottingham Forest",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.44297",
@@ -8715,7 +8250,7 @@
       "liga": "Premier League",
       "local": "Crystal Palace",
       "visitante": "Arsenal",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.17246",
@@ -8957,7 +8492,7 @@
       "liga": "Premier League",
       "local": "Hull City",
       "visitante": "Leeds United",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.47210",
@@ -9167,7 +8702,7 @@
       "liga": "Premier League",
       "local": "Tottenham Hotspur",
       "visitante": "Brighton & Hove Albion",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.28252",
@@ -9409,7 +8944,7 @@
       "liga": "Premier League",
       "local": "Everton",
       "visitante": "Manchester City",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.26189",
@@ -9646,7 +9181,7 @@
       "liga": "Premier League",
       "local": "Coventry City",
       "visitante": "Brentford",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.31098",
@@ -9852,7 +9387,7 @@
       "liga": "Premier League",
       "local": "Crystal Palace",
       "visitante": "AFC Bournemouth",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.30195",
@@ -10085,7 +9620,7 @@
       "liga": "Premier League",
       "local": "Fulham",
       "visitante": "Arsenal",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.23920",
@@ -10322,7 +9857,7 @@
       "liga": "Premier League",
       "local": "Manchester United",
       "visitante": "Sunderland",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.52118",
@@ -10537,7 +10072,7 @@
       "liga": "Premier League",
       "local": "Newcastle United",
       "visitante": "Nottingham Forest",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.40646",
@@ -10779,7 +10314,7 @@
       "liga": "Premier League",
       "local": "Aston Villa",
       "visitante": "Liverpool",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.43088",
@@ -11020,7 +10555,7 @@
       "liga": "Premier League",
       "local": "Ipswich Town",
       "visitante": "Chelsea",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.18831",
@@ -11244,7 +10779,7 @@
       "liga": "Premier League",
       "local": "Leeds United",
       "visitante": "Everton",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.48420",
@@ -11463,7 +10998,7 @@
       "liga": "Bundesliga",
       "local": "Bayer Leverkusen",
       "visitante": "Eintracht Frankfurt",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.58937",
@@ -11709,7 +11244,7 @@
       "liga": "Bundesliga",
       "local": "FC Augsburg",
       "visitante": "SC Paderborn 07",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.49635",
@@ -11905,7 +11440,13 @@
         "victoria_visitante": "15.4%",
         "aviso": "XGBoost experimental; no mezclado con el modelo principal"
       },
-      "mercado_referencias": [],
+      "mercado_referencias": [
+        {
+          "proveedor": "InferSports (keyless)",
+          "fecha": "2026-12-19T13:14:50+00:00",
+          "estado": "Referencia de mercado sin margen, no cuota ofrecida"
+        }
+      ],
       "limitaciones": [
         "xG auténtico no integrado en las probabilidades",
         "Lesiones y alineaciones no incorporadas al predictor",
@@ -11920,7 +11461,7 @@
       "liga": "Bundesliga",
       "local": "Mainz",
       "visitante": "FC Cologne",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.44514",
@@ -12152,7 +11693,7 @@
       "liga": "Bundesliga",
       "local": "RB Leipzig",
       "visitante": "Borussia Dortmund",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.39306",
@@ -12398,7 +11939,7 @@
       "liga": "Bundesliga",
       "local": "SC Freiburg",
       "visitante": "VfB Stuttgart",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.44250",
@@ -12644,7 +12185,7 @@
       "liga": "Bundesliga",
       "local": "1. FC Union Berlin",
       "visitante": "TSG Hoffenheim",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.31735",
@@ -12882,7 +12423,7 @@
       "liga": "Bundesliga",
       "local": "Schalke 04",
       "visitante": "Borussia Mönchengladbach",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.43868",
@@ -13089,7 +12630,7 @@
       "liga": "Serie A",
       "local": "Sassuolo",
       "visitante": "Parma",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.43625",
@@ -13297,7 +12838,7 @@
       "mercado_referencias": [
         {
           "proveedor": "InferSports (keyless)",
-          "fecha": "2026-12-19T10:04:30+00:00",
+          "fecha": "2026-12-19T13:14:48+00:00",
           "estado": "Referencia de mercado sin margen, no cuota ofrecida"
         }
       ],
@@ -13315,7 +12856,7 @@
       "liga": "Serie A",
       "local": "AC Milan",
       "visitante": "Como",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.36994",
@@ -13555,7 +13096,7 @@
       "liga": "Serie A",
       "local": "AS Roma",
       "visitante": "Juventus",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.56521",
@@ -13801,7 +13342,7 @@
       "liga": "Serie A",
       "local": "Fiorentina",
       "visitante": "Bologna",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.28978",
@@ -14048,7 +13589,7 @@
       "liga": "Serie A",
       "local": "Torino",
       "visitante": "Cagliari",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.46865",
@@ -14286,7 +13827,7 @@
       "liga": "Serie A",
       "local": "Venezia",
       "visitante": "Monza",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.47549",
@@ -14506,7 +14047,7 @@
       "liga": "Serie A",
       "local": "Genoa",
       "visitante": "Udinese",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.41083",
@@ -14744,7 +14285,7 @@
       "liga": "Serie A",
       "local": "Atalanta",
       "visitante": "Napoli",
-      "creado_utc": "2026-12-19T10:15:55.510966+00:00",
+      "creado_utc": "2026-12-19T13:14:23.492175+00:00",
       "modelo": "poisson70-elo30-0.2",
       "probabilidades": {
         "local": "0.38254",

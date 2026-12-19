@@ -373,50 +373,6 @@
 
 ---
 
-## CD Sabadell – Las Palmas
-
-**Segunda División · 2026-12-19T13:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 44.5% | 25.8% | 29.7% | 43.2% |
-
-### Forma, descanso y estadísticas
-
-**CD Sabadell:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 4E · 1D; secuencia: E · E · E · E · D
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 11,8, a puerta 2,6, córners 7,4, amarillas 1,8
-
-**Las Palmas:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 1E · 2D; secuencia: E · D · V · V · D
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 13,4, a puerta 5,6, córners 4,8, amarillas 2,8
-
-### Enfrentamientos previos
-- No disponibles en el histórico consultado
-
-### Tres selecciones del modelo (experimentales)
-1. **CD Sabadell: menos de 2,5 goles** (Goles equipo): 82.8% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Menos de 3,5 goles** (Total goles): 77.8% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Las Palmas +1,5** (Hándicap 2 vías (medio gol)): 77.0% · cuota justa 1.30; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 36.6% / 30.8% / 32.6%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-19T10:14:36+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Ceuta – Eibar
 
 **Segunda División · 2026-12-19T15:15:00+00:00 · modelo poisson70-elo30-0.2**
@@ -859,54 +815,6 @@
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 33.9% / 31.9% / 34.2%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Brentford – Newcastle United
-
-**Premier League · 2026-12-19T12:30:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 50.6% | 26.5% | 22.9% | 47.8% |
-
-### Forma, descanso y estadísticas
-
-**Brentford:** posición 5 · 25 puntos.
-- Últimos partidos: 3V · 2E · 0D; secuencia: V · E · E · V · V
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 14,6, a puerta 4,6, córners 4,6, amarillas 0,8
-
-**Newcastle United:** posición 10 · 22 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: V · D · V · V · E
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 12,4, a puerta 3,4, córners 7,0, amarillas 3,0
-
-### Enfrentamientos previos
-- 2026-02-07: Newcastle 2-3 Brentford
-- 2025-11-09: Brentford 3-1 Newcastle
-- 2025-04-02: Newcastle 2-1 Brentford
-- 2024-12-07: Brentford 4-2 Newcastle
-- 2024-05-19: Brentford 2-4 Newcastle
-
-### Tres selecciones del modelo (experimentales)
-1. **Brentford: más de 0,5 goles** (Goles equipo): 80.4% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **1X: Brentford o empate** (Doble oportunidad): 77.1% · cuota justa 1.30; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-3. **Newcastle United: menos de 1,5 goles** (Goles equipo): 75.2% · cuota justa 1.33; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 56.8% / 26.8% / 16.4%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-19T10:16:24+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -2387,7 +2295,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 71.4% / 13.2% / 15.4%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-19T13:14:50+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -2667,7 +2575,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 38.4% / 32.8% / 28.9%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-19T10:04:30+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-19T13:14:48+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
