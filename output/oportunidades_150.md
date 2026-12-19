@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 238 · **Finalizadas:** 199 · **Pendientes:** 39
+**Registradas:** 238 · **Finalizadas:** 202 · **Pendientes:** 36
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -205,8 +205,8 @@
 | Borussia Dortmund – FC Augsburg | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 54.5% | 1.93 | Fallada | -1.000 |
 | Córdoba – Castellón | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 75.8% | 1.61 | Fallada | -1.000 |
 | Angers – Strasbourg | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 1.73 | Fallada | -1.000 |
-| Frosinone – Lazio | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 74.5% | 1.93 | Pendiente | — |
-| Lecce – Internazionale | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 64.8% | 1.85 | Pendiente | — |
+| Frosinone – Lazio | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 74.5% | 1.93 | Fallada | -1.000 |
+| Lecce – Internazionale | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 64.8% | 1.85 | Fallada | -1.000 |
 | Osasuna – Villarreal | Menos de 9,5 córners totales (OFRECIDA_API_REGISTRADA) | 57.6% | 1.98 | Pendiente | — |
 | Brentford – Newcastle United | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 75.6% | 1.53 | Pendiente | — |
 | AFC Bournemouth – Coventry City | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 74.5% | 1.61 | Pendiente | — |
@@ -242,7 +242,7 @@
 | Chelsea – Aston Villa | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 67.1% | 1.57 | Pendiente | — |
 | Tenerife – Real Oviedo | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 69.7% | 1.61 | Pendiente | — |
 | Sporting Gijón – Leganés | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.3% | 1.75 | Pendiente | — |
-| Bayern Munich – Werder Bremen | Más de 3,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 1.80 | Pendiente | — |
+| Bayern Munich – Werder Bremen | Más de 3,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 1.80 | Fallada | -1.000 |
 | Sunderland – Crystal Palace | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 56.0% | 1.85 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.

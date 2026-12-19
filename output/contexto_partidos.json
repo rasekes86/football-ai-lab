@@ -1,5 +1,5 @@
 {
-  "calculado_utc": "2026-12-18T13:52:04.270614+00:00",
+  "calculado_utc": "2026-12-19T10:15:55.510966+00:00",
   "partidos": [
     {
       "id": "401882758",
@@ -8078,163 +8078,145 @@
       }
     },
     {
-      "id": "401884700",
-      "liga": "D1",
-      "fecha_utc": "2026-12-18T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "Werder Bremen",
+      "id": "401879182",
+      "liga": "E0",
+      "fecha_utc": "2027-01-01T20:00:00+00:00",
+      "local": "Leeds United",
+      "visitante": "Everton",
       "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-18",
+      "fecha_corte": "2027-01-01",
       "local_datos": {
         "partidos": 5,
-        "v": 2,
-        "e": 2,
+        "v": 3,
+        "e": 1,
         "d": 1,
-        "goles_favor": 5,
-        "goles_contra": 5,
-        "puntos": 8,
-        "dias_descanso": 5,
+        "goles_favor": 9,
+        "goles_contra": 4,
+        "puntos": 10,
+        "dias_descanso": 20,
         "ultimos": [
           {
-            "fecha": "2026-12-13",
-            "local": "Hoffenheim",
-            "visitante": "Bayern Munich",
-            "marcador": "3-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-12-04",
-            "local": "Bayern Munich",
-            "visitante": "Paderborn",
-            "marcador": "1-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Hamburg",
-            "visitante": "Bayern Munich",
+            "fecha": "2026-12-12",
+            "local": "Liverpool",
+            "visitante": "Leeds",
             "marcador": "0-0",
             "resultado": "E"
           },
           {
-            "fecha": "2026-11-20",
-            "local": "Bayern Munich",
-            "visitante": "FC Koln",
-            "marcador": "1-1",
-            "resultado": "E"
+            "fecha": "2026-12-05",
+            "local": "Leeds",
+            "visitante": "Ipswich",
+            "marcador": "2-1",
+            "resultado": "V"
           },
           {
-            "fecha": "2026-11-07",
-            "local": "Mainz",
-            "visitante": "Bayern Munich",
-            "marcador": "1-2",
+            "fecha": "2026-12-02",
+            "local": "Man City",
+            "visitante": "Leeds",
+            "marcador": "2-0",
+            "resultado": "D"
+          },
+          {
+            "fecha": "2026-11-28",
+            "local": "Leeds",
+            "visitante": "Coventry",
+            "marcador": "3-0",
+            "resultado": "V"
+          },
+          {
+            "fecha": "2026-11-21",
+            "local": "Chelsea",
+            "visitante": "Leeds",
+            "marcador": "1-4",
             "resultado": "V"
           }
         ],
         "medias": {
-          "tiros": 17.0,
-          "tiros_puerta": 4.0,
-          "corners": 5.4,
-          "amarillas": 0.8,
-          "rojas": 0.2
+          "tiros": 14.8,
+          "tiros_puerta": 3.8,
+          "corners": 4.4,
+          "amarillas": 1.4,
+          "rojas": 0.0
         }
       },
       "visitante_datos": {
         "partidos": 5,
-        "v": 1,
-        "e": 1,
+        "v": 0,
+        "e": 2,
         "d": 3,
-        "goles_favor": 8,
-        "goles_contra": 9,
-        "puntos": 4,
-        "dias_descanso": 5,
+        "goles_favor": 5,
+        "goles_contra": 11,
+        "puntos": 2,
+        "dias_descanso": 19,
         "ultimos": [
           {
             "fecha": "2026-12-13",
-            "local": "Werder Bremen",
-            "visitante": "Leverkusen",
-            "marcador": "0-3",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-12-05",
-            "local": "Ein Frankfurt",
-            "visitante": "Werder Bremen",
+            "local": "Brighton",
+            "visitante": "Everton",
             "marcador": "2-1",
             "resultado": "D"
           },
           {
-            "fecha": "2026-11-27",
-            "local": "Werder Bremen",
-            "visitante": "M'gladbach",
-            "marcador": "3-3",
+            "fecha": "2026-12-06",
+            "local": "Everton",
+            "visitante": "Fulham",
+            "marcador": "2-2",
             "resultado": "E"
           },
           {
-            "fecha": "2026-11-22",
-            "local": "Werder Bremen",
-            "visitante": "Hamburg",
-            "marcador": "4-0",
-            "resultado": "V"
+            "fecha": "2026-12-02",
+            "local": "Aston Villa",
+            "visitante": "Everton",
+            "marcador": "2-1",
+            "resultado": "D"
           },
           {
-            "fecha": "2026-11-07",
-            "local": "Stuttgart",
-            "visitante": "Werder Bremen",
-            "marcador": "1-0",
+            "fecha": "2026-11-29",
+            "local": "Everton",
+            "visitante": "Liverpool",
+            "marcador": "1-1",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-11-23",
+            "local": "Brentford",
+            "visitante": "Everton",
+            "marcador": "4-0",
             "resultado": "D"
           }
         ],
         "medias": {
-          "tiros": 16.8,
-          "tiros_puerta": 5.4,
-          "corners": 3.2,
-          "amarillas": 2.6,
+          "tiros": 13.0,
+          "tiros_puerta": 3.6,
+          "corners": 6.2,
+          "amarillas": 2.0,
           "rojas": 0.2
         }
       },
       "enfrentamientos": [
         {
-          "fecha": "2026-02-14",
-          "local": "Werder Bremen",
-          "visitante": "Bayern Munich",
-          "marcador": "0-3"
+          "fecha": "2026-01-26",
+          "local": "Everton",
+          "visitante": "Leeds",
+          "marcador": "1-1"
         },
         {
-          "fecha": "2025-09-26",
-          "local": "Bayern Munich",
-          "visitante": "Werder Bremen",
-          "marcador": "4-0"
-        },
-        {
-          "fecha": "2025-02-07",
-          "local": "Bayern Munich",
-          "visitante": "Werder Bremen",
-          "marcador": "3-0"
-        },
-        {
-          "fecha": "2024-09-21",
-          "local": "Werder Bremen",
-          "visitante": "Bayern Munich",
-          "marcador": "0-5"
-        },
-        {
-          "fecha": "2024-01-21",
-          "local": "Bayern Munich",
-          "visitante": "Werder Bremen",
-          "marcador": "0-1"
+          "fecha": "2025-08-18",
+          "local": "Leeds",
+          "visitante": "Everton",
+          "marcador": "1-0"
         }
       ],
       "calidad": {
         "equipos": {
           "local": {
-            "todos": 115,
-            "recinto": 57,
+            "todos": 53,
+            "recinto": 26,
             "identificado": true
           },
           "visitante": {
-            "todos": 115,
-            "recinto": 57,
+            "todos": 129,
+            "recinto": 65,
             "identificado": true
           }
         },
@@ -9486,334 +9468,6 @@
           "visitante": {
             "todos": 115,
             "recinto": 58,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
-      "id": "401875016",
-      "liga": "I1",
-      "fecha_utc": "2026-12-18T17:30:00+00:00",
-      "local": "Frosinone",
-      "visitante": "Lazio",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-18",
-      "local_datos": {
-        "partidos": 5,
-        "v": 2,
-        "e": 1,
-        "d": 2,
-        "goles_favor": 11,
-        "goles_contra": 12,
-        "puntos": 7,
-        "dias_descanso": 7,
-        "ultimos": [
-          {
-            "fecha": "2026-12-11",
-            "local": "Udinese",
-            "visitante": "Frosinone",
-            "marcador": "2-3",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-12-05",
-            "local": "Frosinone",
-            "visitante": "Inter",
-            "marcador": "4-4",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Frosinone",
-            "visitante": "Parma",
-            "marcador": "3-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-22",
-            "local": "Milan",
-            "visitante": "Frosinone",
-            "marcador": "5-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "Cagliari",
-            "visitante": "Frosinone",
-            "marcador": "1-0",
-            "resultado": "D"
-          }
-        ],
-        "medias": {
-          "tiros": 20.8,
-          "tiros_puerta": 8.4,
-          "corners": 8.6,
-          "amarillas": 2.4,
-          "rojas": 0.0
-        }
-      },
-      "visitante_datos": {
-        "partidos": 5,
-        "v": 3,
-        "e": 2,
-        "d": 0,
-        "goles_favor": 10,
-        "goles_contra": 5,
-        "puntos": 11,
-        "dias_descanso": 5,
-        "ultimos": [
-          {
-            "fecha": "2026-12-13",
-            "local": "Lazio",
-            "visitante": "Roma",
-            "marcador": "2-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-12-06",
-            "local": "Lazio",
-            "visitante": "Atalanta",
-            "marcador": "2-2",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Torino",
-            "visitante": "Lazio",
-            "marcador": "1-2",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Lazio",
-            "visitante": "Lecce",
-            "marcador": "3-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-08",
-            "local": "Napoli",
-            "visitante": "Lazio",
-            "marcador": "1-1",
-            "resultado": "E"
-          }
-        ],
-        "medias": {
-          "tiros": 13.2,
-          "tiros_puerta": 4.6,
-          "corners": 6.6,
-          "amarillas": 1.4,
-          "rojas": 0.2
-        }
-      },
-      "enfrentamientos": [
-        {
-          "fecha": "2024-03-16",
-          "local": "Frosinone",
-          "visitante": "Lazio",
-          "marcador": "2-3"
-        },
-        {
-          "fecha": "2023-12-29",
-          "local": "Lazio",
-          "visitante": "Frosinone",
-          "marcador": "3-1"
-        }
-      ],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 53,
-            "recinto": 27,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 129,
-            "recinto": 64,
-            "identificado": true
-          }
-        },
-        "motivos": [],
-        "suficiente_modelo_actual": true
-      },
-      "xg": {
-        "estado": "NO_DISPONIBLE_EN_CSV",
-        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
-      },
-      "lesiones": {
-        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
-        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
-      }
-    },
-    {
-      "id": "401874996",
-      "liga": "I1",
-      "fecha_utc": "2026-12-18T19:45:00+00:00",
-      "local": "Lecce",
-      "visitante": "Internazionale",
-      "version": "prepartido-history-0.5",
-      "fecha_corte": "2026-12-18",
-      "local_datos": {
-        "partidos": 5,
-        "v": 1,
-        "e": 1,
-        "d": 3,
-        "goles_favor": 3,
-        "goles_contra": 7,
-        "puntos": 4,
-        "dias_descanso": 6,
-        "ultimos": [
-          {
-            "fecha": "2026-12-12",
-            "local": "Lecce",
-            "visitante": "Sassuolo",
-            "marcador": "0-1",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-12-05",
-            "local": "Napoli",
-            "visitante": "Lecce",
-            "marcador": "0-1",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-30",
-            "local": "Lecce",
-            "visitante": "Atalanta",
-            "marcador": "1-2",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-21",
-            "local": "Lazio",
-            "visitante": "Lecce",
-            "marcador": "3-0",
-            "resultado": "D"
-          },
-          {
-            "fecha": "2026-11-07",
-            "local": "Torino",
-            "visitante": "Lecce",
-            "marcador": "1-1",
-            "resultado": "E"
-          }
-        ],
-        "medias": {
-          "tiros": 11.2,
-          "tiros_puerta": 3.4,
-          "corners": 5.2,
-          "amarillas": 2.4,
-          "rojas": 0.0
-        }
-      },
-      "visitante_datos": {
-        "partidos": 5,
-        "v": 2,
-        "e": 3,
-        "d": 0,
-        "goles_favor": 17,
-        "goles_contra": 11,
-        "puntos": 9,
-        "dias_descanso": 5,
-        "ultimos": [
-          {
-            "fecha": "2026-12-13",
-            "local": "Inter",
-            "visitante": "Torino",
-            "marcador": "3-3",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-12-05",
-            "local": "Frosinone",
-            "visitante": "Inter",
-            "marcador": "4-4",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-28",
-            "local": "Inter",
-            "visitante": "Genoa",
-            "marcador": "4-0",
-            "resultado": "V"
-          },
-          {
-            "fecha": "2026-11-22",
-            "local": "Atalanta",
-            "visitante": "Inter",
-            "marcador": "4-4",
-            "resultado": "E"
-          },
-          {
-            "fecha": "2026-11-08",
-            "local": "Inter",
-            "visitante": "Como",
-            "marcador": "2-0",
-            "resultado": "V"
-          }
-        ],
-        "medias": {
-          "tiros": 19.8,
-          "tiros_puerta": 6.4,
-          "corners": 6.0,
-          "amarillas": 1.2,
-          "rojas": 0.0
-        }
-      },
-      "enfrentamientos": [
-        {
-          "fecha": "2026-02-21",
-          "local": "Lecce",
-          "visitante": "Inter",
-          "marcador": "0-2"
-        },
-        {
-          "fecha": "2026-01-14",
-          "local": "Inter",
-          "visitante": "Lecce",
-          "marcador": "1-0"
-        },
-        {
-          "fecha": "2025-01-26",
-          "local": "Lecce",
-          "visitante": "Inter",
-          "marcador": "0-4"
-        },
-        {
-          "fecha": "2024-08-24",
-          "local": "Inter",
-          "visitante": "Lecce",
-          "marcador": "2-0"
-        },
-        {
-          "fecha": "2024-02-25",
-          "local": "Lecce",
-          "visitante": "Inter",
-          "marcador": "0-4"
-        }
-      ],
-      "calidad": {
-        "equipos": {
-          "local": {
-            "todos": 129,
-            "recinto": 64,
-            "identificado": true
-          },
-          "visitante": {
-            "todos": 129,
-            "recinto": 64,
             "identificado": true
           }
         },

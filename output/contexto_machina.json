@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-18T13:52:04.270614+00:00",
+  "timestamp_utc": "2026-12-19T10:15:55.510966+00:00",
   "fuente": "sports-skills / Machina Sports",
   "estado": "PARCIAL",
   "clasificaciones": {
@@ -143,21 +143,21 @@
           "jugados": 13
         },
         {
-          "nombre": "Bayer Leverkusen",
+          "nombre": "Bayern Munich",
           "posicion": 2,
+          "puntos": 29,
+          "jugados": 14
+        },
+        {
+          "nombre": "Bayer Leverkusen",
+          "posicion": 3,
           "puntos": 28,
           "jugados": 13
         },
         {
           "nombre": "SC Freiburg",
-          "posicion": 3,
-          "puntos": 27,
-          "jugados": 13
-        },
-        {
-          "nombre": "Bayern Munich",
           "posicion": 4,
-          "puntos": 26,
+          "puntos": 27,
           "jugados": 13
         },
         {
@@ -176,7 +176,7 @@
           "nombre": "Werder Bremen",
           "posicion": 7,
           "puntos": 19,
-          "jugados": 13
+          "jugados": 14
         },
         {
           "nombre": "SV Elversberg",
@@ -204,14 +204,14 @@
         {
           "nombre": "Lazio",
           "posicion": 1,
-          "puntos": 39,
-          "jugados": 15
+          "puntos": 42,
+          "jugados": 16
         },
         {
           "nombre": "Internazionale",
           "posicion": 2,
-          "puntos": 34,
-          "jugados": 15
+          "puntos": 37,
+          "jugados": 16
         },
         {
           "nombre": "AC Milan",
@@ -235,7 +235,7 @@
           "nombre": "Frosinone",
           "posicion": 6,
           "puntos": 27,
-          "jugados": 15
+          "jugados": 16
         },
         {
           "nombre": "Juventus",
@@ -344,8 +344,7 @@
       "bajas_reportadas": 11,
       "estados": {
         "unavailable": 7,
-        "doubtful": 2,
-        "injured": 1,
+        "injured": 3,
         "not_in_squad": 1
       }
     },
@@ -359,19 +358,18 @@
     },
     {
       "equipo": "Brentford",
-      "bajas_reportadas": 8,
+      "bajas_reportadas": 6,
       "estados": {
-        "injured": 5,
-        "doubtful": 3
+        "injured": 6
       }
     },
     {
       "equipo": "Brighton",
-      "bajas_reportadas": 11,
+      "bajas_reportadas": 12,
       "estados": {
         "injured": 5,
         "unavailable": 5,
-        "doubtful": 1
+        "doubtful": 2
       }
     },
     {
@@ -393,11 +391,11 @@
     },
     {
       "equipo": "Crystal Palace",
-      "bajas_reportadas": 10,
+      "bajas_reportadas": 13,
       "estados": {
-        "doubtful": 1,
+        "doubtful": 2,
         "unavailable": 7,
-        "injured": 2
+        "injured": 4
       }
     },
     {
@@ -485,16 +483,14 @@
       "estados": {
         "unavailable": 5,
         "suspended": 1,
-        "injured": 3,
-        "doubtful": 1
+        "injured": 4
       }
     },
     {
       "equipo": "Spurs",
-      "bajas_reportadas": 16,
+      "bajas_reportadas": 15,
       "estados": {
-        "doubtful": 3,
-        "injured": 4,
+        "injured": 6,
         "unavailable": 9
       }
     },

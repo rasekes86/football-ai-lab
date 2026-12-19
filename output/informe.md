@@ -1,11 +1,11 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-18T13:52:04.270614+00:00
+**UTC:** 2026-12-19T10:15:55.510966+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 67
+**Próximos partidos con pronóstico:** 65
 **Descartados por insuficiencia de datos:** 3
-**Históricos evaluados:** 245
-**Brier 1X2 medio:** 0.2081
+**Históricos evaluados:** 248
+**Brier 1X2 medio:** 0.2066
 
 | Liga | Fecha UTC | Partido | Local | Empate | Visitante |
 |---|---|---|---:|---:|---:|
@@ -58,7 +58,7 @@
 | Premier League | 2026-12-30T19:30 | Newcastle United - Nottingham Forest | 40.6% | 25.3% | 34.0% |
 | Premier League | 2026-12-30T20:15 | Aston Villa - Liverpool | 43.1% | 25.7% | 31.2% |
 | Premier League | 2026-12-30T20:15 | Ipswich Town - Chelsea | 18.8% | 22.5% | 58.6% |
-| Bundesliga | 2026-12-18T19:30 | Bayern Munich - Werder Bremen | 75.8% | 15.6% | 8.6% |
+| Premier League | 2027-01-01T20:00 | Leeds United - Everton | 48.4% | 28.1% | 23.5% |
 | Bundesliga | 2026-12-19T14:30 | Bayer Leverkusen - Eintracht Frankfurt | 58.9% | 20.0% | 21.0% |
 | Bundesliga | 2026-12-19T14:30 | FC Augsburg - SC Paderborn 07 | 49.6% | 24.9% | 25.4% |
 | Bundesliga | 2026-12-19T14:30 | Mainz - FC Cologne | 44.5% | 24.9% | 30.6% |
@@ -66,8 +66,6 @@
 | Bundesliga | 2026-12-20T14:30 | SC Freiburg - VfB Stuttgart | 44.2% | 21.8% | 34.0% |
 | Bundesliga | 2026-12-20T16:30 | 1. FC Union Berlin - TSG Hoffenheim | 31.7% | 23.0% | 45.3% |
 | Bundesliga | 2026-12-20T18:30 | Schalke 04 - Borussia Mönchengladbach | 43.9% | 28.3% | 27.8% |
-| Serie A | 2026-12-18T17:30 | Frosinone - Lazio | 29.4% | 25.1% | 45.5% |
-| Serie A | 2026-12-18T19:45 | Lecce - Internazionale | 12.8% | 19.9% | 67.3% |
 | Serie A | 2026-12-19T14:00 | Sassuolo - Parma | 43.6% | 26.4% | 30.0% |
 | Serie A | 2026-12-19T17:00 | AC Milan - Como | 37.0% | 25.2% | 37.8% |
 | Serie A | 2026-12-19T19:45 | AS Roma - Juventus | 56.5% | 23.6% | 19.8% |
@@ -100,17 +98,17 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 ## Cuotas externas
 
-Mercados comparados: **2** / 67. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **3** / 65. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
 
-Pronósticos archivados: **312**
-Resultados reales verificados: **245**
+Pronósticos archivados: **313**
+Resultados reales verificados: **248**
 Sin resultado en la fuente: **0**
 Excluidos por calidad/temporalidad: **0**
 Este apartado no incluye los backtests retrospectivos.
-Brier prospectivo: **0.20815**; log loss: **1.03959**. Acierto del favorito: **48.2%**.
+Brier prospectivo: **0.20658**; log loss: **1.03297**. Acierto del favorito: **48.8%**.
 
 ## Encuentros descartados
 
@@ -130,13 +128,13 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **238**; finalizadas: **199**; pendientes: **39**.
+Selecciones archivadas: **238**; finalizadas: **202**; pendientes: **36**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
-Seguimiento real del Top 3: **927** selecciones archivadas antes del partido; **728** resueltas.
+Seguimiento real del Top 3: **930** selecciones archivadas antes del partido; **737** resueltas.
 Informe completo de cada encuentro: output/informes_partidos.md.
 Líneas de córners/tiros/tarjetas aprobadas en backtest: **30**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
-Seguimiento futuro por mercados (FASE 4): 10998 líneas congeladas, 8666 evaluadas, independiente del Top 3.
+Seguimiento futuro por mercados (FASE 4): 11036 líneas congeladas, 8790 evaluadas, independiente del Top 3.
 Cuotas justas = valores matemáticos, NO precios ofrecidos.
 Tiros y goleadores individuales no disponibles.
 Ranking de valor vacío sin cuotas reales verificadas por mercado.

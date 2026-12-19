@@ -405,7 +405,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 36.6% / 30.8% / 32.6%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-19T10:14:36+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -906,7 +906,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 56.8% / 26.8% / 16.4%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-19T10:16:24+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -2262,42 +2262,39 @@
 
 ---
 
-## Bayern Munich – Werder Bremen
+## Leeds United – Everton
 
-**Bundesliga · 2026-12-18T19:30:00+00:00 · modelo poisson70-elo30-0.2**
+**Premier League · 2027-01-01T20:00:00+00:00 · modelo poisson70-elo30-0.2**
 
 ### Probabilidades del modelo principal
 
 | Local | Empate | Visitante | Más de 2,5 goles |
 |---:|---:|---:|---:|
-| 75.8% | 15.6% | 8.6% | 78.7% |
+| 48.4% | 28.1% | 23.5% | 40.6% |
 
 ### Forma, descanso y estadísticas
 
-**Bayern Munich:** posición 4 · 26 puntos.
-- Últimos partidos: 2V · 2E · 1D; secuencia: D · V · E · E · V
-- Días desde el último partido liguero registrado: 5
-- Medias recientes: Tiros 17,0, a puerta 4,0, córners 5,4, amarillas 0,8
+**Leeds United:** posición 7 · 24 puntos.
+- Últimos partidos: 3V · 1E · 1D; secuencia: E · V · D · V · V
+- Días desde el último partido liguero registrado: 20
+- Medias recientes: Tiros 14,8, a puerta 3,8, córners 4,4, amarillas 1,4
 
-**Werder Bremen:** posición 7 · 19 puntos.
-- Últimos partidos: 1V · 1E · 3D; secuencia: D · D · E · V · D
-- Días desde el último partido liguero registrado: 5
-- Medias recientes: Tiros 16,8, a puerta 5,4, córners 3,2, amarillas 2,6
+**Everton:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 0V · 2E · 3D; secuencia: D · E · D · E · D
+- Días desde el último partido liguero registrado: 19
+- Medias recientes: Tiros 13,0, a puerta 3,6, córners 6,2, amarillas 2,0
 
 ### Enfrentamientos previos
-- 2026-02-14: Werder Bremen 0-3 Bayern Munich
-- 2025-09-26: Bayern Munich 4-0 Werder Bremen
-- 2025-02-07: Bayern Munich 3-0 Werder Bremen
-- 2024-09-21: Werder Bremen 0-5 Bayern Munich
-- 2024-01-21: Bayern Munich 0-1 Werder Bremen
+- 2026-01-26: Everton 1-1 Leeds
+- 2025-08-18: Leeds 1-0 Everton
 
 ### Tres selecciones del modelo (experimentales)
-1. **12: gana uno de los dos** (Doble oportunidad): 84.4% · cuota justa 1.19; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-2. **Bayern Munich: más de 1,5 goles** (Goles equipo): 82.7% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 2,5 goles** (Total goles): 78.7% · cuota justa 1.27; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+1. **Leeds United: menos de 2,5 goles** (Goles equipo): 82.6% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 3,5 goles** (Total goles): 79.8% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Everton: menos de 1,5 goles** (Goles equipo): 78.0% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 60.3% / 18.2% / 21.4%. No sustituye al modelo principal.
+- XGBoost para este encuentro: sin predicción reciente y verificada
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2322,7 +2319,7 @@
 
 ### Forma, descanso y estadísticas
 
-**Bayer Leverkusen:** posición 2 · 28 puntos.
+**Bayer Leverkusen:** posición 3 · 28 puntos.
 - Últimos partidos: 5V · 0E · 0D; secuencia: V · V · V · V · V
 - Días desde el último partido liguero registrado: 6
 - Medias recientes: Tiros 20,8, a puerta 8,0, córners 7,8, amarillas 2,2
@@ -2509,7 +2506,7 @@
 
 ### Forma, descanso y estadísticas
 
-**SC Freiburg:** posición 3 · 27 puntos.
+**SC Freiburg:** posición 4 · 27 puntos.
 - Últimos partidos: 3V · 2E · 0D; secuencia: V · E · E · V · V
 - Días desde el último partido liguero registrado: 7
 - Medias recientes: Tiros 14,0, a puerta 5,8, córners 3,6, amarillas 1,8
@@ -2637,99 +2634,6 @@
 
 ---
 
-## Frosinone – Lazio
-
-**Serie A · 2026-12-18T17:30:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 29.4% | 25.1% | 45.5% | 46.9% |
-
-### Forma, descanso y estadísticas
-
-**Frosinone:** posición 6 · 27 puntos.
-- Últimos partidos: 2V · 1E · 2D; secuencia: V · E · V · D · D
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 20,8, a puerta 8,4, córners 8,6, amarillas 2,4
-
-**Lazio:** posición 1 · 39 puntos.
-- Últimos partidos: 3V · 2E · 0D; secuencia: V · E · V · V · E
-- Días desde el último partido liguero registrado: 5
-- Medias recientes: Tiros 13,2, a puerta 4,6, córners 6,6, amarillas 1,4
-
-### Enfrentamientos previos
-- 2024-03-16: Frosinone 2-3 Lazio
-- 2023-12-29: Lazio 3-1 Frosinone
-
-### Tres selecciones del modelo (experimentales)
-1. **Lazio: menos de 2,5 goles** (Goles equipo): 82.5% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Frosinone +1,5** (Hándicap 2 vías (medio gol)): 78.6% · cuota justa 1.27; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 77.8% · cuota justa 1.29; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 40.8% / 22.2% / 37.0%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-18T13:51:59+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Lecce – Internazionale
-
-**Serie A · 2026-12-18T19:45:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 12.8% | 19.9% | 67.3% | 56.3% |
-
-### Forma, descanso y estadísticas
-
-**Lecce:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: D · V · D · D · E
-- Días desde el último partido liguero registrado: 6
-- Medias recientes: Tiros 11,2, a puerta 3,4, córners 5,2, amarillas 2,4
-
-**Internazionale:** posición 2 · 34 puntos.
-- Últimos partidos: 2V · 3E · 0D; secuencia: E · E · V · E · V
-- Días desde el último partido liguero registrado: 5
-- Medias recientes: Tiros 19,8, a puerta 6,4, córners 6,0, amarillas 1,2
-
-### Enfrentamientos previos
-- 2026-02-21: Lecce 0-2 Inter
-- 2026-01-14: Inter 1-0 Lecce
-- 2025-01-26: Lecce 0-4 Inter
-- 2024-08-24: Inter 2-0 Lecce
-- 2024-02-25: Lecce 0-4 Inter
-
-### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 82.5% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Lecce: menos de 1,5 goles** (Goles equipo): 81.3% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **12: gana uno de los dos** (Doble oportunidad): 80.1% · cuota justa 1.25; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 18.3% / 20.2% / 61.5%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-18T13:51:37+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Sassuolo – Parma
 
 **Serie A · 2026-12-19T14:00:00+00:00 · modelo poisson70-elo30-0.2**
@@ -2763,7 +2667,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 38.4% / 32.8% / 28.9%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-19T10:04:30+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
