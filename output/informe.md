@@ -1,15 +1,14 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-20T10:21:59.791872+00:00
+**UTC:** 2026-12-20T13:18:50.981115+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 70
+**Próximos partidos con pronóstico:** 67
 **Descartados por insuficiencia de datos:** 1
 **Históricos evaluados:** 268
 **Brier 1X2 medio:** 0.2061
 
 | Liga | Fecha UTC | Partido | Local | Empate | Visitante |
 |---|---|---|---:|---:|---:|
-| LaLiga | 2026-12-20T13:00 | Rayo Vallecano - Málaga | 56.5% | 24.5% | 19.0% |
 | LaLiga | 2026-12-20T15:15 | Celta Vigo - Atlético Madrid | 31.4% | 25.1% | 43.5% |
 | LaLiga | 2026-12-20T17:30 | Alavés - Elche | 48.7% | 24.7% | 26.6% |
 | LaLiga | 2026-12-20T17:30 | Getafe - Levante | 40.7% | 29.3% | 29.9% |
@@ -18,7 +17,6 @@
 | LaLiga | 2027-01-02T15:15 | Levante - Valencia | 35.6% | 24.8% | 39.6% |
 | LaLiga | 2027-01-02T17:30 | Real Sociedad - Osasuna | 53.9% | 22.5% | 23.6% |
 | LaLiga | 2027-01-02T20:00 | Espanyol - Barcelona | 13.6% | 20.3% | 66.1% |
-| Segunda División | 2026-12-20T13:00 | Albacete - Mallorca | 37.7% | 29.5% | 32.8% |
 | Segunda División | 2026-12-20T15:15 | Tenerife - Real Oviedo | 36.8% | 29.0% | 34.2% |
 | Segunda División | 2026-12-20T17:30 | FC Andorra - Cádiz | 47.7% | 24.1% | 28.2% |
 | Segunda División | 2026-12-20T17:30 | Sporting Gijón - Leganés | 51.6% | 25.7% | 22.7% |
@@ -64,7 +62,6 @@
 | Bundesliga | 2026-12-20T14:30 | SC Freiburg - VfB Stuttgart | 44.2% | 21.8% | 34.0% |
 | Bundesliga | 2026-12-20T16:30 | 1. FC Union Berlin - TSG Hoffenheim | 31.7% | 23.0% | 45.3% |
 | Bundesliga | 2026-12-20T18:30 | Schalke 04 - Borussia Mönchengladbach | 43.9% | 28.3% | 27.8% |
-| Serie A | 2026-12-20T11:30 | Fiorentina - Bologna | 29.0% | 24.4% | 46.6% |
 | Serie A | 2026-12-20T14:00 | Torino - Cagliari | 46.9% | 23.5% | 29.7% |
 | Serie A | 2026-12-20T14:00 | Venezia - Monza | 47.5% | 25.1% | 27.3% |
 | Serie A | 2026-12-20T17:00 | Genoa - Udinese | 41.1% | 23.8% | 35.2% |
@@ -103,7 +100,7 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 ## Cuotas externas
 
-Mercados comparados: **3** / 70. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **2** / 67. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real

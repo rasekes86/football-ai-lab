@@ -1,49 +1,5 @@
 # Football AI Lab — dossiers completos de la jornada
 
-## Rayo Vallecano – Málaga
-
-**LaLiga · 2026-12-20T13:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 56.5% | 24.5% | 19.0% | 44.1% |
-
-### Forma, descanso y estadísticas
-
-**Rayo Vallecano:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 0E · 3D; secuencia: D · V · V · D · D
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 16,4, a puerta 4,2, córners 6,2, amarillas 2,4
-
-**Málaga:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 0V · 0E · 5D; secuencia: D · D · D · D · D
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 11,0, a puerta 3,2, córners 4,4, amarillas 2,8
-
-### Enfrentamientos previos
-- No disponibles en el histórico consultado
-
-### Tres selecciones del modelo (experimentales)
-1. **Málaga +2,5** (Hándicap 2 vías (medio gol)): 85.9% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Málaga: menos de 1,5 goles** (Goles equipo): 81.4% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Rayo Vallecano: más de 0,5 goles** (Goles equipo): 80.9% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 61.7% / 24.8% / 13.5%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-20T10:21:52+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Celta Vigo – Atlético Madrid
 
 **LaLiga · 2026-12-20T15:15:00+00:00 · modelo poisson70-elo30-0.2**
@@ -407,50 +363,6 @@
 ### Comparación de modelos y fuentes
 - XGBoost para este encuentro: sin predicción reciente y verificada
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Albacete – Mallorca
-
-**Segunda División · 2026-12-20T13:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 37.7% | 29.5% | 32.8% | 28.8% |
-
-### Forma, descanso y estadísticas
-
-**Albacete:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 2E · 1D; secuencia: E · E · V · D · V
-- Días desde el último partido liguero registrado: 9
-- Medias recientes: Tiros 14,6, a puerta 5,4, córners 6,0, amarillas 1,8
-
-**Mallorca:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 2V · 2E · 1D; secuencia: V · D · V · E · E
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 10,0, a puerta 1,6, córners 4,6, amarillas 3,0
-
-### Enfrentamientos previos
-- No disponibles en el histórico consultado
-
-### Tres selecciones del modelo (experimentales)
-1. **Mallorca +1,5** (Hándicap 2 vías (medio gol)): 86.1% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Más de 0,5 goles** (Total goles): 84.6% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Mallorca: menos de 1,5 goles** (Goles equipo): 77.9% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 57.6% / 23.7% / 18.7%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-20T10:14:35+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -908,7 +820,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 69.3% / 20.2% / 10.5%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-20T13:18:59+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -1001,7 +913,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 46.0% / 30.3% / 23.7%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-20T13:18:34+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -2537,54 +2449,6 @@
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 45.7% / 30.6% / 23.7%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
-## Fiorentina – Bologna
-
-**Serie A · 2026-12-20T11:30:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 29.0% | 24.4% | 46.6% | 48.9% |
-
-### Forma, descanso y estadísticas
-
-**Fiorentina:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: D · V · D · D · E
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 18,8, a puerta 6,2, córners 5,4, amarillas 1,4
-
-**Bologna:** posición 8 · 22 puntos.
-- Últimos partidos: 2V · 2E · 1D; secuencia: D · V · E · E · V
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 17,8, a puerta 6,0, córners 7,0, amarillas 2,0
-
-### Enfrentamientos previos
-- 2026-01-18: Bologna 1-2 Fiorentina
-- 2025-10-26: Fiorentina 2-2 Bologna
-- 2025-05-18: Fiorentina 3-2 Bologna
-- 2024-12-15: Bologna 1-0 Fiorentina
-- 2024-02-14: Bologna 2-0 Fiorentina
-
-### Tres selecciones del modelo (experimentales)
-1. **Bologna: menos de 2,5 goles** (Goles equipo): 79.4% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 76.3% · cuota justa 1.31; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
-3. **12: gana uno de los dos** (Doble oportunidad): 75.6% · cuota justa 1.32; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 27.9% / 20.5% / 51.5%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-20T10:22:07+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
