@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 238 · **Finalizadas:** 219 · **Pendientes:** 19
+**Registradas:** 238 · **Finalizadas:** 236 · **Pendientes:** 2
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -220,30 +220,30 @@
 | RB Leipzig – Borussia Dortmund | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 59.5% | 1.98 | Acertada | 0.975 |
 | AS Roma – Juventus | No (OFRECIDA_API_REGISTRADA) | 55.9% | 2.10 | Acertada | 1.100 |
 | Liverpool – Tottenham Hotspur | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 56.7% | 2.30 | Fallada | -1.000 |
-| Rayo Vallecano – Málaga | No (OFRECIDA_API_REGISTRADA) | 56.0% | 2.00 | Pendiente | — |
-| Celta Vigo – Atlético Madrid | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 53.0% | 1.98 | Pendiente | — |
-| Albacete – Mallorca | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 71.2% | 1.73 | Pendiente | — |
-| Brighton & Hove Albion – Ipswich Town | Sí (OFRECIDA_API_REGISTRADA) | 55.9% | 1.91 | Pendiente | — |
-| SC Freiburg – VfB Stuttgart | Más de 3,5 goles (OFRECIDA_API_REGISTRADA) | 56.4% | 2.20 | Pendiente | — |
-| Fiorentina – Bologna | Menos de 9,5 córners totales (OFRECIDA_API_REGISTRADA) | 55.4% | 2.02 | Pendiente | — |
-| Getafe – Levante | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 69.2% | 1.67 | Pendiente | — |
-| Arsenal – Manchester United | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 68.8% | 1.73 | Pendiente | — |
-| Schalke 04 – Borussia Mönchengladbach | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 84.7% | 1.57 | Pendiente | — |
-| Torino – Cagliari | Sí (OFRECIDA_API_REGISTRADA) | 58.9% | 1.91 | Pendiente | — |
-| Venezia – Monza | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.5% | 2.00 | Pendiente | — |
+| Rayo Vallecano – Málaga | No (OFRECIDA_API_REGISTRADA) | 56.0% | 2.00 | Fallada | -1.000 |
+| Celta Vigo – Atlético Madrid | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 53.0% | 1.98 | Fallada | -1.000 |
+| Albacete – Mallorca | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 71.2% | 1.73 | Acertada | 0.727 |
+| Brighton & Hove Albion – Ipswich Town | Sí (OFRECIDA_API_REGISTRADA) | 55.9% | 1.91 | Fallada | -1.000 |
+| SC Freiburg – VfB Stuttgart | Más de 3,5 goles (OFRECIDA_API_REGISTRADA) | 56.4% | 2.20 | Fallada | -1.000 |
+| Fiorentina – Bologna | Menos de 9,5 córners totales (OFRECIDA_API_REGISTRADA) | 55.4% | 2.02 | Fallada | -1.000 |
+| Getafe – Levante | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 69.2% | 1.67 | Acertada | 0.667 |
+| Arsenal – Manchester United | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 68.8% | 1.73 | Fallada | -1.000 |
+| Schalke 04 – Borussia Mönchengladbach | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 84.7% | 1.57 | Acertada | 0.571 |
+| Torino – Cagliari | Sí (OFRECIDA_API_REGISTRADA) | 58.9% | 1.91 | Fallada | -1.000 |
+| Venezia – Monza | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.5% | 2.00 | Fallada | -1.000 |
 | Ceuta – Eibar | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 63.8% | 2.00 | Acertada | 1.000 |
-| FC Andorra – Cádiz | Sí (OFRECIDA_API_REGISTRADA) | 57.5% | 1.80 | Pendiente | — |
+| FC Andorra – Cádiz | Sí (OFRECIDA_API_REGISTRADA) | 57.5% | 1.80 | Fallada | -1.000 |
 | Bayer Leverkusen – Eintracht Frankfurt | Menos de 10,5 córners totales (OFRECIDA_API_REGISTRADA) | 57.0% | 1.85 | Fallada | -1.000 |
-| Genoa – Udinese | Sí (OFRECIDA_API_REGISTRADA) | 60.1% | 1.95 | Pendiente | — |
-| Atalanta – Napoli | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 79.0% | 1.73 | Pendiente | — |
+| Genoa – Udinese | Sí (OFRECIDA_API_REGISTRADA) | 60.1% | 1.95 | Fallada | -1.000 |
+| Atalanta – Napoli | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 79.0% | 1.73 | Fallada | -1.000 |
 | Burgos – Girona | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 65.0% | 1.75 | Fallada | -1.000 |
 | Almería – Real Valladolid | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 67.7% | 1.70 | Acertada | 0.700 |
 | Athletic Club – Real Betis | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 53.3% | 2.10 | Pendiente | — |
 | Chelsea – Aston Villa | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 67.1% | 1.57 | Pendiente | — |
-| Tenerife – Real Oviedo | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 69.7% | 1.61 | Pendiente | — |
-| Sporting Gijón – Leganés | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.3% | 1.75 | Pendiente | — |
+| Tenerife – Real Oviedo | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 69.7% | 1.61 | Acertada | 0.615 |
+| Sporting Gijón – Leganés | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.3% | 1.75 | Fallada | -1.000 |
 | Bayern Munich – Werder Bremen | Más de 3,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 1.80 | Fallada | -1.000 |
-| Sunderland – Crystal Palace | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 56.0% | 1.85 | Pendiente | — |
+| Sunderland – Crystal Palace | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 56.0% | 1.85 | Fallada | -1.000 |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.

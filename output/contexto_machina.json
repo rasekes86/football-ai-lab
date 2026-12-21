@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-20T13:18:50.981115+00:00",
+  "timestamp_utc": "2026-12-21T12:15:44.062702+00:00",
   "fuente": "sports-skills / Machina Sports",
   "estado": "PARCIAL",
   "clasificaciones": {
@@ -9,8 +9,8 @@
         {
           "nombre": "Arsenal",
           "posicion": 1,
-          "puntos": 34,
-          "jugados": 15
+          "puntos": 37,
+          "jugados": 16
         },
         {
           "nombre": "Manchester City",
@@ -19,16 +19,16 @@
           "jugados": 16
         },
         {
-          "nombre": "Liverpool",
+          "nombre": "Brighton & Hove Albion",
           "posicion": 3,
-          "puntos": 29,
+          "puntos": 30,
           "jugados": 16
         },
         {
-          "nombre": "Brighton & Hove Albion",
+          "nombre": "Liverpool",
           "posicion": 4,
-          "puntos": 27,
-          "jugados": 15
+          "puntos": 29,
+          "jugados": 16
         },
         {
           "nombre": "Leeds United",
@@ -80,14 +80,14 @@
         {
           "nombre": "Real Madrid",
           "posicion": 2,
-          "puntos": 40,
-          "jugados": 17
+          "puntos": 43,
+          "jugados": 18
         },
         {
           "nombre": "Atlético Madrid",
           "posicion": 3,
-          "puntos": 35,
-          "jugados": 17
+          "puntos": 38,
+          "jugados": 18
         },
         {
           "nombre": "Real Betis",
@@ -120,16 +120,16 @@
           "jugados": 16
         },
         {
-          "nombre": "Espanyol",
+          "nombre": "Alavés",
           "posicion": 9,
-          "puntos": 21,
+          "puntos": 24,
           "jugados": 17
         },
         {
-          "nombre": "Alavés",
+          "nombre": "Espanyol",
           "posicion": 10,
           "puntos": 21,
-          "jugados": 16
+          "jugados": 17
         }
       ]
     },
@@ -143,22 +143,22 @@
           "jugados": 14
         },
         {
-          "nombre": "Borussia Dortmund",
+          "nombre": "SC Freiburg",
           "posicion": 2,
           "puntos": 30,
           "jugados": 14
         },
         {
-          "nombre": "Bayern Munich",
+          "nombre": "Borussia Dortmund",
           "posicion": 3,
-          "puntos": 29,
+          "puntos": 30,
           "jugados": 14
         },
         {
-          "nombre": "SC Freiburg",
+          "nombre": "Bayern Munich",
           "posicion": 4,
-          "puntos": 27,
-          "jugados": 13
+          "puntos": 29,
+          "jugados": 14
         },
         {
           "nombre": "RB Leipzig",
@@ -185,15 +185,15 @@
           "jugados": 14
         },
         {
-          "nombre": "Werder Bremen",
+          "nombre": "TSG Hoffenheim",
           "posicion": 9,
           "puntos": 19,
           "jugados": 14
         },
         {
-          "nombre": "FC Cologne",
+          "nombre": "Werder Bremen",
           "posicion": 10,
-          "puntos": 17,
+          "puntos": 19,
           "jugados": 14
         }
       ]
@@ -246,20 +246,20 @@
         {
           "nombre": "Bologna",
           "posicion": 8,
-          "puntos": 22,
-          "jugados": 15
+          "puntos": 25,
+          "jugados": 16
         },
         {
           "nombre": "Atalanta",
           "posicion": 9,
-          "puntos": 22,
-          "jugados": 15
+          "puntos": 23,
+          "jugados": 16
         },
         {
           "nombre": "Napoli",
           "posicion": 10,
-          "puntos": 20,
-          "jugados": 15
+          "puntos": 21,
+          "jugados": 16
         }
       ]
     },
@@ -332,11 +332,10 @@
   "bajas_premier": [
     {
       "equipo": "Arsenal",
-      "bajas_reportadas": 7,
+      "bajas_reportadas": 6,
       "estados": {
         "injured": 1,
-        "unavailable": 5,
-        "doubtful": 1
+        "unavailable": 5
       }
     },
     {
@@ -393,19 +392,20 @@
     },
     {
       "equipo": "Crystal Palace",
-      "bajas_reportadas": 13,
+      "bajas_reportadas": 16,
       "estados": {
-        "doubtful": 2,
+        "doubtful": 5,
         "unavailable": 7,
         "injured": 4
       }
     },
     {
       "equipo": "Everton",
-      "bajas_reportadas": 4,
+      "bajas_reportadas": 5,
       "estados": {
         "injured": 1,
-        "unavailable": 3
+        "unavailable": 3,
+        "suspended": 1
       }
     },
     {
@@ -429,8 +429,9 @@
     },
     {
       "equipo": "Ipswich Town",
-      "bajas_reportadas": 10,
+      "bajas_reportadas": 12,
       "estados": {
+        "doubtful": 2,
         "unavailable": 8,
         "injured": 2
       }
@@ -464,11 +465,11 @@
     },
     {
       "equipo": "Man Utd",
-      "bajas_reportadas": 11,
+      "bajas_reportadas": 10,
       "estados": {
         "injured": 4,
         "unavailable": 4,
-        "doubtful": 3
+        "doubtful": 2
       }
     },
     {
@@ -483,10 +484,9 @@
     },
     {
       "equipo": "Nott'm Forest",
-      "bajas_reportadas": 10,
+      "bajas_reportadas": 9,
       "estados": {
         "unavailable": 5,
-        "suspended": 1,
         "injured": 4
       }
     },
@@ -500,11 +500,11 @@
     },
     {
       "equipo": "Sunderland",
-      "bajas_reportadas": 14,
+      "bajas_reportadas": 15,
       "estados": {
         "unavailable": 5,
         "injured": 5,
-        "doubtful": 4
+        "doubtful": 5
       }
     }
   ],
