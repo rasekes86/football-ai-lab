@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 242 · **Finalizadas:** 236 · **Pendientes:** 6
+**Registradas:** 242 · **Finalizadas:** 238 · **Pendientes:** 4
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -238,8 +238,8 @@
 | Atalanta – Napoli | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 79.0% | 1.73 | Fallada | -1.000 |
 | Burgos – Girona | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 65.0% | 1.75 | Fallada | -1.000 |
 | Almería – Real Valladolid | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 67.7% | 1.70 | Acertada | 0.700 |
-| Athletic Club – Real Betis | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 53.3% | 2.10 | Pendiente | — |
-| Chelsea – Aston Villa | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 67.1% | 1.57 | Pendiente | — |
+| Athletic Club – Real Betis | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 53.3% | 2.10 | Fallada | -1.000 |
+| Chelsea – Aston Villa | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 67.1% | 1.57 | Fallada | -1.000 |
 | Tenerife – Real Oviedo | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 69.7% | 1.61 | Acertada | 0.615 |
 | Sporting Gijón – Leganés | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.3% | 1.75 | Fallada | -1.000 |
 | Bayern Munich – Werder Bremen | Más de 3,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 1.80 | Fallada | -1.000 |

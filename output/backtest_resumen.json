@@ -1,42 +1,42 @@
 {
   "LaLiga": {
-    "muestra": 102,
-    "brier_modelo": 0.19463,
-    "logloss_modelo": 0.98626,
-    "brier_base": 0.22708,
-    "logloss_base": 1.11646,
+    "muestra": 105,
+    "brier_modelo": 0.18984,
+    "logloss_modelo": 0.9661,
+    "brier_base": 0.22279,
+    "logloss_base": 1.0981,
     "modelo_mejor_brier": true
   },
   "Segunda División": {
-    "muestra": 109,
-    "brier_modelo": 0.20562,
-    "logloss_modelo": 1.02686,
-    "brier_base": 0.21356,
-    "logloss_base": 1.06342,
+    "muestra": 113,
+    "brier_modelo": 0.20437,
+    "logloss_modelo": 1.02404,
+    "brier_base": 0.21342,
+    "logloss_base": 1.06274,
     "modelo_mejor_brier": true
   },
   "Premier League": {
-    "muestra": 106,
-    "brier_modelo": 0.21382,
-    "logloss_modelo": 1.05818,
-    "brier_base": 0.21919,
-    "logloss_base": 1.08502,
+    "muestra": 108,
+    "brier_modelo": 0.20901,
+    "logloss_modelo": 1.03827,
+    "brier_base": 0.21629,
+    "logloss_base": 1.07262,
     "modelo_mejor_brier": true
   },
   "Bundesliga": {
-    "muestra": 91,
-    "brier_modelo": 0.19423,
-    "logloss_modelo": 0.97566,
-    "brier_base": 0.20998,
-    "logloss_base": 1.04356,
+    "muestra": 93,
+    "brier_modelo": 0.19369,
+    "logloss_modelo": 0.97294,
+    "brier_base": 0.20852,
+    "logloss_base": 1.038,
     "modelo_mejor_brier": true
   },
   "Serie A": {
     "muestra": 120,
-    "brier_modelo": 0.18825,
-    "logloss_modelo": 0.96128,
-    "brier_base": 0.21238,
-    "logloss_base": 1.05353,
+    "brier_modelo": 0.18896,
+    "logloss_modelo": 0.96384,
+    "brier_base": 0.21314,
+    "logloss_base": 1.05636,
     "modelo_mejor_brier": true
   },
   "Ligue 1": {

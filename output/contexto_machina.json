@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-21T16:51:57.899985+00:00",
+  "timestamp_utc": "2026-12-22T11:59:53.213776+00:00",
   "fuente": "sports-skills / Machina Sports",
   "estado": "PARCIAL",
   "clasificaciones": {
@@ -43,25 +43,25 @@
           "jugados": 16
         },
         {
-          "nombre": "Newcastle United",
+          "nombre": "Aston Villa",
           "posicion": 7,
           "puntos": 25,
           "jugados": 16
         },
         {
-          "nombre": "Hull City",
+          "nombre": "Newcastle United",
           "posicion": 8,
+          "puntos": 25,
+          "jugados": 16
+        },
+        {
+          "nombre": "Hull City",
+          "posicion": 9,
           "puntos": 24,
           "jugados": 16
         },
         {
           "nombre": "Chelsea",
-          "posicion": 9,
-          "puntos": 23,
-          "jugados": 15
-        },
-        {
-          "nombre": "AFC Bournemouth",
           "posicion": 10,
           "puntos": 23,
           "jugados": 16
@@ -93,7 +93,7 @@
           "nombre": "Real Betis",
           "posicion": 4,
           "puntos": 31,
-          "jugados": 16
+          "jugados": 17
         },
         {
           "nombre": "Sevilla",
@@ -102,22 +102,22 @@
           "jugados": 17
         },
         {
-          "nombre": "Villarreal",
+          "nombre": "Athletic Club",
           "posicion": 6,
           "puntos": 27,
           "jugados": 17
         },
         {
-          "nombre": "Real Sociedad",
+          "nombre": "Villarreal",
           "posicion": 7,
-          "puntos": 25,
-          "jugados": 18
+          "puntos": 27,
+          "jugados": 17
         },
         {
-          "nombre": "Athletic Club",
+          "nombre": "Real Sociedad",
           "posicion": 8,
-          "puntos": 24,
-          "jugados": 16
+          "puntos": 25,
+          "jugados": 18
         },
         {
           "nombre": "Alavés",
@@ -344,7 +344,7 @@
       "estados": {
         "unavailable": 7,
         "injured": 3,
-        "not_in_squad": 1
+        "suspended": 1
       }
     },
     {
@@ -375,10 +375,11 @@
     },
     {
       "equipo": "Chelsea",
-      "bajas_reportadas": 12,
+      "bajas_reportadas": 13,
       "estados": {
         "unavailable": 7,
         "injured": 4,
+        "suspended": 1,
         "doubtful": 1
       }
     },

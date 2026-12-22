@@ -1,16 +1,16 @@
 {
   "version": "postmatch-stats-1.0",
-  "calculado_utc": "2026-12-21T16:51:57.899985+00:00",
+  "calculado_utc": "2026-12-22T11:59:53.213776+00:00",
   "auditoria": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-21T16:51:57.899985+00:00",
-    "objetivos_conteo": 95,
-    "completos": 95,
+    "calculado_utc": "2026-12-22T11:59:53.213776+00:00",
+    "objetivos_conteo": 96,
+    "completos": 96,
     "incompletos": 0,
-    "scoreboards_consultados": 0,
-    "summaries_consultados": 0,
-    "campos_recuperados": 0,
-    "campos_recuperados_cache": 1026,
+    "scoreboards_consultados": 3,
+    "summaries_consultados": 3,
+    "campos_recuperados": 6,
+    "campos_recuperados_cache": 586,
     "conflictos_marcador": 0,
     "fallos_fuente": 0,
     "objetivos_detalle": [
@@ -1272,6 +1272,19 @@
         "motivo": "COMPLETO",
         "marcador_verificado": true,
         "marcador": "3-0"
+      },
+      {
+        "liga_codigo": "SP1",
+        "fecha": "2026-12-21",
+        "local_normalizado": "ath bilbao",
+        "visitante_normalizado": "betis",
+        "metricas_requeridas": [
+          "shots"
+        ],
+        "campos_ausentes": [],
+        "motivo": "COMPLETO",
+        "marcador_verificado": true,
+        "marcador": "2-1"
       }
     ],
     "incompletos_por_motivo": {
@@ -1280,8 +1293,8 @@
       "ESTADISTICAS_INCOMPLETAS": 0
     },
     "exploracion": {
-      "objetivos_conteo": 235,
-      "completos": 235,
+      "objetivos_conteo": 237,
+      "completos": 237,
       "incompletos": 0,
       "objetivos_detalle": [
         {
@@ -5037,11 +5050,43 @@
           "motivo": "COMPLETO",
           "marcador_verificado": true,
           "marcador": "0-0"
+        },
+        {
+          "liga_codigo": "E0",
+          "fecha": "2026-12-21",
+          "local_normalizado": "chelsea",
+          "visitante_normalizado": "aston villa",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "0-2"
+        },
+        {
+          "liga_codigo": "SP1",
+          "fecha": "2026-12-21",
+          "local_normalizado": "ath bilbao",
+          "visitante_normalizado": "betis",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "2-1"
         }
       ]
     },
-    "partidos_con_faltas": 288,
-    "objetivos_faltas": 288,
+    "partidos_con_faltas": 291,
+    "objetivos_faltas": 291,
     "limites": {
       "scoreboards": 24,
       "summaries": 32
@@ -12229,6 +12274,81 @@
         "away_yellow": 1,
         "away_red": 0,
         "away_fouls": 10
+      }
+    },
+    {
+      "liga_codigo": "E0",
+      "fecha": "2026-12-21",
+      "local": "Chelsea",
+      "visitante": "Aston Villa",
+      "goles_local": 0,
+      "goles_visitante": 2,
+      "event_id": "401879202",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879202",
+      "verificado_utc": "2026-12-22T11:59:53.213776+00:00",
+      "estadisticas": {
+        "home_shots": 19,
+        "home_on_target": 5,
+        "home_corners": 8,
+        "home_yellow": 2,
+        "home_red": 0,
+        "home_fouls": 12,
+        "away_shots": 8,
+        "away_on_target": 3,
+        "away_corners": 0,
+        "away_yellow": 3,
+        "away_red": 1,
+        "away_fouls": 24
+      }
+    },
+    {
+      "liga_codigo": "SP1",
+      "fecha": "2026-12-21",
+      "local": "Athletic Club",
+      "visitante": "Real Betis",
+      "goles_local": 2,
+      "goles_visitante": 1,
+      "event_id": "401882765",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882765",
+      "verificado_utc": "2026-12-22T11:59:53.213776+00:00",
+      "estadisticas": {
+        "home_shots": 18,
+        "home_on_target": 4,
+        "home_corners": 5,
+        "home_yellow": 1,
+        "home_red": 1,
+        "home_fouls": 7,
+        "away_shots": 11,
+        "away_on_target": 4,
+        "away_corners": 3,
+        "away_yellow": 3,
+        "away_red": 0,
+        "away_fouls": 7
+      }
+    },
+    {
+      "liga_codigo": "SP2",
+      "fecha": "2026-12-21",
+      "local": "RC Celta Fortuna",
+      "visitante": "Eldense",
+      "goles_local": 1,
+      "goles_visitante": 3,
+      "event_id": "401883300",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883300",
+      "verificado_utc": "2026-12-22T11:59:53.213776+00:00",
+      "estadisticas": {
+        "home_shots": 12,
+        "home_on_target": 2,
+        "home_corners": 4,
+        "home_yellow": 2,
+        "home_red": 0,
+        "home_fouls": 8,
+        "away_shots": 15,
+        "away_on_target": 4,
+        "away_corners": 4,
+        "away_yellow": 4,
+        "away_red": 0,
+        "away_fouls": 19
       }
     }
   ]
