@@ -1,13 +1,13 @@
 {
   "version": "top3-bookmaker-prices-1.0",
-  "calculado_utc": "2026-12-22T11:59:53.213776+00:00",
+  "calculado_utc": "2026-12-22T14:59:35.135372+00:00",
   "selecciones_originales": 1080,
-  "con_cuota_observada": 191,
-  "sin_cuota_observada": 889,
-  "pendientes_con_cuota": 6,
+  "con_cuota_observada": 192,
+  "sin_cuota_observada": 888,
+  "pendientes_con_cuota": 7,
   "solapadas_adicional": 9,
   "global": {
-    "cotizadas": 182,
+    "cotizadas": 183,
     "liquidadas": 176,
     "aciertos": 144,
     "fallos": 32,
@@ -44,7 +44,7 @@
       "roi_hipotetico_pct": 6.67
     },
     "Premier League": {
-      "cotizadas": 45,
+      "cotizadas": 46,
       "liquidadas": 38,
       "aciertos": 31,
       "fallos": 7,
@@ -73,7 +73,7 @@
   },
   "por_mercado": {
     "Total goles": {
-      "cotizadas": 191,
+      "cotizadas": 192,
       "liquidadas": 176,
       "aciertos": 144,
       "fallos": 32,
@@ -127,14 +127,23 @@
     },
     "Total goles": {
       "originales": 267,
-      "capturadas": 191,
+      "capturadas": 192,
       "no_equivalentes": 0,
-      "futuras_sin_captura": 43,
+      "futuras_sin_captura": 42,
       "sin_prueba_prepartido": 33
     }
   },
   "cobertura_nota": "Sin captura no confirma que se haya consultado; ningún mercado se sustituye por otro.",
   "por_dia": {
+    "2026-12-27": {
+      "cotizadas": 1,
+      "liquidadas": 0,
+      "aciertos": 0,
+      "fallos": 0,
+      "acierto_pct": null,
+      "beneficio_hipotetico_unidades": 0,
+      "roi_hipotetico_pct": null
+    },
     "2026-12-26": {
       "cotizadas": 6,
       "liquidadas": 0,
@@ -347,7 +356,7 @@
     "proveedor_principal": "5DollarFootballAPI Free",
     "maximo_interno_hora": 24,
     "creditos_mensuales_consumidos": 0,
-    "consultas_ultima_hora": 4,
+    "consultas_ultima_hora": 2,
     "otros_proveedores_de_pago": "DESACTIVADOS"
   },
   "nota": "Cuotas observadas antes del partido por proveedor externo, no precios garantizados al usuario ni apuestas realizadas. ROI SIMULADO solo sobre precios archivados de selecciones Top 3 activas, excluyendo solapamientos con la adicional. Sin cuota exacta no hay ROI; sin resultado no hay fallo."

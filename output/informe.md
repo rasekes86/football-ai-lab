@@ -1,6 +1,6 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-22T11:59:53.213776+00:00
+**UTC:** 2026-12-22T14:59:35.135372+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
 **Próximos partidos con pronóstico:** 68
 **Descartados por insuficiencia de datos:** 2
@@ -101,7 +101,7 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 ## Cuotas externas
 
-Mercados comparados: **3** / 68. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **2** / 68. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
@@ -130,7 +130,7 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **242**; finalizadas: **238**; pendientes: **4**.
+Selecciones archivadas: **243**; finalizadas: **238**; pendientes: **5**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
 Seguimiento real del Top 3: **1071** selecciones archivadas antes del partido; **867** resueltas.
