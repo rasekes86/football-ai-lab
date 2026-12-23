@@ -905,7 +905,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 60.3% / 22.0% / 17.8%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-22T14:15:21+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-23T11:45:55+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -950,7 +950,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 48.1% / 30.4% / 21.5%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-22T14:12:32+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-23T10:15:54+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -998,7 +998,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 24.5% / 25.3% / 50.2%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-23T09:56:28+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -2267,6 +2267,240 @@
 
 ---
 
+## Arsenal – Brentford
+
+**Premier League · 2027-01-05T19:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 58.8% | 24.7% | 16.5% | 52.2% |
+
+### Forma, descanso y estadísticas
+
+**Arsenal:** posición 1 · 37 puntos.
+- Últimos partidos: 2V · 3E · 0D; secuencia: V · V · E · E · E
+- Días desde el último partido liguero registrado: 16
+- Medias recientes: Tiros 12,8, a puerta 5,8, córners 4,2, amarillas 1,8
+
+**Brentford:** posición 6 · 25 puntos.
+- Últimos partidos: 2V · 2E · 1D; secuencia: D · V · E · E · V
+- Días desde el último partido liguero registrado: 17
+- Medias recientes: Tiros 13,6, a puerta 3,8, córners 4,0, amarillas 0,8
+
+### Enfrentamientos previos
+- 2026-12-02: Brentford 1-1 Arsenal
+- 2026-02-12: Brentford 1-1 Arsenal
+- 2025-12-03: Arsenal 2-0 Brentford
+- 2025-04-12: Arsenal 1-1 Brentford
+- 2025-01-01: Brentford 1-3 Arsenal
+
+### Tres selecciones del modelo (experimentales)
+1. **Menos de 4,5 goles** (Total goles): 85.3% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Arsenal: más de 0,5 goles** (Goles equipo): 84.6% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **1X: Arsenal o empate** (Doble oportunidad): 83.5% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Brighton & Hove Albion – AFC Bournemouth
+
+**Premier League · 2027-01-05T19:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 54.1% | 23.7% | 22.2% | 62.2% |
+
+### Forma, descanso y estadísticas
+
+**Brighton & Hove Albion:** posición 3 · 30 puntos.
+- Últimos partidos: 2V · 2E · 1D; secuencia: V · V · E · E · D
+- Días desde el último partido liguero registrado: 16
+- Medias recientes: Tiros 20,2, a puerta 5,4, córners 5,4, amarillas 2,0
+
+**AFC Bournemouth:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 2E · 2D; secuencia: E · D · D · E · V
+- Días desde el último partido liguero registrado: 17
+- Medias recientes: Tiros 17,6, a puerta 5,8, córners 7,2, amarillas 1,8
+
+### Enfrentamientos previos
+- 2026-12-02: Bournemouth 0-0 Brighton
+- 2026-01-19: Brighton 1-1 Bournemouth
+- 2025-09-13: Bournemouth 2-1 Brighton
+- 2025-02-25: Brighton 2-1 Bournemouth
+- 2024-11-23: Bournemouth 1-2 Brighton
+
+### Tres selecciones del modelo (experimentales)
+1. **Más de 1,5 goles** (Total goles): 83.0% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **AFC Bournemouth +2,5** (Hándicap 2 vías (medio gol)): 81.6% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **AFC Bournemouth: menos de 1,5 goles** (Goles equipo): 69.0% · cuota justa 1.45; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Everton – Aston Villa
+
+**Premier League · 2027-01-05T19:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 31.4% | 25.5% | 43.0% | 61.4% |
+
+### Forma, descanso y estadísticas
+
+**Everton:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 0V · 2E · 3D; secuencia: D · D · E · D · E
+- Días desde el último partido liguero registrado: 16
+- Medias recientes: Tiros 13,8, a puerta 3,8, córners 6,2, amarillas 2,4
+
+**Aston Villa:** posición 7 · 25 puntos.
+- Últimos partidos: 3V · 2E · 0D; secuencia: V · V · E · V · E
+- Días desde el último partido liguero registrado: 15
+- Medias recientes: Tiros 16,4, a puerta 6,0, córners 6,8, amarillas 3,2
+
+### Enfrentamientos previos
+- 2026-12-02: Aston Villa 2-1 Everton
+- 2026-01-18: Aston Villa 0-1 Everton
+- 2025-09-13: Everton 0-0 Aston Villa
+- 2025-01-15: Everton 0-1 Aston Villa
+- 2024-09-14: Aston Villa 3-2 Everton
+
+### Tres selecciones del modelo (experimentales)
+1. **Aston Villa +1,5** (Hándicap 2 vías (medio gol)): 85.5% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Everton: menos de 2,5 goles** (Goles equipo): 82.5% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Más de 1,5 goles** (Total goles): 82.5% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Nottingham Forest – Hull City
+
+**Premier League · 2027-01-05T19:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 34.9% | 30.1% | 35.0% | 35.6% |
+
+### Forma, descanso y estadísticas
+
+**Nottingham Forest:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 2V · 3E · 0D; secuencia: V · E · E · E · V
+- Días desde el último partido liguero registrado: 16
+- Medias recientes: Tiros 13,4, a puerta 4,6, córners 2,8, amarillas 1,8
+
+**Hull City:** posición 9 · 24 puntos.
+- Últimos partidos: 3V · 1E · 1D; secuencia: D · V · V · E · V
+- Días desde el último partido liguero registrado: 17
+- Medias recientes: Tiros 10,2, a puerta 4,8, córners 4,8, amarillas 3,4
+
+### Enfrentamientos previos
+- 2026-12-02: Hull 1-1 Nott'm Forest
+
+### Tres selecciones del modelo (experimentales)
+1. **Nottingham Forest +1,5** (Hándicap 2 vías (medio gol)): 85.1% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 3,5 goles** (Total goles): 83.4% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Nottingham Forest: menos de 1,5 goles** (Goles equipo): 72.6% · cuota justa 1.38; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Sunderland – Liverpool
+
+**Premier League · 2027-01-05T20:15:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 31.3% | 27.9% | 40.9% | 46.7% |
+
+### Forma, descanso y estadísticas
+
+**Sunderland:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 2E · 2D; secuencia: E · E · V · D · D
+- Días desde el último partido liguero registrado: 16
+- Medias recientes: Tiros 10,2, a puerta 2,8, córners 2,6, amarillas 2,0
+
+**Liverpool:** posición 4 · 29 puntos.
+- Últimos partidos: 2V · 2E · 1D; secuencia: V · E · D · V · E
+- Días desde el último partido liguero registrado: 17
+- Medias recientes: Tiros 19,2, a puerta 5,2, córners 7,6, amarillas 2,6
+
+### Enfrentamientos previos
+- 2026-12-02: Liverpool 2-1 Sunderland
+- 2026-02-11: Sunderland 0-1 Liverpool
+- 2025-12-03: Liverpool 1-1 Sunderland
+
+### Tres selecciones del modelo (experimentales)
+1. **Liverpool +1,5** (Hándicap 2 vías (medio gol)): 86.6% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Liverpool: menos de 2,5 goles** (Goles equipo): 84.3% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 3,5 goles** (Total goles): 74.9% · cuota justa 1.34; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
 ## Cagliari – Genoa
 
 **Serie A · 2027-01-02T11:30:00+00:00 · modelo poisson70-elo30-0.2**
@@ -2725,6 +2959,146 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 38.8% / 24.6% / 36.7%. No sustituye al modelo principal.
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Genoa – Monza
+
+**Serie A · 2027-01-05T17:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 53.6% | 22.4% | 24.0% | 58.3% |
+
+### Forma, descanso y estadísticas
+
+**Genoa:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 1E · 3D; secuencia: D · D · E · D · V
+- Días desde el último partido liguero registrado: 16
+- Medias recientes: Tiros 11,0, a puerta 3,2, córners 4,2, amarillas 0,8
+
+**Monza:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · V · D · V
+- Días desde el último partido liguero registrado: 16
+- Medias recientes: Tiros 12,2, a puerta 3,6, córners 2,6, amarillas 1,2
+
+### Enfrentamientos previos
+- 2025-01-27: Genoa 2-0 Monza
+- 2024-08-24: Monza 0-1 Genoa
+- 2024-03-09: Genoa 2-3 Monza
+- 2023-12-10: Monza 1-0 Genoa
+
+### Tres selecciones del modelo (experimentales)
+1. **Monza +2,5** (Hándicap 2 vías (medio gol)): 85.7% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Genoa: más de 0,5 goles** (Goles equipo): 84.5% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 4,5 goles** (Total goles): 81.1% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Venezia – AS Roma
+
+**Serie A · 2027-01-05T17:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 20.0% | 23.6% | 56.4% | 47.6% |
+
+### Forma, descanso y estadísticas
+
+**Venezia:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 2E · 2D; secuencia: D · E · V · E · D
+- Días desde el último partido liguero registrado: 16
+- Medias recientes: Tiros 14,8, a puerta 3,6, córners 4,2, amarillas 2,8
+
+**AS Roma:** posición 4 · 33 puntos.
+- Últimos partidos: 2V · 0E · 3D; secuencia: D · D · D · V · V
+- Días desde el último partido liguero registrado: 17
+- Medias recientes: Tiros 18,0, a puerta 5,6, córners 8,4, amarillas 3,2
+
+### Enfrentamientos previos
+- 2025-02-09: Venezia 0-1 Roma
+- 2024-09-29: Roma 2-1 Venezia
+
+### Tres selecciones del modelo (experimentales)
+1. **Venezia +2,5** (Hándicap 2 vías (medio gol)): 86.8% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **AS Roma: más de 0,5 goles** (Goles equipo): 81.1% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 5,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 78.6% · cuota justa 1.27; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## AC Milan – Fiorentina
+
+**Serie A · 2027-01-05T19:45:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 59.4% | 21.8% | 18.8% | 58.3% |
+
+### Forma, descanso y estadísticas
+
+**AC Milan:** posición 3 · 35 puntos.
+- Últimos partidos: 3V · 2E · 0D; secuencia: E · E · V · V · V
+- Días desde el último partido liguero registrado: 17
+- Medias recientes: Tiros 15,0, a puerta 5,4, córners 6,4, amarillas 0,8
+
+**Fiorentina:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 0E · 4D; secuencia: D · D · V · D · D
+- Días desde el último partido liguero registrado: 16
+- Medias recientes: Tiros 17,0, a puerta 6,4, córners 5,4, amarillas 2,0
+
+### Enfrentamientos previos
+- 2026-01-11: Fiorentina 1-1 Milan
+- 2025-10-19: Milan 2-1 Fiorentina
+- 2025-04-05: Milan 2-2 Fiorentina
+- 2024-10-06: Fiorentina 2-1 Milan
+- 2024-03-30: Fiorentina 1-2 Milan
+
+### Tres selecciones del modelo (experimentales)
+1. **AC Milan: más de 0,5 goles** (Goles equipo): 85.9% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Fiorentina +2,5** (Hándicap 2 vías (medio gol)): 83.3% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 5,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 81.6% · cuota justa 1.23; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar

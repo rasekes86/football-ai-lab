@@ -1,8 +1,8 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-22T14:59:35.135372+00:00
+**UTC:** 2026-12-23T11:46:21.048122+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 68
+**Próximos partidos con pronóstico:** 76
 **Descartados por insuficiencia de datos:** 2
 **Históricos evaluados:** 292
 **Brier 1X2 medio:** 0.2038
@@ -58,6 +58,11 @@
 | Premier League | 2027-01-02T17:30 | AFC Bournemouth - Aston Villa | 38.8% | 26.7% | 34.5% |
 | Premier League | 2027-01-03T14:00 | Chelsea - Newcastle United | 39.7% | 26.2% | 34.1% |
 | Premier League | 2027-01-03T16:30 | Manchester City - Tottenham Hotspur | 60.4% | 24.2% | 15.4% |
+| Premier League | 2027-01-05T19:30 | Arsenal - Brentford | 58.8% | 24.7% | 16.5% |
+| Premier League | 2027-01-05T19:30 | Brighton & Hove Albion - AFC Bournemouth | 54.1% | 23.7% | 22.2% |
+| Premier League | 2027-01-05T19:30 | Everton - Aston Villa | 31.4% | 25.5% | 43.0% |
+| Premier League | 2027-01-05T19:30 | Nottingham Forest - Hull City | 34.9% | 30.1% | 35.0% |
+| Premier League | 2027-01-05T20:15 | Sunderland - Liverpool | 31.3% | 27.9% | 40.9% |
 | Serie A | 2027-01-02T11:30 | Cagliari - Genoa | 41.5% | 28.2% | 30.3% |
 | Serie A | 2027-01-02T14:00 | Fiorentina - Lazio | 22.3% | 25.4% | 52.4% |
 | Serie A | 2027-01-02T14:00 | Torino - Venezia | 55.4% | 23.1% | 21.4% |
@@ -68,6 +73,9 @@
 | Serie A | 2027-01-03T14:00 | Udinese - Atalanta | 27.4% | 25.4% | 47.2% |
 | Serie A | 2027-01-03T17:00 | Parma - Napoli | 22.5% | 26.3% | 51.2% |
 | Serie A | 2027-01-03T19:45 | Bologna - Juventus | 30.4% | 25.9% | 43.6% |
+| Serie A | 2027-01-05T17:30 | Genoa - Monza | 53.6% | 22.4% | 24.0% |
+| Serie A | 2027-01-05T17:30 | Venezia - AS Roma | 20.0% | 23.6% | 56.4% |
+| Serie A | 2027-01-05T19:45 | AC Milan - Fiorentina | 59.4% | 21.8% | 18.8% |
 | Ligue 1 | 2027-01-02T16:00 | Brest - Marseille | 37.1% | 25.0% | 37.8% |
 | Ligue 1 | 2027-01-02T20:00 | AS Monaco - Nice | 56.8% | 22.8% | 20.4% |
 | Ligue 1 | 2027-01-02T20:00 | Lorient - AJ Auxerre | 56.5% | 22.0% | 21.5% |
@@ -101,12 +109,12 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 ## Cuotas externas
 
-Mercados comparados: **2** / 68. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **3** / 76. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
 
-Pronósticos archivados: **360**
+Pronósticos archivados: **368**
 Resultados reales verificados: **292**
 Sin resultado en la fuente: **0**
 Excluidos por calidad/temporalidad: **0**
@@ -130,13 +138,13 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **243**; finalizadas: **238**; pendientes: **5**.
+Selecciones archivadas: **244**; finalizadas: **238**; pendientes: **6**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
-Seguimiento real del Top 3: **1071** selecciones archivadas antes del partido; **867** resueltas.
+Seguimiento real del Top 3: **1095** selecciones archivadas antes del partido; **867** resueltas.
 Informe completo de cada encuentro: output/informes_partidos.md.
 Líneas de córners/tiros/tarjetas aprobadas en backtest: **27**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
-Seguimiento futuro por mercados (FASE 4): 12714 líneas congeladas, 10326 evaluadas, independiente del Top 3.
+Seguimiento futuro por mercados (FASE 4): 13066 líneas congeladas, 10326 evaluadas, independiente del Top 3.
 Cuotas justas = valores matemáticos, NO precios ofrecidos.
 Tiros y goleadores individuales no disponibles.
 Ranking de valor vacío sin cuotas reales verificadas por mercado.

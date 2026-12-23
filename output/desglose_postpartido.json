@@ -1,9 +1,9 @@
 {
   "version": "postmatch-breakdown-1.0",
-  "calculado_utc": "2026-12-22T14:59:35.135372+00:00",
+  "calculado_utc": "2026-12-23T11:46:21.048122+00:00",
   "auditoria_estadisticas": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-22T14:59:35.135372+00:00",
+    "calculado_utc": "2026-12-23T11:46:21.048122+00:00",
     "objetivos_conteo": 96,
     "completos": 96,
     "incompletos": 0,
@@ -38736,6 +38736,358 @@
           "clave": "SP2|202701042000|eldense|ceuta|Goles equipo|Eldense: más de 0,5 goles",
           "mercado": "Goles equipo",
           "seleccion": "Eldense: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "I1|202701051730|genoa|monza",
+      "liga": "Serie A",
+      "local": "Genoa",
+      "visitante": "Monza",
+      "fecha_utc": "2027-01-05T17:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "I1|202701051730|genoa|monza|Hándicap 2 vías (medio gol)|Monza +2,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Monza +2,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202701051730|genoa|monza|Goles equipo|Genoa: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Genoa: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202701051730|genoa|monza|Total goles|Menos de 4,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Menos de 4,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "I1|202701051730|venezia|roma",
+      "liga": "Serie A",
+      "local": "Venezia",
+      "visitante": "AS Roma",
+      "fecha_utc": "2027-01-05T17:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "I1|202701051730|venezia|roma|Hándicap 2 vías (medio gol)|Venezia +2,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Venezia +2,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202701051730|venezia|roma|Goles equipo|AS Roma: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "AS Roma: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202701051730|venezia|roma|Tarjetas amarillas totales|Menos de 5,5 tarjetas amarillas totales",
+          "mercado": "Tarjetas amarillas totales",
+          "seleccion": "Menos de 5,5 tarjetas amarillas totales",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202701051930|arsenal|brentford",
+      "liga": "Premier League",
+      "local": "Arsenal",
+      "visitante": "Brentford",
+      "fecha_utc": "2027-01-05T19:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202701051930|arsenal|brentford|Total goles|Menos de 4,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Menos de 4,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202701051930|arsenal|brentford|Goles equipo|Arsenal: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Arsenal: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202701051930|arsenal|brentford|Doble oportunidad|1X: Arsenal o empate",
+          "mercado": "Doble oportunidad",
+          "seleccion": "1X: Arsenal o empate",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202701051930|brighton|bournemouth",
+      "liga": "Premier League",
+      "local": "Brighton & Hove Albion",
+      "visitante": "AFC Bournemouth",
+      "fecha_utc": "2027-01-05T19:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202701051930|brighton|bournemouth|Total goles|Más de 1,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Más de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202701051930|brighton|bournemouth|Hándicap 2 vías (medio gol)|AFC Bournemouth +2,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "AFC Bournemouth +2,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202701051930|brighton|bournemouth|Goles equipo|AFC Bournemouth: menos de 1,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "AFC Bournemouth: menos de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202701051930|everton|aston villa",
+      "liga": "Premier League",
+      "local": "Everton",
+      "visitante": "Aston Villa",
+      "fecha_utc": "2027-01-05T19:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202701051930|everton|aston villa|Hándicap 2 vías (medio gol)|Aston Villa +1,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Aston Villa +1,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202701051930|everton|aston villa|Goles equipo|Everton: menos de 2,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Everton: menos de 2,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202701051930|everton|aston villa|Total goles|Más de 1,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Más de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202701051930|nott m forest|hull",
+      "liga": "Premier League",
+      "local": "Nottingham Forest",
+      "visitante": "Hull City",
+      "fecha_utc": "2027-01-05T19:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202701051930|nott m forest|hull|Hándicap 2 vías (medio gol)|Nottingham Forest +1,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Nottingham Forest +1,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202701051930|nott m forest|hull|Total goles|Menos de 3,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Menos de 3,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202701051930|nott m forest|hull|Goles equipo|Nottingham Forest: menos de 1,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Nottingham Forest: menos de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "I1|202701051945|milan|fiorentina",
+      "liga": "Serie A",
+      "local": "AC Milan",
+      "visitante": "Fiorentina",
+      "fecha_utc": "2027-01-05T19:45:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "I1|202701051945|milan|fiorentina|Goles equipo|AC Milan: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "AC Milan: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202701051945|milan|fiorentina|Hándicap 2 vías (medio gol)|Fiorentina +2,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Fiorentina +2,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202701051945|milan|fiorentina|Tarjetas amarillas totales|Menos de 5,5 tarjetas amarillas totales",
+          "mercado": "Tarjetas amarillas totales",
+          "seleccion": "Menos de 5,5 tarjetas amarillas totales",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202701052015|sunderland|liverpool",
+      "liga": "Premier League",
+      "local": "Sunderland",
+      "visitante": "Liverpool",
+      "fecha_utc": "2027-01-05T20:15:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202701052015|sunderland|liverpool|Hándicap 2 vías (medio gol)|Liverpool +1,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Liverpool +1,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202701052015|sunderland|liverpool|Goles equipo|Liverpool: menos de 2,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Liverpool: menos de 2,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202701052015|sunderland|liverpool|Total goles|Menos de 3,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Menos de 3,5 goles",
           "estado": "PENDIENTE",
           "resultado": "",
           "valor_real": "",
