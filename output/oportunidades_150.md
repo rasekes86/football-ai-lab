@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 244 · **Finalizadas:** 238 · **Pendientes:** 6
+**Registradas:** 245 · **Finalizadas:** 238 · **Pendientes:** 7
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -250,6 +250,7 @@
 | Hull City – Liverpool | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 71.7% | 1.53 | Pendiente | — |
 | Coventry City – Chelsea | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 68.8% | 1.53 | Pendiente | — |
 | Crystal Palace – Arsenal | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 73.7% | 1.53 | Pendiente | — |
+| Tottenham Hotspur – Brighton & Hove Albion | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 52.5% | 2.10 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
