@@ -905,7 +905,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 60.3% / 22.0% / 17.8%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-23T14:48:41+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-24T11:47:00+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -950,7 +950,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 48.1% / 30.4% / 21.5%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-23T14:36:38+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-24T11:53:06+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -998,7 +998,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 24.5% / 25.3% / 50.2%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-23T14:31:00+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-24T11:54:24+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -2501,6 +2501,192 @@
 
 ---
 
+## Crystal Palace – Chelsea
+
+**Premier League · 2027-01-06T19:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 29.8% | 25.7% | 44.5% | 58.7% |
+
+### Forma, descanso y estadísticas
+
+**Crystal Palace:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 2E · 2D; secuencia: E · V · E · D · D
+- Días desde el último partido liguero registrado: 17
+- Medias recientes: Tiros 7,8, a puerta 3,6, córners 1,6, amarillas 2,8
+
+**Chelsea:** posición 10 · 23 puntos.
+- Últimos partidos: 2V · 1E · 2D; secuencia: D · E · V · V · D
+- Días desde el último partido liguero registrado: 16
+- Medias recientes: Tiros 16,4, a puerta 6,2, córners 6,8, amarillas 2,8
+
+### Enfrentamientos previos
+- 2026-12-02: Chelsea 2-1 Crystal Palace
+- 2026-01-25: Crystal Palace 1-3 Chelsea
+- 2025-08-17: Chelsea 0-0 Crystal Palace
+- 2025-01-04: Crystal Palace 1-1 Chelsea
+- 2024-09-01: Chelsea 1-1 Crystal Palace
+
+### Tres selecciones del modelo (experimentales)
+1. **Crystal Palace: menos de 2,5 goles** (Goles equipo): 85.7% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Chelsea: más de 0,5 goles** (Goles equipo): 82.5% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Más de 1,5 goles** (Total goles): 80.8% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Fulham – Tottenham Hotspur
+
+**Premier League · 2027-01-06T19:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 43.0% | 27.8% | 29.3% | 46.4% |
+
+### Forma, descanso y estadísticas
+
+**Fulham:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 0V · 2E · 3D; secuencia: D · D · E · E · D
+- Días desde el último partido liguero registrado: 18
+- Medias recientes: Tiros 11,8, a puerta 4,0, córners 3,6, amarillas 2,4
+
+**Tottenham Hotspur:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 2E · 2D; secuencia: D · D · E · E · V
+- Días desde el último partido liguero registrado: 18
+- Medias recientes: Tiros 14,8, a puerta 4,4, córners 6,0, amarillas 2,2
+
+### Enfrentamientos previos
+- 2026-12-03: Tottenham 1-1 Fulham
+- 2026-03-01: Fulham 2-1 Tottenham
+- 2025-11-29: Tottenham 1-2 Fulham
+- 2025-03-16: Fulham 2-0 Tottenham
+- 2024-12-01: Tottenham 1-1 Fulham
+
+### Tres selecciones del modelo (experimentales)
+1. **Fulham: menos de 2,5 goles** (Goles equipo): 83.2% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Tottenham Hotspur +1,5** (Hándicap 2 vías (medio gol)): 79.3% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Menos de 3,5 goles** (Total goles): 75.1% · cuota justa 1.33; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Ipswich Town – Coventry City
+
+**Premier League · 2027-01-06T19:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 31.8% | 27.2% | 41.0% | 50.7% |
+
+### Forma, descanso y estadísticas
+
+**Ipswich Town:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 0V · 1E · 4D; secuencia: D · D · D · D · E
+- Días desde el último partido liguero registrado: 17
+- Medias recientes: Tiros 10,4, a puerta 2,8, córners 3,8, amarillas 2,6
+
+**Coventry City:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 1E · 3D; secuencia: E · D · D · V · D
+- Días desde el último partido liguero registrado: 18
+- Medias recientes: Tiros 12,0, a puerta 4,0, córners 3,8, amarillas 1,2
+
+### Enfrentamientos previos
+- 2026-12-01: Coventry 2-0 Ipswich
+
+### Tres selecciones del modelo (experimentales)
+1. **Coventry City +1,5** (Hándicap 2 vías (medio gol)): 86.3% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 4,5 goles** (Total goles): 86.3% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Coventry City: menos de 2,5 goles** (Goles equipo): 81.9% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Leeds United – Manchester City
+
+**Premier League · 2027-01-06T20:15:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 36.0% | 27.2% | 36.8% | 51.4% |
+
+### Forma, descanso y estadísticas
+
+**Leeds United:** posición 5 · 27 puntos.
+- Últimos partidos: 3V · 1E · 1D; secuencia: V · E · V · D · V
+- Días desde el último partido liguero registrado: 18
+- Medias recientes: Tiros 13,6, a puerta 3,6, córners 5,0, amarillas 1,4
+
+**Manchester City:** posición 2 · 31 puntos.
+- Últimos partidos: 2V · 3E · 0D; secuencia: V · E · E · V · E
+- Días desde el último partido liguero registrado: 18
+- Medias recientes: Tiros 16,6, a puerta 5,2, córners 6,0, amarillas 1,6
+
+### Enfrentamientos previos
+- 2026-12-02: Man City 2-0 Leeds
+- 2026-02-28: Leeds 0-1 Man City
+- 2025-11-29: Man City 3-2 Leeds
+
+### Tres selecciones del modelo (experimentales)
+1. **Menos de 4,5 goles** (Total goles): 85.8% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Manchester City: menos de 2,5 goles** (Goles equipo): 85.2% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Leeds United +1,5** (Hándicap 2 vías (medio gol)): 84.3% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
 ## Cagliari – Genoa
 
 **Serie A · 2027-01-02T11:30:00+00:00 · modelo poisson70-elo30-0.2**
@@ -3096,6 +3282,241 @@
 1. **AC Milan: más de 0,5 goles** (Goles equipo): 85.9% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Fiorentina +2,5** (Hándicap 2 vías (medio gol)): 83.3% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **Menos de 5,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 81.6% · cuota justa 1.23; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Juventus – Torino
+
+**Serie A · 2027-01-06T11:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 61.8% | 21.8% | 16.4% | 50.2% |
+
+### Forma, descanso y estadísticas
+
+**Juventus:** posición 6 · 27 puntos.
+- Últimos partidos: 3V · 0E · 2D; secuencia: V · D · V · D · V
+- Días desde el último partido liguero registrado: 18
+- Medias recientes: Tiros 12,6, a puerta 5,6, córners 4,8, amarillas 0,4
+
+**Torino:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 2E · 2D; secuencia: V · E · E · D · D
+- Días desde el último partido liguero registrado: 17
+- Medias recientes: Tiros 12,8, a puerta 4,6, córners 4,4, amarillas 2,2
+
+### Enfrentamientos previos
+- 2026-05-24: Torino 2-2 Juventus
+- 2025-11-08: Juventus 0-0 Torino
+- 2025-01-11: Torino 1-1 Juventus
+- 2024-11-09: Juventus 2-0 Torino
+- 2024-04-13: Torino 0-0 Juventus
+
+### Tres selecciones del modelo (experimentales)
+1. **Menos de 4,5 goles** (Total goles): 86.6% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Juventus: más de 0,5 goles** (Goles equipo): 84.8% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **1X: Juventus o empate** (Doble oportunidad): 83.6% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Frosinone – Bologna
+
+**Serie A · 2027-01-06T14:00:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 31.0% | 22.0% | 47.0% | 65.7% |
+
+### Forma, descanso y estadísticas
+
+**Frosinone:** posición 7 · 27 puntos.
+- Últimos partidos: 2V · 1E · 2D; secuencia: D · V · E · V · D
+- Días desde el último partido liguero registrado: 19
+- Medias recientes: Tiros 19,2, a puerta 8,2, córners 7,0, amarillas 2,8
+
+**Bologna:** posición 8 · 25 puntos.
+- Últimos partidos: 2V · 2E · 1D; secuencia: V · D · V · E · E
+- Días desde el último partido liguero registrado: 17
+- Medias recientes: Tiros 13,6, a puerta 5,4, córners 5,0, amarillas 2,4
+
+### Enfrentamientos previos
+- 2024-04-07: Frosinone 0-0 Bologna
+- 2023-10-22: Bologna 2-1 Frosinone
+
+### Tres selecciones del modelo (experimentales)
+1. **Frosinone +2,5** (Hándicap 2 vías (medio gol)): 86.9% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Bologna: más de 0,5 goles** (Goles equipo): 85.6% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Más de 1,5 goles** (Total goles): 85.1% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Lecce – Parma
+
+**Serie A · 2027-01-06T14:00:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 34.2% | 28.9% | 36.9% | 29.5% |
+
+### Forma, descanso y estadísticas
+
+**Lecce:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 0E · 4D; secuencia: D · D · V · D · D
+- Días desde el último partido liguero registrado: 19
+- Medias recientes: Tiros 13,6, a puerta 4,8, córners 5,8, amarillas 1,8
+
+**Parma:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 0E · 4D; secuencia: D · V · D · D · D
+- Días desde el último partido liguero registrado: 18
+- Medias recientes: Tiros 11,4, a puerta 2,8, córners 3,0, amarillas 3,4
+
+### Enfrentamientos previos
+- 2026-01-11: Lecce 1-2 Parma
+- 2025-10-04: Parma 0-1 Lecce
+- 2025-01-31: Parma 1-3 Lecce
+- 2024-09-21: Lecce 2-2 Parma
+
+### Tres selecciones del modelo (experimentales)
+1. **Lecce +1,5** (Hándicap 2 vías (medio gol)): 85.6% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Más de 0,5 goles** (Total goles): 85.0% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Lecce: menos de 1,5 goles** (Goles equipo): 77.8% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Atalanta – Como
+
+**Serie A · 2027-01-06T17:00:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 32.1% | 25.1% | 42.8% | 46.6% |
+
+### Forma, descanso y estadísticas
+
+**Atalanta:** posición 9 · 23 puntos.
+- Últimos partidos: 2V · 3E · 0D; secuencia: E · V · E · V · E
+- Días desde el último partido liguero registrado: 17
+- Medias recientes: Tiros 13,6, a puerta 6,8, córners 3,2, amarillas 1,8
+
+**Como:** posición 5 · 33 puntos.
+- Últimos partidos: 3V · 1E · 1D; secuencia: E · V · D · V · V
+- Días desde el último partido liguero registrado: 18
+- Medias recientes: Tiros 14,0, a puerta 5,0, córners 6,2, amarillas 0,6
+
+### Enfrentamientos previos
+- 2026-02-01: Como 0-0 Atalanta
+- 2025-10-04: Atalanta 1-1 Como
+- 2025-01-25: Como 1-2 Atalanta
+- 2024-09-24: Atalanta 2-3 Como
+
+### Tres selecciones del modelo (experimentales)
+1. **Como: menos de 2,5 goles** (Goles equipo): 82.6% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Menos de 4,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 79.8% · cuota justa 1.25; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+3. **Atalanta +1,5** (Hándicap 2 vías (medio gol)): 78.5% · cuota justa 1.27; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Lazio – Internazionale
+
+**Serie A · 2027-01-06T19:45:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 28.9% | 21.8% | 49.3% | 65.0% |
+
+### Forma, descanso y estadísticas
+
+**Lazio:** posición 1 · 42 puntos.
+- Últimos partidos: 4V · 1E · 0D; secuencia: V · V · E · V · V
+- Días desde el último partido liguero registrado: 19
+- Medias recientes: Tiros 13,6, a puerta 5,2, córners 6,2, amarillas 1,8
+
+**Internazionale:** posición 2 · 37 puntos.
+- Últimos partidos: 2V · 3E · 0D; secuencia: V · E · E · V · E
+- Días desde el último partido liguero registrado: 19
+- Medias recientes: Tiros 18,6, a puerta 7,0, córners 5,4, amarillas 1,0
+
+### Enfrentamientos previos
+- 2026-05-09: Lazio 0-3 Inter
+- 2025-11-09: Inter 2-0 Lazio
+- 2025-05-18: Inter 2-2 Lazio
+- 2024-12-16: Lazio 0-6 Inter
+- 2024-05-19: Inter 1-1 Lazio
+
+### Tres selecciones del modelo (experimentales)
+1. **Internazionale: más de 0,5 goles** (Goles equipo): 86.3% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Lazio +2,5** (Hándicap 2 vías (medio gol)): 85.4% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Más de 1,5 goles** (Total goles): 84.7% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost para este encuentro: sin predicción reciente y verificada

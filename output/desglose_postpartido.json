@@ -1,9 +1,9 @@
 {
   "version": "postmatch-breakdown-1.0",
-  "calculado_utc": "2026-12-23T14:53:26.580266+00:00",
+  "calculado_utc": "2026-12-24T11:53:33.801526+00:00",
   "auditoria_estadisticas": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-23T14:53:26.580266+00:00",
+    "calculado_utc": "2026-12-24T11:53:33.801526+00:00",
     "objetivos_conteo": 96,
     "completos": 96,
     "incompletos": 0,
@@ -39088,6 +39088,402 @@
           "clave": "E0|202701052015|sunderland|liverpool|Total goles|Menos de 3,5 goles",
           "mercado": "Total goles",
           "seleccion": "Menos de 3,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "I1|202701061130|juventus|torino",
+      "liga": "Serie A",
+      "local": "Juventus",
+      "visitante": "Torino",
+      "fecha_utc": "2027-01-06T11:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "I1|202701061130|juventus|torino|Total goles|Menos de 4,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Menos de 4,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202701061130|juventus|torino|Goles equipo|Juventus: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Juventus: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202701061130|juventus|torino|Doble oportunidad|1X: Juventus o empate",
+          "mercado": "Doble oportunidad",
+          "seleccion": "1X: Juventus o empate",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "I1|202701061400|frosinone|bologna",
+      "liga": "Serie A",
+      "local": "Frosinone",
+      "visitante": "Bologna",
+      "fecha_utc": "2027-01-06T14:00:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "I1|202701061400|frosinone|bologna|Hándicap 2 vías (medio gol)|Frosinone +2,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Frosinone +2,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202701061400|frosinone|bologna|Goles equipo|Bologna: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Bologna: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202701061400|frosinone|bologna|Total goles|Más de 1,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Más de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "I1|202701061400|lecce|parma",
+      "liga": "Serie A",
+      "local": "Lecce",
+      "visitante": "Parma",
+      "fecha_utc": "2027-01-06T14:00:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "I1|202701061400|lecce|parma|Hándicap 2 vías (medio gol)|Lecce +1,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Lecce +1,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202701061400|lecce|parma|Total goles|Más de 0,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202701061400|lecce|parma|Goles equipo|Lecce: menos de 1,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Lecce: menos de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "I1|202701061700|atalanta|como",
+      "liga": "Serie A",
+      "local": "Atalanta",
+      "visitante": "Como",
+      "fecha_utc": "2027-01-06T17:00:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "I1|202701061700|atalanta|como|Goles equipo|Como: menos de 2,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Como: menos de 2,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202701061700|atalanta|como|Tarjetas amarillas totales|Menos de 4,5 tarjetas amarillas totales",
+          "mercado": "Tarjetas amarillas totales",
+          "seleccion": "Menos de 4,5 tarjetas amarillas totales",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202701061700|atalanta|como|Hándicap 2 vías (medio gol)|Atalanta +1,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Atalanta +1,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202701061930|crystal palace|chelsea",
+      "liga": "Premier League",
+      "local": "Crystal Palace",
+      "visitante": "Chelsea",
+      "fecha_utc": "2027-01-06T19:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202701061930|crystal palace|chelsea|Goles equipo|Crystal Palace: menos de 2,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Crystal Palace: menos de 2,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202701061930|crystal palace|chelsea|Goles equipo|Chelsea: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Chelsea: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202701061930|crystal palace|chelsea|Total goles|Más de 1,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Más de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202701061930|fulham|tottenham",
+      "liga": "Premier League",
+      "local": "Fulham",
+      "visitante": "Tottenham Hotspur",
+      "fecha_utc": "2027-01-06T19:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202701061930|fulham|tottenham|Goles equipo|Fulham: menos de 2,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Fulham: menos de 2,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202701061930|fulham|tottenham|Hándicap 2 vías (medio gol)|Tottenham Hotspur +1,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Tottenham Hotspur +1,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202701061930|fulham|tottenham|Total goles|Menos de 3,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Menos de 3,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202701061930|ipswich|coventry",
+      "liga": "Premier League",
+      "local": "Ipswich Town",
+      "visitante": "Coventry City",
+      "fecha_utc": "2027-01-06T19:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202701061930|ipswich|coventry|Hándicap 2 vías (medio gol)|Coventry City +1,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Coventry City +1,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202701061930|ipswich|coventry|Total goles|Menos de 4,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Menos de 4,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202701061930|ipswich|coventry|Goles equipo|Coventry City: menos de 2,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Coventry City: menos de 2,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "I1|202701061945|lazio|inter",
+      "liga": "Serie A",
+      "local": "Lazio",
+      "visitante": "Internazionale",
+      "fecha_utc": "2027-01-06T19:45:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "I1|202701061945|lazio|inter|Goles equipo|Internazionale: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Internazionale: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202701061945|lazio|inter|Hándicap 2 vías (medio gol)|Lazio +2,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Lazio +2,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202701061945|lazio|inter|Total goles|Más de 1,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Más de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202701062015|leeds|man city",
+      "liga": "Premier League",
+      "local": "Leeds United",
+      "visitante": "Manchester City",
+      "fecha_utc": "2027-01-06T20:15:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202701062015|leeds|man city|Total goles|Menos de 4,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Menos de 4,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202701062015|leeds|man city|Goles equipo|Manchester City: menos de 2,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Manchester City: menos de 2,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202701062015|leeds|man city|Hándicap 2 vías (medio gol)|Leeds United +1,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Leeds United +1,5",
           "estado": "PENDIENTE",
           "resultado": "",
           "valor_real": "",

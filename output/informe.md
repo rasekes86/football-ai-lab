@@ -1,8 +1,8 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-23T14:53:26.580266+00:00
+**UTC:** 2026-12-24T11:53:33.801526+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 76
+**Próximos partidos con pronóstico:** 85
 **Descartados por insuficiencia de datos:** 2
 **Históricos evaluados:** 292
 **Brier 1X2 medio:** 0.2038
@@ -63,6 +63,10 @@
 | Premier League | 2027-01-05T19:30 | Everton - Aston Villa | 31.4% | 25.5% | 43.0% |
 | Premier League | 2027-01-05T19:30 | Nottingham Forest - Hull City | 34.9% | 30.1% | 35.0% |
 | Premier League | 2027-01-05T20:15 | Sunderland - Liverpool | 31.3% | 27.9% | 40.9% |
+| Premier League | 2027-01-06T19:30 | Crystal Palace - Chelsea | 29.8% | 25.7% | 44.5% |
+| Premier League | 2027-01-06T19:30 | Fulham - Tottenham Hotspur | 43.0% | 27.8% | 29.3% |
+| Premier League | 2027-01-06T19:30 | Ipswich Town - Coventry City | 31.8% | 27.2% | 41.0% |
+| Premier League | 2027-01-06T20:15 | Leeds United - Manchester City | 36.0% | 27.2% | 36.8% |
 | Serie A | 2027-01-02T11:30 | Cagliari - Genoa | 41.5% | 28.2% | 30.3% |
 | Serie A | 2027-01-02T14:00 | Fiorentina - Lazio | 22.3% | 25.4% | 52.4% |
 | Serie A | 2027-01-02T14:00 | Torino - Venezia | 55.4% | 23.1% | 21.4% |
@@ -76,6 +80,11 @@
 | Serie A | 2027-01-05T17:30 | Genoa - Monza | 53.6% | 22.4% | 24.0% |
 | Serie A | 2027-01-05T17:30 | Venezia - AS Roma | 20.0% | 23.6% | 56.4% |
 | Serie A | 2027-01-05T19:45 | AC Milan - Fiorentina | 59.4% | 21.8% | 18.8% |
+| Serie A | 2027-01-06T11:30 | Juventus - Torino | 61.8% | 21.8% | 16.4% |
+| Serie A | 2027-01-06T14:00 | Frosinone - Bologna | 31.0% | 22.0% | 47.0% |
+| Serie A | 2027-01-06T14:00 | Lecce - Parma | 34.2% | 28.9% | 36.9% |
+| Serie A | 2027-01-06T17:00 | Atalanta - Como | 32.1% | 25.1% | 42.8% |
+| Serie A | 2027-01-06T19:45 | Lazio - Internazionale | 28.9% | 21.8% | 49.3% |
 | Ligue 1 | 2027-01-02T16:00 | Brest - Marseille | 37.1% | 25.0% | 37.8% |
 | Ligue 1 | 2027-01-02T20:00 | AS Monaco - Nice | 56.8% | 22.8% | 20.4% |
 | Ligue 1 | 2027-01-02T20:00 | Lorient - AJ Auxerre | 56.5% | 22.0% | 21.5% |
@@ -109,12 +118,12 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 ## Cuotas externas
 
-Mercados comparados: **3** / 76. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **3** / 85. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
 
-Pronósticos archivados: **368**
+Pronósticos archivados: **377**
 Resultados reales verificados: **292**
 Sin resultado en la fuente: **0**
 Excluidos por calidad/temporalidad: **0**
@@ -141,10 +150,10 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 Selecciones archivadas: **244**; finalizadas: **238**; pendientes: **6**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
-Seguimiento real del Top 3: **1095** selecciones archivadas antes del partido; **867** resueltas.
+Seguimiento real del Top 3: **1122** selecciones archivadas antes del partido; **867** resueltas.
 Informe completo de cada encuentro: output/informes_partidos.md.
 Líneas de córners/tiros/tarjetas aprobadas en backtest: **27**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
-Seguimiento futuro por mercados (FASE 4): 13066 líneas congeladas, 10326 evaluadas, independiente del Top 3.
+Seguimiento futuro por mercados (FASE 4): 13466 líneas congeladas, 10326 evaluadas, independiente del Top 3.
 Cuotas justas = valores matemáticos, NO precios ofrecidos.
 Tiros y goleadores individuales no disponibles.
 Ranking de valor vacío sin cuotas reales verificadas por mercado.
