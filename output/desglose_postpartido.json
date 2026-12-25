@@ -1,9 +1,9 @@
 {
   "version": "postmatch-breakdown-1.0",
-  "calculado_utc": "2026-12-24T14:50:28.466602+00:00",
+  "calculado_utc": "2026-12-25T11:45:38.596875+00:00",
   "auditoria_estadisticas": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-24T14:50:28.466602+00:00",
+    "calculado_utc": "2026-12-25T11:45:38.596875+00:00",
     "objetivos_conteo": 96,
     "completos": 96,
     "incompletos": 0,
@@ -39484,6 +39484,138 @@
           "clave": "E0|202701062015|leeds|man city|Hándicap 2 vías (medio gol)|Leeds United +1,5",
           "mercado": "Hándicap 2 vías (medio gol)",
           "seleccion": "Leeds United +1,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "I1|202701071730|sassuolo|udinese",
+      "liga": "Serie A",
+      "local": "Sassuolo",
+      "visitante": "Udinese",
+      "fecha_utc": "2027-01-07T17:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "I1|202701071730|sassuolo|udinese|Tarjetas amarillas totales|Menos de 5,5 tarjetas amarillas totales",
+          "mercado": "Tarjetas amarillas totales",
+          "seleccion": "Menos de 5,5 tarjetas amarillas totales",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202701071730|sassuolo|udinese|Total goles|Más de 1,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Más de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202701071730|sassuolo|udinese|Goles equipo|Sassuolo: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Sassuolo: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "I1|202701071945|napoli|cagliari",
+      "liga": "Serie A",
+      "local": "Napoli",
+      "visitante": "Cagliari",
+      "fecha_utc": "2027-01-07T19:45:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "I1|202701071945|napoli|cagliari|Goles equipo|Napoli: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Napoli: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202701071945|napoli|cagliari|Doble oportunidad|1X: Napoli o empate",
+          "mercado": "Doble oportunidad",
+          "seleccion": "1X: Napoli o empate",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "I1|202701071945|napoli|cagliari|Goles equipo|Cagliari: menos de 1,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Cagliari: menos de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "E0|202701072000|man united|newcastle",
+      "liga": "Premier League",
+      "local": "Manchester United",
+      "visitante": "Newcastle United",
+      "fecha_utc": "2027-01-07T20:00:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "E0|202701072000|man united|newcastle|Total goles|Más de 1,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Más de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202701072000|man united|newcastle|Hándicap 2 vías (medio gol)|Manchester United +1,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Manchester United +1,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "E0|202701072000|man united|newcastle|Goles equipo|Manchester United: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Manchester United: más de 0,5 goles",
           "estado": "PENDIENTE",
           "resultado": "",
           "valor_real": "",

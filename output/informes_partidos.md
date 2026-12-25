@@ -905,7 +905,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 60.3% / 22.0% / 17.8%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-24T14:43:07+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-25T10:59:22+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -950,7 +950,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 48.1% / 30.4% / 21.5%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-24T13:25:40+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-25T10:36:14+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -998,7 +998,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 24.5% / 25.3% / 50.2%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-24T14:21:12+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-25T10:40:31+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -2687,6 +2687,54 @@
 
 ---
 
+## Manchester United – Newcastle United
+
+**Premier League · 2027-01-07T20:00:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 43.1% | 25.0% | 31.9% | 65.3% |
+
+### Forma, descanso y estadísticas
+
+**Manchester United:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 0E · 4D; secuencia: D · D · V · D · D
+- Días desde el último partido liguero registrado: 18
+- Medias recientes: Tiros 20,8, a puerta 7,0, córners 5,6, amarillas 2,4
+
+**Newcastle United:** posición 8 · 25 puntos.
+- Últimos partidos: 4V · 0E · 1D; secuencia: V · V · D · V · V
+- Días desde el último partido liguero registrado: 19
+- Medias recientes: Tiros 13,8, a puerta 4,8, córners 7,4, amarillas 3,2
+
+### Enfrentamientos previos
+- 2026-12-02: Newcastle 2-1 Man United
+- 2026-03-04: Newcastle 2-1 Man United
+- 2025-12-26: Man United 1-0 Newcastle
+- 2025-04-13: Newcastle 4-1 Man United
+- 2024-12-30: Man United 0-2 Newcastle
+
+### Tres selecciones del modelo (experimentales)
+1. **Más de 1,5 goles** (Total goles): 84.9% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Manchester United +1,5** (Hándicap 2 vías (medio gol)): 84.8% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Manchester United: más de 0,5 goles** (Goles equipo): 84.0% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
 ## Cagliari – Genoa
 
 **Serie A · 2027-01-02T11:30:00+00:00 · modelo poisson70-elo30-0.2**
@@ -3517,6 +3565,101 @@
 1. **Internazionale: más de 0,5 goles** (Goles equipo): 86.3% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Lazio +2,5** (Hándicap 2 vías (medio gol)): 85.4% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **Más de 1,5 goles** (Total goles): 84.7% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Sassuolo – Udinese
+
+**Serie A · 2027-01-07T17:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 41.1% | 22.7% | 36.2% | 64.7% |
+
+### Forma, descanso y estadísticas
+
+**Sassuolo:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 2V · 1E · 2D; secuencia: V · V · D · E · D
+- Días desde el último partido liguero registrado: 19
+- Medias recientes: Tiros 16,2, a puerta 4,2, córners 4,6, amarillas 2,0
+
+**Udinese:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 2V · 1E · 2D; secuencia: V · D · D · V · E
+- Días desde el último partido liguero registrado: 18
+- Medias recientes: Tiros 12,2, a puerta 4,0, córners 3,4, amarillas 1,8
+
+### Enfrentamientos previos
+- 2026-02-15: Udinese 1-2 Sassuolo
+- 2025-09-28: Sassuolo 3-1 Udinese
+- 2024-04-01: Sassuolo 1-1 Udinese
+- 2023-12-17: Udinese 2-2 Sassuolo
+
+### Tres selecciones del modelo (experimentales)
+1. **Menos de 5,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 86.0% · cuota justa 1.16; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
+2. **Más de 1,5 goles** (Total goles): 84.5% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Sassuolo: más de 0,5 goles** (Goles equipo): 81.4% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Napoli – Cagliari
+
+**Serie A · 2027-01-07T19:45:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 61.1% | 22.4% | 16.5% | 48.9% |
+
+### Forma, descanso y estadísticas
+
+**Napoli:** posición 10 · 21 puntos.
+- Últimos partidos: 1V · 3E · 1D; secuencia: E · E · D · E · V
+- Días desde el último partido liguero registrado: 18
+- Medias recientes: Tiros 19,6, a puerta 7,0, córners 8,0, amarillas 0,8
+
+**Cagliari:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 0V · 1E · 4D; secuencia: D · E · D · D · D
+- Días desde el último partido liguero registrado: 18
+- Medias recientes: Tiros 10,4, a puerta 3,2, córners 4,0, amarillas 1,2
+
+### Enfrentamientos previos
+- 2026-03-20: Cagliari 0-1 Napoli
+- 2025-08-30: Napoli 1-0 Cagliari
+- 2025-05-23: Napoli 2-0 Cagliari
+- 2024-09-15: Cagliari 0-4 Napoli
+- 2024-02-25: Cagliari 1-1 Napoli
+
+### Tres selecciones del modelo (experimentales)
+1. **Napoli: más de 0,5 goles** (Goles equipo): 83.7% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **1X: Napoli o empate** (Doble oportunidad): 83.5% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
+3. **Cagliari: menos de 1,5 goles** (Goles equipo): 80.4% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost para este encuentro: sin predicción reciente y verificada
