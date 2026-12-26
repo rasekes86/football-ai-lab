@@ -1,22 +1,22 @@
 {
   "version": "value-watchlist-0.9",
-  "generado_utc": "2026-12-26T11:14:12.011920+00:00",
-  "registradas": 249,
+  "generado_utc": "2026-12-26T14:10:14.280055+00:00",
+  "registradas": 250,
   "finalizadas": 238,
-  "pendientes": 11,
+  "pendientes": 12,
   "resultados_no_disponibles": 0,
   "estadisticas_no_disponibles": 0,
   "excluidas": 0,
   "verificacion": {
     "resultados_verificados": 238,
-    "resultados_pendientes_o_sin_dato": 11,
-    "cuotas_api_observadas_antes_del_partido": 242,
+    "resultados_pendientes_o_sin_dato": 12,
+    "cuotas_api_observadas_antes_del_partido": 243,
     "cuotas_indicativas_no_acreditadas": 5,
     "cuotas_api_sin_prueba_temporal": 2,
     "nota": "El marcador y la liquidación pueden estar verificados aunque la cuota sea una referencia no acreditada. Terminar el partido no demuestra retroactivamente el precio ofrecido."
   },
   "global": {
-    "registradas": 249,
+    "registradas": 250,
     "evaluadas": 238,
     "aciertos": 120,
     "acierto_pct": 50.42,
@@ -37,7 +37,7 @@
       "advertencia": "Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."
     },
     "OFRECIDA_API_REGISTRADA": {
-      "registradas": 244,
+      "registradas": 245,
       "evaluadas": 233,
       "aciertos": 117,
       "acierto_pct": 50.21,
@@ -49,7 +49,7 @@
   },
   "por_mercado": {
     "Total goles": {
-      "registradas": 201,
+      "registradas": 202,
       "evaluadas": 191,
       "aciertos": 98,
       "acierto_pct": 51.31,
@@ -121,7 +121,7 @@
       "advertencia": "Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."
     },
     "Premier League": {
-      "registradas": 56,
+      "registradas": 57,
       "evaluadas": 45,
       "aciertos": 23,
       "acierto_pct": 51.11,
@@ -164,13 +164,13 @@
   "nota": "Las referencias sin fecha ni oferta contrastada se liquidan solo como escenario hipotético; jamás como rentabilidad o cuota real. Las selecciones quedan congeladas antes del encuentro.",
   "seleccion_automatica": {
     "estado": "EVALUADO",
-    "comparaciones_recibidas": 108,
-    "partidos_con_comparaciones": 8,
-    "partidos_con_opcion_valida": 1,
-    "nuevas_automaticas": 0,
+    "comparaciones_recibidas": 93,
+    "partidos_con_comparaciones": 7,
+    "partidos_con_opcion_valida": 2,
+    "nuevas_automaticas": 1,
     "partidos_ya_archivados": 249,
-    "partidos_con_adicional_archivada": 249,
-    "abstenciones_sin_opcion_valida": 9,
+    "partidos_con_adicional_archivada": 250,
+    "abstenciones_sin_opcion_valida": 7,
     "partidos_no_evaluados_sin_api": 70,
     "abstenciones_ya_archivadas": 11,
     "sin_cuota_real_no_se_inventa": true,
@@ -196,13 +196,13 @@
         "no_evaluados_sin_api": 11
       },
       "Premier League": {
-        "partidos_futuros": 40,
-        "partidos_con_comparaciones": 8,
-        "comparaciones_recibidas": 108,
-        "opciones_validas": 1,
-        "archivadas_automaticas": 0,
+        "partidos_futuros": 39,
+        "partidos_con_comparaciones": 7,
+        "comparaciones_recibidas": 93,
+        "opciones_validas": 2,
+        "archivadas_automaticas": 1,
         "ya_archivadas": 11,
-        "sin_opcion_valida": 9,
+        "sin_opcion_valida": 7,
         "no_evaluados_sin_api": 20
       },
       "Bundesliga": {
@@ -257,10 +257,9 @@
       "SP2|202701032000|mallorca|sp gijon": "SIN_CONSULTAR",
       "SP2|202701041800|leganes|celta b": "SIN_CONSULTAR",
       "SP2|202701042000|eldense|ceuta": "SIN_CONSULTAR",
-      "E0|202612261230|aston villa|leeds": "NO_SUPERA_FILTROS",
       "E0|202612261500|everton|sunderland": "ARCHIVADA_INMUTABLE",
       "E0|202612261500|fulham|brighton": "ARCHIVADA_INMUTABLE",
-      "E0|202612261500|ipswich|brentford": "NO_SUPERA_FILTROS",
+      "E0|202612261500|ipswich|brentford": "ARCHIVADA_INMUTABLE",
       "E0|202612261500|tottenham|bournemouth": "ARCHIVADA_INMUTABLE",
       "E0|202612261730|hull|liverpool": "ARCHIVADA_INMUTABLE",
       "E0|202612262000|newcastle|man city": "NO_SUPERA_FILTROS",
@@ -330,8 +329,8 @@
     },
     "por_estado_adicional": {
       "SIN_CONSULTAR": 70,
-      "NO_SUPERA_FILTROS": 7,
-      "ARCHIVADA_INMUTABLE": 11,
+      "ARCHIVADA_INMUTABLE": 12,
+      "NO_SUPERA_FILTROS": 5,
       "SIN_CUOTAS_COMPATIBLES": 2
     },
     "por_partido_detalle": {
@@ -455,12 +454,6 @@
         "partido_consultado": false,
         "comparaciones_ultima_ejecucion": 0
       },
-      "E0|202612261230|aston villa|leeds": {
-        "estado": "NO_SUPERA_FILTROS",
-        "ultima_consulta_utc": "2026-12-26T09:02:30.372628+00:00",
-        "partido_consultado": true,
-        "comparaciones_ultima_ejecucion": 15
-      },
       "E0|202612261500|everton|sunderland": {
         "estado": "ARCHIVADA_INMUTABLE",
         "ultima_consulta_utc": "2026-12-21T16:11:27.953773+00:00",
@@ -474,8 +467,8 @@
         "comparaciones_ultima_ejecucion": 0
       },
       "E0|202612261500|ipswich|brentford": {
-        "estado": "NO_SUPERA_FILTROS",
-        "ultima_consulta_utc": "2026-12-26T09:02:43.146415+00:00",
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2026-12-26T14:11:44.556755+00:00",
         "partido_consultado": true,
         "comparaciones_ultima_ejecucion": 15
       },
@@ -493,7 +486,7 @@
       },
       "E0|202612262000|newcastle|man city": {
         "estado": "NO_SUPERA_FILTROS",
-        "ultima_consulta_utc": "2026-12-26T09:02:39.938170+00:00",
+        "ultima_consulta_utc": "2026-12-26T14:11:41.369048+00:00",
         "partido_consultado": true,
         "comparaciones_ultima_ejecucion": 13
       },
@@ -517,25 +510,25 @@
       },
       "E0|202612291930|hull|leeds": {
         "estado": "NO_SUPERA_FILTROS",
-        "ultima_consulta_utc": "2026-12-26T09:02:33.537476+00:00",
+        "ultima_consulta_utc": "2026-12-26T14:11:34.963566+00:00",
         "partido_consultado": true,
         "comparaciones_ultima_ejecucion": 13
       },
       "E0|202612291930|tottenham|brighton": {
         "estado": "ARCHIVADA_INMUTABLE",
-        "ultima_consulta_utc": "2026-12-26T09:02:27.156712+00:00",
+        "ultima_consulta_utc": "2026-12-26T14:11:31.759154+00:00",
         "partido_consultado": true,
         "comparaciones_ultima_ejecucion": 13
       },
       "E0|202612292015|everton|man city": {
         "estado": "NO_SUPERA_FILTROS",
-        "ultima_consulta_utc": "2026-12-26T09:02:36.731835+00:00",
+        "ultima_consulta_utc": "2026-12-26T14:11:38.178156+00:00",
         "partido_consultado": true,
         "comparaciones_ultima_ejecucion": 13
       },
       "E0|202612301930|coventry|brentford": {
         "estado": "NO_SUPERA_FILTROS",
-        "ultima_consulta_utc": "2026-12-26T09:02:46.339310+00:00",
+        "ultima_consulta_utc": "2026-12-26T14:11:47.755201+00:00",
         "partido_consultado": true,
         "comparaciones_ultima_ejecucion": 13
       },
@@ -571,7 +564,7 @@
       },
       "E0|202612302015|ipswich|chelsea": {
         "estado": "NO_SUPERA_FILTROS",
-        "ultima_consulta_utc": "2026-12-26T09:02:23.966493+00:00",
+        "ultima_consulta_utc": "2026-12-26T14:11:28.587556+00:00",
         "partido_consultado": true,
         "comparaciones_ultima_ejecucion": 13
       },

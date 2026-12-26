@@ -1,8 +1,8 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-26T11:14:12.011920+00:00
+**UTC:** 2026-12-26T14:10:14.280055+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 90
+**Próximos partidos con pronóstico:** 89
 **Descartados por insuficiencia de datos:** 2
 **Históricos evaluados:** 292
 **Brier 1X2 medio:** 0.2038
@@ -29,7 +29,6 @@
 | Segunda División | 2027-01-03T20:00 | Mallorca - Sporting Gijón | 51.0% | 25.2% | 23.8% |
 | Segunda División | 2027-01-04T18:00 | Leganés - RC Celta Fortuna | 43.3% | 25.7% | 31.0% |
 | Segunda División | 2027-01-04T20:00 | Eldense - Ceuta | 50.7% | 22.8% | 26.5% |
-| Premier League | 2026-12-26T12:30 | Aston Villa - Leeds United | 48.4% | 26.4% | 25.2% |
 | Premier League | 2026-12-26T15:00 | Everton - Sunderland | 44.0% | 27.0% | 28.9% |
 | Premier League | 2026-12-26T15:00 | Fulham - Brighton & Hove Albion | 34.6% | 28.0% | 37.4% |
 | Premier League | 2026-12-26T15:00 | Ipswich Town - Brentford | 19.0% | 23.8% | 57.2% |
@@ -123,7 +122,7 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 ## Cuotas externas
 
-Mercados comparados: **3** / 90. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **3** / 89. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
@@ -152,7 +151,7 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **249**; finalizadas: **238**; pendientes: **11**.
+Selecciones archivadas: **250**; finalizadas: **238**; pendientes: **12**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
 Seguimiento real del Top 3: **1137** selecciones archivadas antes del partido; **867** resueltas.

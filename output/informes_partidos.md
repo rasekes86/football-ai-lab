@@ -917,51 +917,6 @@
 
 ---
 
-## Aston Villa – Leeds United
-
-**Premier League · 2026-12-26T12:30:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 48.4% | 26.4% | 25.2% | 51.6% |
-
-### Forma, descanso y estadísticas
-
-**Aston Villa:** posición 7 · 25 puntos.
-- Últimos partidos: 3V · 2E · 0D; secuencia: V · V · E · V · E
-- Días desde el último partido liguero registrado: 5
-- Medias recientes: Tiros 16,4, a puerta 6,0, córners 6,8, amarillas 3,2
-
-**Leeds United:** posición 5 · 27 puntos.
-- Últimos partidos: 3V · 1E · 1D; secuencia: V · E · V · D · V
-- Días desde el último partido liguero registrado: 7
-- Medias recientes: Tiros 13,6, a puerta 3,6, córners 5,0, amarillas 1,4
-
-### Enfrentamientos previos
-- 2026-02-21: Aston Villa 1-1 Leeds
-- 2025-11-23: Leeds 1-2 Aston Villa
-
-### Tres selecciones del modelo (experimentales)
-1. **Menos de 4,5 goles** (Total goles): 85.7% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Aston Villa: más de 0,5 goles** (Goles equipo): 80.7% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **1X: Aston Villa o empate** (Doble oportunidad): 74.8% · cuota justa 1.34; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 60.3% / 22.0% / 17.8%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-26T11:14:18+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Everton – Sunderland
 
 **Premier League · 2026-12-26T15:00:00+00:00 · modelo poisson70-elo30-0.2**
@@ -995,7 +950,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 48.1% / 30.4% / 21.5%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-26T11:14:49+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-26T14:10:56+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -1043,7 +998,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 24.5% / 25.3% / 50.2%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-26T11:15:00+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-26T14:10:15+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -1088,7 +1043,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 18.8% / 24.9% / 56.2%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-26T14:10:37+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
