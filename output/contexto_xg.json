@@ -1,58 +1,48 @@
 {
-  "calculado_utc": "2026-12-25T14:46:29.031748+00:00",
+  "calculado_utc": "2026-12-26T11:14:12.011920+00:00",
   "estado": "SIN_XG_VERIFICADO",
   "partidos": [],
-  "consultas_xg": 5,
+  "consultas_xg": 4,
   "errores": [
     "SP1: Match not found on Understat",
     "E0: Match not found on Understat",
     "D1: Match not found on Understat",
-    "I1: Match not found on Understat",
-    "F1: Match not found on Understat"
+    "I1: Match not found on Understat"
   ],
   "nota": "Sólo una muestra de partidos finalizados por liga. No representa xG de todos los equipos.",
   "diagnosticos": [
     {
       "liga": "SP1",
-      "evento": "401882763",
-      "local": "Deportivo",
-      "visitante": "Real Madrid",
+      "evento": "401882765",
+      "local": "Athletic Club",
+      "visitante": "Real Betis",
       "motivo": "Match not found on Understat",
       "fuente_declarada": "",
       "n_equipos_xg": 0
     },
     {
       "liga": "E0",
-      "evento": "401879204",
-      "local": "Arsenal",
-      "visitante": "Manchester United",
+      "evento": "401879202",
+      "local": "Chelsea",
+      "visitante": "Aston Villa",
       "motivo": "Match not found on Understat",
       "fuente_declarada": "",
       "n_equipos_xg": 0
     },
     {
       "liga": "D1",
-      "evento": "401884693",
-      "local": "Schalke 04",
-      "visitante": "Borussia Mönchengladbach",
+      "evento": "401884700",
+      "local": "Bayern Munich",
+      "visitante": "Werder Bremen",
       "motivo": "Match not found on Understat",
       "fuente_declarada": "",
       "n_equipos_xg": 0
     },
     {
       "liga": "I1",
-      "evento": "401874777",
-      "local": "Atalanta",
-      "visitante": "Napoli",
-      "motivo": "Match not found on Understat",
-      "fuente_declarada": "",
-      "n_equipos_xg": 0
-    },
-    {
-      "liga": "F1",
-      "evento": "401876368",
-      "local": "Lyon",
-      "visitante": "Marseille",
+      "evento": "401874996",
+      "local": "Lecce",
+      "visitante": "Internazionale",
       "motivo": "Match not found on Understat",
       "fuente_declarada": "",
       "n_equipos_xg": 0

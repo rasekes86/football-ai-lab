@@ -1,5 +1,5 @@
 {
-  "calculado_utc": "2026-12-25T14:46:29.031748+00:00",
+  "calculado_utc": "2026-12-26T11:14:12.011920+00:00",
   "partidos": [
     {
       "id": "401882750",
@@ -1526,6 +1526,161 @@
           "local": {
             "todos": 131,
             "recinto": 65,
+            "identificado": true
+          },
+          "visitante": {
+            "todos": 131,
+            "recinto": 65,
+            "identificado": true
+          }
+        },
+        "motivos": [],
+        "suficiente_modelo_actual": true
+      },
+      "xg": {
+        "estado": "NO_DISPONIBLE_EN_CSV",
+        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
+      },
+      "lesiones": {
+        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
+        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
+      }
+    },
+    {
+      "id": "401882742",
+      "liga": "SP1",
+      "fecha_utc": "2027-01-08T20:00:00+00:00",
+      "local": "Elche",
+      "visitante": "Getafe",
+      "version": "prepartido-history-0.5",
+      "fecha_corte": "2027-01-08",
+      "local_datos": {
+        "partidos": 5,
+        "v": 0,
+        "e": 2,
+        "d": 3,
+        "goles_favor": 3,
+        "goles_contra": 8,
+        "puntos": 2,
+        "dias_descanso": 19,
+        "ultimos": [
+          {
+            "fecha": "2026-12-20",
+            "local": "Alaves",
+            "visitante": "Elche",
+            "marcador": "2-0",
+            "resultado": "D"
+          },
+          {
+            "fecha": "2026-12-11",
+            "local": "Elche",
+            "visitante": "Sevilla",
+            "marcador": "0-0",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-12-06",
+            "local": "Osasuna",
+            "visitante": "Elche",
+            "marcador": "2-0",
+            "resultado": "D"
+          },
+          {
+            "fecha": "2026-11-28",
+            "local": "Elche",
+            "visitante": "Ath Madrid",
+            "marcador": "2-3",
+            "resultado": "D"
+          },
+          {
+            "fecha": "2026-11-23",
+            "local": "Levante",
+            "visitante": "Elche",
+            "marcador": "1-1",
+            "resultado": "E"
+          }
+        ],
+        "medias": {
+          "tiros": 10.0,
+          "tiros_puerta": 3.0,
+          "corners": 4.8,
+          "amarillas": 1.6,
+          "rojas": 0.0
+        }
+      },
+      "visitante_datos": {
+        "partidos": 5,
+        "v": 1,
+        "e": 1,
+        "d": 3,
+        "goles_favor": 1,
+        "goles_contra": 8,
+        "puntos": 4,
+        "dias_descanso": 19,
+        "ultimos": [
+          {
+            "fecha": "2026-12-20",
+            "local": "Getafe",
+            "visitante": "Levante",
+            "marcador": "1-0",
+            "resultado": "V"
+          },
+          {
+            "fecha": "2026-12-13",
+            "local": "Sociedad",
+            "visitante": "Getafe",
+            "marcador": "2-0",
+            "resultado": "D"
+          },
+          {
+            "fecha": "2026-12-06",
+            "local": "Getafe",
+            "visitante": "Valencia",
+            "marcador": "0-3",
+            "resultado": "D"
+          },
+          {
+            "fecha": "2026-11-30",
+            "local": "Espanol",
+            "visitante": "Getafe",
+            "marcador": "0-0",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-11-22",
+            "local": "Getafe",
+            "visitante": "Ath Madrid",
+            "marcador": "0-3",
+            "resultado": "D"
+          }
+        ],
+        "medias": {
+          "tiros": 13.8,
+          "tiros_puerta": 2.6,
+          "corners": 3.6,
+          "amarillas": 3.2,
+          "rojas": 0.6
+        }
+      },
+      "enfrentamientos": [
+        {
+          "fecha": "2026-05-17",
+          "local": "Elche",
+          "visitante": "Getafe",
+          "marcador": "1-0"
+        },
+        {
+          "fecha": "2025-11-28",
+          "local": "Getafe",
+          "visitante": "Elche",
+          "marcador": "1-0"
+        }
+      ],
+      "calidad": {
+        "equipos": {
+          "local": {
+            "todos": 55,
+            "recinto": 27,
             "identificado": true
           },
           "visitante": {
@@ -9743,6 +9898,179 @@
           "visitante": {
             "todos": 130,
             "recinto": 65,
+            "identificado": true
+          }
+        },
+        "motivos": [],
+        "suficiente_modelo_actual": true
+      },
+      "xg": {
+        "estado": "NO_DISPONIBLE_EN_CSV",
+        "nota": "No se inventa xG. Una fuente dedicada puede aportarlo con fecha y partido verificados."
+      },
+      "lesiones": {
+        "estado": "CONTEXTO_EXTERNO_NO_CONFIRMADO",
+        "nota": "Las bajas y alineaciones nunca se infieren de los marcadores históricos."
+      }
+    },
+    {
+      "id": "401884691",
+      "liga": "D1",
+      "fecha_utc": "2027-01-08T19:30:00+00:00",
+      "local": "Borussia Dortmund",
+      "visitante": "Mainz",
+      "version": "prepartido-history-0.5",
+      "fecha_corte": "2027-01-08",
+      "local_datos": {
+        "partidos": 5,
+        "v": 3,
+        "e": 0,
+        "d": 2,
+        "goles_favor": 7,
+        "goles_contra": 6,
+        "puntos": 9,
+        "dias_descanso": 20,
+        "ultimos": [
+          {
+            "fecha": "2026-12-19",
+            "local": "RB Leipzig",
+            "visitante": "Dortmund",
+            "marcador": "2-0",
+            "resultado": "D"
+          },
+          {
+            "fecha": "2026-12-12",
+            "local": "Dortmund",
+            "visitante": "Augsburg",
+            "marcador": "4-2",
+            "resultado": "V"
+          },
+          {
+            "fecha": "2026-12-06",
+            "local": "Schalke 04",
+            "visitante": "Dortmund",
+            "marcador": "0-1",
+            "resultado": "V"
+          },
+          {
+            "fecha": "2026-11-29",
+            "local": "Dortmund",
+            "visitante": "Leverkusen",
+            "marcador": "1-2",
+            "resultado": "D"
+          },
+          {
+            "fecha": "2026-11-21",
+            "local": "M'gladbach",
+            "visitante": "Dortmund",
+            "marcador": "0-1",
+            "resultado": "V"
+          }
+        ],
+        "medias": {
+          "tiros": 12.2,
+          "tiros_puerta": 3.6,
+          "corners": 5.2,
+          "amarillas": 1.6,
+          "rojas": 0.4
+        }
+      },
+      "visitante_datos": {
+        "partidos": 5,
+        "v": 2,
+        "e": 1,
+        "d": 2,
+        "goles_favor": 9,
+        "goles_contra": 11,
+        "puntos": 7,
+        "dias_descanso": 20,
+        "ultimos": [
+          {
+            "fecha": "2026-12-19",
+            "local": "Mainz",
+            "visitante": "FC Koln",
+            "marcador": "2-2",
+            "resultado": "E"
+          },
+          {
+            "fecha": "2026-12-13",
+            "local": "Mainz",
+            "visitante": "Freiburg",
+            "marcador": "1-4",
+            "resultado": "D"
+          },
+          {
+            "fecha": "2026-12-05",
+            "local": "RB Leipzig",
+            "visitante": "Mainz",
+            "marcador": "1-3",
+            "resultado": "V"
+          },
+          {
+            "fecha": "2026-11-28",
+            "local": "Mainz",
+            "visitante": "Union Berlin",
+            "marcador": "2-1",
+            "resultado": "V"
+          },
+          {
+            "fecha": "2026-11-22",
+            "local": "Augsburg",
+            "visitante": "Mainz",
+            "marcador": "3-1",
+            "resultado": "D"
+          }
+        ],
+        "medias": {
+          "tiros": 14.0,
+          "tiros_puerta": 5.8,
+          "corners": 5.6,
+          "amarillas": 2.4,
+          "rojas": 0.0
+        }
+      },
+      "enfrentamientos": [
+        {
+          "fecha": "2026-02-13",
+          "local": "Dortmund",
+          "visitante": "Mainz",
+          "marcador": "4-0"
+        },
+        {
+          "fecha": "2025-09-27",
+          "local": "Mainz",
+          "visitante": "Dortmund",
+          "marcador": "0-2"
+        },
+        {
+          "fecha": "2025-03-30",
+          "local": "Dortmund",
+          "visitante": "Mainz",
+          "marcador": "3-1"
+        },
+        {
+          "fecha": "2024-11-09",
+          "local": "Mainz",
+          "visitante": "Dortmund",
+          "marcador": "3-1"
+        },
+        {
+          "fecha": "2024-05-11",
+          "local": "Mainz",
+          "visitante": "Dortmund",
+          "marcador": "3-0"
+        }
+      ],
+      "calidad": {
+        "equipos": {
+          "local": {
+            "todos": 116,
+            "recinto": 58,
+            "identificado": true
+          },
+          "visitante": {
+            "todos": 116,
+            "recinto": 57,
             "identificado": true
           }
         },

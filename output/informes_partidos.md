@@ -376,6 +376,51 @@
 
 ---
 
+## Elche – Getafe
+
+**LaLiga · 2027-01-08T20:00:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 49.3% | 27.7% | 23.1% | 31.0% |
+
+### Forma, descanso y estadísticas
+
+**Elche:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 0V · 2E · 3D; secuencia: D · E · D · D · E
+- Días desde el último partido liguero registrado: 19
+- Medias recientes: Tiros 10,0, a puerta 3,0, córners 4,8, amarillas 1,6
+
+**Getafe:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 1V · 1E · 3D; secuencia: V · D · D · E · D
+- Días desde el último partido liguero registrado: 19
+- Medias recientes: Tiros 13,8, a puerta 2,6, córners 3,6, amarillas 3,2
+
+### Enfrentamientos previos
+- 2026-05-17: Elche 1-0 Getafe
+- 2025-11-28: Getafe 1-0 Elche
+
+### Tres selecciones del modelo (experimentales)
+1. **Menos de 3,5 goles** (Total goles): 86.6% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Getafe: menos de 1,5 goles** (Goles equipo): 85.9% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Elche: menos de 2,5 goles** (Goles equipo): 85.8% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
 ## Eibar – Real Sociedad II
 
 **Segunda División · 2027-01-02T13:00:00+00:00 · modelo poisson70-elo30-0.2**
@@ -905,7 +950,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 60.3% / 22.0% / 17.8%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-25T14:36:50+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-26T11:14:18+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -950,7 +995,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 48.1% / 30.4% / 21.5%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-25T13:38:58+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-26T11:14:49+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -998,7 +1043,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 24.5% / 25.3% / 50.2%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-26T11:15:00+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -2720,6 +2765,54 @@
 1. **Más de 1,5 goles** (Total goles): 84.9% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 2. **Manchester United +1,5** (Hándicap 2 vías (medio gol)): 84.8% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 3. **Manchester United: más de 0,5 goles** (Goles equipo): 84.0% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
+## Borussia Dortmund – Mainz
+
+**Bundesliga · 2027-01-08T19:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 58.4% | 22.1% | 19.6% | 63.0% |
+
+### Forma, descanso y estadísticas
+
+**Borussia Dortmund:** posición 3 · 30 puntos.
+- Últimos partidos: 3V · 0E · 2D; secuencia: D · V · V · D · V
+- Días desde el último partido liguero registrado: 20
+- Medias recientes: Tiros 12,2, a puerta 3,6, córners 5,2, amarillas 1,6
+
+**Mainz:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 2V · 1E · 2D; secuencia: E · D · V · V · D
+- Días desde el último partido liguero registrado: 20
+- Medias recientes: Tiros 14,0, a puerta 5,8, córners 5,6, amarillas 2,4
+
+### Enfrentamientos previos
+- 2026-02-13: Dortmund 4-0 Mainz
+- 2025-09-27: Mainz 0-2 Dortmund
+- 2025-03-30: Dortmund 3-1 Mainz
+- 2024-11-09: Mainz 3-1 Dortmund
+- 2024-05-11: Mainz 3-0 Dortmund
+
+### Tres selecciones del modelo (experimentales)
+1. **Más de 1,5 goles** (Total goles): 83.5% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Mainz +2,5** (Hándicap 2 vías (medio gol)): 82.5% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Mainz: más de 0,5 goles** (Goles equipo): 69.4% · cuota justa 1.44; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
 - XGBoost para este encuentro: sin predicción reciente y verificada

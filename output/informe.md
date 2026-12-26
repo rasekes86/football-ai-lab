@@ -1,8 +1,8 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-25T14:46:29.031748+00:00
+**UTC:** 2026-12-26T11:14:12.011920+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 88
+**Próximos partidos con pronóstico:** 90
 **Descartados por insuficiencia de datos:** 2
 **Históricos evaluados:** 292
 **Brier 1X2 medio:** 0.2038
@@ -17,6 +17,7 @@
 | LaLiga | 2027-01-03T15:15 | Real Madrid - Getafe | 74.9% | 18.1% | 7.0% |
 | LaLiga | 2027-01-03T17:30 | Málaga - Elche | 35.3% | 23.5% | 41.2% |
 | LaLiga | 2027-01-04T20:00 | Real Betis - Alavés | 57.0% | 22.8% | 20.2% |
+| LaLiga | 2027-01-08T20:00 | Elche - Getafe | 49.3% | 27.7% | 23.1% |
 | Segunda División | 2027-01-02T13:00 | Eibar - Real Sociedad II | 55.6% | 23.7% | 20.7% |
 | Segunda División | 2027-01-02T15:15 | Girona - CD Sabadell | 53.6% | 25.2% | 21.1% |
 | Segunda División | 2027-01-02T17:30 | Real Valladolid - Burgos | 37.1% | 27.2% | 35.7% |
@@ -68,6 +69,7 @@
 | Premier League | 2027-01-06T19:30 | Ipswich Town - Coventry City | 31.8% | 27.2% | 41.0% |
 | Premier League | 2027-01-06T20:15 | Leeds United - Manchester City | 36.0% | 27.2% | 36.8% |
 | Premier League | 2027-01-07T20:00 | Manchester United - Newcastle United | 43.1% | 25.0% | 31.9% |
+| Bundesliga | 2027-01-08T19:30 | Borussia Dortmund - Mainz | 58.4% | 22.1% | 19.6% |
 | Serie A | 2027-01-02T11:30 | Cagliari - Genoa | 41.5% | 28.2% | 30.3% |
 | Serie A | 2027-01-02T14:00 | Fiorentina - Lazio | 22.3% | 25.4% | 52.4% |
 | Serie A | 2027-01-02T14:00 | Torino - Venezia | 55.4% | 23.1% | 21.4% |
@@ -121,12 +123,12 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 ## Cuotas externas
 
-Mercados comparados: **2** / 88. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **3** / 90. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
 
-Pronósticos archivados: **380**
+Pronósticos archivados: **382**
 Resultados reales verificados: **292**
 Sin resultado en la fuente: **0**
 Excluidos por calidad/temporalidad: **0**
@@ -150,13 +152,13 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **245**; finalizadas: **238**; pendientes: **7**.
+Selecciones archivadas: **249**; finalizadas: **238**; pendientes: **11**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
-Seguimiento real del Top 3: **1131** selecciones archivadas antes del partido; **867** resueltas.
+Seguimiento real del Top 3: **1137** selecciones archivadas antes del partido; **867** resueltas.
 Informe completo de cada encuentro: output/informes_partidos.md.
 Líneas de córners/tiros/tarjetas aprobadas en backtest: **27**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
-Seguimiento futuro por mercados (FASE 4): 13610 líneas congeladas, 10326 evaluadas, independiente del Top 3.
+Seguimiento futuro por mercados (FASE 4): 13684 líneas congeladas, 10326 evaluadas, independiente del Top 3.
 Cuotas justas = valores matemáticos, NO precios ofrecidos.
 Tiros y goleadores individuales no disponibles.
 Ranking de valor vacío sin cuotas reales verificadas por mercado.

@@ -1,9 +1,9 @@
 {
   "version": "postmatch-breakdown-1.0",
-  "calculado_utc": "2026-12-25T14:46:29.031748+00:00",
+  "calculado_utc": "2026-12-26T11:14:12.011920+00:00",
   "auditoria_estadisticas": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-25T14:46:29.031748+00:00",
+    "calculado_utc": "2026-12-26T11:14:12.011920+00:00",
     "objetivos_conteo": 96,
     "completos": 96,
     "incompletos": 0,
@@ -39616,6 +39616,94 @@
           "clave": "E0|202701072000|man united|newcastle|Goles equipo|Manchester United: más de 0,5 goles",
           "mercado": "Goles equipo",
           "seleccion": "Manchester United: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "D1|202701081930|dortmund|mainz",
+      "liga": "Bundesliga",
+      "local": "Borussia Dortmund",
+      "visitante": "Mainz",
+      "fecha_utc": "2027-01-08T19:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "D1|202701081930|dortmund|mainz|Total goles|Más de 1,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Más de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "D1|202701081930|dortmund|mainz|Hándicap 2 vías (medio gol)|Mainz +2,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Mainz +2,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "D1|202701081930|dortmund|mainz|Goles equipo|Mainz: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Mainz: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "SP1|202701082000|elche|getafe",
+      "liga": "LaLiga",
+      "local": "Elche",
+      "visitante": "Getafe",
+      "fecha_utc": "2027-01-08T20:00:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "SP1|202701082000|elche|getafe|Total goles|Menos de 3,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Menos de 3,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "SP1|202701082000|elche|getafe|Goles equipo|Getafe: menos de 1,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Getafe: menos de 1,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "SP1|202701082000|elche|getafe|Goles equipo|Elche: menos de 2,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Elche: menos de 2,5 goles",
           "estado": "PENDIENTE",
           "resultado": "",
           "valor_real": "",
