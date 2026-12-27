@@ -1,18 +1,18 @@
 {
   "version": "market-prospective-0.8",
-  "calculado_utc": "2026-12-26T14:10:14.280055+00:00",
-  "registradas": 1137,
-  "finalizadas": 867,
-  "pendientes": 270,
+  "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+  "registradas": 1164,
+  "finalizadas": 888,
+  "pendientes": 276,
   "sin_resultado": 0,
   "sin_estadistica": 0,
   "excluidas": 0,
   "global": {
-    "muestra": 867,
-    "acierto_pct": 80.51,
-    "brier": 0.157087,
-    "logloss": 0.493764,
-    "ece": 0.021618,
+    "muestra": 888,
+    "acierto_pct": 80.41,
+    "brier": 0.157999,
+    "logloss": 0.496218,
+    "ece": 0.02429,
     "advertencia": "Resultados prospectivos descriptivos, no ganancia económica"
   },
   "por_mercado": {
@@ -25,19 +25,19 @@
       "advertencia": "Muestra pequeña: no permite inferir ventaja rentable"
     },
     "Goles equipo": {
-      "muestra": 314,
-      "acierto_pct": 78.34,
-      "brier": 0.171777,
-      "logloss": 0.529182,
-      "ece": 0.05275,
+      "muestra": 322,
+      "acierto_pct": 77.95,
+      "brier": 0.174797,
+      "logloss": 0.537029,
+      "ece": 0.056685,
       "advertencia": "Resultados prospectivos descriptivos, no ganancia económica"
     },
     "Tarjetas amarillas totales": {
-      "muestra": 19,
-      "acierto_pct": 84.21,
-      "brier": 0.135804,
-      "logloss": 0.444032,
-      "ece": 0.054601,
+      "muestra": 20,
+      "acierto_pct": 85.0,
+      "brier": 0.13207,
+      "logloss": 0.43603,
+      "ece": 0.064233,
       "advertencia": "Muestra pequeña: no permite inferir ventaja rentable"
     },
     "Tiros totales": {
@@ -49,19 +49,19 @@
       "advertencia": "Muestra pequeña: no permite inferir ventaja rentable"
     },
     "Hándicap 2 vías (medio gol)": {
-      "muestra": 170,
-      "acierto_pct": 80.0,
-      "brier": 0.158934,
-      "logloss": 0.496977,
-      "ece": 0.030004,
+      "muestra": 176,
+      "acierto_pct": 80.11,
+      "brier": 0.158507,
+      "logloss": 0.496202,
+      "ece": 0.029266,
       "advertencia": "Resultados prospectivos descriptivos, no ganancia económica"
     },
     "Total goles": {
-      "muestra": 209,
-      "acierto_pct": 79.9,
-      "brier": 0.159894,
-      "logloss": 0.499803,
-      "ece": 0.027693,
+      "muestra": 215,
+      "acierto_pct": 80.0,
+      "brier": 0.159259,
+      "logloss": 0.498219,
+      "ece": 0.027164,
       "advertencia": "Resultados prospectivos descriptivos, no ganancia económica"
     },
     "Doble oportunidad": {
@@ -83,11 +83,11 @@
       "advertencia": "Resultados prospectivos descriptivos, no ganancia económica"
     },
     "Premier League": {
-      "muestra": 182,
-      "acierto_pct": 81.32,
-      "brier": 0.150247,
-      "logloss": 0.475737,
-      "ece": 0.021142,
+      "muestra": 203,
+      "acierto_pct": 80.79,
+      "brier": 0.154945,
+      "logloss": 0.488338,
+      "ece": 0.011913,
       "advertencia": "Resultados prospectivos descriptivos, no ganancia económica"
     },
     "Bundesliga": {
@@ -125,19 +125,19 @@
   },
   "por_origen": {
     "Modelo de conteos con auditoría temporal": {
-      "muestra": 108,
-      "acierto_pct": 88.89,
-      "brier": 0.104818,
-      "logloss": 0.370255,
-      "ece": 0.06284,
+      "muestra": 109,
+      "acierto_pct": 88.99,
+      "brier": 0.104417,
+      "logloss": 0.369464,
+      "ece": 0.064532,
       "advertencia": "Resultados prospectivos descriptivos, no ganancia económica"
     },
     "Poisson de goles": {
-      "muestra": 693,
-      "acierto_pct": 79.22,
-      "brier": 0.165043,
-      "logloss": 0.512421,
-      "ece": 0.033632,
+      "muestra": 713,
+      "acierto_pct": 79.1,
+      "brier": 0.166091,
+      "logloss": 0.515249,
+      "ece": 0.035064,
       "advertencia": "Resultados prospectivos descriptivos, no ganancia económica"
     },
     "Consenso Poisson/Elo": {
@@ -150,6 +150,6 @@
     }
   },
   "advertencia": "Solo las primeras selecciones guardadas ANTES del partido. Sin usar resultados retrospectivos como pronósticos reales.",
-  "top3_original_registradas": 1146,
+  "top3_original_registradas": 1173,
   "top3_promovidas_a_adicional": 9
 }

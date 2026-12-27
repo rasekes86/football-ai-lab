@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 250 · **Finalizadas:** 238 · **Pendientes:** 12
+**Registradas:** 250 · **Finalizadas:** 243 · **Pendientes:** 7
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -244,10 +244,10 @@
 | Sporting Gijón – Leganés | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.3% | 1.75 | Fallada | -1.000 |
 | Bayern Munich – Werder Bremen | Más de 3,5 goles (OFRECIDA_API_REGISTRADA) | 60.1% | 1.80 | Fallada | -1.000 |
 | Sunderland – Crystal Palace | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 56.0% | 1.85 | Fallada | -1.000 |
-| Everton – Sunderland | Sí (OFRECIDA_API_REGISTRADA) | 53.8% | 1.95 | Pendiente | — |
-| Fulham – Brighton & Hove Albion | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 53.6% | 2.00 | Pendiente | — |
-| Tottenham Hotspur – AFC Bournemouth | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 62.1% | 1.80 | Pendiente | — |
-| Hull City – Liverpool | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 71.7% | 1.53 | Pendiente | — |
+| Everton – Sunderland | Sí (OFRECIDA_API_REGISTRADA) | 53.8% | 1.95 | Fallada | -1.000 |
+| Fulham – Brighton & Hove Albion | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 53.6% | 2.00 | Fallada | -1.000 |
+| Tottenham Hotspur – AFC Bournemouth | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 62.1% | 1.80 | Fallada | -1.000 |
+| Hull City – Liverpool | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 71.7% | 1.53 | Acertada | 0.533 |
 | Coventry City – Chelsea | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 68.8% | 1.53 | Pendiente | — |
 | Crystal Palace – Arsenal | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 73.7% | 1.53 | Pendiente | — |
 | Tottenham Hotspur – Brighton & Hove Albion | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 52.5% | 2.10 | Pendiente | — |
@@ -255,7 +255,7 @@
 | Fulham – Arsenal | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 55.0% | 2.10 | Pendiente | — |
 | Manchester United – Sunderland | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 64.8% | 1.73 | Pendiente | — |
 | Aston Villa – Liverpool | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 62.4% | 1.80 | Pendiente | — |
-| Ipswich Town – Brentford | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 63.8% | 1.61 | Pendiente | — |
+| Ipswich Town – Brentford | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 63.8% | 1.61 | Acertada | 0.615 |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
