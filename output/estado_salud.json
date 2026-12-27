@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "comprobado_utc": "2026-12-27T06:01:31.089676+00:00",
+  "comprobado_utc": "2026-12-27T06:32:55.030799+00:00",
   "estado": "INCIDENCIAS",
   "incidencias": [
     {
@@ -12,8 +12,8 @@
   "detalle": {
     "analisis_utc": "2026-12-26T14:10:14.280055+00:00",
     "partidos_proximos": 13,
-    "cuotas_utc": "2026-12-27T00:00:29.390871+00:00",
-    "consultas_utc": "2026-12-27T00:00:39.264310+00:00",
+    "cuotas_utc": "2026-12-27T06:32:15.794113+00:00",
+    "consultas_utc": "2026-12-27T06:32:38.432140+00:00",
     "errores_calendario_ultima_ronda": 0,
     "errores_totales_proveedor_ultima_ronda": 0,
     "racha_calendario": 0,
@@ -21,7 +21,7 @@
     "partidos_sin_liquidar_10h": 7,
     "partidos_sin_liquidar_48h": 0
   },
-  "ultima_captura_revisada": "2026-12-27T00:00:29.390871+00:00",
+  "ultima_captura_revisada": "2026-12-27T06:32:15.794113+00:00",
   "racha_calendario": 0,
   "racha_proveedor": 0,
   "fallos_workflow": {},
@@ -29,5 +29,5 @@
     "LIQUIDACION_MATINAL_PENDIENTE"
   ],
   "ultima_entrega_utc": "2026-12-27T06:01:31.089676+00:00",
-  "envio": "ENTREGADO"
+  "envio": "SIN_NOVEDADES"
 }
