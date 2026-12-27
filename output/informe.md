@@ -1,8 +1,8 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-27T11:24:20.956650+00:00
+**UTC:** 2026-12-27T14:34:14.625285+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 92
+**Próximos partidos con pronóstico:** 91
 **Descartados por insuficiencia de datos:** 5
 **Históricos evaluados:** 299
 **Brier 1X2 medio:** 0.2042
@@ -30,7 +30,6 @@
 | Segunda División | 2027-01-03T20:00 | Mallorca - Sporting Gijón | 51.0% | 25.2% | 23.8% |
 | Segunda División | 2027-01-04T18:00 | Leganés - RC Celta Fortuna | 43.3% | 25.7% | 31.0% |
 | Segunda División | 2027-01-04T20:00 | Eldense - Ceuta | 50.7% | 22.8% | 26.5% |
-| Premier League | 2026-12-27T14:00 | Coventry City - Chelsea | 31.8% | 24.4% | 43.8% |
 | Premier League | 2026-12-27T16:30 | Manchester United - Nottingham Forest | 43.9% | 24.4% | 31.7% |
 | Premier League | 2026-12-27T19:00 | Crystal Palace - Arsenal | 17.2% | 25.6% | 57.2% |
 | Premier League | 2026-12-29T19:30 | Hull City - Leeds United | 46.9% | 27.7% | 25.5% |
@@ -125,7 +124,7 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 ## Cuotas externas
 
-Mercados comparados: **2** / 92. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **2** / 91. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
@@ -151,9 +150,9 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 | Partido | Mercado | Selección | Prob. modelo | Cuota justa |
 |---|---|---|---:|---:|
-| Coventry City – Chelsea | Total goles | Más de 1,5 goles | 86.9% | 1.15 |
 | Levante – Valencia | Tiros totales | Más de 19,5 tiros totales | 86.9% | 1.15 |
 | Como – Lecce | Goles equipo | Lecce: menos de 1,5 goles | 86.9% | 1.15 |
+| Granada – Almería | Hándicap 2 vías (medio gol) | Granada +1,5 | 86.9% | 1.15 |
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 

@@ -962,50 +962,6 @@
 
 ---
 
-## Coventry City – Chelsea
-
-**Premier League · 2026-12-27T14:00:00+00:00 · modelo poisson70-elo30-0.2**
-
-### Probabilidades del modelo principal
-
-| Local | Empate | Visitante | Más de 2,5 goles |
-|---:|---:|---:|---:|
-| 31.8% | 24.4% | 43.8% | 68.8% |
-
-### Forma, descanso y estadísticas
-
-**Coventry City:** clasificación no disponible en datos recuperados.
-- Últimos partidos: 1V · 1E · 3D; secuencia: E · D · D · V · D
-- Días desde el último partido liguero registrado: 8
-- Medias recientes: Tiros 12,0, a puerta 4,0, córners 3,8, amarillas 1,2
-
-**Chelsea:** posición 10 · 23 puntos.
-- Últimos partidos: 2V · 1E · 2D; secuencia: D · E · V · V · D
-- Días desde el último partido liguero registrado: 6
-- Medias recientes: Tiros 16,4, a puerta 6,2, córners 6,8, amarillas 2,8
-
-### Enfrentamientos previos
-- No disponibles en el histórico consultado
-
-### Tres selecciones del modelo (experimentales)
-1. **Más de 1,5 goles** (Total goles): 86.9% · cuota justa 1.15; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-2. **Chelsea: más de 0,5 goles** (Goles equipo): 86.2% · cuota justa 1.16; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-3. **Chelsea +1,5** (Hándicap 2 vías (medio gol)): 85.3% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
-
-### Comparación de modelos y fuentes
-- XGBoost experimental: 33.4% / 30.4% / 36.2%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-27T11:24:17+00:00)
-
-### Qué falta o conviene vigilar
-- xG auténtico no integrado en las probabilidades
-- Lesiones y alineaciones no incorporadas al predictor
-- No se ha demostrado ventaja frente a cuotas reales
-
-*No es una recomendación de apuesta ni demuestra rentabilidad.*
-
-
----
-
 ## Manchester United – Nottingham Forest
 
 **Premier League · 2026-12-27T16:30:00+00:00 · modelo poisson70-elo30-0.2**
@@ -1090,7 +1046,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 26.0% / 22.2% / 51.8%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-27T11:25:15+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-27T14:34:16+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -1134,7 +1090,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 44.7% / 24.3% / 31.0%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-27T14:31:33+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades

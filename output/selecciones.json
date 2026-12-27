@@ -1,6 +1,6 @@
 {
   "version": "market-selector-0.7",
-  "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+  "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
   "lineas_conteos_aprobadas_retro": [
     "SP1|corners|9.5",
     "SP1|corners|10.5",
@@ -31,22 +31,6 @@
     "F1|yellow|3.5"
   ],
   "top_3_jornada": [
-    {
-      "mercado": "Total goles",
-      "seleccion": "Más de 1,5 goles",
-      "familia": "total_goles",
-      "probabilidad": 0.869405,
-      "cuota_justa": 1.15,
-      "origen": "Poisson de goles",
-      "nivel": "MODELO_NO_CALIBRADO",
-      "motivo": "Distribución conjunta de goles del modelo",
-      "posicion": 1,
-      "id": "E0|202612271400|coventry|chelsea",
-      "liga": "Premier League",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "fecha_utc": "2026-12-27T14:00:00+00:00"
-    },
     {
       "mercado": "Tiros totales",
       "seleccion": "Más de 19,5 tiros totales",
@@ -83,6 +67,22 @@
       "local": "Como",
       "visitante": "Lecce",
       "fecha_utc": "2027-01-03T14:00:00+00:00"
+    },
+    {
+      "mercado": "Hándicap 2 vías (medio gol)",
+      "seleccion": "Granada +1,5",
+      "familia": "resultado",
+      "probabilidad": 0.869095,
+      "cuota_justa": 1.151,
+      "origen": "Poisson de goles",
+      "nivel": "MODELO_NO_CALIBRADO",
+      "motivo": "Hándicap de medio gol: sin posibilidad de devolución",
+      "posicion": 1,
+      "id": "SP2|202701022000|granada|almeria",
+      "liga": "Segunda División",
+      "local": "Granada",
+      "visitante": "Almería",
+      "fecha_utc": "2027-01-02T20:00:00+00:00"
     }
   ],
   "partidos": [
@@ -92,7 +92,7 @@
       "liga": "LaLiga",
       "local": "Rayo Vallecano",
       "visitante": "Atlético Madrid",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -311,7 +311,7 @@
       "liga": "LaLiga",
       "local": "Levante",
       "visitante": "Valencia",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -535,7 +535,7 @@
       "liga": "LaLiga",
       "local": "Real Sociedad",
       "visitante": "Osasuna",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -749,7 +749,7 @@
       "liga": "LaLiga",
       "local": "Espanyol",
       "visitante": "Barcelona",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -968,7 +968,7 @@
       "liga": "LaLiga",
       "local": "Villarreal",
       "visitante": "Sevilla",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -1187,7 +1187,7 @@
       "liga": "LaLiga",
       "local": "Real Madrid",
       "visitante": "Getafe",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -1406,7 +1406,7 @@
       "liga": "LaLiga",
       "local": "Málaga",
       "visitante": "Elche",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -1469,7 +1469,7 @@
       "liga": "LaLiga",
       "local": "Real Betis",
       "visitante": "Alavés",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -1683,7 +1683,7 @@
       "liga": "LaLiga",
       "local": "Elche",
       "visitante": "Getafe",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -1897,7 +1897,7 @@
       "liga": "LaLiga",
       "local": "Real Madrid",
       "visitante": "Levante",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -2116,7 +2116,7 @@
       "liga": "Segunda División",
       "local": "Eibar",
       "visitante": "Real Sociedad II",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -2330,7 +2330,7 @@
       "liga": "Segunda División",
       "local": "Girona",
       "visitante": "CD Sabadell",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -2393,7 +2393,7 @@
       "liga": "Segunda División",
       "local": "Real Valladolid",
       "visitante": "Burgos",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -2607,7 +2607,7 @@
       "liga": "Segunda División",
       "local": "Granada",
       "visitante": "Almería",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -2826,7 +2826,7 @@
       "liga": "Segunda División",
       "local": "Córdoba",
       "visitante": "FC Andorra",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -3040,7 +3040,7 @@
       "liga": "Segunda División",
       "local": "Cádiz",
       "visitante": "Albacete",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -3259,7 +3259,7 @@
       "liga": "Segunda División",
       "local": "Las Palmas",
       "visitante": "Tenerife",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -3473,7 +3473,7 @@
       "liga": "Segunda División",
       "local": "Real Oviedo",
       "visitante": "Castellón",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -3692,7 +3692,7 @@
       "liga": "Segunda División",
       "local": "Mallorca",
       "visitante": "Sporting Gijón",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -3755,7 +3755,7 @@
       "liga": "Segunda División",
       "local": "Leganés",
       "visitante": "RC Celta Fortuna",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -3818,7 +3818,7 @@
       "liga": "Segunda División",
       "local": "Eldense",
       "visitante": "Ceuta",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -4027,75 +4027,12 @@
       "advertencia": "Las estimaciones son experimentales: no hay garantía de acierto ni evidencia suficiente de ventaja sobre casas de apuestas."
     },
     {
-      "id": "E0|202612271400|coventry|chelsea",
-      "fecha_utc": "2026-12-27T14:00:00+00:00",
-      "liga": "Premier League",
-      "local": "Coventry City",
-      "visitante": "Chelsea",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
-      "version": "market-selector-0.7",
-      "filtros": {
-        "probabilidad_minima": 0.55,
-        "cuota_justa_minima": 1.15,
-        "una_por_familia": true
-      },
-      "top_probabilidad": [
-        {
-          "mercado": "Total goles",
-          "seleccion": "Más de 1,5 goles",
-          "familia": "total_goles",
-          "probabilidad": 0.869405,
-          "cuota_justa": 1.15,
-          "origen": "Poisson de goles",
-          "nivel": "MODELO_NO_CALIBRADO",
-          "motivo": "Distribución conjunta de goles del modelo",
-          "posicion": 1
-        },
-        {
-          "mercado": "Goles equipo",
-          "seleccion": "Chelsea: más de 0,5 goles",
-          "familia": "goles_visitante",
-          "probabilidad": 0.861654,
-          "cuota_justa": 1.161,
-          "origen": "Poisson de goles",
-          "nivel": "MODELO_NO_CALIBRADO",
-          "motivo": "Goles esperados del equipo",
-          "posicion": 2
-        },
-        {
-          "mercado": "Hándicap 2 vías (medio gol)",
-          "seleccion": "Chelsea +1,5",
-          "familia": "resultado",
-          "probabilidad": 0.853271,
-          "cuota_justa": 1.172,
-          "origen": "Poisson de goles",
-          "nivel": "MODELO_NO_CALIBRADO",
-          "motivo": "Hándicap de medio gol: sin posibilidad de devolución",
-          "posicion": 3
-        }
-      ],
-      "top_valor_exploratorio": [],
-      "mercados_goles_evaluados": 36,
-      "mercados_conteos_exploratorios": 0,
-      "mercados_conteos_habilitados_retro": 0,
-      "estado_auditoria_conteos": "SIN_MERCADOS_APROBADOS",
-      "exploratorios": [],
-      "no_disponible": [
-        "Tiros individuales de jugadores",
-        "Goleadores individuales",
-        "Hándicaps asiáticos con devolución y liquidación fraccionada",
-        "Cuotas ofrecidas de mercados de goles y córners sin fuente real"
-      ],
-      "estado_valor": "SIN_CUOTAS_REALES_VERIFICADAS",
-      "advertencia": "Las estimaciones son experimentales: no hay garantía de acierto ni evidencia suficiente de ventaja sobre casas de apuestas."
-    },
-    {
       "id": "E0|202612271630|man united|nott m forest",
       "fecha_utc": "2026-12-27T16:30:00+00:00",
       "liga": "Premier League",
       "local": "Manchester United",
       "visitante": "Nottingham Forest",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -4309,7 +4246,7 @@
       "liga": "Premier League",
       "local": "Crystal Palace",
       "visitante": "Arsenal",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -4523,7 +4460,7 @@
       "liga": "Premier League",
       "local": "Hull City",
       "visitante": "Leeds United",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -4586,7 +4523,7 @@
       "liga": "Premier League",
       "local": "Tottenham Hotspur",
       "visitante": "Brighton & Hove Albion",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -4800,7 +4737,7 @@
       "liga": "Premier League",
       "local": "Everton",
       "visitante": "Manchester City",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -5014,7 +4951,7 @@
       "liga": "Premier League",
       "local": "Coventry City",
       "visitante": "Brentford",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -5077,7 +5014,7 @@
       "liga": "Premier League",
       "local": "Crystal Palace",
       "visitante": "AFC Bournemouth",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -5291,7 +5228,7 @@
       "liga": "Premier League",
       "local": "Fulham",
       "visitante": "Arsenal",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -5505,7 +5442,7 @@
       "liga": "Premier League",
       "local": "Manchester United",
       "visitante": "Sunderland",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -5719,7 +5656,7 @@
       "liga": "Premier League",
       "local": "Newcastle United",
       "visitante": "Nottingham Forest",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -5933,7 +5870,7 @@
       "liga": "Premier League",
       "local": "Aston Villa",
       "visitante": "Liverpool",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -6147,7 +6084,7 @@
       "liga": "Premier League",
       "local": "Ipswich Town",
       "visitante": "Chelsea",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -6361,7 +6298,7 @@
       "liga": "Premier League",
       "local": "Leeds United",
       "visitante": "Everton",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -6575,7 +6512,7 @@
       "liga": "Premier League",
       "local": "Brighton & Hove Albion",
       "visitante": "Manchester United",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -6789,7 +6726,7 @@
       "liga": "Premier League",
       "local": "Arsenal",
       "visitante": "Ipswich Town",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -7003,7 +6940,7 @@
       "liga": "Premier League",
       "local": "Brentford",
       "visitante": "Crystal Palace",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -7217,7 +7154,7 @@
       "liga": "Premier League",
       "local": "Liverpool",
       "visitante": "Coventry City",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -7280,7 +7217,7 @@
       "liga": "Premier League",
       "local": "Nottingham Forest",
       "visitante": "Fulham",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -7494,7 +7431,7 @@
       "liga": "Premier League",
       "local": "Sunderland",
       "visitante": "Hull City",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -7557,7 +7494,7 @@
       "liga": "Premier League",
       "local": "AFC Bournemouth",
       "visitante": "Aston Villa",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -7771,7 +7708,7 @@
       "liga": "Premier League",
       "local": "Chelsea",
       "visitante": "Newcastle United",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -7985,7 +7922,7 @@
       "liga": "Premier League",
       "local": "Manchester City",
       "visitante": "Tottenham Hotspur",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -8199,7 +8136,7 @@
       "liga": "Premier League",
       "local": "Arsenal",
       "visitante": "Brentford",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -8413,7 +8350,7 @@
       "liga": "Premier League",
       "local": "Brighton & Hove Albion",
       "visitante": "AFC Bournemouth",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -8627,7 +8564,7 @@
       "liga": "Premier League",
       "local": "Everton",
       "visitante": "Aston Villa",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -8841,7 +8778,7 @@
       "liga": "Premier League",
       "local": "Nottingham Forest",
       "visitante": "Hull City",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -8904,7 +8841,7 @@
       "liga": "Premier League",
       "local": "Sunderland",
       "visitante": "Liverpool",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -9118,7 +9055,7 @@
       "liga": "Premier League",
       "local": "Crystal Palace",
       "visitante": "Chelsea",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -9332,7 +9269,7 @@
       "liga": "Premier League",
       "local": "Fulham",
       "visitante": "Tottenham Hotspur",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -9546,7 +9483,7 @@
       "liga": "Premier League",
       "local": "Ipswich Town",
       "visitante": "Coventry City",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -9609,7 +9546,7 @@
       "liga": "Premier League",
       "local": "Leeds United",
       "visitante": "Manchester City",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -9823,7 +9760,7 @@
       "liga": "Premier League",
       "local": "Manchester United",
       "visitante": "Newcastle United",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -10037,7 +9974,7 @@
       "liga": "Bundesliga",
       "local": "Borussia Dortmund",
       "visitante": "Mainz",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -10251,7 +10188,7 @@
       "liga": "Bundesliga",
       "local": "Eintracht Frankfurt",
       "visitante": "Schalke 04",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -10314,7 +10251,7 @@
       "liga": "Bundesliga",
       "local": "FC Cologne",
       "visitante": "SC Freiburg",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -10528,7 +10465,7 @@
       "liga": "Bundesliga",
       "local": "SC Paderborn 07",
       "visitante": "RB Leipzig",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -10591,7 +10528,7 @@
       "liga": "Bundesliga",
       "local": "VfB Stuttgart",
       "visitante": "FC Augsburg",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -10810,7 +10747,7 @@
       "liga": "Bundesliga",
       "local": "Borussia Mönchengladbach",
       "visitante": "Bayern Munich",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -11024,7 +10961,7 @@
       "liga": "Serie A",
       "local": "Cagliari",
       "visitante": "Genoa",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -11238,7 +11175,7 @@
       "liga": "Serie A",
       "local": "Fiorentina",
       "visitante": "Lazio",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -11452,7 +11389,7 @@
       "liga": "Serie A",
       "local": "Torino",
       "visitante": "Venezia",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -11666,7 +11603,7 @@
       "liga": "Serie A",
       "local": "AS Roma",
       "visitante": "Frosinone",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -11880,7 +11817,7 @@
       "liga": "Serie A",
       "local": "Monza",
       "visitante": "AC Milan",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -12099,7 +12036,7 @@
       "liga": "Serie A",
       "local": "Internazionale",
       "visitante": "Sassuolo",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -12318,7 +12255,7 @@
       "liga": "Serie A",
       "local": "Como",
       "visitante": "Lecce",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -12537,7 +12474,7 @@
       "liga": "Serie A",
       "local": "Udinese",
       "visitante": "Atalanta",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -12756,7 +12693,7 @@
       "liga": "Serie A",
       "local": "Parma",
       "visitante": "Napoli",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -12975,7 +12912,7 @@
       "liga": "Serie A",
       "local": "Bologna",
       "visitante": "Juventus",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -13194,7 +13131,7 @@
       "liga": "Serie A",
       "local": "Genoa",
       "visitante": "Monza",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -13408,7 +13345,7 @@
       "liga": "Serie A",
       "local": "Venezia",
       "visitante": "AS Roma",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -13627,7 +13564,7 @@
       "liga": "Serie A",
       "local": "AC Milan",
       "visitante": "Fiorentina",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -13846,7 +13783,7 @@
       "liga": "Serie A",
       "local": "Juventus",
       "visitante": "Torino",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -14060,7 +13997,7 @@
       "liga": "Serie A",
       "local": "Frosinone",
       "visitante": "Bologna",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -14274,7 +14211,7 @@
       "liga": "Serie A",
       "local": "Lecce",
       "visitante": "Parma",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -14488,7 +14425,7 @@
       "liga": "Serie A",
       "local": "Atalanta",
       "visitante": "Como",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -14707,7 +14644,7 @@
       "liga": "Serie A",
       "local": "Lazio",
       "visitante": "Internazionale",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -14921,7 +14858,7 @@
       "liga": "Serie A",
       "local": "Sassuolo",
       "visitante": "Udinese",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -15140,7 +15077,7 @@
       "liga": "Serie A",
       "local": "Napoli",
       "visitante": "Cagliari",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -15354,7 +15291,7 @@
       "liga": "Serie A",
       "local": "Monza",
       "visitante": "Frosinone",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -15573,7 +15510,7 @@
       "liga": "Serie A",
       "local": "AS Roma",
       "visitante": "AC Milan",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -15792,7 +15729,7 @@
       "liga": "Serie A",
       "local": "Bologna",
       "visitante": "Genoa",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -16011,7 +15948,7 @@
       "liga": "Ligue 1",
       "local": "Brest",
       "visitante": "Marseille",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -16230,7 +16167,7 @@
       "liga": "Ligue 1",
       "local": "AS Monaco",
       "visitante": "Nice",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -16449,7 +16386,7 @@
       "liga": "Ligue 1",
       "local": "Lorient",
       "visitante": "AJ Auxerre",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -16668,7 +16605,7 @@
       "liga": "Ligue 1",
       "local": "Toulouse",
       "visitante": "Angers",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -16887,7 +16824,7 @@
       "liga": "Ligue 1",
       "local": "Troyes",
       "visitante": "Stade Rennais",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -16950,7 +16887,7 @@
       "liga": "Ligue 1",
       "local": "Le Mans",
       "visitante": "Lyon",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -17013,7 +16950,7 @@
       "liga": "Ligue 1",
       "local": "Lille",
       "visitante": "Strasbourg",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -17232,7 +17169,7 @@
       "liga": "Ligue 1",
       "local": "Paris FC",
       "visitante": "Le Havre AC",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
@@ -17451,7 +17388,7 @@
       "liga": "Ligue 1",
       "local": "Lens",
       "visitante": "Paris Saint-Germain",
-      "calculado_utc": "2026-12-27T11:24:20.956650+00:00",
+      "calculado_utc": "2026-12-27T14:34:14.625285+00:00",
       "version": "market-selector-0.7",
       "filtros": {
         "probabilidad_minima": 0.55,
