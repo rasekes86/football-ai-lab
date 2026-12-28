@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 260 · **Finalizadas:** 245 · **Pendientes:** 15
+**Registradas:** 264 · **Finalizadas:** 245 · **Pendientes:** 19
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -266,6 +266,10 @@
 | Arsenal – Ipswich Town | Sí (OFRECIDA_API_REGISTRADA) | 52.3% | 2.05 | Pendiente | — |
 | Fiorentina – Lazio | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 80.8% | 1.53 | Pendiente | — |
 | Torino – Venezia | Torino gana (OFRECIDA_API_REGISTRADA) | 55.4% | 2.20 | Pendiente | — |
+| Real Valladolid – Burgos | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 61.3% | 1.75 | Pendiente | — |
+| Liverpool – Coventry City | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 72.3% | 1.93 | Pendiente | — |
+| AFC Bournemouth – Aston Villa | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 68.0% | 1.53 | Pendiente | — |
+| AS Roma – Frosinone | Menos de 4,5 goles (OFRECIDA_API_REGISTRADA) | 74.7% | 1.61 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
