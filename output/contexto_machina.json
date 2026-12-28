@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-27T14:34:14.625285+00:00",
+  "timestamp_utc": "2026-12-28T13:37:46.317354+00:00",
   "fuente": "sports-skills / Machina Sports",
   "estado": "PARCIAL",
   "clasificaciones": {
@@ -9,8 +9,8 @@
         {
           "nombre": "Arsenal",
           "posicion": 1,
-          "puntos": 37,
-          "jugados": 16
+          "puntos": 38,
+          "jugados": 17
         },
         {
           "nombre": "Manchester City",
@@ -49,22 +49,22 @@
           "jugados": 17
         },
         {
-          "nombre": "Hull City",
+          "nombre": "Chelsea",
           "posicion": 8,
-          "puntos": 25,
+          "puntos": 26,
           "jugados": 17
         },
         {
-          "nombre": "Newcastle United",
+          "nombre": "Hull City",
           "posicion": 9,
           "puntos": 25,
           "jugados": 17
         },
         {
-          "nombre": "Chelsea",
+          "nombre": "Newcastle United",
           "posicion": 10,
-          "puntos": 23,
-          "jugados": 16
+          "puntos": 25,
+          "jugados": 17
         }
       ]
     },
@@ -380,24 +380,25 @@
       "estados": {
         "unavailable": 7,
         "injured": 4,
-        "suspended": 1
+        "doubtful": 1
       }
     },
     {
       "equipo": "Coventry City",
-      "bajas_reportadas": 11,
+      "bajas_reportadas": 12,
       "estados": {
         "unavailable": 7,
-        "injured": 4
+        "injured": 4,
+        "suspended": 1
       }
     },
     {
       "equipo": "Crystal Palace",
-      "bajas_reportadas": 16,
+      "bajas_reportadas": 14,
       "estados": {
-        "doubtful": 3,
         "unavailable": 7,
-        "injured": 6
+        "injured": 6,
+        "doubtful": 1
       }
     },
     {
@@ -465,11 +466,11 @@
     },
     {
       "equipo": "Man Utd",
-      "bajas_reportadas": 10,
+      "bajas_reportadas": 12,
       "estados": {
         "injured": 4,
         "unavailable": 4,
-        "doubtful": 2
+        "doubtful": 4
       }
     },
     {
@@ -486,8 +487,8 @@
       "bajas_reportadas": 9,
       "estados": {
         "unavailable": 5,
-        "injured": 2,
-        "doubtful": 2
+        "doubtful": 2,
+        "injured": 2
       }
     },
     {

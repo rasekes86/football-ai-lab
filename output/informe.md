@@ -1,11 +1,11 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-27T14:34:14.625285+00:00
+**UTC:** 2026-12-28T13:37:46.317354+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 91
+**Próximos partidos con pronóstico:** 111
 **Descartados por insuficiencia de datos:** 5
-**Históricos evaluados:** 299
-**Brier 1X2 medio:** 0.2042
+**Históricos evaluados:** 302
+**Brier 1X2 medio:** 0.2043
 
 | Liga | Fecha UTC | Partido | Local | Empate | Visitante |
 |---|---|---|---:|---:|---:|
@@ -19,6 +19,11 @@
 | LaLiga | 2027-01-04T20:00 | Real Betis - Alavés | 57.0% | 22.8% | 20.2% |
 | LaLiga | 2027-01-08T20:00 | Elche - Getafe | 49.3% | 27.7% | 23.1% |
 | LaLiga | 2027-01-09T20:00 | Real Madrid - Levante | 73.3% | 18.1% | 8.6% |
+| LaLiga | 2027-01-10T13:00 | Alavés - Real Sociedad | 46.6% | 23.6% | 29.8% |
+| LaLiga | 2027-01-10T15:15 | Espanyol - Real Betis | 30.7% | 25.8% | 43.5% |
+| LaLiga | 2027-01-10T15:15 | Valencia - Málaga | 46.6% | 25.8% | 27.6% |
+| LaLiga | 2027-01-10T17:30 | Athletic Club - Villarreal | 36.8% | 26.3% | 36.9% |
+| LaLiga | 2027-01-10T20:00 | Osasuna - Barcelona | 17.6% | 21.1% | 61.3% |
 | Segunda División | 2027-01-02T13:00 | Eibar - Real Sociedad II | 55.6% | 23.7% | 20.7% |
 | Segunda División | 2027-01-02T15:15 | Girona - CD Sabadell | 53.6% | 25.2% | 21.1% |
 | Segunda División | 2027-01-02T17:30 | Real Valladolid - Burgos | 37.1% | 27.2% | 35.7% |
@@ -30,8 +35,16 @@
 | Segunda División | 2027-01-03T20:00 | Mallorca - Sporting Gijón | 51.0% | 25.2% | 23.8% |
 | Segunda División | 2027-01-04T18:00 | Leganés - RC Celta Fortuna | 43.3% | 25.7% | 31.0% |
 | Segunda División | 2027-01-04T20:00 | Eldense - Ceuta | 50.7% | 22.8% | 26.5% |
-| Premier League | 2026-12-27T16:30 | Manchester United - Nottingham Forest | 43.9% | 24.4% | 31.7% |
-| Premier League | 2026-12-27T19:00 | Crystal Palace - Arsenal | 17.2% | 25.6% | 57.2% |
+| Segunda División | 2027-01-08T19:30 | CD Sabadell - Real Valladolid | 51.5% | 24.8% | 23.7% |
+| Segunda División | 2027-01-09T13:00 | RC Celta Fortuna - Granada | 35.8% | 24.4% | 39.7% |
+| Segunda División | 2027-01-09T15:15 | Albacete - FC Andorra | 41.0% | 24.2% | 34.8% |
+| Segunda División | 2027-01-09T17:30 | Almería - Las Palmas | 56.9% | 20.5% | 22.6% |
+| Segunda División | 2027-01-09T17:30 | Mallorca - Real Oviedo | 48.0% | 25.4% | 26.6% |
+| Segunda División | 2027-01-09T20:00 | Ceuta - Girona | 31.8% | 25.5% | 42.7% |
+| Segunda División | 2027-01-10T13:00 | Tenerife - Burgos | 35.6% | 30.9% | 33.4% |
+| Segunda División | 2027-01-10T15:15 | Leganés - Eibar | 30.1% | 28.7% | 41.2% |
+| Segunda División | 2027-01-10T17:30 | Sporting Gijón - Córdoba | 44.5% | 24.2% | 31.4% |
+| Segunda División | 2027-01-10T20:00 | Castellón - Cádiz | 68.1% | 19.9% | 12.0% |
 | Premier League | 2026-12-29T19:30 | Hull City - Leeds United | 46.9% | 27.7% | 25.5% |
 | Premier League | 2026-12-29T19:30 | Tottenham Hotspur - Brighton & Hove Albion | 28.0% | 27.3% | 44.7% |
 | Premier League | 2026-12-29T20:15 | Everton - Manchester City | 25.8% | 26.0% | 48.2% |
@@ -68,6 +81,8 @@
 | Bundesliga | 2027-01-09T14:30 | SC Paderborn 07 - RB Leipzig | 41.8% | 22.7% | 35.5% |
 | Bundesliga | 2027-01-09T14:30 | VfB Stuttgart - FC Augsburg | 56.1% | 21.9% | 22.0% |
 | Bundesliga | 2027-01-09T17:30 | Borussia Mönchengladbach - Bayern Munich | 11.9% | 17.9% | 70.2% |
+| Bundesliga | 2027-01-10T14:30 | Werder Bremen - 1. FC Union Berlin | 48.7% | 24.3% | 27.0% |
+| Bundesliga | 2027-01-10T16:30 | Hamburg SV - Bayer Leverkusen | 29.6% | 23.7% | 46.7% |
 | Serie A | 2027-01-02T11:30 | Cagliari - Genoa | 41.5% | 28.2% | 30.3% |
 | Serie A | 2027-01-02T14:00 | Fiorentina - Lazio | 22.3% | 25.4% | 52.4% |
 | Serie A | 2027-01-02T14:00 | Torino - Venezia | 55.4% | 23.1% | 21.4% |
@@ -91,6 +106,11 @@
 | Serie A | 2027-01-09T14:00 | Monza - Frosinone | 40.6% | 23.8% | 35.7% |
 | Serie A | 2027-01-09T17:00 | AS Roma - AC Milan | 46.9% | 26.3% | 26.8% |
 | Serie A | 2027-01-09T19:45 | Bologna - Genoa | 44.6% | 27.2% | 28.2% |
+| Serie A | 2027-01-10T11:30 | Como - Lazio | 40.9% | 28.0% | 31.0% |
+| Serie A | 2027-01-10T14:00 | Fiorentina - Lecce | 44.6% | 26.7% | 28.7% |
+| Serie A | 2027-01-10T14:00 | Parma - Venezia | 42.9% | 28.1% | 29.0% |
+| Serie A | 2027-01-10T17:00 | Torino - Atalanta | 33.1% | 23.7% | 43.1% |
+| Serie A | 2027-01-10T19:45 | Internazionale - Juventus | 58.8% | 21.3% | 19.9% |
 | Ligue 1 | 2027-01-02T16:00 | Brest - Marseille | 37.1% | 25.0% | 37.8% |
 | Ligue 1 | 2027-01-02T20:00 | AS Monaco - Nice | 56.8% | 22.8% | 20.4% |
 | Ligue 1 | 2027-01-02T20:00 | Lorient - AJ Auxerre | 56.5% | 22.0% | 21.5% |
@@ -124,17 +144,17 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 ## Cuotas externas
 
-Mercados comparados: **2** / 91. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **3** / 111. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
 
-Pronósticos archivados: **391**
-Resultados reales verificados: **299**
+Pronósticos archivados: **413**
+Resultados reales verificados: **302**
 Sin resultado en la fuente: **0**
 Excluidos por calidad/temporalidad: **0**
 Este apartado no incluye los backtests retrospectivos.
-Brier prospectivo: **0.20424**; log loss: **1.02309**. Acierto del favorito: **50.8%**.
+Brier prospectivo: **0.20433**; log loss: **1.02313**. Acierto del favorito: **51.0%**.
 
 ## Encuentros descartados
 
@@ -156,13 +176,13 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **250**; finalizadas: **243**; pendientes: **7**.
+Selecciones archivadas: **254**; finalizadas: **245**; pendientes: **9**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
-Seguimiento real del Top 3: **1164** selecciones archivadas antes del partido; **888** resueltas.
+Seguimiento real del Top 3: **1230** selecciones archivadas antes del partido; **897** resueltas.
 Informe completo de cada encuentro: output/informes_partidos.md.
 Líneas de córners/tiros/tarjetas aprobadas en backtest: **27**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
-Seguimiento futuro por mercados (FASE 4): 14006 líneas congeladas, 10570 evaluadas, independiente del Top 3.
+Seguimiento futuro por mercados (FASE 4): 14814 líneas congeladas, 10662 evaluadas, independiente del Top 3.
 Cuotas justas = valores matemáticos, NO precios ofrecidos.
 Tiros y goleadores individuales no disponibles.
 Ranking de valor vacío sin cuotas reales verificadas por mercado.
