@@ -3,10 +3,10 @@
   "estado": "COMPARACION_COMPLETADA",
   "peso_produccion": 0.3,
   "se_aplica_automaticamente": false,
-  "observaciones": 787,
-  "entrenamiento": 427,
-  "prueba_posterior": 360,
-  "fecha_corte": "2026-10-30",
+  "observaciones": 795,
+  "entrenamiento": 437,
+  "prueba_posterior": 358,
+  "fecha_corte": "2026-11-06",
   "pesos_candidatos": [
     0.0,
     0.15,
@@ -16,44 +16,44 @@
   ],
   "entrenamiento_por_peso": {
     "0.0": {
-      "muestra": 427,
-      "brier": 0.196163,
-      "logloss": 0.987741
+      "muestra": 437,
+      "brier": 0.195048,
+      "logloss": 0.982884
     },
     "0.15": {
-      "muestra": 427,
-      "brier": 0.195596,
-      "logloss": 0.985279
+      "muestra": 437,
+      "brier": 0.194557,
+      "logloss": 0.980965
     },
     "0.3": {
-      "muestra": 427,
-      "brier": 0.195178,
-      "logloss": 0.983489
+      "muestra": 437,
+      "brier": 0.194208,
+      "logloss": 0.979627
     },
     "0.45": {
-      "muestra": 427,
-      "brier": 0.194911,
-      "logloss": 0.982327
+      "muestra": 437,
+      "brier": 0.194,
+      "logloss": 0.978852
     },
     "0.6": {
-      "muestra": 427,
-      "brier": 0.194793,
-      "logloss": 0.981765
+      "muestra": 437,
+      "brier": 0.193935,
+      "logloss": 0.97863
     }
   },
   "peso_seleccionado_con_pasado": 0.6,
   "prueba_posterior_peso_base": {
-    "muestra": 360,
-    "brier": 0.203834,
-    "logloss": 1.021691
+    "muestra": 358,
+    "brier": 0.20239,
+    "logloss": 1.015807
   },
   "prueba_posterior_peso_elegido": {
-    "muestra": 360,
-    "brier": 0.202742,
-    "logloss": 1.016985
+    "muestra": 358,
+    "brier": 0.201557,
+    "logloss": 1.012087
   },
   "mejora_both_metrics_threshold": false,
   "recomendacion": "MANTENER_0_30",
   "aviso": "El holdout está usado para contrastar, no entrenar el peso. No introducir pesos sin prueba prospectiva.",
-  "calculado_utc": "2026-12-21T16:17:19.614631+00:00"
+  "calculado_utc": "2026-12-28T17:17:37.827085+00:00"
 }

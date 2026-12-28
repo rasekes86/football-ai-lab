@@ -1,125 +1,125 @@
 {
   "version": "xgboost-temporal-0.5",
-  "as_of_utc": "2026-12-21T16:16:21.519273+00:00",
+  "as_of_utc": "2026-12-28T17:16:41.534564+00:00",
   "status": "VALIDADO_RETROSPECTIVAMENTE",
-  "historic_rows": 7023,
-  "train_rows": 5587,
-  "validation_rows": 1436,
-  "split_date": "2026-03-14",
+  "historic_rows": 7073,
+  "train_rows": 5647,
+  "validation_rows": 1426,
+  "split_date": "2026-03-21",
   "warnings": [
     "Estas métricas no son pruebas prospectivas ni rentabilidad.",
     "El modelo NO participa en el consenso Poisson/Elo hasta una revisión independiente."
   ],
-  "holdout_start": "2026-03-14",
-  "holdout_end": "2026-12-14",
+  "holdout_start": "2026-03-21",
+  "holdout_end": "2026-12-21",
   "xgboost_holdout": {
-    "brier": 0.203272,
-    "logloss": 1.020753
+    "brier": 0.202031,
+    "logloss": 1.015238
   },
   "frecuencia_historica": {
-    "brier": 0.215125,
-    "logloss": 1.067331
+    "brier": 0.214803,
+    "logloss": 1.065879
   },
   "beats_frequency_brier": true,
   "comparacion_misma_muestra": {
-    "muestra": 1369,
+    "muestra": 1359,
     "nota": "Solo partidos comunes del mismo holdout posterior al entrenamiento.",
     "xgboost": {
-      "brier": 0.203753,
-      "logloss": 1.023121
+      "brier": 0.2025,
+      "logloss": 1.017646
     },
     "poisson_elo": {
-      "brier": 0.200555,
-      "logloss": 1.006847
+      "brier": 0.199503,
+      "logloss": 1.002633
     },
     "frecuencia_historica": {
-      "brier": 0.215069,
-      "logloss": 1.066951
+      "brier": 0.214732,
+      "logloss": 1.065431
     }
   },
   "calibracion_diagnostica": {
     "local": [
       {
         "rango": "0.0-0.2",
-        "n": 65,
-        "estimado": 0.1642,
-        "observado": 0.2154
+        "n": 59,
+        "estimado": 0.165,
+        "observado": 0.2034
       },
       {
         "rango": "0.2-0.4",
-        "n": 518,
-        "estimado": 0.3159,
-        "observado": 0.3282
+        "n": 516,
+        "estimado": 0.3162,
+        "observado": 0.314
       },
       {
         "rango": "0.4-0.6",
-        "n": 627,
-        "estimado": 0.4878,
-        "observado": 0.4848
+        "n": 623,
+        "estimado": 0.487,
+        "observado": 0.5008
       },
       {
         "rango": "0.6-0.8",
-        "n": 192,
-        "estimado": 0.6714,
-        "observado": 0.6615
+        "n": 198,
+        "estimado": 0.6746,
+        "observado": 0.6515
       },
       {
         "rango": "0.8-1.0",
-        "n": 34,
-        "estimado": 0.8397,
-        "observado": 0.7941
+        "n": 30,
+        "estimado": 0.84,
+        "observado": 0.8667
       }
     ],
     "empate": [
       {
         "rango": "0.0-0.2",
-        "n": 196,
-        "estimado": 0.1525,
-        "observado": 0.1837
+        "n": 206,
+        "estimado": 0.1527,
+        "observado": 0.1845
       },
       {
         "rango": "0.2-0.4",
-        "n": 1238,
-        "estimado": 0.2723,
-        "observado": 0.2504
+        "n": 1217,
+        "estimado": 0.2738,
+        "observado": 0.2473
       },
       {
         "rango": "0.4-0.6",
-        "n": 2,
-        "estimado": 0.4369,
-        "observado": 0.5
+        "n": 3,
+        "estimado": 0.4276,
+        "observado": 0.0
       }
     ],
     "visitante": [
       {
         "rango": "0.0-0.2",
-        "n": 392,
+        "n": 393,
         "estimado": 0.1436,
-        "observado": 0.1837
+        "observado": 0.1756
       },
       {
         "rango": "0.2-0.4",
-        "n": 709,
-        "estimado": 0.2926,
-        "observado": 0.2962
+        "n": 706,
+        "estimado": 0.2917,
+        "observado": 0.3017
       },
       {
         "rango": "0.4-0.6",
-        "n": 302,
-        "estimado": 0.4804,
-        "observado": 0.4702
+        "n": 294,
+        "estimado": 0.4795,
+        "observado": 0.4694
       },
       {
         "rango": "0.6-0.8",
         "n": 33,
-        "estimado": 0.6567,
-        "observado": 0.697
+        "estimado": 0.6553,
+        "observado": 0.7879
       }
     ]
   },
-  "predictions": 68,
+  "predictions": 111,
   "comparacion_futuros": {
-    "partidos_comunes": 68,
-    "discrepancias_15pp_o_mas": 8
+    "partidos_comunes": 111,
+    "discrepancias_15pp_o_mas": 17
   }
 }

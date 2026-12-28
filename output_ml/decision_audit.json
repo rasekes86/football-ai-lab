@@ -1,31 +1,31 @@
 {
   "version": "football-decision-audit-v4.0",
-  "as_of_utc": "2026-12-21T16:18:08.094752+00:00",
+  "as_of_utc": "2026-12-28T17:18:22.755904+00:00",
   "archive_originals_unchanged": true,
   "auto_promote": false,
   "top3": {
-    "archived": 1071,
-    "valid_settled": 867,
-    "excluded_or_pending": 204,
+    "archived": 1239,
+    "valid_settled": 906,
+    "excluded_or_pending": 333,
     "overall": {
-      "n": 867,
-      "games": 289,
-      "accuracy_pct": 80.39,
-      "brier": 0.157689,
-      "logloss": 0.495167,
-      "mean_p_pct": 82.42,
-      "gap_pp": -2.02
+      "n": 906,
+      "games": 302,
+      "accuracy_pct": 80.35,
+      "brier": 0.15817,
+      "logloss": 0.496515,
+      "mean_p_pct": 82.43,
+      "gap_pp": -2.08
     },
     "by_market": {
       "Doble oportunidad": {
         "metrics": {
-          "n": 65,
-          "games": 65,
-          "accuracy_pct": 80.0,
-          "brier": 0.160601,
-          "logloss": 0.503337,
-          "mean_p_pct": 80.63,
-          "gap_pp": -0.63
+          "n": 66,
+          "games": 66,
+          "accuracy_pct": 80.3,
+          "brier": 0.159077,
+          "logloss": 0.499968,
+          "mean_p_pct": 80.55,
+          "gap_pp": -0.25
         },
         "bands": [
           {
@@ -60,13 +60,13 @@
           },
           {
             "band": "60-80",
-            "n": 27,
-            "games": 27,
-            "accuracy_pct": 77.78,
-            "brier": 0.171236,
-            "logloss": 0.525119,
-            "mean_p_pct": 76.45,
-            "gap_pp": 1.33
+            "n": 28,
+            "games": 28,
+            "accuracy_pct": 78.57,
+            "brier": 0.167264,
+            "logloss": 0.5164,
+            "mean_p_pct": 76.42,
+            "gap_pp": 2.16
           },
           {
             "band": "80-100",
@@ -82,13 +82,13 @@
       },
       "Goles equipo": {
         "metrics": {
-          "n": 310,
-          "games": 258,
-          "accuracy_pct": 78.39,
-          "brier": 0.171575,
-          "logloss": 0.528808,
-          "mean_p_pct": 82.28,
-          "gap_pp": -3.9
+          "n": 327,
+          "games": 271,
+          "accuracy_pct": 77.98,
+          "brier": 0.174455,
+          "logloss": 0.536072,
+          "mean_p_pct": 82.33,
+          "gap_pp": -4.35
         },
         "bands": [
           {
@@ -123,35 +123,35 @@
           },
           {
             "band": "60-80",
-            "n": 61,
-            "games": 58,
-            "accuracy_pct": 80.33,
-            "brier": 0.160839,
-            "logloss": 0.503089,
-            "mean_p_pct": 77.27,
-            "gap_pp": 3.06
+            "n": 63,
+            "games": 60,
+            "accuracy_pct": 80.95,
+            "brier": 0.157043,
+            "logloss": 0.494328,
+            "mean_p_pct": 77.34,
+            "gap_pp": 3.61
           },
           {
             "band": "80-100",
-            "n": 249,
-            "games": 216,
-            "accuracy_pct": 77.91,
-            "brier": 0.174205,
-            "logloss": 0.535109,
-            "mean_p_pct": 83.51,
-            "gap_pp": -5.6
+            "n": 264,
+            "games": 228,
+            "accuracy_pct": 77.27,
+            "brier": 0.17861,
+            "logloss": 0.546033,
+            "mean_p_pct": 83.52,
+            "gap_pp": -6.25
           }
         ]
       },
       "Hándicap 2 vías (medio gol)": {
         "metrics": {
-          "n": 169,
-          "games": 169,
-          "accuracy_pct": 80.47,
-          "brier": 0.155838,
-          "logloss": 0.489571,
+          "n": 179,
+          "games": 179,
+          "accuracy_pct": 80.45,
+          "brier": 0.156295,
+          "logloss": 0.490856,
           "mean_p_pct": 83.0,
-          "gap_pp": -2.53
+          "gap_pp": -2.55
         },
         "bands": [
           {
@@ -186,35 +186,35 @@
           },
           {
             "band": "60-80",
-            "n": 35,
-            "games": 35,
-            "accuracy_pct": 77.14,
-            "brier": 0.17666,
-            "logloss": 0.538425,
-            "mean_p_pct": 78.27,
-            "gap_pp": -1.13
+            "n": 37,
+            "games": 37,
+            "accuracy_pct": 78.38,
+            "brier": 0.169761,
+            "logloss": 0.522849,
+            "mean_p_pct": 78.25,
+            "gap_pp": 0.13
           },
           {
             "band": "80-100",
-            "n": 134,
-            "games": 134,
-            "accuracy_pct": 81.34,
-            "brier": 0.150399,
-            "logloss": 0.476811,
+            "n": 142,
+            "games": 142,
+            "accuracy_pct": 80.99,
+            "brier": 0.152786,
+            "logloss": 0.482519,
             "mean_p_pct": 84.24,
-            "gap_pp": -2.9
+            "gap_pp": -3.25
           }
         ]
       },
       "Tarjetas amarillas totales": {
         "metrics": {
-          "n": 19,
-          "games": 19,
-          "accuracy_pct": 84.21,
-          "brier": 0.135804,
-          "logloss": 0.444032,
-          "mean_p_pct": 80.0,
-          "gap_pp": 4.21
+          "n": 20,
+          "games": 20,
+          "accuracy_pct": 85.0,
+          "brier": 0.13207,
+          "logloss": 0.43603,
+          "mean_p_pct": 79.76,
+          "gap_pp": 5.24
         },
         "bands": [
           {
@@ -249,13 +249,13 @@
           },
           {
             "band": "60-80",
-            "n": 8,
-            "games": 8,
-            "accuracy_pct": 87.5,
-            "brier": 0.121594,
-            "logloss": 0.415347,
-            "mean_p_pct": 76.01,
-            "gap_pp": 11.49
+            "n": 9,
+            "games": 9,
+            "accuracy_pct": 88.89,
+            "brier": 0.114875,
+            "logloss": 0.400752,
+            "mean_p_pct": 75.93,
+            "gap_pp": 12.96
           },
           {
             "band": "80-100",
@@ -334,13 +334,13 @@
       },
       "Tiros totales": {
         "metrics": {
-          "n": 44,
-          "games": 44,
-          "accuracy_pct": 88.64,
-          "brier": 0.104632,
-          "logloss": 0.368845,
-          "mean_p_pct": 83.38,
-          "gap_pp": 5.25
+          "n": 45,
+          "games": 45,
+          "accuracy_pct": 88.89,
+          "brier": 0.102873,
+          "logloss": 0.364514,
+          "mean_p_pct": 83.4,
+          "gap_pp": 5.49
         },
         "bands": [
           {
@@ -385,25 +385,25 @@
           },
           {
             "band": "80-100",
-            "n": 39,
-            "games": 39,
-            "accuracy_pct": 89.74,
-            "brier": 0.097544,
-            "logloss": 0.352022,
+            "n": 40,
+            "games": 40,
+            "accuracy_pct": 90.0,
+            "brier": 0.095743,
+            "logloss": 0.347571,
             "mean_p_pct": 83.99,
-            "gap_pp": 5.75
+            "gap_pp": 6.01
           }
         ]
       },
       "Total goles": {
         "metrics": {
-          "n": 216,
-          "games": 216,
-          "accuracy_pct": 79.17,
-          "brier": 0.164155,
-          "logloss": 0.509772,
-          "mean_p_pct": 82.6,
-          "gap_pp": -3.44
+          "n": 225,
+          "games": 225,
+          "accuracy_pct": 79.56,
+          "brier": 0.161768,
+          "logloss": 0.504063,
+          "mean_p_pct": 82.62,
+          "gap_pp": -3.07
         },
         "bands": [
           {
@@ -438,23 +438,23 @@
           },
           {
             "band": "60-80",
-            "n": 47,
-            "games": 47,
-            "accuracy_pct": 65.96,
-            "brier": 0.238528,
-            "logloss": 0.677831,
-            "mean_p_pct": 77.15,
-            "gap_pp": -11.19
+            "n": 48,
+            "games": 48,
+            "accuracy_pct": 66.67,
+            "brier": 0.234966,
+            "logloss": 0.669981,
+            "mean_p_pct": 77.08,
+            "gap_pp": -10.41
           },
           {
             "band": "80-100",
-            "n": 169,
-            "games": 169,
-            "accuracy_pct": 82.84,
-            "brier": 0.143472,
-            "logloss": 0.463034,
+            "n": 177,
+            "games": 177,
+            "accuracy_pct": 83.05,
+            "brier": 0.141918,
+            "logloss": 0.459068,
             "mean_p_pct": 84.12,
-            "gap_pp": -1.28
+            "gap_pp": -1.07
           }
         ]
       }
@@ -470,13 +470,13 @@
         "gap_pp": -2.95
       },
       "LaLiga": {
-        "n": 129,
-        "games": 43,
-        "accuracy_pct": 83.72,
-        "brier": 0.137185,
-        "logloss": 0.446957,
-        "mean_p_pct": 83.99,
-        "gap_pp": -0.27
+        "n": 132,
+        "games": 44,
+        "accuracy_pct": 84.09,
+        "brier": 0.134549,
+        "logloss": 0.440366,
+        "mean_p_pct": 84.02,
+        "gap_pp": 0.07
       },
       "Ligue 1": {
         "n": 108,
@@ -488,22 +488,22 @@
         "gap_pp": -1.96
       },
       "Premier League": {
-        "n": 180,
-        "games": 60,
-        "accuracy_pct": 82.22,
-        "brier": 0.144477,
-        "logloss": 0.462078,
-        "mean_p_pct": 81.83,
-        "gap_pp": 0.39
+        "n": 213,
+        "games": 71,
+        "accuracy_pct": 81.22,
+        "brier": 0.15192,
+        "logloss": 0.48087,
+        "mean_p_pct": 82.01,
+        "gap_pp": -0.79
       },
       "Segunda División": {
-        "n": 186,
-        "games": 62,
-        "accuracy_pct": 79.57,
-        "brier": 0.163202,
-        "logloss": 0.508731,
-        "mean_p_pct": 82.41,
-        "gap_pp": -2.84
+        "n": 189,
+        "games": 63,
+        "accuracy_pct": 79.89,
+        "brier": 0.161508,
+        "logloss": 0.504944,
+        "mean_p_pct": 82.31,
+        "gap_pp": -2.42
       },
       "Serie A": {
         "n": 150,
@@ -517,24 +517,24 @@
     }
   },
   "real_price_top3": {
-    "valid_quoted_settled": 174,
+    "valid_quoted_settled": 183,
     "by_market": {
       "Total goles": {
-        "n": 174,
-        "games": 174,
-        "hits": 142,
-        "net_units_simulated": 0.055,
-        "roi_pct_simulated": 0.03,
-        "mean_model_ev_pct": 2.34,
+        "n": 183,
+        "games": 183,
+        "hits": 150,
+        "net_units_simulated": 0.436,
+        "roi_pct_simulated": 0.24,
+        "mean_model_ev_pct": 2.13,
         "basis": "CUOTA_API_ARCHIVADA; NO APUESTA REAL"
       }
     },
     "excluded": {
-      "pendiente_o_sin_resultado": 15
+      "pendiente_o_sin_resultado": 20
     }
   },
   "real_price_additional": {
-    "valid_quoted_settled": 231,
+    "valid_quoted_settled": 240,
     "by_market": {
       "1X2": {
         "n": 8,
@@ -546,12 +546,12 @@
         "basis": "CUOTA_API_ARCHIVADA; NO APUESTA REAL"
       },
       "Ambos marcan": {
-        "n": 25,
-        "games": 25,
+        "n": 26,
+        "games": 26,
         "hits": 13,
-        "net_units_simulated": -0.946,
-        "roi_pct_simulated": -3.78,
-        "mean_model_ev_pct": 10.74,
+        "net_units_simulated": -1.946,
+        "roi_pct_simulated": -7.48,
+        "mean_model_ev_pct": 10.51,
         "basis": "CUOTA_API_ARCHIVADA; NO APUESTA REAL"
       },
       "Córners totales": {
@@ -564,18 +564,18 @@
         "basis": "CUOTA_API_ARCHIVADA; NO APUESTA REAL"
       },
       "Total goles": {
-        "n": 186,
-        "games": 186,
-        "hits": 95,
-        "net_units_simulated": -14.975,
-        "roi_pct_simulated": -8.05,
-        "mean_model_ev_pct": 15.68,
+        "n": 194,
+        "games": 194,
+        "hits": 99,
+        "net_units_simulated": -16.761,
+        "roi_pct_simulated": -8.64,
+        "mean_model_ev_pct": 15.38,
         "basis": "CUOTA_API_ARCHIVADA; NO APUESTA REAL"
       }
     },
     "excluded": {
       "cuota_no_acreditada": 5,
-      "pendiente_o_sin_resultado": 5
+      "pendiente_o_sin_resultado": 9
     }
   },
   "shadow_calibration": {
