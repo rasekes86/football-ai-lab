@@ -35,7 +35,7 @@
 3. **Más de 6,5 tiros a puerta totales** (Tiros a puerta totales): 81.7% · cuota justa 1.22; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 29.8% / 26.8% / 43.5%. No sustituye al modelo principal.
+- XGBoost experimental: 39.0% / 26.4% / 34.6%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -80,7 +80,7 @@
 3. **Valencia +1,5** (Hándicap 2 vías (medio gol)): 84.4% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 45.0% / 27.4% / 27.5%. No sustituye al modelo principal.
+- XGBoost experimental: 45.8% / 26.6% / 27.6%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -128,7 +128,7 @@
 3. **Más de 1,5 goles** (Total goles): 82.8% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 63.9% / 21.4% / 14.6%. No sustituye al modelo principal.
+- XGBoost experimental: 49.3% / 31.1% / 19.6%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -175,7 +175,7 @@
 3. **Más de 1,5 goles** (Total goles): 83.3% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 11.9% / 16.8% / 71.3%. No sustituye al modelo principal.
+- XGBoost experimental: 10.4% / 23.2% / 66.4%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -223,7 +223,7 @@
 3. **1X: Villarreal o empate** (Doble oportunidad): 80.6% · cuota justa 1.24; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 56.7% / 19.3% / 24.0%. No sustituye al modelo principal.
+- XGBoost experimental: 56.3% / 21.9% / 21.8%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -271,7 +271,7 @@
 3. **Más de 6,5 tiros a puerta totales** (Tiros a puerta totales): 80.4% · cuota justa 1.24; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 90.6% / 5.3% / 4.0%. No sustituye al modelo principal.
+- XGBoost experimental: 89.5% / 6.7% / 3.9%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -315,7 +315,7 @@
 3. **Elche: más de 0,5 goles** (Goles equipo): 82.3% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 20.1% / 24.3% / 55.6%. No sustituye al modelo principal.
+- XGBoost experimental: 25.7% / 24.4% / 49.9%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -363,7 +363,7 @@
 3. **Menos de 4,5 goles** (Total goles): 83.4% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 49.7% / 26.4% / 23.9%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -408,7 +408,7 @@
 3. **Elche: menos de 2,5 goles** (Goles equipo): 85.8% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 32.4% / 32.7% / 34.9%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -453,7 +453,7 @@
 3. **12: gana uno de los dos** (Doble oportunidad): 81.9% · cuota justa 1.22; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 86.6% / 8.4% / 5.0%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -501,7 +501,7 @@
 3. **Más de 6,5 tiros a puerta totales** (Tiros a puerta totales): 82.6% · cuota justa 1.21; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 46.0% / 27.1% / 27.0%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -548,7 +548,7 @@
 3. **Espanyol +1,5** (Hándicap 2 vías (medio gol)): 79.5% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 31.7% / 30.6% / 37.7%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -592,7 +592,7 @@
 3. **Menos de 3,5 goles** (Total goles): 75.2% · cuota justa 1.33; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 58.5% / 24.9% / 16.6%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -640,7 +640,7 @@
 3. **Más de 19,5 tiros totales** (Tiros totales): 81.6% · cuota justa 1.23; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 43.1% / 23.8% / 33.2%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -688,7 +688,7 @@
 3. **X2: empate o Barcelona** (Doble oportunidad): 82.4% · cuota justa 1.21; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 9.2% / 15.7% / 75.1%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -733,7 +733,7 @@
 3. **Eibar: más de 0,5 goles** (Goles equipo): 82.1% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 50.9% / 26.1% / 23.0%. No sustituye al modelo principal.
+- XGBoost experimental: 48.2% / 29.0% / 22.8%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -777,7 +777,7 @@
 3. **Girona: menos de 2,5 goles** (Goles equipo): 80.6% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 57.6% / 27.5% / 14.8%. No sustituye al modelo principal.
+- XGBoost experimental: 50.2% / 26.7% / 23.1%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -824,7 +824,7 @@
 3. **Burgos: menos de 1,5 goles** (Goles equipo): 70.7% · cuota justa 1.41; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 52.0% / 26.0% / 22.1%. No sustituye al modelo principal.
+- XGBoost experimental: 50.4% / 25.9% / 23.7%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -871,7 +871,7 @@
 3. **Más de 6,5 tiros a puerta totales** (Tiros a puerta totales): 76.2% · cuota justa 1.31; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 34.5% / 36.3% / 29.2%. No sustituye al modelo principal.
+- XGBoost experimental: 35.6% / 33.8% / 30.6%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -916,7 +916,7 @@
 3. **FC Andorra: menos de 2,5 goles** (Goles equipo): 80.2% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 61.6% / 24.4% / 13.9%. No sustituye al modelo principal.
+- XGBoost experimental: 62.2% / 23.1% / 14.7%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -963,7 +963,7 @@
 3. **Más de 6,5 tiros a puerta totales** (Tiros a puerta totales): 73.4% · cuota justa 1.36; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 32.2% / 31.1% / 36.6%. No sustituye al modelo principal.
+- XGBoost experimental: 31.6% / 32.2% / 36.2%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1007,7 +1007,7 @@
 3. **Las Palmas: más de 0,5 goles** (Goles equipo): 83.2% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 49.9% / 28.2% / 21.9%. No sustituye al modelo principal.
+- XGBoost experimental: 48.3% / 29.0% / 22.7%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1052,7 +1052,7 @@
 3. **Más de 6,5 tiros a puerta totales** (Tiros a puerta totales): 72.6% · cuota justa 1.38; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 28.9% / 26.8% / 44.3%. No sustituye al modelo principal.
+- XGBoost experimental: 25.9% / 24.1% / 50.0%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1096,7 +1096,7 @@
 3. **Menos de 3,5 goles** (Total goles): 78.1% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 48.6% / 31.6% / 19.8%. No sustituye al modelo principal.
+- XGBoost experimental: 48.6% / 31.5% / 19.9%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1140,7 +1140,7 @@
 3. **Menos de 3,5 goles** (Total goles): 75.6% · cuota justa 1.32; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 32.6% / 28.9% / 38.5%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1184,7 +1184,7 @@
 3. **Eldense: más de 0,5 goles** (Goles equipo): 84.7% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 64.6% / 25.0% / 10.4%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1228,7 +1228,7 @@
 3. **Menos de 3,5 goles** (Total goles): 76.9% · cuota justa 1.30; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 35.0% / 25.3% / 39.7%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1272,7 +1272,7 @@
 3. **Menos de 4,5 goles** (Total goles): 83.5% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 38.3% / 27.0% / 34.7%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1319,7 +1319,7 @@
 3. **FC Andorra: menos de 2,5 goles** (Goles equipo): 82.0% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 42.5% / 31.0% / 26.5%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1364,7 +1364,7 @@
 3. **Más de 6,5 tiros a puerta totales** (Tiros a puerta totales): 78.9% · cuota justa 1.27; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 53.2% / 26.9% / 19.8%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1408,7 +1408,7 @@
 3. **Real Oviedo: menos de 1,5 goles** (Goles equipo): 75.7% · cuota justa 1.32; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 50.6% / 30.6% / 18.9%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1452,7 +1452,7 @@
 3. **Menos de 3,5 goles** (Total goles): 74.5% · cuota justa 1.34; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 29.7% / 30.1% / 40.3%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1499,7 +1499,7 @@
 3. **Más de 0,5 goles** (Total goles): 81.3% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 33.8% / 29.9% / 36.3%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1546,7 +1546,7 @@
 3. **Leganés: menos de 1,5 goles** (Goles equipo): 77.7% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 31.4% / 25.9% / 42.7%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1593,7 +1593,7 @@
 3. **Sporting Gijón: más de 0,5 goles** (Goles equipo): 79.9% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 24.6% / 24.6% / 50.8%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1640,7 +1640,7 @@
 3. **Cádiz: menos de 1,5 goles** (Goles equipo): 80.0% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 64.0% / 23.4% / 12.7%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1684,8 +1684,8 @@
 3. **Leeds United: menos de 1,5 goles** (Goles equipo): 77.3% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 44.7% / 24.3% / 31.0%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-28T13:18:28+00:00)
+- XGBoost experimental: 44.6% / 25.5% / 29.8%. No sustituye al modelo principal.
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-28T17:24:54+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -1732,8 +1732,8 @@
 3. **Menos de 3,5 goles** (Total goles): 74.2% · cuota justa 1.35; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 34.0% / 28.9% / 37.0%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-28T13:38:32+00:00)
+- XGBoost experimental: 28.9% / 27.0% / 44.1%. No sustituye al modelo principal.
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-28T17:37:18+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -1780,8 +1780,8 @@
 3. **X2: empate o Manchester City** (Doble oportunidad): 74.2% · cuota justa 1.35; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 34.1% / 25.7% / 40.2%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-28T13:32:31+00:00)
+- XGBoost experimental: 32.3% / 30.3% / 37.4%. No sustituye al modelo principal.
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-28T17:47:21+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -1824,7 +1824,7 @@
 3. **Brentford: más de 0,5 goles** (Goles equipo): 83.0% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 30.8% / 27.4% / 41.8%. No sustituye al modelo principal.
+- XGBoost experimental: 34.0% / 29.0% / 36.9%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1872,7 +1872,7 @@
 3. **Más de 1,5 goles** (Total goles): 83.0% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 24.0% / 26.0% / 50.0%. No sustituye al modelo principal.
+- XGBoost experimental: 22.3% / 21.1% / 56.6%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1920,7 +1920,7 @@
 3. **Menos de 3,5 goles** (Total goles): 76.3% · cuota justa 1.31; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 27.3% / 30.7% / 42.0%. No sustituye al modelo principal.
+- XGBoost experimental: 26.1% / 28.3% / 45.6%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -1965,7 +1965,7 @@
 3. **Sunderland +2,5** (Hándicap 2 vías (medio gol)): 83.3% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 62.0% / 16.5% / 21.5%. No sustituye al modelo principal.
+- XGBoost experimental: 65.6% / 15.7% / 18.7%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2013,7 +2013,7 @@
 3. **Newcastle United +1,5** (Hándicap 2 vías (medio gol)): 81.2% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 46.5% / 30.8% / 22.7%. No sustituye al modelo principal.
+- XGBoost experimental: 51.3% / 26.3% / 22.4%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2061,7 +2061,7 @@
 3. **Aston Villa: más de 0,5 goles** (Goles equipo): 81.9% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 64.7% / 20.7% / 14.6%. No sustituye al modelo principal.
+- XGBoost experimental: 51.5% / 23.8% / 24.7%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2106,7 +2106,7 @@
 3. **Ipswich Town: menos de 1,5 goles** (Goles equipo): 70.7% · cuota justa 1.42; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 19.5% / 27.5% / 52.9%. No sustituye al modelo principal.
+- XGBoost experimental: 18.5% / 21.1% / 60.4%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2151,7 +2151,7 @@
 3. **Everton: menos de 1,5 goles** (Goles equipo): 77.9% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 52.4% / 31.6% / 16.0%. No sustituye al modelo principal.
+- XGBoost experimental: 53.7% / 31.4% / 14.9%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2199,7 +2199,7 @@
 3. **Menos de 4,5 goles** (Total goles): 83.4% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 70.5% / 21.6% / 7.9%. No sustituye al modelo principal.
+- XGBoost experimental: 75.1% / 17.9% / 7.0%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2244,7 +2244,7 @@
 3. **Ipswich Town: menos de 1,5 goles** (Goles equipo): 79.9% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 62.6% / 25.1% / 12.3%. No sustituye al modelo principal.
+- XGBoost experimental: 69.2% / 21.9% / 8.9%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2292,7 +2292,7 @@
 3. **Crystal Palace: menos de 1,5 goles** (Goles equipo): 72.1% · cuota justa 1.39; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 64.7% / 26.7% / 8.6%. No sustituye al modelo principal.
+- XGBoost experimental: 56.6% / 29.9% / 13.5%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2336,7 +2336,7 @@
 3. **1X: Liverpool o empate** (Doble oportunidad): 84.4% · cuota justa 1.19; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 72.7% / 13.9% / 13.3%. No sustituye al modelo principal.
+- XGBoost experimental: 59.0% / 19.9% / 21.1%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2384,7 +2384,7 @@
 3. **Fulham: menos de 1,5 goles** (Goles equipo): 79.0% · cuota justa 1.27; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 38.1% / 31.6% / 30.3%. No sustituye al modelo principal.
+- XGBoost experimental: 42.9% / 30.5% / 26.6%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2428,7 +2428,7 @@
 3. **Sunderland: menos de 1,5 goles** (Goles equipo): 71.6% · cuota justa 1.40; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 18.2% / 31.5% / 50.4%. No sustituye al modelo principal.
+- XGBoost experimental: 27.0% / 32.2% / 40.8%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2476,7 +2476,7 @@
 3. **AFC Bournemouth +1,5** (Hándicap 2 vías (medio gol)): 83.6% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 40.4% / 22.9% / 36.6%. No sustituye al modelo principal.
+- XGBoost experimental: 35.7% / 24.5% / 39.8%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2524,7 +2524,7 @@
 3. **Menos de 4,5 goles** (Total goles): 81.3% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 55.6% / 24.7% / 19.6%. No sustituye al modelo principal.
+- XGBoost experimental: 44.7% / 24.1% / 31.2%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2572,7 +2572,7 @@
 3. **Menos de 4,5 goles** (Total goles): 83.9% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 57.8% / 18.5% / 23.7%. No sustituye al modelo principal.
+- XGBoost experimental: 61.1% / 17.6% / 21.3%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2620,7 +2620,7 @@
 3. **1X: Arsenal o empate** (Doble oportunidad): 83.5% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 56.1% / 24.6% / 19.3%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2668,7 +2668,7 @@
 3. **AFC Bournemouth: menos de 1,5 goles** (Goles equipo): 69.0% · cuota justa 1.45; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 69.7% / 15.1% / 15.2%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2716,7 +2716,7 @@
 3. **Más de 1,5 goles** (Total goles): 82.5% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 32.9% / 20.9% / 46.3%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2760,7 +2760,7 @@
 3. **Nottingham Forest: menos de 1,5 goles** (Goles equipo): 72.6% · cuota justa 1.38; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 40.8% / 30.4% / 28.9%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2806,7 +2806,7 @@
 3. **Menos de 3,5 goles** (Total goles): 74.9% · cuota justa 1.34; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 17.3% / 19.6% / 63.1%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2854,7 +2854,7 @@
 3. **Más de 1,5 goles** (Total goles): 80.8% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 26.5% / 21.8% / 51.7%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2902,7 +2902,7 @@
 3. **Menos de 3,5 goles** (Total goles): 75.1% · cuota justa 1.33; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 23.9% / 29.1% / 47.1%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2946,7 +2946,7 @@
 3. **Coventry City: menos de 2,5 goles** (Goles equipo): 81.9% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 29.4% / 31.8% / 38.7%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -2992,7 +2992,7 @@
 3. **Leeds United +1,5** (Hándicap 2 vías (medio gol)): 84.3% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 41.7% / 33.9% / 24.4%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3040,7 +3040,7 @@
 3. **Manchester United: más de 0,5 goles** (Goles equipo): 84.0% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 52.0% / 15.9% / 32.1%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3088,7 +3088,7 @@
 3. **Mainz: más de 0,5 goles** (Goles equipo): 69.4% · cuota justa 1.44; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 55.5% / 21.8% / 22.7%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3132,7 +3132,7 @@
 3. **Schalke 04: menos de 2,5 goles** (Goles equipo): 83.3% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 67.4% / 14.6% / 18.0%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3179,7 +3179,7 @@
 3. **FC Cologne: más de 0,5 goles** (Goles equipo): 83.1% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 39.3% / 22.8% / 37.9%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3223,7 +3223,7 @@
 3. **SC Paderborn 07 +1,5** (Hándicap 2 vías (medio gol)): 85.0% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 29.9% / 23.8% / 46.3%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3271,7 +3271,7 @@
 3. **Más de 2,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 71.0% · cuota justa 1.41; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 52.7% / 17.2% / 30.1%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3319,7 +3319,7 @@
 3. **Borussia Mönchengladbach: menos de 1,5 goles** (Goles equipo): 73.0% · cuota justa 1.37; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 27.4% / 21.5% / 51.1%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3367,7 +3367,7 @@
 3. **12: gana uno de los dos** (Doble oportunidad): 75.7% · cuota justa 1.32; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 51.7% / 30.5% / 17.7%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3412,7 +3412,7 @@
 3. **Bayer Leverkusen: más de 0,5 goles** (Goles equipo): 82.4% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 17.3% / 21.1% / 61.6%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3460,7 +3460,7 @@
 3. **Genoa: menos de 1,5 goles** (Goles equipo): 77.9% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 30.6% / 29.6% / 39.8%. No sustituye al modelo principal.
+- XGBoost experimental: 38.0% / 27.2% / 34.8%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3508,7 +3508,7 @@
 3. **Fiorentina: menos de 1,5 goles** (Goles equipo): 80.7% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 17.4% / 15.5% / 67.1%. No sustituye al modelo principal.
+- XGBoost experimental: 12.8% / 17.1% / 70.2%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3553,7 +3553,7 @@
 3. **Torino: más de 0,5 goles** (Goles equipo): 82.5% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 39.5% / 33.8% / 26.8%. No sustituye al modelo principal.
+- XGBoost experimental: 43.4% / 31.7% / 24.9%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3598,7 +3598,7 @@
 3. **Frosinone: menos de 1,5 goles** (Goles equipo): 82.9% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 62.2% / 18.3% / 19.5%. No sustituye al modelo principal.
+- XGBoost experimental: 61.6% / 16.8% / 21.6%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3645,7 +3645,7 @@
 3. **Monza: menos de 1,5 goles** (Goles equipo): 81.0% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 25.0% / 27.0% / 48.0%. No sustituye al modelo principal.
+- XGBoost experimental: 26.4% / 28.9% / 44.6%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3692,7 +3692,7 @@
 3. **12: gana uno de los dos** (Doble oportunidad): 81.8% · cuota justa 1.22; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 81.5% / 10.6% / 7.9%. No sustituye al modelo principal.
+- XGBoost experimental: 78.1% / 13.8% / 8.1%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3739,7 +3739,7 @@
 3. **Menos de 5,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 86.2% · cuota justa 1.16; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 55.6% / 32.0% / 12.4%. No sustituye al modelo principal.
+- XGBoost experimental: 67.7% / 24.1% / 8.3%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3787,7 +3787,7 @@
 3. **Menos de 3,5 goles** (Total goles): 77.7% · cuota justa 1.29; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 29.6% / 30.7% / 39.6%. No sustituye al modelo principal.
+- XGBoost experimental: 27.6% / 27.2% / 45.2%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3834,7 +3834,7 @@
 3. **Menos de 3,5 goles** (Total goles): 83.8% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 21.7% / 17.2% / 61.1%. No sustituye al modelo principal.
+- XGBoost experimental: 22.2% / 16.9% / 60.8%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3882,7 +3882,7 @@
 3. **Menos de 3,5 goles** (Total goles): 79.9% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 38.8% / 24.6% / 36.7%. No sustituye al modelo principal.
+- XGBoost experimental: 34.4% / 28.2% / 37.4%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3929,7 +3929,7 @@
 3. **Menos de 4,5 goles** (Total goles): 81.1% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 30.8% / 33.7% / 35.4%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -3974,7 +3974,7 @@
 3. **Menos de 5,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 78.6% · cuota justa 1.27; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 19.2% / 14.0% / 66.7%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -4022,7 +4022,7 @@
 3. **Menos de 5,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 81.6% · cuota justa 1.23; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 59.3% / 24.1% / 16.5%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -4070,7 +4070,7 @@
 3. **1X: Juventus o empate** (Doble oportunidad): 83.6% · cuota justa 1.20; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 53.4% / 25.0% / 21.6%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -4115,7 +4115,7 @@
 3. **Más de 1,5 goles** (Total goles): 85.1% · cuota justa 1.17; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 59.6% / 12.6% / 27.8%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -4162,7 +4162,7 @@
 3. **Lecce: menos de 1,5 goles** (Goles equipo): 77.8% · cuota justa 1.28; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 41.3% / 29.5% / 29.3%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -4209,7 +4209,7 @@
 3. **Atalanta +1,5** (Hándicap 2 vías (medio gol)): 78.5% · cuota justa 1.27; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 37.9% / 28.6% / 33.5%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -4257,7 +4257,7 @@
 3. **Más de 1,5 goles** (Total goles): 84.7% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 33.7% / 37.3% / 29.0%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -4304,7 +4304,7 @@
 3. **Sassuolo: más de 0,5 goles** (Goles equipo): 81.4% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 46.8% / 26.4% / 26.8%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -4352,7 +4352,7 @@
 3. **Cagliari: menos de 1,5 goles** (Goles equipo): 80.4% · cuota justa 1.24; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 72.2% / 13.9% / 13.9%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -4397,7 +4397,7 @@
 3. **Menos de 5,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 83.1% · cuota justa 1.20; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 34.8% / 28.9% / 36.4%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -4445,7 +4445,7 @@
 3. **Menos de 3,5 goles** (Total goles): 81.7% · cuota justa 1.22; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 46.8% / 24.2% / 29.0%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -4493,7 +4493,7 @@
 3. **Menos de 3,5 goles** (Total goles): 82.8% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 47.1% / 27.9% / 25.0%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -4540,7 +4540,7 @@
 3. **Menos de 5,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 80.5% · cuota justa 1.24; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 23.7% / 34.2% / 42.0%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -4588,7 +4588,7 @@
 3. **Menos de 3,5 goles** (Total goles): 81.5% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 51.8% / 20.7% / 27.4%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -4633,7 +4633,7 @@
 3. **Venezia +1,5** (Hándicap 2 vías (medio gol)): 83.7% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 29.3% / 30.9% / 39.8%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -4681,7 +4681,7 @@
 3. **Menos de 4,5 goles** (Total goles): 82.8% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 39.9% / 30.4% / 29.7%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -4729,7 +4729,7 @@
 3. **Menos de 4,5 tarjetas amarillas totales** (Tarjetas amarillas totales): 78.5% · cuota justa 1.27; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
-- XGBoost para este encuentro: sin predicción reciente y verificada
+- XGBoost experimental: 70.7% / 13.9% / 15.4%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -4777,7 +4777,7 @@
 3. **Marseille: menos de 2,5 goles** (Goles equipo): 83.7% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 35.7% / 27.4% / 36.9%. No sustituye al modelo principal.
+- XGBoost experimental: 37.4% / 26.6% / 35.9%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -4825,7 +4825,7 @@
 3. **Nice +2,5** (Hándicap 2 vías (medio gol)): 83.5% · cuota justa 1.20; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 43.7% / 22.6% / 33.8%. No sustituye al modelo principal.
+- XGBoost experimental: 42.6% / 24.2% / 33.2%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -4870,7 +4870,7 @@
 3. **AJ Auxerre +2,5** (Hándicap 2 vías (medio gol)): 81.6% · cuota justa 1.23; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 52.0% / 30.6% / 17.4%. No sustituye al modelo principal.
+- XGBoost experimental: 52.6% / 29.1% / 18.3%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -4917,7 +4917,7 @@
 3. **1X: Toulouse o empate** (Doble oportunidad): 79.0% · cuota justa 1.26; procedencia Consenso Poisson/Elo; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 55.6% / 29.3% / 15.1%. No sustituye al modelo principal.
+- XGBoost experimental: 56.9% / 28.1% / 15.0%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -4961,7 +4961,7 @@
 3. **Stade Rennais +1,5** (Hándicap 2 vías (medio gol)): 79.3% · cuota justa 1.26; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 32.1% / 15.8% / 52.1%. No sustituye al modelo principal.
+- XGBoost experimental: 31.0% / 15.1% / 53.9%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -5005,7 +5005,7 @@
 3. **Lyon +1,5** (Hándicap 2 vías (medio gol)): 84.2% · cuota justa 1.19; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 37.3% / 27.4% / 35.2%. No sustituye al modelo principal.
+- XGBoost experimental: 37.3% / 27.7% / 35.1%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -5053,7 +5053,7 @@
 3. **Lille: más de 0,5 goles** (Goles equipo): 79.9% · cuota justa 1.25; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 40.1% / 28.6% / 31.3%. No sustituye al modelo principal.
+- XGBoost experimental: 41.3% / 29.2% / 29.5%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -5098,7 +5098,7 @@
 3. **Más de 5,5 tiros a puerta totales** (Tiros a puerta totales): 83.3% · cuota justa 1.20; procedencia Modelo de conteos con auditoría temporal; estado BACKTEST_RETROSPECTIVO_APTO_SIN_VALIDACION_PROSPECTIVA
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 75.2% / 14.9% / 9.8%. No sustituye al modelo principal.
+- XGBoost experimental: 74.0% / 16.2% / 9.8%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar
@@ -5146,7 +5146,7 @@
 3. **Lens: menos de 2,5 goles** (Goles equipo): 82.9% · cuota justa 1.21; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
 
 ### Comparación de modelos y fuentes
-- XGBoost experimental: 29.5% / 16.5% / 54.1%. No sustituye al modelo principal.
+- XGBoost experimental: 28.0% / 15.7% / 56.3%. No sustituye al modelo principal.
 - Cuotas ofrecidas y referencias específicas: no disponibles en este informe
 
 ### Qué falta o conviene vigilar

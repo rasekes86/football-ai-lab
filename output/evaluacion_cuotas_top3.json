@@ -1,13 +1,13 @@
 {
   "version": "top3-bookmaker-prices-1.0",
-  "calculado_utc": "2026-12-28T13:37:46.317354+00:00",
+  "calculado_utc": "2026-12-28T17:48:23.971512+00:00",
   "selecciones_originales": 1239,
-  "con_cuota_observada": 203,
-  "sin_cuota_observada": 1036,
-  "pendientes_con_cuota": 11,
+  "con_cuota_observada": 209,
+  "sin_cuota_observada": 1030,
+  "pendientes_con_cuota": 17,
   "solapadas_adicional": 9,
   "global": {
-    "cotizadas": 194,
+    "cotizadas": 200,
     "liquidadas": 183,
     "aciertos": 150,
     "fallos": 33,
@@ -35,7 +35,7 @@
       "roi_hipotetico_pct": -8.67
     },
     "Ligue 1": {
-      "cotizadas": 24,
+      "cotizadas": 25,
       "liquidadas": 23,
       "aciertos": 20,
       "fallos": 3,
@@ -44,7 +44,7 @@
       "roi_hipotetico_pct": 6.67
     },
     "Premier League": {
-      "cotizadas": 55,
+      "cotizadas": 57,
       "liquidadas": 45,
       "aciertos": 37,
       "fallos": 8,
@@ -53,7 +53,7 @@
       "roi_hipotetico_pct": 2.42
     },
     "Segunda División": {
-      "cotizadas": 36,
+      "cotizadas": 37,
       "liquidadas": 35,
       "aciertos": 28,
       "fallos": 7,
@@ -62,7 +62,7 @@
       "roi_hipotetico_pct": -2.98
     },
     "Serie A": {
-      "cotizadas": 42,
+      "cotizadas": 44,
       "liquidadas": 37,
       "aciertos": 31,
       "fallos": 6,
@@ -73,7 +73,7 @@
   },
   "por_mercado": {
     "Total goles": {
-      "cotizadas": 203,
+      "cotizadas": 209,
       "liquidadas": 183,
       "aciertos": 150,
       "fallos": 33,
@@ -127,16 +127,16 @@
     },
     "Total goles": {
       "originales": 307,
-      "capturadas": 203,
+      "capturadas": 209,
       "no_equivalentes": 0,
-      "futuras_sin_captura": 71,
+      "futuras_sin_captura": 65,
       "sin_prueba_prepartido": 33
     }
   },
   "cobertura_nota": "Sin captura no confirma que se haya consultado; ningún mercado se sustituye por otro.",
   "por_dia": {
     "2027-01-02": {
-      "cotizadas": 3,
+      "cotizadas": 9,
       "liquidadas": 0,
       "aciertos": 0,
       "fallos": 0,

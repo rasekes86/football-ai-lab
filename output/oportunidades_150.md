@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 254 · **Finalizadas:** 245 · **Pendientes:** 9
+**Registradas:** 260 · **Finalizadas:** 245 · **Pendientes:** 15
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -260,6 +260,12 @@
 | Hull City – Leeds United | No (OFRECIDA_API_REGISTRADA) | 54.2% | 1.91 | Pendiente | — |
 | Brighton & Hove Albion – Manchester United | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 67.3% | 1.61 | Pendiente | — |
 | Cagliari – Genoa | No (OFRECIDA_API_REGISTRADA) | 61.0% | 1.70 | Pendiente | — |
+| Levante – Valencia | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 55.0% | 1.98 | Pendiente | — |
+| Real Sociedad – Osasuna | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 61.8% | 1.67 | Pendiente | — |
+| Girona – CD Sabadell | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 61.9% | 1.70 | Pendiente | — |
+| Arsenal – Ipswich Town | Sí (OFRECIDA_API_REGISTRADA) | 52.3% | 2.05 | Pendiente | — |
+| Fiorentina – Lazio | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 80.8% | 1.53 | Pendiente | — |
+| Torino – Venezia | Torino gana (OFRECIDA_API_REGISTRADA) | 55.4% | 2.20 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
