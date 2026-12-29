@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 272 · **Finalizadas:** 245 · **Pendientes:** 27
+**Registradas:** 277 · **Finalizadas:** 245 · **Pendientes:** 32
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -278,6 +278,11 @@
 | AS Monaco – Nice | AS Monaco gana (OFRECIDA_API_REGISTRADA) | 56.8% | 1.90 | Pendiente | — |
 | Villarreal – Sevilla | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 65.1% | 1.61 | Pendiente | — |
 | Toulouse – Angers | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 76.6% | 1.53 | Pendiente | — |
+| Real Madrid – Getafe | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 71.4% | 1.98 | Pendiente | — |
+| Cádiz – Albacete | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 58.9% | 1.95 | Pendiente | — |
+| Como – Lecce | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 80.0% | 1.67 | Pendiente | — |
+| Udinese – Atalanta | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 56.8% | 2.30 | Pendiente | — |
+| Troyes – Stade Rennais | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 75.1% | 1.61 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
