@@ -1,48 +1,28 @@
 {
-  "calculado_utc": "2026-12-28T17:48:23.971512+00:00",
+  "calculado_utc": "2026-12-29T12:59:12.177855+00:00",
   "estado": "SIN_XG_VERIFICADO",
   "partidos": [],
-  "consultas_xg": 4,
+  "consultas_xg": 2,
   "errores": [
     "SP1: Match not found on Understat",
-    "E0: Match not found on Understat",
-    "D1: Match not found on Understat",
-    "I1: Match not found on Understat"
+    "E0: Match not found on Understat"
   ],
   "nota": "Sólo una muestra de partidos finalizados por liga. No representa xG de todos los equipos.",
   "diagnosticos": [
     {
       "liga": "SP1",
-      "evento": "401882763",
-      "local": "Deportivo",
-      "visitante": "Real Madrid",
+      "evento": "401882765",
+      "local": "Athletic Club",
+      "visitante": "Real Betis",
       "motivo": "Match not found on Understat",
       "fuente_declarada": "",
       "n_equipos_xg": 0
     },
     {
       "liga": "E0",
-      "evento": "401878732",
-      "local": "Newcastle United",
-      "visitante": "Manchester City",
-      "motivo": "Match not found on Understat",
-      "fuente_declarada": "",
-      "n_equipos_xg": 0
-    },
-    {
-      "liga": "D1",
-      "evento": "401884693",
-      "local": "Schalke 04",
-      "visitante": "Borussia Mönchengladbach",
-      "motivo": "Match not found on Understat",
-      "fuente_declarada": "",
-      "n_equipos_xg": 0
-    },
-    {
-      "liga": "I1",
-      "evento": "401874777",
-      "local": "Atalanta",
-      "visitante": "Napoli",
+      "evento": "401878735",
+      "local": "Crystal Palace",
+      "visitante": "Arsenal",
       "motivo": "Match not found on Understat",
       "fuente_declarada": "",
       "n_equipos_xg": 0

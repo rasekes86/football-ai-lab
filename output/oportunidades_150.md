@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 268 · **Finalizadas:** 245 · **Pendientes:** 23
+**Registradas:** 270 · **Finalizadas:** 245 · **Pendientes:** 25
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -274,6 +274,8 @@
 | Ipswich Town – Chelsea | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 65.2% | 1.61 | Pendiente | — |
 | Monza – AC Milan | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 57.5% | 2.00 | Pendiente | — |
 | Lorient – AJ Auxerre | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 62.1% | 2.00 | Pendiente | — |
+| Internazionale – Sassuolo | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 57.1% | 2.02 | Pendiente | — |
+| AS Monaco – Nice | AS Monaco gana (OFRECIDA_API_REGISTRADA) | 56.8% | 1.90 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
