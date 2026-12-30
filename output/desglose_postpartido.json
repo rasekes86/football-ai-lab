@@ -1,15 +1,15 @@
 {
   "version": "postmatch-breakdown-1.0",
-  "calculado_utc": "2026-12-29T15:46:49.163612+00:00",
+  "calculado_utc": "2026-12-30T12:11:30.910485+00:00",
   "auditoria_estadisticas": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-29T15:46:49.163612+00:00",
-    "objetivos_conteo": 97,
-    "completos": 97,
+    "calculado_utc": "2026-12-30T12:11:30.910485+00:00",
+    "objetivos_conteo": 98,
+    "completos": 98,
     "incompletos": 0,
-    "scoreboards_consultados": 0,
-    "summaries_consultados": 0,
-    "campos_recuperados": 0,
+    "scoreboards_consultados": 1,
+    "summaries_consultados": 3,
+    "campos_recuperados": 36,
     "campos_recuperados_cache": 612,
     "conflictos_marcador": 0,
     "fallos_fuente": 0,
@@ -1298,6 +1298,19 @@
         "motivo": "COMPLETO",
         "marcador_verificado": true,
         "marcador": "2-0"
+      },
+      {
+        "liga_codigo": "E0",
+        "fecha": "2026-12-29",
+        "local_normalizado": "tottenham",
+        "visitante_normalizado": "brighton",
+        "metricas_requeridas": [
+          "yellow"
+        ],
+        "campos_ausentes": [],
+        "motivo": "COMPLETO",
+        "marcador_verificado": true,
+        "marcador": "1-1"
       }
     ],
     "incompletos_por_motivo": {
@@ -1306,8 +1319,8 @@
       "ESTADISTICAS_INCOMPLETAS": 0
     },
     "exploracion": {
-      "objetivos_conteo": 245,
-      "completos": 245,
+      "objetivos_conteo": 247,
+      "completos": 247,
       "incompletos": 0,
       "objetivos_detalle": [
         {
@@ -5223,11 +5236,43 @@
           "motivo": "COMPLETO",
           "marcador_verificado": true,
           "marcador": "2-0"
+        },
+        {
+          "liga_codigo": "E0",
+          "fecha": "2026-12-29",
+          "local_normalizado": "everton",
+          "visitante_normalizado": "man city",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "0-0"
+        },
+        {
+          "liga_codigo": "E0",
+          "fecha": "2026-12-29",
+          "local_normalizado": "tottenham",
+          "visitante_normalizado": "brighton",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "1-1"
         }
       ]
     },
-    "partidos_con_faltas": 301,
-    "objetivos_faltas": 301,
+    "partidos_con_faltas": 304,
+    "objetivos_faltas": 304,
     "limites": {
       "scoreboards": 24,
       "summaries": 32
@@ -36951,43 +36996,104 @@
       "local": "Hull City",
       "visitante": "Leeds United",
       "fecha_utc": "2026-12-29T19:30:00+00:00",
-      "marcador": null,
-      "fuente_marcador": "",
-      "estadisticas": {},
+      "marcador": "0-5",
+      "fuente_marcador": "ESPN resultado final",
+      "estadisticas": {
+        "shots": {
+          "nombre": "Tiros totales",
+          "local": 2,
+          "visitante": 15,
+          "total": 17,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879190"
+          ]
+        },
+        "on_target": {
+          "nombre": "Tiros a puerta",
+          "local": 2,
+          "visitante": 6,
+          "total": 8,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879190"
+          ]
+        },
+        "corners": {
+          "nombre": "Córners",
+          "local": 2,
+          "visitante": 7,
+          "total": 9,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879190"
+          ]
+        },
+        "yellow": {
+          "nombre": "Tarjetas amarillas",
+          "local": 3,
+          "visitante": 0,
+          "total": 3,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879190"
+          ]
+        },
+        "red": {
+          "nombre": "Tarjetas rojas",
+          "local": 0,
+          "visitante": 0,
+          "total": 0,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879190"
+          ]
+        },
+        "fouls": {
+          "nombre": "Faltas cometidas",
+          "local": 13,
+          "visitante": 4,
+          "total": 17,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879190"
+          ]
+        }
+      },
       "selecciones": [
         {
           "clave": "E0|202612291930|hull|leeds|Goles equipo|Hull City: menos de 2,5 goles",
           "mercado": "Goles equipo",
           "seleccion": "Hull City: menos de 2,5 goles",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "1",
+          "valor_real": "0",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "ACIERTO: marcador final 0-5; resultado observado 0."
         },
         {
           "clave": "E0|202612291930|hull|leeds|Total goles|Menos de 3,5 goles",
           "mercado": "Total goles",
           "seleccion": "Menos de 3,5 goles",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "0",
+          "valor_real": "5",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "FALLO: marcador final 0-5; resultado observado 5."
         },
         {
           "clave": "E0|202612291930|hull|leeds|Goles equipo|Leeds United: menos de 1,5 goles",
           "mercado": "Goles equipo",
           "seleccion": "Leeds United: menos de 1,5 goles",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "0",
+          "valor_real": "5",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "FALLO: marcador final 0-5; resultado observado 5."
         }
       ],
-      "evaluadas": 0,
-      "aciertos": 0
+      "evaluadas": 3,
+      "aciertos": 1
     },
     {
       "id": "E0|202612291930|tottenham|brighton",
@@ -36995,43 +37101,104 @@
       "local": "Tottenham Hotspur",
       "visitante": "Brighton & Hove Albion",
       "fecha_utc": "2026-12-29T19:30:00+00:00",
-      "marcador": null,
-      "fuente_marcador": "",
-      "estadisticas": {},
+      "marcador": "1-1",
+      "fuente_marcador": "ESPN resultado final",
+      "estadisticas": {
+        "shots": {
+          "nombre": "Tiros totales",
+          "local": 11,
+          "visitante": 15,
+          "total": 26,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879186"
+          ]
+        },
+        "on_target": {
+          "nombre": "Tiros a puerta",
+          "local": 3,
+          "visitante": 5,
+          "total": 8,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879186"
+          ]
+        },
+        "corners": {
+          "nombre": "Córners",
+          "local": 3,
+          "visitante": 4,
+          "total": 7,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879186"
+          ]
+        },
+        "yellow": {
+          "nombre": "Tarjetas amarillas",
+          "local": 4,
+          "visitante": 4,
+          "total": 8,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879186"
+          ]
+        },
+        "red": {
+          "nombre": "Tarjetas rojas",
+          "local": 0,
+          "visitante": 0,
+          "total": 0,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879186"
+          ]
+        },
+        "fouls": {
+          "nombre": "Faltas cometidas",
+          "local": 8,
+          "visitante": 17,
+          "total": 25,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879186"
+          ]
+        }
+      },
       "selecciones": [
         {
           "clave": "E0|202612291930|tottenham|brighton|Goles equipo|Brighton & Hove Albion: menos de 2,5 goles",
           "mercado": "Goles equipo",
           "seleccion": "Brighton & Hove Albion: menos de 2,5 goles",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "1",
+          "valor_real": "1",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "ACIERTO: marcador final 1-1; resultado observado 1."
         },
         {
           "clave": "E0|202612291930|tottenham|brighton|Tarjetas amarillas totales|Más de 2,5 tarjetas amarillas totales",
           "mercado": "Tarjetas amarillas totales",
           "seleccion": "Más de 2,5 tarjetas amarillas totales",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "1",
+          "valor_real": "8",
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879186"
+          ],
+          "explicacion": "ACIERTO: Tarjetas amarillas: 4 local + 4 visitante = 8; línea 2.5."
         },
         {
           "clave": "E0|202612291930|tottenham|brighton|Hándicap 2 vías (medio gol)|Tottenham Hotspur +1,5",
           "mercado": "Hándicap 2 vías (medio gol)",
           "seleccion": "Tottenham Hotspur +1,5",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "1",
+          "valor_real": "0",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "ACIERTO: marcador final 1-1; resultado observado 0."
         }
       ],
-      "evaluadas": 0,
-      "aciertos": 0
+      "evaluadas": 3,
+      "aciertos": 3
     },
     {
       "id": "E0|202612292015|everton|man city",
@@ -37039,43 +37206,104 @@
       "local": "Everton",
       "visitante": "Manchester City",
       "fecha_utc": "2026-12-29T20:15:00+00:00",
-      "marcador": null,
-      "fuente_marcador": "",
-      "estadisticas": {},
+      "marcador": "0-0",
+      "fuente_marcador": "ESPN resultado final",
+      "estadisticas": {
+        "shots": {
+          "nombre": "Tiros totales",
+          "local": 11,
+          "visitante": 9,
+          "total": 20,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879192"
+          ]
+        },
+        "on_target": {
+          "nombre": "Tiros a puerta",
+          "local": 3,
+          "visitante": 1,
+          "total": 4,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879192"
+          ]
+        },
+        "corners": {
+          "nombre": "Córners",
+          "local": 4,
+          "visitante": 4,
+          "total": 8,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879192"
+          ]
+        },
+        "yellow": {
+          "nombre": "Tarjetas amarillas",
+          "local": 0,
+          "visitante": 2,
+          "total": 2,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879192"
+          ]
+        },
+        "red": {
+          "nombre": "Tarjetas rojas",
+          "local": 0,
+          "visitante": 0,
+          "total": 0,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879192"
+          ]
+        },
+        "fouls": {
+          "nombre": "Faltas cometidas",
+          "local": 11,
+          "visitante": 9,
+          "total": 20,
+          "fuentes": [
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879192"
+          ]
+        }
+      },
       "selecciones": [
         {
           "clave": "E0|202612292015|everton|man city|Total goles|Menos de 4,5 goles",
           "mercado": "Total goles",
           "seleccion": "Menos de 4,5 goles",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "1",
+          "valor_real": "0",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "ACIERTO: marcador final 0-0; resultado observado 0."
         },
         {
           "clave": "E0|202612292015|everton|man city|Goles equipo|Manchester City: más de 0,5 goles",
           "mercado": "Goles equipo",
           "seleccion": "Manchester City: más de 0,5 goles",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "0",
+          "valor_real": "0",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "FALLO: marcador final 0-0; resultado observado 0."
         },
         {
           "clave": "E0|202612292015|everton|man city|Doble oportunidad|12: gana uno de los dos",
           "mercado": "Doble oportunidad",
           "seleccion": "12: gana uno de los dos",
-          "estado": "PENDIENTE",
-          "resultado": "",
-          "valor_real": "",
-          "fuentes": [],
-          "explicacion": "Aún no corresponde realizar la liquidación."
+          "estado": "FINALIZADO",
+          "resultado": "0",
+          "valor_real": "D",
+          "fuentes": [
+            "ESPN resultado final"
+          ],
+          "explicacion": "FALLO: marcador final 0-0; resultado observado D."
         }
       ],
-      "evaluadas": 0,
-      "aciertos": 0
+      "evaluadas": 3,
+      "aciertos": 1
     },
     {
       "id": "E0|202612301930|coventry|brentford",

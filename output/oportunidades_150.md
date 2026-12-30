@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 282 · **Finalizadas:** 245 · **Pendientes:** 37
+**Registradas:** 283 · **Finalizadas:** 247 · **Pendientes:** 36
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -250,14 +250,14 @@
 | Hull City – Liverpool | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 71.7% | 1.53 | Acertada | 0.533 |
 | Coventry City – Chelsea | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 68.8% | 1.53 | Acertada | 0.533 |
 | Crystal Palace – Arsenal | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 73.7% | 1.53 | Acertada | 0.533 |
-| Tottenham Hotspur – Brighton & Hove Albion | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 52.5% | 2.10 | Pendiente | — |
+| Tottenham Hotspur – Brighton & Hove Albion | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 52.5% | 2.10 | Acertada | 1.100 |
 | Crystal Palace – AFC Bournemouth | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 62.2% | 1.67 | Pendiente | — |
 | Fulham – Arsenal | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 55.0% | 2.10 | Pendiente | — |
 | Manchester United – Sunderland | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 64.8% | 1.73 | Pendiente | — |
 | Aston Villa – Liverpool | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 62.4% | 1.80 | Pendiente | — |
 | Ipswich Town – Brentford | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 63.8% | 1.61 | Acertada | 0.615 |
 | Rayo Vallecano – Atlético Madrid | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 52.7% | 2.10 | Pendiente | — |
-| Hull City – Leeds United | No (OFRECIDA_API_REGISTRADA) | 54.2% | 1.91 | Pendiente | — |
+| Hull City – Leeds United | No (OFRECIDA_API_REGISTRADA) | 54.2% | 1.91 | Acertada | 0.909 |
 | Brighton & Hove Albion – Manchester United | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 67.3% | 1.61 | Pendiente | — |
 | Cagliari – Genoa | No (OFRECIDA_API_REGISTRADA) | 61.0% | 1.70 | Pendiente | — |
 | Levante – Valencia | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 55.0% | 1.98 | Pendiente | — |
@@ -288,6 +288,7 @@
 | Manchester City – Tottenham Hotspur | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 67.9% | 1.67 | Pendiente | — |
 | Parma – Napoli | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 64.8% | 2.20 | Pendiente | — |
 | Lens – Paris Saint-Germain | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 67.6% | 1.73 | Pendiente | — |
+| Paris FC – Le Havre AC | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 66.2% | 1.61 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.

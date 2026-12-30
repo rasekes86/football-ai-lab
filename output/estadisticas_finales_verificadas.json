@@ -1,15 +1,15 @@
 {
   "version": "postmatch-stats-1.0",
-  "calculado_utc": "2026-12-29T15:46:49.163612+00:00",
+  "calculado_utc": "2026-12-30T12:11:30.910485+00:00",
   "auditoria": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-29T15:46:49.163612+00:00",
-    "objetivos_conteo": 97,
-    "completos": 97,
+    "calculado_utc": "2026-12-30T12:11:30.910485+00:00",
+    "objetivos_conteo": 98,
+    "completos": 98,
     "incompletos": 0,
-    "scoreboards_consultados": 0,
-    "summaries_consultados": 0,
-    "campos_recuperados": 0,
+    "scoreboards_consultados": 1,
+    "summaries_consultados": 3,
+    "campos_recuperados": 36,
     "campos_recuperados_cache": 612,
     "conflictos_marcador": 0,
     "fallos_fuente": 0,
@@ -1298,6 +1298,19 @@
         "motivo": "COMPLETO",
         "marcador_verificado": true,
         "marcador": "2-0"
+      },
+      {
+        "liga_codigo": "E0",
+        "fecha": "2026-12-29",
+        "local_normalizado": "tottenham",
+        "visitante_normalizado": "brighton",
+        "metricas_requeridas": [
+          "yellow"
+        ],
+        "campos_ausentes": [],
+        "motivo": "COMPLETO",
+        "marcador_verificado": true,
+        "marcador": "1-1"
       }
     ],
     "incompletos_por_motivo": {
@@ -1306,8 +1319,8 @@
       "ESTADISTICAS_INCOMPLETAS": 0
     },
     "exploracion": {
-      "objetivos_conteo": 245,
-      "completos": 245,
+      "objetivos_conteo": 247,
+      "completos": 247,
       "incompletos": 0,
       "objetivos_detalle": [
         {
@@ -5223,11 +5236,43 @@
           "motivo": "COMPLETO",
           "marcador_verificado": true,
           "marcador": "2-0"
+        },
+        {
+          "liga_codigo": "E0",
+          "fecha": "2026-12-29",
+          "local_normalizado": "everton",
+          "visitante_normalizado": "man city",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "0-0"
+        },
+        {
+          "liga_codigo": "E0",
+          "fecha": "2026-12-29",
+          "local_normalizado": "tottenham",
+          "visitante_normalizado": "brighton",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "1-1"
         }
       ]
     },
-    "partidos_con_faltas": 301,
-    "objetivos_faltas": 301,
+    "partidos_con_faltas": 304,
+    "objetivos_faltas": 304,
     "limites": {
       "scoreboards": 24,
       "summaries": 32
@@ -12740,6 +12785,81 @@
         "away_yellow": 3,
         "away_red": 0,
         "away_fouls": 13
+      }
+    },
+    {
+      "liga_codigo": "E0",
+      "fecha": "2026-12-29",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "goles_local": 1,
+      "goles_visitante": 1,
+      "event_id": "401879186",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879186",
+      "verificado_utc": "2026-12-30T12:11:30.910485+00:00",
+      "estadisticas": {
+        "home_shots": 11,
+        "home_on_target": 3,
+        "home_corners": 3,
+        "home_yellow": 4,
+        "home_red": 0,
+        "home_fouls": 8,
+        "away_shots": 15,
+        "away_on_target": 5,
+        "away_corners": 4,
+        "away_yellow": 4,
+        "away_red": 0,
+        "away_fouls": 17
+      }
+    },
+    {
+      "liga_codigo": "E0",
+      "fecha": "2026-12-29",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "goles_local": 0,
+      "goles_visitante": 0,
+      "event_id": "401879192",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879192",
+      "verificado_utc": "2026-12-30T12:11:30.910485+00:00",
+      "estadisticas": {
+        "home_shots": 11,
+        "home_on_target": 3,
+        "home_corners": 4,
+        "home_yellow": 0,
+        "home_red": 0,
+        "home_fouls": 11,
+        "away_shots": 9,
+        "away_on_target": 1,
+        "away_corners": 4,
+        "away_yellow": 2,
+        "away_red": 0,
+        "away_fouls": 9
+      }
+    },
+    {
+      "liga_codigo": "E0",
+      "fecha": "2026-12-29",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "goles_local": 0,
+      "goles_visitante": 5,
+      "event_id": "401879190",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879190",
+      "verificado_utc": "2026-12-30T12:11:30.910485+00:00",
+      "estadisticas": {
+        "home_shots": 2,
+        "home_on_target": 2,
+        "home_corners": 2,
+        "home_yellow": 3,
+        "home_red": 0,
+        "home_fouls": 13,
+        "away_shots": 15,
+        "away_on_target": 6,
+        "away_corners": 7,
+        "away_yellow": 0,
+        "away_red": 0,
+        "away_fouls": 4
       }
     }
   ]
