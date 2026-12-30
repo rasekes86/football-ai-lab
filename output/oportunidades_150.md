@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 281 · **Finalizadas:** 245 · **Pendientes:** 36
+**Registradas:** 282 · **Finalizadas:** 245 · **Pendientes:** 37
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -287,6 +287,7 @@
 | Real Oviedo – Castellón | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 60.3% | 1.85 | Pendiente | — |
 | Manchester City – Tottenham Hotspur | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 67.9% | 1.67 | Pendiente | — |
 | Parma – Napoli | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 64.8% | 2.20 | Pendiente | — |
+| Lens – Paris Saint-Germain | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 67.6% | 1.73 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
