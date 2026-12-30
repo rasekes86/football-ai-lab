@@ -1,16 +1,16 @@
 {
   "version": "postmatch-breakdown-1.0",
-  "calculado_utc": "2026-12-30T12:11:30.910485+00:00",
+  "calculado_utc": "2026-12-30T15:08:51.019124+00:00",
   "auditoria_estadisticas": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-30T12:11:30.910485+00:00",
-    "objetivos_conteo": 98,
-    "completos": 98,
+    "calculado_utc": "2026-12-30T15:08:51.019124+00:00",
+    "objetivos_conteo": 97,
+    "completos": 97,
     "incompletos": 0,
-    "scoreboards_consultados": 1,
-    "summaries_consultados": 3,
-    "campos_recuperados": 36,
-    "campos_recuperados_cache": 612,
+    "scoreboards_consultados": 0,
+    "summaries_consultados": 0,
+    "campos_recuperados": 0,
+    "campos_recuperados_cache": 646,
     "conflictos_marcador": 0,
     "fallos_fuente": 0,
     "objetivos_detalle": [
@@ -26,19 +26,6 @@
         "motivo": "COMPLETO",
         "marcador_verificado": true,
         "marcador": "1-0"
-      },
-      {
-        "liga_codigo": "SP2",
-        "fecha": "2026-11-15",
-        "local_normalizado": "tenerife",
-        "visitante_normalizado": "ceuta",
-        "metricas_requeridas": [
-          "shots"
-        ],
-        "campos_ausentes": [],
-        "motivo": "COMPLETO",
-        "marcador_verificado": true,
-        "marcador": "2-0"
       },
       {
         "liga_codigo": "D1",
@@ -1319,8 +1306,8 @@
       "ESTADISTICAS_INCOMPLETAS": 0
     },
     "exploracion": {
-      "objetivos_conteo": 247,
-      "completos": 247,
+      "objetivos_conteo": 246,
+      "completos": 246,
       "incompletos": 0,
       "objetivos_detalle": [
         {
@@ -1335,19 +1322,6 @@
           "motivo": "COMPLETO",
           "marcador_verificado": true,
           "marcador": "1-0"
-        },
-        {
-          "liga_codigo": "SP2",
-          "fecha": "2026-11-15",
-          "local_normalizado": "tenerife",
-          "visitante_normalizado": "ceuta",
-          "metricas_requeridas": [
-            "shots"
-          ],
-          "campos_ausentes": [],
-          "motivo": "COMPLETO",
-          "marcador_verificado": true,
-          "marcador": "2-0"
         },
         {
           "liga_codigo": "D1",
@@ -5271,8 +5245,8 @@
         }
       ]
     },
-    "partidos_con_faltas": 304,
-    "objetivos_faltas": 304,
+    "partidos_con_faltas": 303,
+    "objetivos_faltas": 303,
     "limites": {
       "scoreboards": 24,
       "summaries": 32
@@ -5336,12 +5310,10 @@
         },
         "fouls": {
           "nombre": "Faltas cometidas",
-          "local": 13,
-          "visitante": 11,
-          "total": 24,
-          "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883113"
-          ]
+          "local": null,
+          "visitante": null,
+          "total": null,
+          "fuentes": []
         }
       },
       "selecciones": [
@@ -42223,6 +42195,182 @@
           "clave": "SP1|202701112000|sevilla|celta|Total goles|Menos de 3,5 goles",
           "mercado": "Total goles",
           "seleccion": "Menos de 3,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "D1|202701121730|leipzig|stuttgart",
+      "liga": "Bundesliga",
+      "local": "RB Leipzig",
+      "visitante": "VfB Stuttgart",
+      "fecha_utc": "2027-01-12T17:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "D1|202701121730|leipzig|stuttgart|Doble oportunidad|12: gana uno de los dos",
+          "mercado": "Doble oportunidad",
+          "seleccion": "12: gana uno de los dos",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "D1|202701121730|leipzig|stuttgart|Goles equipo|VfB Stuttgart: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "VfB Stuttgart: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "D1|202701121730|leipzig|stuttgart|Total goles|Más de 2,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Más de 2,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "D1|202701121930|augsburg|m gladbach",
+      "liga": "Bundesliga",
+      "local": "FC Augsburg",
+      "visitante": "Borussia Mönchengladbach",
+      "fecha_utc": "2027-01-12T19:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "D1|202701121930|augsburg|m gladbach|Goles equipo|Borussia Mönchengladbach: menos de 2,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Borussia Mönchengladbach: menos de 2,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "D1|202701121930|augsburg|m gladbach|Hándicap 2 vías (medio gol)|Borussia Mönchengladbach +2,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Borussia Mönchengladbach +2,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "D1|202701121930|augsburg|m gladbach|Goles equipo|FC Augsburg: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "FC Augsburg: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "D1|202701121930|fc koln|dortmund",
+      "liga": "Bundesliga",
+      "local": "FC Cologne",
+      "visitante": "Borussia Dortmund",
+      "fecha_utc": "2027-01-12T19:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "D1|202701121930|fc koln|dortmund|Goles equipo|FC Cologne: menos de 2,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "FC Cologne: menos de 2,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "D1|202701121930|fc koln|dortmund|Goles equipo|Borussia Dortmund: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Borussia Dortmund: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "D1|202701121930|fc koln|dortmund|Total goles|Menos de 4,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Menos de 4,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "D1|202701121930|mainz|hoffenheim",
+      "liga": "Bundesliga",
+      "local": "Mainz",
+      "visitante": "TSG Hoffenheim",
+      "fecha_utc": "2027-01-12T19:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "D1|202701121930|mainz|hoffenheim|Hándicap 2 vías (medio gol)|Mainz +2,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Mainz +2,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "D1|202701121930|mainz|hoffenheim|Goles equipo|TSG Hoffenheim: más de 0,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "TSG Hoffenheim: más de 0,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "D1|202701121930|mainz|hoffenheim|Total goles|Más de 1,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Más de 1,5 goles",
           "estado": "PENDIENTE",
           "resultado": "",
           "valor_real": "",

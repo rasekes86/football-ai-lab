@@ -1,16 +1,16 @@
 {
   "version": "postmatch-stats-1.0",
-  "calculado_utc": "2026-12-30T12:11:30.910485+00:00",
+  "calculado_utc": "2026-12-30T15:08:51.019124+00:00",
   "auditoria": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-30T12:11:30.910485+00:00",
-    "objetivos_conteo": 98,
-    "completos": 98,
+    "calculado_utc": "2026-12-30T15:08:51.019124+00:00",
+    "objetivos_conteo": 97,
+    "completos": 97,
     "incompletos": 0,
-    "scoreboards_consultados": 1,
-    "summaries_consultados": 3,
-    "campos_recuperados": 36,
-    "campos_recuperados_cache": 612,
+    "scoreboards_consultados": 0,
+    "summaries_consultados": 0,
+    "campos_recuperados": 0,
+    "campos_recuperados_cache": 646,
     "conflictos_marcador": 0,
     "fallos_fuente": 0,
     "objetivos_detalle": [
@@ -26,19 +26,6 @@
         "motivo": "COMPLETO",
         "marcador_verificado": true,
         "marcador": "1-0"
-      },
-      {
-        "liga_codigo": "SP2",
-        "fecha": "2026-11-15",
-        "local_normalizado": "tenerife",
-        "visitante_normalizado": "ceuta",
-        "metricas_requeridas": [
-          "shots"
-        ],
-        "campos_ausentes": [],
-        "motivo": "COMPLETO",
-        "marcador_verificado": true,
-        "marcador": "2-0"
       },
       {
         "liga_codigo": "D1",
@@ -1319,8 +1306,8 @@
       "ESTADISTICAS_INCOMPLETAS": 0
     },
     "exploracion": {
-      "objetivos_conteo": 247,
-      "completos": 247,
+      "objetivos_conteo": 246,
+      "completos": 246,
       "incompletos": 0,
       "objetivos_detalle": [
         {
@@ -1335,19 +1322,6 @@
           "motivo": "COMPLETO",
           "marcador_verificado": true,
           "marcador": "1-0"
-        },
-        {
-          "liga_codigo": "SP2",
-          "fecha": "2026-11-15",
-          "local_normalizado": "tenerife",
-          "visitante_normalizado": "ceuta",
-          "metricas_requeridas": [
-            "shots"
-          ],
-          "campos_ausentes": [],
-          "motivo": "COMPLETO",
-          "marcador_verificado": true,
-          "marcador": "2-0"
         },
         {
           "liga_codigo": "D1",
@@ -5271,8 +5245,8 @@
         }
       ]
     },
-    "partidos_con_faltas": 304,
-    "objetivos_faltas": 304,
+    "partidos_con_faltas": 303,
+    "objetivos_faltas": 303,
     "limites": {
       "scoreboards": 24,
       "summaries": 32
