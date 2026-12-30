@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 284 · **Finalizadas:** 247 · **Pendientes:** 37
+**Registradas:** 285 · **Finalizadas:** 247 · **Pendientes:** 38
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -290,6 +290,7 @@
 | Lens – Paris Saint-Germain | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 67.6% | 1.73 | Pendiente | — |
 | Paris FC – Le Havre AC | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 66.2% | 1.61 | Pendiente | — |
 | Las Palmas – Tenerife | Las Palmas gana (OFRECIDA_API_REGISTRADA) | 60.8% | 2.10 | Pendiente | — |
+| Leganés – RC Celta Fortuna | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.2% | 2.00 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
