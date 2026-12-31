@@ -1,36 +1,36 @@
 {
   "version": "prospectivo-0.5",
-  "calculado_utc": "2026-12-30T15:08:51.019124+00:00",
+  "calculado_utc": "2026-12-31T12:40:08.578376+00:00",
   "proporcion": "1X2 prepartido archivado; Brier dividido entre 3",
-  "registrados": 421,
-  "finalizados_validos": 305,
-  "pendientes": 116,
+  "registrados": 424,
+  "finalizados_validos": 312,
+  "pendientes": 112,
   "sin_resultado": 0,
   "excluidos": 0,
   "global": {
-    "muestra": 305,
-    "brier_medio": 0.20506,
-    "logloss_medio": 1.02627,
-    "acierto_favorito_pct": 50.5,
-    "ece": 0.00881,
+    "muestra": 312,
+    "brier_medio": 0.20421,
+    "logloss_medio": 1.02277,
+    "acierto_favorito_pct": 51.0,
+    "ece": 0.01182,
     "calibracion": [
       {
         "intervalo": "0-20%",
-        "observaciones": 88,
-        "probabilidad_media": 0.1579,
-        "frecuencia_observada": 0.1818
+        "observaciones": 89,
+        "probabilidad_media": 0.1582,
+        "frecuencia_observada": 0.1798
       },
       {
         "intervalo": "20-40%",
-        "observaciones": 561,
-        "probabilidad_media": 0.2749,
-        "frecuencia_observada": 0.2692
+        "observaciones": 574,
+        "probabilidad_media": 0.2748,
+        "frecuencia_observada": 0.2666
       },
       {
         "intervalo": "40-60%",
-        "observaciones": 224,
-        "probabilidad_media": 0.4854,
-        "frecuencia_observada": 0.4911
+        "observaciones": 231,
+        "probabilidad_media": 0.485,
+        "frecuencia_observada": 0.4978
       },
       {
         "intervalo": "60-80%",
@@ -81,29 +81,29 @@
       ]
     },
     "Premier League": {
-      "muestra": 74,
-      "brier_medio": 0.21475,
-      "logloss_medio": 1.06015,
-      "acierto_favorito_pct": 43.2,
-      "ece": 0.06151,
+      "muestra": 81,
+      "brier_medio": 0.21063,
+      "logloss_medio": 1.04374,
+      "acierto_favorito_pct": 45.7,
+      "ece": 0.04383,
       "calibracion": [
         {
           "intervalo": "0-20%",
-          "observaciones": 13,
-          "probabilidad_media": 0.1634,
-          "frecuencia_observada": 0.0769
+          "observaciones": 14,
+          "probabilidad_media": 0.1652,
+          "frecuencia_observada": 0.0714
         },
         {
           "intervalo": "20-40%",
-          "observaciones": 148,
-          "probabilidad_media": 0.2794,
-          "frecuencia_observada": 0.3176
+          "observaciones": 161,
+          "probabilidad_media": 0.2786,
+          "frecuencia_observada": 0.3043
         },
         {
           "intervalo": "40-60%",
-          "observaciones": 55,
-          "probabilidad_media": 0.4855,
-          "frecuencia_observada": 0.3818
+          "observaciones": 62,
+          "probabilidad_media": 0.4841,
+          "frecuencia_observada": 0.4194
         },
         {
           "intervalo": "60-80%",
@@ -275,29 +275,29 @@
       ]
     },
     "poisson70-elo30-0.2": {
-      "muestra": 304,
-      "brier_medio": 0.20492,
-      "logloss_medio": 1.02567,
-      "acierto_favorito_pct": 50.7,
-      "ece": 0.00977,
+      "muestra": 311,
+      "brier_medio": 0.20406,
+      "logloss_medio": 1.02217,
+      "acierto_favorito_pct": 51.1,
+      "ece": 0.01277,
       "calibracion": [
         {
           "intervalo": "0-20%",
-          "observaciones": 88,
-          "probabilidad_media": 0.1579,
-          "frecuencia_observada": 0.1818
+          "observaciones": 89,
+          "probabilidad_media": 0.1582,
+          "frecuencia_observada": 0.1798
         },
         {
           "intervalo": "20-40%",
-          "observaciones": 559,
-          "probabilidad_media": 0.2749,
-          "frecuencia_observada": 0.2683
+          "observaciones": 572,
+          "probabilidad_media": 0.2747,
+          "frecuencia_observada": 0.2657
         },
         {
           "intervalo": "40-60%",
-          "observaciones": 223,
-          "probabilidad_media": 0.4856,
-          "frecuencia_observada": 0.4933
+          "observaciones": 230,
+          "probabilidad_media": 0.4852,
+          "frecuencia_observada": 0.5
         },
         {
           "intervalo": "60-80%",

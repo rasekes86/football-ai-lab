@@ -1,28 +1,48 @@
 {
-  "calculado_utc": "2026-12-30T15:08:51.019124+00:00",
+  "calculado_utc": "2026-12-31T12:40:08.578376+00:00",
   "estado": "SIN_XG_VERIFICADO",
   "partidos": [],
-  "consultas_xg": 2,
+  "consultas_xg": 4,
   "errores": [
+    "SP1: Match not found on Understat",
+    "E0: Match not found on Understat",
     "D1: Match not found on Understat",
     "I1: Match not found on Understat"
   ],
   "nota": "Sólo una muestra de partidos finalizados por liga. No representa xG de todos los equipos.",
   "diagnosticos": [
     {
+      "liga": "SP1",
+      "evento": "401882762",
+      "local": "Barcelona",
+      "visitante": "Real Sociedad",
+      "motivo": "Match not found on Understat",
+      "fuente_declarada": "",
+      "n_equipos_xg": 0
+    },
+    {
+      "liga": "E0",
+      "evento": "401879192",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "motivo": "Match not found on Understat",
+      "fuente_declarada": "",
+      "n_equipos_xg": 0
+    },
+    {
       "liga": "D1",
-      "evento": "401884700",
-      "local": "Bayern Munich",
-      "visitante": "Werder Bremen",
+      "evento": "401884699",
+      "local": "RB Leipzig",
+      "visitante": "Borussia Dortmund",
       "motivo": "Match not found on Understat",
       "fuente_declarada": "",
       "n_equipos_xg": 0
     },
     {
       "liga": "I1",
-      "evento": "401874996",
-      "local": "Lecce",
-      "visitante": "Internazionale",
+      "evento": "401874813",
+      "local": "AS Roma",
+      "visitante": "Juventus",
       "motivo": "Match not found on Understat",
       "fuente_declarada": "",
       "n_equipos_xg": 0

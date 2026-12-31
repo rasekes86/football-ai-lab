@@ -1,11 +1,11 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-30T15:08:51.019124+00:00
+**UTC:** 2026-12-31T12:40:08.578376+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 116
-**Descartados por insuficiencia de datos:** 5
-**Históricos evaluados:** 305
-**Brier 1X2 medio:** 0.2051
+**Próximos partidos con pronóstico:** 112
+**Descartados por insuficiencia de datos:** 6
+**Históricos evaluados:** 312
+**Brier 1X2 medio:** 0.2042
 
 | Liga | Fecha UTC | Partido | Local | Empate | Visitante |
 |---|---|---|---:|---:|---:|
@@ -47,33 +47,26 @@
 | Segunda División | 2027-01-10T17:30 | Sporting Gijón - Córdoba | 44.5% | 24.2% | 31.4% |
 | Segunda División | 2027-01-10T20:00 | Castellón - Cádiz | 68.1% | 19.9% | 12.0% |
 | Segunda División | 2027-01-11T19:30 | Real Sociedad II - Eldense | 39.7% | 26.3% | 34.1% |
-| Premier League | 2026-12-30T19:30 | Coventry City - Brentford | 29.6% | 25.3% | 45.1% |
-| Premier League | 2026-12-30T19:30 | Crystal Palace - AFC Bournemouth | 32.0% | 25.3% | 42.7% |
-| Premier League | 2026-12-30T19:30 | Fulham - Arsenal | 22.1% | 27.0% | 50.9% |
-| Premier League | 2026-12-30T19:30 | Manchester United - Sunderland | 51.9% | 24.1% | 23.9% |
-| Premier League | 2026-12-30T19:30 | Newcastle United - Nottingham Forest | 42.0% | 25.3% | 32.8% |
-| Premier League | 2026-12-30T20:15 | Aston Villa - Liverpool | 44.2% | 25.7% | 30.1% |
-| Premier League | 2026-12-30T20:15 | Ipswich Town - Chelsea | 18.2% | 22.4% | 59.5% |
-| Premier League | 2027-01-01T20:00 | Leeds United - Everton | 50.6% | 27.4% | 22.0% |
-| Premier League | 2027-01-02T12:30 | Brighton & Hove Albion - Manchester United | 52.9% | 25.2% | 22.0% |
-| Premier League | 2027-01-02T15:00 | Arsenal - Ipswich Town | 72.5% | 19.4% | 8.1% |
-| Premier League | 2027-01-02T15:00 | Brentford - Crystal Palace | 57.4% | 23.8% | 18.8% |
-| Premier League | 2027-01-02T15:00 | Liverpool - Coventry City | 60.1% | 24.5% | 15.4% |
-| Premier League | 2027-01-02T15:00 | Nottingham Forest - Fulham | 41.4% | 31.0% | 27.6% |
-| Premier League | 2027-01-02T15:00 | Sunderland - Hull City | 34.1% | 29.4% | 36.6% |
-| Premier League | 2027-01-02T17:30 | AFC Bournemouth - Aston Villa | 38.4% | 26.7% | 34.9% |
-| Premier League | 2027-01-03T14:00 | Chelsea - Newcastle United | 40.4% | 26.2% | 33.4% |
-| Premier League | 2027-01-03T16:30 | Manchester City - Tottenham Hotspur | 60.5% | 24.1% | 15.3% |
-| Premier League | 2027-01-05T19:30 | Arsenal - Brentford | 58.1% | 25.2% | 16.7% |
-| Premier League | 2027-01-05T19:30 | Brighton & Hove Albion - AFC Bournemouth | 55.7% | 23.4% | 20.8% |
-| Premier League | 2027-01-05T19:30 | Everton - Aston Villa | 30.2% | 25.2% | 44.6% |
-| Premier League | 2027-01-05T19:30 | Nottingham Forest - Hull City | 34.7% | 30.1% | 35.2% |
-| Premier League | 2027-01-05T20:15 | Sunderland - Liverpool | 32.2% | 27.8% | 40.0% |
-| Premier League | 2027-01-06T19:30 | Crystal Palace - Chelsea | 29.1% | 25.3% | 45.6% |
-| Premier League | 2027-01-06T19:30 | Fulham - Tottenham Hotspur | 40.3% | 27.6% | 32.1% |
-| Premier League | 2027-01-06T19:30 | Ipswich Town - Coventry City | 31.9% | 27.4% | 40.7% |
-| Premier League | 2027-01-06T20:15 | Leeds United - Manchester City | 34.8% | 27.2% | 38.0% |
-| Premier League | 2027-01-07T20:00 | Manchester United - Newcastle United | 44.2% | 25.2% | 30.6% |
+| Premier League | 2027-01-01T20:00 | Leeds United - Everton | 51.0% | 27.5% | 21.5% |
+| Premier League | 2027-01-02T12:30 | Brighton & Hove Albion - Manchester United | 52.9% | 25.2% | 21.9% |
+| Premier League | 2027-01-02T15:00 | Arsenal - Ipswich Town | 72.8% | 19.4% | 7.9% |
+| Premier League | 2027-01-02T15:00 | Brentford - Crystal Palace | 58.1% | 23.8% | 18.1% |
+| Premier League | 2027-01-02T15:00 | Liverpool - Coventry City | 60.5% | 24.6% | 14.9% |
+| Premier League | 2027-01-02T15:00 | Nottingham Forest - Fulham | 41.8% | 31.1% | 27.1% |
+| Premier League | 2027-01-02T15:00 | Sunderland - Hull City | 34.3% | 29.5% | 36.3% |
+| Premier League | 2027-01-02T17:30 | AFC Bournemouth - Aston Villa | 39.4% | 26.9% | 33.8% |
+| Premier League | 2027-01-03T14:00 | Chelsea - Newcastle United | 41.0% | 26.3% | 32.7% |
+| Premier League | 2027-01-03T16:30 | Manchester City - Tottenham Hotspur | 60.7% | 24.1% | 15.2% |
+| Premier League | 2027-01-05T19:30 | Arsenal - Brentford | 56.2% | 25.9% | 17.9% |
+| Premier League | 2027-01-05T19:30 | Brighton & Hove Albion - AFC Bournemouth | 54.7% | 23.9% | 21.5% |
+| Premier League | 2027-01-05T19:30 | Everton - Aston Villa | 31.0% | 25.6% | 43.4% |
+| Premier League | 2027-01-05T19:30 | Nottingham Forest - Hull City | 35.2% | 30.2% | 34.6% |
+| Premier League | 2027-01-05T20:15 | Sunderland - Liverpool | 30.5% | 27.4% | 42.1% |
+| Premier League | 2027-01-06T19:30 | Crystal Palace - Chelsea | 25.7% | 24.8% | 49.5% |
+| Premier League | 2027-01-06T19:30 | Fulham - Tottenham Hotspur | 39.0% | 27.9% | 33.1% |
+| Premier League | 2027-01-06T19:30 | Ipswich Town - Coventry City | 30.1% | 27.4% | 42.4% |
+| Premier League | 2027-01-06T20:15 | Leeds United - Manchester City | 35.3% | 27.6% | 37.1% |
+| Premier League | 2027-01-07T20:00 | Manchester United - Newcastle United | 45.4% | 25.3% | 29.3% |
 | Bundesliga | 2027-01-08T19:30 | Borussia Dortmund - Mainz | 58.4% | 22.1% | 19.6% |
 | Bundesliga | 2027-01-09T14:30 | Eintracht Frankfurt - Schalke 04 | 51.9% | 22.2% | 25.9% |
 | Bundesliga | 2027-01-09T14:30 | FC Cologne - SC Freiburg | 41.2% | 23.5% | 35.3% |
@@ -86,6 +79,9 @@
 | Bundesliga | 2027-01-12T19:30 | FC Augsburg - Borussia Mönchengladbach | 52.2% | 23.2% | 24.6% |
 | Bundesliga | 2027-01-12T19:30 | FC Cologne - Borussia Dortmund | 26.1% | 23.8% | 50.1% |
 | Bundesliga | 2027-01-12T19:30 | Mainz - TSG Hoffenheim | 31.5% | 22.8% | 45.7% |
+| Bundesliga | 2027-01-13T19:30 | 1. FC Union Berlin - SC Paderborn 07 | 41.7% | 25.1% | 33.3% |
+| Bundesliga | 2027-01-13T19:30 | Bayern Munich - Bayer Leverkusen | 66.6% | 17.4% | 16.0% |
+| Bundesliga | 2027-01-13T19:30 | SC Freiburg - Hamburg SV | 62.3% | 20.9% | 16.8% |
 | Serie A | 2027-01-02T11:30 | Cagliari - Genoa | 41.5% | 28.2% | 30.3% |
 | Serie A | 2027-01-02T14:00 | Fiorentina - Lazio | 22.3% | 25.4% | 52.4% |
 | Serie A | 2027-01-02T14:00 | Torino - Venezia | 55.4% | 23.1% | 21.4% |
@@ -142,24 +138,24 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 |---|---:|---:|---:|---:|---:|
 | LaLiga | 105 | 0.18984 | 0.22279 | 0.9661 | 1.0981 |
 | Segunda División | 113 | 0.20437 | 0.21342 | 1.02404 | 1.06274 |
-| Premier League | 110 | 0.21052 | 0.21753 | 1.04319 | 1.078 |
+| Premier League | 112 | 0.20967 | 0.22001 | 1.04051 | 1.08882 |
 | Bundesliga | 93 | 0.19369 | 0.20852 | 0.97294 | 1.038 |
 | Serie A | 120 | 0.18896 | 0.21314 | 0.96384 | 1.05636 |
 | Ligue 1 | 103 | 0.20145 | 0.21163 | 1.0117 | 1.05014 |
 
 ## Cuotas externas
 
-Mercados comparados: **3** / 116. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **3** / 112. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
 
-Pronósticos archivados: **421**
-Resultados reales verificados: **305**
+Pronósticos archivados: **424**
+Resultados reales verificados: **312**
 Sin resultado en la fuente: **0**
 Excluidos por calidad/temporalidad: **0**
 Este apartado no incluye los backtests retrospectivos.
-Brier prospectivo: **0.20506**; log loss: **1.02627**. Acierto del favorito: **50.5%**.
+Brier prospectivo: **0.20421**; log loss: **1.02277**. Acierto del favorito: **51.0%**.
 
 ## Encuentros descartados
 
@@ -168,6 +164,7 @@ Brier prospectivo: **0.20506**; log loss: **1.02627**. Acierto del favorito: **5
 - Atlético Madrid - Racing Santander: historial insuficiente o nombre desconocido
 - Deportivo - Rayo Vallecano: historial insuficiente o nombre desconocido
 - TSG Hoffenheim - SV Elversberg: historial insuficiente o nombre desconocido
+- SV Elversberg - Eintracht Frankfurt: historial insuficiente o nombre desconocido
 
 ## Selector de mercados · probabilidades experimentales
 
@@ -175,19 +172,19 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 | Partido | Mercado | Selección | Prob. modelo | Cuota justa |
 |---|---|---|---:|---:|
+| 1. FC Union Berlin – SC Paderborn 07 | Hándicap 2 vías (medio gol) | 1. FC Union Berlin +1,5 | 87.0% | 1.15 |
+| Nottingham Forest – Fulham | Total goles | Menos de 3,5 goles | 86.9% | 1.15 |
 | Levante – Valencia | Tiros totales | Más de 19,5 tiros totales | 86.9% | 1.15 |
-| Cagliari – Sassuolo | Total goles | Más de 0,5 goles | 86.9% | 1.15 |
-| Como – Lecce | Goles equipo | Lecce: menos de 1,5 goles | 86.9% | 1.15 |
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **284**; finalizadas: **247**; pendientes: **37**.
+Selecciones archivadas: **287**; finalizadas: **252**; pendientes: **35**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
-Seguimiento real del Top 3: **1254** selecciones archivadas antes del partido; **906** resueltas.
+Seguimiento real del Top 3: **1263** selecciones archivadas antes del partido; **927** resueltas.
 Informe completo de cada encuentro: output/informes_partidos.md.
-Líneas de córners/tiros/tarjetas aprobadas en backtest: **27**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
-Seguimiento futuro por mercados (FASE 4): 15136 líneas congeladas, 10754 evaluadas, independiente del Top 3.
+Líneas de córners/tiros/tarjetas aprobadas en backtest: **28**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
+Seguimiento futuro por mercados (FASE 4): 15224 líneas congeladas, 10998 evaluadas, independiente del Top 3.
 Cuotas justas = valores matemáticos, NO precios ofrecidos.
 Tiros y goleadores individuales no disponibles.
 Ranking de valor vacío sin cuotas reales verificadas por mercado.

@@ -1,8 +1,2408 @@
 {
   "version": "players-source-0.8",
-  "actualizado_utc": "2026-12-30T15:08:51.019124+00:00",
+  "actualizado_utc": "2026-12-31T12:40:08.578376+00:00",
   "estado": "CON_HISTORICO_PARCIAL",
   "registros": [
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Everton",
+      "jugador_id": "159443",
+      "jugador": "Jordan Pickford",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Everton",
+      "jugador_id": "286965",
+      "jugador": "Jarrad Branthwaite",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Everton",
+      "jugador_id": "155226",
+      "jugador": "James Tarkowski",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Everton",
+      "jugador_id": "262594",
+      "jugador": "Vitaliy Mykolenko",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Everton",
+      "jugador_id": "283586",
+      "jugador": "Jake O'Brien",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Everton",
+      "jugador_id": "252389",
+      "jugador": "Kiernan Dewsbury-Hall",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 3.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Everton",
+      "jugador_id": "276220",
+      "jugador": "James Garner",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Everton",
+      "jugador_id": "378458",
+      "jugador": "Harrison Armstrong",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Everton",
+      "jugador_id": "291307",
+      "jugador": "Brennan Johnson",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Everton",
+      "jugador_id": "368864",
+      "jugador": "Tyrique George",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 4.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Everton",
+      "jugador_id": "302162",
+      "jugador": "Charly Alcaraz",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Everton",
+      "jugador_id": "214402",
+      "jugador": "Ainsley Maitland-Niles",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Everton",
+      "jugador_id": "282978",
+      "jugador": "Hayden Hackney",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Everton",
+      "jugador_id": "367559",
+      "jugador": "Braiden Graham",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Everton",
+      "jugador_id": "301166",
+      "jugador": "Thierno Barry",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Everton",
+      "jugador_id": "4946",
+      "jugador": "Michael Keane",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Everton",
+      "jugador_id": "7441",
+      "jugador": "Mark Travers",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Everton",
+      "jugador_id": "148515",
+      "jugador": "Tom King",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Everton",
+      "jugador_id": "311963",
+      "jugador": "Merlin Röhl",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Everton",
+      "jugador_id": "340640",
+      "jugador": "Tyler Dibling",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Manchester City",
+      "jugador_id": "167192",
+      "jugador": "Gerónimo Rulli",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Manchester City",
+      "jugador_id": "265907",
+      "jugador": "Marc Guéhi",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Manchester City",
+      "jugador_id": "234878",
+      "jugador": "Rúben Dias",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Manchester City",
+      "jugador_id": "328464",
+      "jugador": "Nico O'Reilly",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Manchester City",
+      "jugador_id": "303785",
+      "jugador": "Matheus Nunes",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Manchester City",
+      "jugador_id": "298008",
+      "jugador": "Rayan Cherki",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Manchester City",
+      "jugador_id": "238472",
+      "jugador": "Elliot Anderson",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Manchester City",
+      "jugador_id": "373927",
+      "jugador": "Ayyoub Bouaddi",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Manchester City",
+      "jugador_id": "253989",
+      "jugador": "Erling Haaland",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Manchester City",
+      "jugador_id": "283672",
+      "jugador": "Jérémy Doku",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Manchester City",
+      "jugador_id": "273292",
+      "jugador": "Antoine Semenyo",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Manchester City",
+      "jugador_id": "268641",
+      "jugador": "Iliman Ndiaye",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Manchester City",
+      "jugador_id": "382966",
+      "jugador": "Allan Elias",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Manchester City",
+      "jugador_id": "361434",
+      "jugador": "Vitor Reis",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Manchester City",
+      "jugador_id": "299910",
+      "jugador": "Josko Gvardiol",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Manchester City",
+      "jugador_id": "250787",
+      "jugador": "Phil Foden",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Manchester City",
+      "jugador_id": "217092",
+      "jugador": "Gianluigi Donnarumma",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Manchester City",
+      "jugador_id": "325564",
+      "jugador": "Rico Lewis",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Manchester City",
+      "jugador_id": "285450",
+      "jugador": "Enzo Fernández",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879192",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T20:15:00+00:00",
+      "local": "Everton",
+      "visitante": "Manchester City",
+      "equipo": "Manchester City",
+      "jugador_id": "362211",
+      "jugador": "Abdukodir Khusanov",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Hull City",
+      "jugador_id": "284199",
+      "jugador": "Konstantinos Tzolakis",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Hull City",
+      "jugador_id": "168424",
+      "jugador": "John Egan",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Hull City",
+      "jugador_id": "178051",
+      "jugador": "Semi Ajayi",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Hull City",
+      "jugador_id": "243576",
+      "jugador": "Ryan Giles",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Hull City",
+      "jugador_id": "210139",
+      "jugador": "Paddy McNair",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Hull City",
+      "jugador_id": "277531",
+      "jugador": "Joe Gelhardt",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Hull City",
+      "jugador_id": "153613",
+      "jugador": "Matt Crooks",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Hull City",
+      "jugador_id": "249851",
+      "jugador": "Regan Slater",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Hull City",
+      "jugador_id": "366363",
+      "jugador": "Ilyas Ansah",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Hull City",
+      "jugador_id": "250478",
+      "jugador": "Sorba Thomas",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Hull City",
+      "jugador_id": "320417",
+      "jugador": "Mohamed Belloumi",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Hull City",
+      "jugador_id": "191603",
+      "jugador": "Dillon Phillips",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Hull City",
+      "jugador_id": "5339539",
+      "jugador": "Ben Robinson",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Hull City",
+      "jugador_id": "387657",
+      "jugador": "Christos Mouzakitis",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Hull City",
+      "jugador_id": "326187",
+      "jugador": "Charlie Hughes",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Hull City",
+      "jugador_id": "306557",
+      "jugador": "Mohamed-Ali Cho",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Hull City",
+      "jugador_id": "354149",
+      "jugador": "Jens Hjerto Dahl",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Hull City",
+      "jugador_id": "157933",
+      "jugador": "Jack Butland",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Hull City",
+      "jugador_id": "239750",
+      "jugador": "Abdülkadir Ömür",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Hull City",
+      "jugador_id": "392320",
+      "jugador": "Lucas Herrington",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Leeds United",
+      "jugador_id": "307118",
+      "jugador": "James Trafford",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Leeds United",
+      "jugador_id": "212237",
+      "jugador": "Nico Elvedi",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Leeds United",
+      "jugador_id": "318390",
+      "jugador": "Tarik Muharemovic",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Leeds United",
+      "jugador_id": "232325",
+      "jugador": "Joe Rodon",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Leeds United",
+      "jugador_id": "253173",
+      "jugador": "Ao Tanaka",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Leeds United",
+      "jugador_id": "241317",
+      "jugador": "Ethan Ampadu",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Leeds United",
+      "jugador_id": "231863",
+      "jugador": "James Justin",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Leeds United",
+      "jugador_id": "243408",
+      "jugador": "Jayden Bogle",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Leeds United",
+      "jugador_id": "197717",
+      "jugador": "Dominic Calvert-Lewin",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Leeds United",
+      "jugador_id": "270641",
+      "jugador": "Noah Okafor",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Leeds United",
+      "jugador_id": "251658",
+      "jugador": "Sean Longstaff",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Leeds United",
+      "jugador_id": "194801",
+      "jugador": "Harry Wilson",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Leeds United",
+      "jugador_id": "258956",
+      "jugador": "Lukas Nmecha",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Leeds United",
+      "jugador_id": "250166",
+      "jugador": "Gabriel Gudmundsson",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Leeds United",
+      "jugador_id": "203072",
+      "jugador": "Daniel James",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Leeds United",
+      "jugador_id": "30116",
+      "jugador": "Ilia Gruev",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Leeds United",
+      "jugador_id": "265923",
+      "jugador": "Melvin Bard",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Leeds United",
+      "jugador_id": "274649",
+      "jugador": "Jaka Bijol",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Leeds United",
+      "jugador_id": "184550",
+      "jugador": "Michael Zetterer",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879190",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Hull City",
+      "visitante": "Leeds United",
+      "equipo": "Leeds United",
+      "jugador_id": "304802",
+      "jugador": "Anton Stach",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 2.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Tottenham Hotspur",
+      "jugador_id": "324393",
+      "jugador": "Antonín Kinsky",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Tottenham Hotspur",
+      "jugador_id": "296512",
+      "jugador": "Micky van de Ven",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Tottenham Hotspur",
+      "jugador_id": "282583",
+      "jugador": "Jan Paul van Hecke",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Tottenham Hotspur",
+      "jugador_id": "104943",
+      "jugador": "Andy Robertson",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Tottenham Hotspur",
+      "jugador_id": "328050",
+      "jugador": "Archie Gray",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Tottenham Hotspur",
+      "jugador_id": "356379",
+      "jugador": "Lucas Bergvall",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Tottenham Hotspur",
+      "jugador_id": "346820",
+      "jugador": "Mateus Fernandes",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Tottenham Hotspur",
+      "jugador_id": "266696",
+      "jugador": "Conor Gallagher",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Tottenham Hotspur",
+      "jugador_id": "303745",
+      "jugador": "Omar Marmoush",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 3.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Tottenham Hotspur",
+      "jugador_id": "325042",
+      "jugador": "Mathys Tel",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Tottenham Hotspur",
+      "jugador_id": "268533",
+      "jugador": "Pedro Porro",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Tottenham Hotspur",
+      "jugador_id": "290076",
+      "jugador": "Destiny Udogie",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Tottenham Hotspur",
+      "jugador_id": "395939",
+      "jugador": "Luca Williams-Barnett",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Tottenham Hotspur",
+      "jugador_id": "233945",
+      "jugador": "Marcos Senesi",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Tottenham Hotspur",
+      "jugador_id": "194115",
+      "jugador": "Dominic Solanke",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Tottenham Hotspur",
+      "jugador_id": "215772",
+      "jugador": "Rodrigo Bentancur",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Tottenham Hotspur",
+      "jugador_id": "359158",
+      "jugador": "Luca Gunter",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Tottenham Hotspur",
+      "jugador_id": "194450",
+      "jugador": "James Maddison",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Tottenham Hotspur",
+      "jugador_id": "6327",
+      "jugador": "Ben Davies",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Tottenham Hotspur",
+      "jugador_id": "272695",
+      "jugador": "Dejan Kulusevski",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Brighton & Hove Albion",
+      "jugador_id": "291609",
+      "jugador": "Bart Verbruggen",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Brighton & Hove Albion",
+      "jugador_id": "246771",
+      "jugador": "Pascal Struijk",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Brighton & Hove Albion",
+      "jugador_id": "364962",
+      "jugador": "Luka Vuskovic",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Brighton & Hove Albion",
+      "jugador_id": "306033",
+      "jugador": "Jaouen Hadjam",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Brighton & Hove Albion",
+      "jugador_id": "238318",
+      "jugador": "Ferdi Kadioglu",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Brighton & Hove Albion",
+      "jugador_id": "328011",
+      "jugador": "Jack Hinshelwood",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Brighton & Hove Albion",
+      "jugador_id": "387489",
+      "jugador": "Chema Andrés",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Brighton & Hove Albion",
+      "jugador_id": "132659",
+      "jugador": "Pascal Gross",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 3.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Brighton & Hove Albion",
+      "jugador_id": "387655",
+      "jugador": "Charalambos Kostoulas",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 2.0,
+        "totalShots": 2.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Brighton & Hove Albion",
+      "jugador_id": "301327",
+      "jugador": "Maxim De Cuyper",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Brighton & Hove Albion",
+      "jugador_id": "192278",
+      "jugador": "Diego Gómez",
+      "titular": true,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 5.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Brighton & Hove Albion",
+      "jugador_id": "274285",
+      "jugador": "Costinha",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Brighton & Hove Albion",
+      "jugador_id": "282186",
+      "jugador": "Mats Wieffer",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 1.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Brighton & Hove Albion",
+      "jugador_id": "111114",
+      "jugador": "Jason Steele",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Brighton & Hove Albion",
+      "jugador_id": "359400",
+      "jugador": "Ibrahim Osman",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Brighton & Hove Albion",
+      "jugador_id": "304242",
+      "jugador": "Yasin Ayari",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Brighton & Hove Albion",
+      "jugador_id": "278061",
+      "jugador": "Georginio Rutter",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Brighton & Hove Albion",
+      "jugador_id": "348787",
+      "jugador": "Yankuba Minteh",
+      "titular": false,
+      "entro_desde_banquillo": true,
+      "participacion_confirmada": true,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 1.0,
+        "totalShots": 1.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Brighton & Hove Albion",
+      "jugador_id": "289942",
+      "jugador": "Michael Svoboda",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
+    {
+      "event_id": "401879186",
+      "liga": "E0",
+      "fecha_utc": "2026-12-29T19:30:00+00:00",
+      "local": "Tottenham Hotspur",
+      "visitante": "Brighton & Hove Albion",
+      "equipo": "Brighton & Hove Albion",
+      "jugador_id": "261087",
+      "jugador": "Matt O'Riley",
+      "titular": false,
+      "entro_desde_banquillo": false,
+      "participacion_confirmada": false,
+      "estadisticas": {
+        "redCards": 0.0,
+        "yellowCards": 0.0,
+        "shotsOnTarget": 0.0,
+        "totalShots": 0.0
+      },
+      "fuente": "ESPN summary público no oficial"
+    },
     {
       "event_id": "401878735",
       "liga": "E0",
@@ -117602,2410 +120002,10 @@
         "totalShots": 0.0
       },
       "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401874984",
-      "liga": "I1",
-      "fecha_utc": "2026-12-04T19:45:00+00:00",
-      "local": "Bologna",
-      "visitante": "AS Roma",
-      "equipo": "AS Roma",
-      "jugador_id": "164826",
-      "jugador": "Nahuel Molina",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 1.0,
-        "totalShots": 3.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401874984",
-      "liga": "I1",
-      "fecha_utc": "2026-12-04T19:45:00+00:00",
-      "local": "Bologna",
-      "visitante": "AS Roma",
-      "equipo": "AS Roma",
-      "jugador_id": "250284",
-      "jugador": "Santiago Castro",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 2.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401874984",
-      "liga": "I1",
-      "fecha_utc": "2026-12-04T19:45:00+00:00",
-      "local": "Bologna",
-      "visitante": "AS Roma",
-      "equipo": "AS Roma",
-      "jugador_id": "387204",
-      "jugador": "Rodrigo Mora",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 1.0,
-        "totalShots": 2.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401874984",
-      "liga": "I1",
-      "fecha_utc": "2026-12-04T19:45:00+00:00",
-      "local": "Bologna",
-      "visitante": "AS Roma",
-      "equipo": "AS Roma",
-      "jugador_id": "164839",
-      "jugador": "Paulo Dybala",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 2.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401874984",
-      "liga": "I1",
-      "fecha_utc": "2026-12-04T19:45:00+00:00",
-      "local": "Bologna",
-      "visitante": "AS Roma",
-      "equipo": "AS Roma",
-      "jugador_id": "360235",
-      "jugador": "Niccolò Pisilli",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 1.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401874984",
-      "liga": "I1",
-      "fecha_utc": "2026-12-04T19:45:00+00:00",
-      "local": "Bologna",
-      "visitante": "AS Roma",
-      "equipo": "AS Roma",
-      "jugador_id": "398120",
-      "jugador": "Giorgio De Marzi",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401874984",
-      "liga": "I1",
-      "fecha_utc": "2026-12-04T19:45:00+00:00",
-      "local": "Bologna",
-      "visitante": "AS Roma",
-      "equipo": "AS Roma",
-      "jugador_id": "259481",
-      "jugador": "Donyell Malen",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 1.0,
-        "shotsOnTarget": 2.0,
-        "totalShots": 2.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401874984",
-      "liga": "I1",
-      "fecha_utc": "2026-12-04T19:45:00+00:00",
-      "local": "Bologna",
-      "visitante": "AS Roma",
-      "equipo": "AS Roma",
-      "jugador_id": "222529",
-      "jugador": "Mario Hermoso",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401874984",
-      "liga": "I1",
-      "fecha_utc": "2026-12-04T19:45:00+00:00",
-      "local": "Bologna",
-      "visitante": "AS Roma",
-      "equipo": "AS Roma",
-      "jugador_id": "206587",
-      "jugador": "Pierluigi Gollini",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401874984",
-      "liga": "I1",
-      "fecha_utc": "2026-12-04T19:45:00+00:00",
-      "local": "Bologna",
-      "visitante": "AS Roma",
-      "equipo": "AS Roma",
-      "jugador_id": "340705",
-      "jugador": "Daniele Ghilardi",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401874984",
-      "liga": "I1",
-      "fecha_utc": "2026-12-04T19:45:00+00:00",
-      "local": "Bologna",
-      "visitante": "AS Roma",
-      "equipo": "AS Roma",
-      "jugador_id": "242593",
-      "jugador": "Evan Ndicka",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 1.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401874984",
-      "liga": "I1",
-      "fecha_utc": "2026-12-04T19:45:00+00:00",
-      "local": "Bologna",
-      "visitante": "AS Roma",
-      "equipo": "AS Roma",
-      "jugador_id": "409371",
-      "jugador": "Emanuele Lulli",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 1.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401874984",
-      "liga": "I1",
-      "fecha_utc": "2026-12-04T19:45:00+00:00",
-      "local": "Bologna",
-      "visitante": "AS Roma",
-      "equipo": "AS Roma",
-      "jugador_id": "285226",
-      "jugador": "Manu Koné",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401874984",
-      "liga": "I1",
-      "fecha_utc": "2026-12-04T19:45:00+00:00",
-      "local": "Bologna",
-      "visitante": "AS Roma",
-      "equipo": "AS Roma",
-      "jugador_id": "323974",
-      "jugador": "Matìas Soulè",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 1.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 3.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "Bayern Munich",
-      "jugador_id": "113733",
-      "jugador": "Sven Ulreich",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "Bayern Munich",
-      "jugador_id": "188052",
-      "jugador": "Jonathan Tah",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "Bayern Munich",
-      "jugador_id": "157688",
-      "jugador": "Kim Min-Jae",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "Bayern Munich",
-      "jugador_id": "276329",
-      "jugador": "Josip Stanisic",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 1.0,
-        "shotsOnTarget": 1.0,
-        "totalShots": 3.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "Bayern Munich",
-      "jugador_id": "287225",
-      "jugador": "Sacha Boey",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 1.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "Bayern Munich",
-      "jugador_id": "402841",
-      "jugador": "Lennart Karl",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 1.0,
-        "totalShots": 5.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "Bayern Munich",
-      "jugador_id": "359370",
-      "jugador": "Aleksandar Pavlovic",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "Bayern Munich",
-      "jugador_id": "324660",
-      "jugador": "Tom Bischof",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 2.0,
-        "totalShots": 3.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "Bayern Munich",
-      "jugador_id": "3104145",
-      "jugador": "Noah Codjo-Evora",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 1.0,
-        "totalShots": 3.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "Bayern Munich",
-      "jugador_id": "120829",
-      "jugador": "Nathaniel Brown",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 3.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "Bayern Munich",
-      "jugador_id": "286831",
-      "jugador": "Michael Olise",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 1.0,
-        "shotsOnTarget": 3.0,
-        "totalShots": 4.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "Bayern Munich",
-      "jugador_id": "422013",
-      "jugador": "Bastian Assomo",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "Bayern Munich",
-      "jugador_id": "3104151",
-      "jugador": "Tim Binder",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "Bayern Munich",
-      "jugador_id": "405585",
-      "jugador": "David Daiber",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "Bayern Munich",
-      "jugador_id": "257390",
-      "jugador": "Luis Díaz",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 1.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "Bayern Munich",
-      "jugador_id": "97111",
-      "jugador": "Hiroki Ito",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "Bayern Munich",
-      "jugador_id": "417373",
-      "jugador": "Maycon Cardozo",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "Bayern Munich",
-      "jugador_id": "409827",
-      "jugador": "Jannis Bärtl",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "Bayern Munich",
-      "jugador_id": "3110056",
-      "jugador": "David Podar-Stiube",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "Bayern Munich",
-      "jugador_id": "409016",
-      "jugador": "Bara Sapoko Ndiaye",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "SC Paderborn 07",
-      "jugador_id": "319415",
-      "jugador": "Nahuel Nicolas Noll",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "SC Paderborn 07",
-      "jugador_id": "371806",
-      "jugador": "Tjark Scheller",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "SC Paderborn 07",
-      "jugador_id": "364892",
-      "jugador": "Mattes Hansen",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 1.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "SC Paderborn 07",
-      "jugador_id": "245940",
-      "jugador": "Felix Götze",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 1.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "SC Paderborn 07",
-      "jugador_id": "220823",
-      "jugador": "Tom Baack",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 1.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "SC Paderborn 07",
-      "jugador_id": "338837",
-      "jugador": "Santiago Castaneda",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 1.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "SC Paderborn 07",
-      "jugador_id": "3098337",
-      "jugador": "Clemens Lippmann",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "SC Paderborn 07",
-      "jugador_id": "364593",
-      "jugador": "Laurin Curda",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 2.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "SC Paderborn 07",
-      "jugador_id": "332543",
-      "jugador": "Stefano Marino",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 1.0,
-        "totalShots": 2.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "SC Paderborn 07",
-      "jugador_id": "386466",
-      "jugador": "Deniz Zeitler",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 1.0,
-        "totalShots": 1.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "SC Paderborn 07",
-      "jugador_id": "406466",
-      "jugador": "Ruben Müller",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 2.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "SC Paderborn 07",
-      "jugador_id": "231764",
-      "jugador": "Steffen Tigges",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 1.0,
-        "totalShots": 2.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "SC Paderborn 07",
-      "jugador_id": "312389",
-      "jugador": "Marvin Pieringer",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "SC Paderborn 07",
-      "jugador_id": "291849",
-      "jugador": "Rayan Philippe",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 2.0,
-        "totalShots": 3.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "SC Paderborn 07",
-      "jugador_id": "276330",
-      "jugador": "Oliver Batista Meier",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 1.0,
-        "totalShots": 3.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "SC Paderborn 07",
-      "jugador_id": "409108",
-      "jugador": "Niklas Mohr",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "SC Paderborn 07",
-      "jugador_id": "345394",
-      "jugador": "Laurin Ulrich",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "SC Paderborn 07",
-      "jugador_id": "291207",
-      "jugador": "Marcel Hoffmeier",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "SC Paderborn 07",
-      "jugador_id": "225579",
-      "jugador": "Markus Schubert",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401884718",
-      "liga": "D1",
-      "fecha_utc": "2026-12-04T19:30:00+00:00",
-      "local": "Bayern Munich",
-      "visitante": "SC Paderborn 07",
-      "equipo": "SC Paderborn 07",
-      "jugador_id": "366828",
-      "jugador": "Jonah Sticker",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Tottenham Hotspur",
-      "jugador_id": "324393",
-      "jugador": "Antonín Kinsky",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Tottenham Hotspur",
-      "jugador_id": "296512",
-      "jugador": "Micky van de Ven",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Tottenham Hotspur",
-      "jugador_id": "282583",
-      "jugador": "Jan Paul van Hecke",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 1.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 1.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Tottenham Hotspur",
-      "jugador_id": "290076",
-      "jugador": "Destiny Udogie",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Tottenham Hotspur",
-      "jugador_id": "328050",
-      "jugador": "Archie Gray",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 1.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Tottenham Hotspur",
-      "jugador_id": "346820",
-      "jugador": "Mateus Fernandes",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 1.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Tottenham Hotspur",
-      "jugador_id": "266696",
-      "jugador": "Conor Gallagher",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Tottenham Hotspur",
-      "jugador_id": "261047",
-      "jugador": "Sandro Tonali",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 3.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Tottenham Hotspur",
-      "jugador_id": "303745",
-      "jugador": "Omar Marmoush",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 3.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Tottenham Hotspur",
-      "jugador_id": "395939",
-      "jugador": "Luca Williams-Barnett",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 1.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Tottenham Hotspur",
-      "jugador_id": "268533",
-      "jugador": "Pedro Porro",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 1.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Tottenham Hotspur",
-      "jugador_id": "126703",
-      "jugador": "Martin Dúbravka",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Tottenham Hotspur",
-      "jugador_id": "233945",
-      "jugador": "Marcos Senesi",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Tottenham Hotspur",
-      "jugador_id": "231198",
-      "jugador": "Tosin Adarabioyo",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Tottenham Hotspur",
-      "jugador_id": "194115",
-      "jugador": "Dominic Solanke",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Tottenham Hotspur",
-      "jugador_id": "272695",
-      "jugador": "Dejan Kulusevski",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Tottenham Hotspur",
-      "jugador_id": "266599",
-      "jugador": "Mohammed Kudus",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Tottenham Hotspur",
-      "jugador_id": "215772",
-      "jugador": "Rodrigo Bentancur",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Tottenham Hotspur",
-      "jugador_id": "104943",
-      "jugador": "Andy Robertson",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Tottenham Hotspur",
-      "jugador_id": "356379",
-      "jugador": "Lucas Bergvall",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 1.0,
-        "totalShots": 1.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Fulham",
-      "jugador_id": "153765",
-      "jugador": "Bernd Leno",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 1.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Fulham",
-      "jugador_id": "263110",
-      "jugador": "Calvin Bassey",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Fulham",
-      "jugador_id": "313230",
-      "jugador": "David Affengruber",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 1.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Fulham",
-      "jugador_id": "222396",
-      "jugador": "Antonee Robinson",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Fulham",
-      "jugador_id": "190974",
-      "jugador": "Kenny Tete",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Fulham",
-      "jugador_id": "409541",
-      "jugador": "Josh King",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 1.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Fulham",
-      "jugador_id": "324164",
-      "jugador": "Shea Charles",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Fulham",
-      "jugador_id": "218998",
-      "jugador": "Sander Berge",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 1.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Fulham",
-      "jugador_id": "301525",
-      "jugador": "Rodrigo Muniz",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 1.0,
-        "totalShots": 1.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Fulham",
-      "jugador_id": "175063",
-      "jugador": "Alex Iwobi",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 1.0,
-        "totalShots": 2.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Fulham",
-      "jugador_id": "241328",
-      "jugador": "Ryan Sessegnon",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 1.0,
-        "totalShots": 3.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Fulham",
-      "jugador_id": "197163",
-      "jugador": "Timothy Castagne",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Fulham",
-      "jugador_id": "87297",
-      "jugador": "Gonzalo García",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Fulham",
-      "jugador_id": "379392",
-      "jugador": "Dino Kaiser",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Fulham",
-      "jugador_id": "364812",
-      "jugador": "Manuel Ángel",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Fulham",
-      "jugador_id": "140033",
-      "jugador": "Tom Cairney",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Fulham",
-      "jugador_id": "392697",
-      "jugador": "Macauley Zepa",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Fulham",
-      "jugador_id": "252031",
-      "jugador": "Jorge Cuenca",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Fulham",
-      "jugador_id": "336460",
-      "jugador": "Hugo Larsson",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 1.0,
-        "totalShots": 1.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401878749",
-      "liga": "E0",
-      "fecha_utc": "2026-12-03T20:00:00+00:00",
-      "local": "Tottenham Hotspur",
-      "visitante": "Fulham",
-      "equipo": "Fulham",
-      "jugador_id": "12172",
-      "jugador": "César Palacios",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Barcelona",
-      "jugador_id": "297362",
-      "jugador": "Joan García",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Barcelona",
-      "jugador_id": "128714",
-      "jugador": "Eric García",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Barcelona",
-      "jugador_id": "368992",
-      "jugador": "Pau Cubarsí",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 1.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Barcelona",
-      "jugador_id": "312015",
-      "jugador": "Gerard Martín",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 1.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Barcelona",
-      "jugador_id": "231692",
-      "jugador": "Jules Koundé",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Barcelona",
-      "jugador_id": "227765",
-      "jugador": "Dani Olmo",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 1.0,
-        "totalShots": 3.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Barcelona",
-      "jugador_id": "250465",
-      "jugador": "Pedri",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 2.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Barcelona",
-      "jugador_id": "231828",
-      "jugador": "Rodri",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Barcelona",
-      "jugador_id": "231050",
-      "jugador": "Raphinha",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 2.0,
-        "totalShots": 2.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Barcelona",
-      "jugador_id": "268782",
-      "jugador": "Anthony Gordon",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 1.0,
-        "totalShots": 1.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Barcelona",
-      "jugador_id": "362150",
-      "jugador": "Lamine Yamal",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 1.0,
-        "shotsOnTarget": 2.0,
-        "totalShots": 3.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Barcelona",
-      "jugador_id": "187946",
-      "jugador": "Dominik Livakovic",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Barcelona",
-      "jugador_id": "323702",
-      "jugador": "Gavi",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Barcelona",
-      "jugador_id": "94947",
-      "jugador": "Álex Campos",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Barcelona",
-      "jugador_id": "186430",
-      "jugador": "Andreas Christensen",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Barcelona",
-      "jugador_id": "403575",
-      "jugador": "Brian Fariñas",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Barcelona",
-      "jugador_id": "323703",
-      "jugador": "Alejandro Balde",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Barcelona",
-      "jugador_id": "176399",
-      "jugador": "João Cancelo",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Barcelona",
-      "jugador_id": "217289",
-      "jugador": "Gabriel Jesus",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Barcelona",
-      "jugador_id": "131634",
-      "jugador": "Wojciech Szczesny",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Barcelona",
-      "jugador_id": "416496",
-      "jugador": "Orian Goren",
-      "titular": false,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": false,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Barcelona",
-      "jugador_id": "274913",
-      "jugador": "Karim Adeyemi",
-      "titular": false,
-      "entro_desde_banquillo": true,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 1.0,
-        "totalShots": 2.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Atlético Madrid",
-      "jugador_id": "149622",
-      "jugador": "Jan Oblak",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Atlético Madrid",
-      "jugador_id": "257786",
-      "jugador": "Dávid Hancko",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Atlético Madrid",
-      "jugador_id": "214888",
-      "jugador": "Robin Le Normand",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 2.0
-      },
-      "fuente": "ESPN summary público no oficial"
-    },
-    {
-      "event_id": "401882700",
-      "liga": "SP1",
-      "fecha_utc": "2026-12-02T20:30:00+00:00",
-      "local": "Barcelona",
-      "visitante": "Atlético Madrid",
-      "equipo": "Atlético Madrid",
-      "jugador_id": "166396",
-      "jugador": "Alejandro Grimaldo",
-      "titular": true,
-      "entro_desde_banquillo": false,
-      "participacion_confirmada": true,
-      "estadisticas": {
-        "redCards": 0.0,
-        "yellowCards": 0.0,
-        "shotsOnTarget": 0.0,
-        "totalShots": 0.0
-      },
-      "fuente": "ESPN summary público no oficial"
     }
   ],
-  "eventos_consultados": 0,
-  "eventos_con_jugadores": 0,
+  "eventos_consultados": 3,
+  "eventos_con_jugadores": 3,
   "errores": [],
   "advertencia": "Datos individuales de encuentros ya finalizados; no son pronósticos ni alineaciones confirmadas para partidos futuros.",
   "partidos_archivados": 140,

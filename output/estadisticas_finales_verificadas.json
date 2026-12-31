@@ -1,32 +1,19 @@
 {
   "version": "postmatch-stats-1.0",
-  "calculado_utc": "2026-12-30T15:08:51.019124+00:00",
+  "calculado_utc": "2026-12-31T12:40:08.578376+00:00",
   "auditoria": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-30T15:08:51.019124+00:00",
-    "objetivos_conteo": 97,
-    "completos": 97,
+    "calculado_utc": "2026-12-31T12:40:08.578376+00:00",
+    "objetivos_conteo": 98,
+    "completos": 98,
     "incompletos": 0,
-    "scoreboards_consultados": 0,
-    "summaries_consultados": 0,
-    "campos_recuperados": 0,
-    "campos_recuperados_cache": 646,
+    "scoreboards_consultados": 1,
+    "summaries_consultados": 7,
+    "campos_recuperados": 14,
+    "campos_recuperados_cache": 610,
     "conflictos_marcador": 0,
     "fallos_fuente": 0,
     "objetivos_detalle": [
-      {
-        "liga_codigo": "SP2",
-        "fecha": "2026-11-15",
-        "local_normalizado": "granada",
-        "visitante_normalizado": "las palmas",
-        "metricas_requeridas": [
-          "shots"
-        ],
-        "campos_ausentes": [],
-        "motivo": "COMPLETO",
-        "marcador_verificado": true,
-        "marcador": "1-0"
-      },
       {
         "liga_codigo": "D1",
         "fecha": "2026-11-20",
@@ -1298,6 +1285,32 @@
         "motivo": "COMPLETO",
         "marcador_verificado": true,
         "marcador": "1-1"
+      },
+      {
+        "liga_codigo": "E0",
+        "fecha": "2026-12-30",
+        "local_normalizado": "ipswich",
+        "visitante_normalizado": "chelsea",
+        "metricas_requeridas": [
+          "yellow"
+        ],
+        "campos_ausentes": [],
+        "motivo": "COMPLETO",
+        "marcador_verificado": true,
+        "marcador": "0-4"
+      },
+      {
+        "liga_codigo": "E0",
+        "fecha": "2026-12-30",
+        "local_normalizado": "newcastle",
+        "visitante_normalizado": "nott m forest",
+        "metricas_requeridas": [
+          "yellow"
+        ],
+        "campos_ausentes": [],
+        "motivo": "COMPLETO",
+        "marcador_verificado": true,
+        "marcador": "2-2"
       }
     ],
     "incompletos_por_motivo": {
@@ -1306,23 +1319,10 @@
       "ESTADISTICAS_INCOMPLETAS": 0
     },
     "exploracion": {
-      "objetivos_conteo": 246,
-      "completos": 246,
+      "objetivos_conteo": 251,
+      "completos": 251,
       "incompletos": 0,
       "objetivos_detalle": [
-        {
-          "liga_codigo": "SP2",
-          "fecha": "2026-11-15",
-          "local_normalizado": "granada",
-          "visitante_normalizado": "las palmas",
-          "metricas_requeridas": [
-            "shots"
-          ],
-          "campos_ausentes": [],
-          "motivo": "COMPLETO",
-          "marcador_verificado": true,
-          "marcador": "1-0"
-        },
         {
           "liga_codigo": "D1",
           "fecha": "2026-11-20",
@@ -5242,11 +5242,107 @@
           "motivo": "COMPLETO",
           "marcador_verificado": true,
           "marcador": "1-1"
+        },
+        {
+          "liga_codigo": "E0",
+          "fecha": "2026-12-30",
+          "local_normalizado": "aston villa",
+          "visitante_normalizado": "liverpool",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "2-5"
+        },
+        {
+          "liga_codigo": "E0",
+          "fecha": "2026-12-30",
+          "local_normalizado": "crystal palace",
+          "visitante_normalizado": "bournemouth",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "0-2"
+        },
+        {
+          "liga_codigo": "E0",
+          "fecha": "2026-12-30",
+          "local_normalizado": "fulham",
+          "visitante_normalizado": "arsenal",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "1-2"
+        },
+        {
+          "liga_codigo": "E0",
+          "fecha": "2026-12-30",
+          "local_normalizado": "ipswich",
+          "visitante_normalizado": "chelsea",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "0-4"
+        },
+        {
+          "liga_codigo": "E0",
+          "fecha": "2026-12-30",
+          "local_normalizado": "man united",
+          "visitante_normalizado": "sunderland",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "2-0"
+        },
+        {
+          "liga_codigo": "E0",
+          "fecha": "2026-12-30",
+          "local_normalizado": "newcastle",
+          "visitante_normalizado": "nott m forest",
+          "metricas_requeridas": [
+            "corners",
+            "on_target",
+            "shots",
+            "yellow"
+          ],
+          "campos_ausentes": [],
+          "motivo": "COMPLETO",
+          "marcador_verificado": true,
+          "marcador": "2-2"
         }
       ]
     },
-    "partidos_con_faltas": 303,
-    "objetivos_faltas": 303,
+    "partidos_con_faltas": 307,
+    "objetivos_faltas": 307,
     "limites": {
       "scoreboards": 24,
       "summaries": 32
@@ -12834,6 +12930,181 @@
         "away_yellow": 0,
         "away_red": 0,
         "away_fouls": 4
+      }
+    },
+    {
+      "liga_codigo": "E0",
+      "fecha": "2026-12-30",
+      "local": "Newcastle United",
+      "visitante": "Nottingham Forest",
+      "goles_local": 2,
+      "goles_visitante": 2,
+      "event_id": "401879187",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879187",
+      "verificado_utc": "2026-12-31T12:40:08.578376+00:00",
+      "estadisticas": {
+        "home_shots": 12,
+        "home_on_target": 7,
+        "home_corners": 10,
+        "home_yellow": 2,
+        "home_red": 1,
+        "home_fouls": 9,
+        "away_shots": 22,
+        "away_on_target": 10,
+        "away_corners": 9,
+        "away_yellow": 2,
+        "away_red": 0,
+        "away_fouls": 8
+      }
+    },
+    {
+      "liga_codigo": "E0",
+      "fecha": "2026-12-30",
+      "local": "Ipswich Town",
+      "visitante": "Chelsea",
+      "goles_local": 0,
+      "goles_visitante": 4,
+      "event_id": "401879189",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879189",
+      "verificado_utc": "2026-12-31T12:40:08.578376+00:00",
+      "estadisticas": {
+        "home_shots": 4,
+        "home_on_target": 1,
+        "home_corners": 1,
+        "home_yellow": 2,
+        "home_red": 0,
+        "home_fouls": 10,
+        "away_shots": 22,
+        "away_on_target": 13,
+        "away_corners": 8,
+        "away_yellow": 2,
+        "away_red": 0,
+        "away_fouls": 8
+      }
+    },
+    {
+      "liga_codigo": "E0",
+      "fecha": "2026-12-30",
+      "local": "Crystal Palace",
+      "visitante": "AFC Bournemouth",
+      "goles_local": 0,
+      "goles_visitante": 2,
+      "event_id": "401879193",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879193",
+      "verificado_utc": "2026-12-31T12:40:08.578376+00:00",
+      "estadisticas": {
+        "home_shots": 8,
+        "home_on_target": 1,
+        "home_corners": 3,
+        "home_yellow": 4,
+        "home_red": 0,
+        "home_fouls": 14,
+        "away_shots": 20,
+        "away_on_target": 6,
+        "away_corners": 7,
+        "away_yellow": 2,
+        "away_red": 0,
+        "away_fouls": 11
+      }
+    },
+    {
+      "liga_codigo": "E0",
+      "fecha": "2026-12-30",
+      "local": "Fulham",
+      "visitante": "Arsenal",
+      "goles_local": 1,
+      "goles_visitante": 2,
+      "event_id": "401879191",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879191",
+      "verificado_utc": "2026-12-31T12:40:08.578376+00:00",
+      "estadisticas": {
+        "home_shots": 8,
+        "home_on_target": 1,
+        "home_corners": 1,
+        "home_yellow": 1,
+        "home_red": 0,
+        "home_fouls": 10,
+        "away_shots": 15,
+        "away_on_target": 8,
+        "away_corners": 5,
+        "away_yellow": 1,
+        "away_red": 0,
+        "away_fouls": 11
+      }
+    },
+    {
+      "liga_codigo": "E0",
+      "fecha": "2026-12-30",
+      "local": "Aston Villa",
+      "visitante": "Liverpool",
+      "goles_local": 2,
+      "goles_visitante": 5,
+      "event_id": "401879194",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879194",
+      "verificado_utc": "2026-12-31T12:40:08.578376+00:00",
+      "estadisticas": {
+        "home_shots": 18,
+        "home_on_target": 7,
+        "home_corners": 9,
+        "home_yellow": 2,
+        "home_red": 1,
+        "home_fouls": 9,
+        "away_shots": 22,
+        "away_on_target": 10,
+        "away_corners": 5,
+        "away_yellow": 2,
+        "away_red": 0,
+        "away_fouls": 12
+      }
+    },
+    {
+      "liga_codigo": "E0",
+      "fecha": "2026-12-30",
+      "local": "Coventry City",
+      "visitante": "Brentford",
+      "goles_local": 1,
+      "goles_visitante": 3,
+      "event_id": "401878730",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878730",
+      "verificado_utc": "2026-12-31T12:40:08.578376+00:00",
+      "estadisticas": {
+        "home_shots": 14,
+        "home_on_target": 5,
+        "home_corners": 2,
+        "home_yellow": 1,
+        "home_red": 1,
+        "home_fouls": 11,
+        "away_shots": 17,
+        "away_on_target": 8,
+        "away_corners": 9,
+        "away_yellow": 1,
+        "away_red": 0,
+        "away_fouls": 9
+      }
+    },
+    {
+      "liga_codigo": "E0",
+      "fecha": "2026-12-30",
+      "local": "Manchester United",
+      "visitante": "Sunderland",
+      "goles_local": 2,
+      "goles_visitante": 0,
+      "event_id": "401879188",
+      "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879188",
+      "verificado_utc": "2026-12-31T12:40:08.578376+00:00",
+      "estadisticas": {
+        "home_shots": 9,
+        "home_on_target": 4,
+        "home_corners": 1,
+        "home_yellow": 5,
+        "home_red": 0,
+        "home_fouls": 16,
+        "away_shots": 6,
+        "away_on_target": 0,
+        "away_corners": 5,
+        "away_yellow": 2,
+        "away_red": 0,
+        "away_fouls": 14
       }
     }
   ]

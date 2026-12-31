@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 287 · **Finalizadas:** 247 · **Pendientes:** 40
+**Registradas:** 287 · **Finalizadas:** 252 · **Pendientes:** 35
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -251,10 +251,10 @@
 | Coventry City – Chelsea | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 68.8% | 1.53 | Acertada | 0.533 |
 | Crystal Palace – Arsenal | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 73.7% | 1.53 | Acertada | 0.533 |
 | Tottenham Hotspur – Brighton & Hove Albion | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 52.5% | 2.10 | Acertada | 1.100 |
-| Crystal Palace – AFC Bournemouth | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 62.2% | 1.67 | Pendiente | — |
-| Fulham – Arsenal | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 55.0% | 2.10 | Pendiente | — |
-| Manchester United – Sunderland | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 64.8% | 1.73 | Pendiente | — |
-| Aston Villa – Liverpool | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 62.4% | 1.80 | Pendiente | — |
+| Crystal Palace – AFC Bournemouth | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 62.2% | 1.67 | Fallada | -1.000 |
+| Fulham – Arsenal | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 55.0% | 2.10 | Fallada | -1.000 |
+| Manchester United – Sunderland | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 64.8% | 1.73 | Fallada | -1.000 |
+| Aston Villa – Liverpool | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 62.4% | 1.80 | Fallada | -1.000 |
 | Ipswich Town – Brentford | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 63.8% | 1.61 | Acertada | 0.615 |
 | Rayo Vallecano – Atlético Madrid | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 52.7% | 2.10 | Pendiente | — |
 | Hull City – Leeds United | No (OFRECIDA_API_REGISTRADA) | 54.2% | 1.91 | Acertada | 0.909 |
@@ -271,7 +271,7 @@
 | AFC Bournemouth – Aston Villa | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 68.0% | 1.53 | Pendiente | — |
 | AS Roma – Frosinone | Menos de 4,5 goles (OFRECIDA_API_REGISTRADA) | 74.7% | 1.61 | Pendiente | — |
 | Espanyol – Barcelona | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 59.6% | 2.10 | Pendiente | — |
-| Ipswich Town – Chelsea | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 65.2% | 1.61 | Pendiente | — |
+| Ipswich Town – Chelsea | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 65.2% | 1.61 | Acertada | 0.615 |
 | Monza – AC Milan | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 57.5% | 2.00 | Pendiente | — |
 | Lorient – AJ Auxerre | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 62.1% | 2.00 | Pendiente | — |
 | Internazionale – Sassuolo | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 57.1% | 2.02 | Pendiente | — |
