@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 287 · **Finalizadas:** 252 · **Pendientes:** 35
+**Registradas:** 289 · **Finalizadas:** 252 · **Pendientes:** 37
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -293,6 +293,8 @@
 | Leganés – RC Celta Fortuna | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 54.2% | 2.00 | Pendiente | — |
 | Eldense – Ceuta | Sí (OFRECIDA_API_REGISTRADA) | 61.2% | 1.83 | Pendiente | — |
 | Chelsea – Newcastle United | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 64.4% | 1.61 | Pendiente | — |
+| Genoa – Monza | Más de 2,5 goles (OFRECIDA_API_REGISTRADA) | 58.3% | 2.10 | Pendiente | — |
+| Venezia – AS Roma | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 74.0% | 1.53 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
