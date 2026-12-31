@@ -1,6 +1,6 @@
 {
   "version": "value-watchlist-0.9",
-  "generado_utc": "2026-12-31T12:40:08.578376+00:00",
+  "generado_utc": "2026-12-31T15:17:09.003099+00:00",
   "registradas": 287,
   "finalizadas": 252,
   "pendientes": 35,
@@ -164,8 +164,8 @@
   "nota": "Las referencias sin fecha ni oferta contrastada se liquidan solo como escenario hipotético; jamás como rentabilidad o cuota real. Las selecciones quedan congeladas antes del encuentro.",
   "seleccion_automatica": {
     "estado": "EVALUADO",
-    "comparaciones_recibidas": 207,
-    "partidos_con_comparaciones": 15,
+    "comparaciones_recibidas": 218,
+    "partidos_con_comparaciones": 16,
     "partidos_con_opcion_valida": 5,
     "nuevas_automaticas": 0,
     "partidos_ya_archivados": 287,
@@ -178,7 +178,7 @@
       "LaLiga": {
         "partidos_futuros": 16,
         "partidos_con_comparaciones": 4,
-        "comparaciones_recibidas": 60,
+        "comparaciones_recibidas": 58,
         "opciones_validas": 4,
         "archivadas_automaticas": 0,
         "ya_archivadas": 7,
@@ -187,8 +187,8 @@
       },
       "Segunda División": {
         "partidos_futuros": 22,
-        "partidos_con_comparaciones": 3,
-        "comparaciones_recibidas": 39,
+        "partidos_con_comparaciones": 4,
+        "comparaciones_recibidas": 52,
         "opciones_validas": 0,
         "archivadas_automaticas": 0,
         "ya_archivadas": 7,
@@ -256,7 +256,7 @@
       "SP2|202701021300|eibar|sociedad b": "NO_SUPERA_FILTROS",
       "SP2|202701021515|girona|sabadell": "ARCHIVADA_INMUTABLE",
       "SP2|202701021730|valladolid|burgos": "ARCHIVADA_INMUTABLE",
-      "SP2|202701022000|granada|almeria": "SIN_CUOTAS_COMPATIBLES",
+      "SP2|202701022000|granada|almeria": "NO_SUPERA_FILTROS",
       "SP2|202701031300|cordoba|andorra": "NO_SUPERA_FILTROS",
       "SP2|202701031515|cadiz|albacete": "ARCHIVADA_INMUTABLE",
       "SP2|202701031730|las palmas|tenerife": "ARCHIVADA_INMUTABLE",
@@ -352,14 +352,14 @@
     },
     "por_estado_adicional": {
       "ARCHIVADA_INMUTABLE": 35,
-      "SIN_CUOTAS_COMPATIBLES": 3,
+      "SIN_CUOTAS_COMPATIBLES": 2,
       "SIN_CONSULTAR": 64,
-      "NO_SUPERA_FILTROS": 10
+      "NO_SUPERA_FILTROS": 11
     },
     "por_partido_detalle": {
       "SP1|202701021300|vallecano|ath madrid": {
         "estado": "ARCHIVADA_INMUTABLE",
-        "ultima_consulta_utc": "2026-12-31T09:51:10.585437+00:00",
+        "ultima_consulta_utc": "2026-12-31T15:18:29.088545+00:00",
         "partido_consultado": true,
         "comparaciones_ultima_ejecucion": 15
       },
@@ -379,7 +379,7 @@
         "estado": "ARCHIVADA_INMUTABLE",
         "ultima_consulta_utc": "2026-12-31T09:51:26.580834+00:00",
         "partido_consultado": true,
-        "comparaciones_ultima_ejecucion": 15
+        "comparaciones_ultima_ejecucion": 0
       },
       "SP1|202701031300|villarreal|sevilla": {
         "estado": "ARCHIVADA_INMUTABLE",
@@ -389,9 +389,9 @@
       },
       "SP1|202701031515|real madrid|getafe": {
         "estado": "ARCHIVADA_INMUTABLE",
-        "ultima_consulta_utc": "2026-12-31T01:19:20.939260+00:00",
+        "ultima_consulta_utc": "2026-12-31T15:18:13.087756+00:00",
         "partido_consultado": true,
-        "comparaciones_ultima_ejecucion": 0
+        "comparaciones_ultima_ejecucion": 13
       },
       "SP1|202701031730|malaga|elche": {
         "estado": "ARCHIVADA_INMUTABLE",
@@ -455,7 +455,7 @@
       },
       "SP2|202701021300|eibar|sociedad b": {
         "estado": "NO_SUPERA_FILTROS",
-        "ultima_consulta_utc": "2026-12-31T09:51:23.379006+00:00",
+        "ultima_consulta_utc": "2026-12-31T15:18:35.499314+00:00",
         "partido_consultado": true,
         "comparaciones_ultima_ejecucion": 13
       },
@@ -472,10 +472,10 @@
         "comparaciones_ultima_ejecucion": 0
       },
       "SP2|202701022000|granada|almeria": {
-        "estado": "SIN_CUOTAS_COMPATIBLES",
-        "ultima_consulta_utc": "2026-12-30T15:10:24.370372+00:00",
+        "estado": "NO_SUPERA_FILTROS",
+        "ultima_consulta_utc": "2026-12-31T15:18:25.890328+00:00",
         "partido_consultado": true,
-        "comparaciones_ultima_ejecucion": 0
+        "comparaciones_ultima_ejecucion": 13
       },
       "SP2|202701031300|cordoba|andorra": {
         "estado": "NO_SUPERA_FILTROS",
@@ -587,7 +587,7 @@
       },
       "E0|202701012000|leeds|everton": {
         "estado": "NO_SUPERA_FILTROS",
-        "ultima_consulta_utc": "2026-12-31T09:51:29.769198+00:00",
+        "ultima_consulta_utc": "2026-12-31T15:18:16.302911+00:00",
         "partido_consultado": true,
         "comparaciones_ultima_ejecucion": 15
       },
@@ -809,7 +809,7 @@
       },
       "I1|202701021400|torino|venezia": {
         "estado": "ARCHIVADA_INMUTABLE",
-        "ultima_consulta_utc": "2026-12-31T09:51:16.978905+00:00",
+        "ultima_consulta_utc": "2026-12-31T15:18:19.469590+00:00",
         "partido_consultado": true,
         "comparaciones_ultima_ejecucion": 15
       },
@@ -851,7 +851,7 @@
       },
       "I1|202701031945|bologna|juventus": {
         "estado": "NO_SUPERA_FILTROS",
-        "ultima_consulta_utc": "2026-12-31T09:51:32.981235+00:00",
+        "ultima_consulta_utc": "2026-12-31T15:18:32.299098+00:00",
         "partido_consultado": true,
         "comparaciones_ultima_ejecucion": 13
       },
@@ -1013,7 +1013,7 @@
       },
       "F1|202701031615|lille|strasbourg": {
         "estado": "NO_SUPERA_FILTROS",
-        "ultima_consulta_utc": "2026-12-31T09:51:20.178091+00:00",
+        "ultima_consulta_utc": "2026-12-31T15:18:22.694921+00:00",
         "partido_consultado": true,
         "comparaciones_ultima_ejecucion": 13
       },
