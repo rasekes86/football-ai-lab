@@ -2,7 +2,7 @@
 
 **Estudio experimental: no se efectuaron apuestas ni se verificaron las cuotas indicativas.**
 
-**Registradas:** 291 · **Finalizadas:** 252 · **Pendientes:** 39
+**Registradas:** 292 · **Finalizadas:** 252 · **Pendientes:** 40
 
 | Partido | Mercado | Prob. modelo | Cuota orientativa/API | Resultado | Simulación 1 u. |
 |---|---|---:|---:|---|---:|
@@ -297,6 +297,7 @@
 | Venezia – AS Roma | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 74.0% | 1.53 | Pendiente | — |
 | Arsenal – Brentford | Menos de 3,5 goles (OFRECIDA_API_REGISTRADA) | 73.0% | 1.53 | Pendiente | — |
 | Lecce – Parma | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 70.5% | 1.80 | Pendiente | — |
+| Sunderland – Liverpool | Menos de 2,5 goles (OFRECIDA_API_REGISTRADA) | 50.3% | 2.10 | Pendiente | — |
 
 Las cuotas **INDICATIVA_NO_VERIFICADA** proceden de referencias conversacionales sin prueba de precio realmente ofertado. El retorno es hipotético y no mide ganancias ni calidad del precio.
 Una cuota API registrada tampoco implica que se haya realizado una apuesta.
