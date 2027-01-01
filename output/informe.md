@@ -1,8 +1,8 @@
 # Football AI Lab — Informe diario
 
-**UTC:** 2026-12-31T15:17:09.003099+00:00
+**UTC:** 2027-01-01T13:07:20.687168+00:00
 **Modo:** REAL — análisis experimental, sin apuesta real
-**Próximos partidos con pronóstico:** 112
+**Próximos partidos con pronóstico:** 113
 **Descartados por insuficiencia de datos:** 6
 **Históricos evaluados:** 312
 **Brier 1X2 medio:** 0.2042
@@ -82,6 +82,7 @@
 | Bundesliga | 2027-01-13T19:30 | 1. FC Union Berlin - SC Paderborn 07 | 41.7% | 25.1% | 33.3% |
 | Bundesliga | 2027-01-13T19:30 | Bayern Munich - Bayer Leverkusen | 66.6% | 17.4% | 16.0% |
 | Bundesliga | 2027-01-13T19:30 | SC Freiburg - Hamburg SV | 62.3% | 20.9% | 16.8% |
+| Bundesliga | 2027-01-14T19:30 | Schalke 04 - Werder Bremen | 39.9% | 28.6% | 31.5% |
 | Serie A | 2027-01-02T11:30 | Cagliari - Genoa | 41.5% | 28.2% | 30.3% |
 | Serie A | 2027-01-02T14:00 | Fiorentina - Lazio | 22.3% | 25.4% | 52.4% |
 | Serie A | 2027-01-02T14:00 | Torino - Venezia | 55.4% | 23.1% | 21.4% |
@@ -145,12 +146,12 @@ Comparación contra frecuencia histórica móvil de resultados 1X2. Menor Brier 
 
 ## Cuotas externas
 
-Mercados comparados: **2** / 112. Las diferencias NO son apuestas recomendadas.
+Mercados comparados: **3** / 113. Las diferencias NO son apuestas recomendadas.
 The Odds API se desactiva sin clave y autorización. InferSports usa el acceso sin clave, máximo 3 consultas por ejecución; los precios teóricos no son ofertas de casas.
 
 ## Seguimiento prospectivo real
 
-Pronósticos archivados: **424**
+Pronósticos archivados: **425**
 Resultados reales verificados: **312**
 Sin resultado en la fuente: **0**
 Excluidos por calidad/temporalidad: **0**
@@ -178,13 +179,13 @@ Top 3 de la próxima jornada: una selección por partido; no hay correlación ni
 
 ## Seguimiento de cuotas superiores a 1,50 (separado del Top 3)
 
-Selecciones archivadas: **287**; finalizadas: **252**; pendientes: **35**.
+Selecciones archivadas: **290**; finalizadas: **252**; pendientes: **38**.
 Véase output/oportunidades_150.md para los resultados por partido. Precios conversacionales NO verificados; retornos solo simulados.
 
-Seguimiento real del Top 3: **1263** selecciones archivadas antes del partido; **927** resueltas.
+Seguimiento real del Top 3: **1266** selecciones archivadas antes del partido; **927** resueltas.
 Informe completo de cada encuentro: output/informes_partidos.md.
 Líneas de córners/tiros/tarjetas aprobadas en backtest: **28**. Solo las aprobadas retrospectivamente pueden competir por el Top 3; no tienen validación prospectiva.
-Seguimiento futuro por mercados (FASE 4): 15224 líneas congeladas, 10998 evaluadas, independiente del Top 3.
+Seguimiento futuro por mercados (FASE 4): 15240 líneas congeladas, 10998 evaluadas, independiente del Top 3.
 Cuotas justas = valores matemáticos, NO precios ofrecidos.
 Tiros y goleadores individuales no disponibles.
 Ranking de valor vacío sin cuotas reales verificadas por mercado.

@@ -1,16 +1,16 @@
 {
   "version": "postmatch-breakdown-1.0",
-  "calculado_utc": "2026-12-31T15:17:09.003099+00:00",
+  "calculado_utc": "2027-01-01T13:07:20.687168+00:00",
   "auditoria_estadisticas": {
     "version": "postmatch-stats-1.0",
-    "calculado_utc": "2026-12-31T15:17:09.003099+00:00",
+    "calculado_utc": "2027-01-01T13:07:20.687168+00:00",
     "objetivos_conteo": 98,
     "completos": 98,
     "incompletos": 0,
     "scoreboards_consultados": 0,
     "summaries_consultados": 0,
     "campos_recuperados": 0,
-    "campos_recuperados_cache": 624,
+    "campos_recuperados_cache": 622,
     "conflictos_marcador": 0,
     "fallos_fuente": 0,
     "objetivos_detalle": [
@@ -5341,8 +5341,8 @@
         }
       ]
     },
-    "partidos_con_faltas": 307,
-    "objetivos_faltas": 307,
+    "partidos_con_faltas": 306,
+    "objetivos_faltas": 306,
     "limites": {
       "scoreboards": 24,
       "summaries": 32
@@ -5818,12 +5818,10 @@
         },
         "fouls": {
           "nombre": "Faltas cometidas",
-          "local": 14,
-          "visitante": 15,
-          "total": 29,
-          "fuentes": [
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883305"
-          ]
+          "local": null,
+          "visitante": null,
+          "total": null,
+          "fuentes": []
         }
       },
       "selecciones": [
@@ -43020,6 +43018,50 @@
           "clave": "D1|202701131930|union berlin|paderborn|Goles equipo|1. FC Union Berlin: menos de 2,5 goles",
           "mercado": "Goles equipo",
           "seleccion": "1. FC Union Berlin: menos de 2,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        }
+      ],
+      "evaluadas": 0,
+      "aciertos": 0
+    },
+    {
+      "id": "D1|202701141930|schalke 04|werder bremen",
+      "liga": "Bundesliga",
+      "local": "Schalke 04",
+      "visitante": "Werder Bremen",
+      "fecha_utc": "2027-01-14T19:30:00+00:00",
+      "marcador": null,
+      "fuente_marcador": "",
+      "estadisticas": {},
+      "selecciones": [
+        {
+          "clave": "D1|202701141930|schalke 04|werder bremen|Total goles|Menos de 3,5 goles",
+          "mercado": "Total goles",
+          "seleccion": "Menos de 3,5 goles",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "D1|202701141930|schalke 04|werder bremen|Hándicap 2 vías (medio gol)|Werder Bremen +1,5",
+          "mercado": "Hándicap 2 vías (medio gol)",
+          "seleccion": "Werder Bremen +1,5",
+          "estado": "PENDIENTE",
+          "resultado": "",
+          "valor_real": "",
+          "fuentes": [],
+          "explicacion": "Aún no corresponde realizar la liquidación."
+        },
+        {
+          "clave": "D1|202701141930|schalke 04|werder bremen|Goles equipo|Werder Bremen: menos de 1,5 goles",
+          "mercado": "Goles equipo",
+          "seleccion": "Werder Bremen: menos de 1,5 goles",
           "estado": "PENDIENTE",
           "resultado": "",
           "valor_real": "",

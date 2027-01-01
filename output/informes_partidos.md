@@ -1778,7 +1778,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 53.7% / 31.4% / 14.9%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-31T14:47:21+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2027-01-01T13:06:21+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -1826,7 +1826,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 75.1% / 17.9% / 7.0%. No sustituye al modelo principal.
-- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2026-12-31T14:33:52+00:00)
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2027-01-01T13:04:29+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
@@ -3379,6 +3379,50 @@
 
 ---
 
+## Schalke 04 – Werder Bremen
+
+**Bundesliga · 2027-01-14T19:30:00+00:00 · modelo poisson70-elo30-0.2**
+
+### Probabilidades del modelo principal
+
+| Local | Empate | Visitante | Más de 2,5 goles |
+|---:|---:|---:|---:|
+| 39.9% | 28.6% | 31.5% | 33.5% |
+
+### Forma, descanso y estadísticas
+
+**Schalke 04:** clasificación no disponible en datos recuperados.
+- Últimos partidos: 2V · 1E · 2D; secuencia: V · V · D · D · E
+- Días desde el último partido liguero registrado: 25
+- Medias recientes: Tiros 12,8, a puerta 4,0, córners 3,2, amarillas 1,8
+
+**Werder Bremen:** posición 10 · 19 puntos.
+- Últimos partidos: 1V · 1E · 3D; secuencia: D · D · D · E · V
+- Días desde el último partido liguero registrado: 27
+- Medias recientes: Tiros 13,6, a puerta 5,2, córners 2,6, amarillas 2,2
+
+### Enfrentamientos previos
+- No disponibles en el histórico consultado
+
+### Tres selecciones del modelo (experimentales)
+1. **Menos de 3,5 goles** (Total goles): 84.9% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+2. **Werder Bremen +1,5** (Hándicap 2 vías (medio gol)): 84.8% · cuota justa 1.18; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+3. **Werder Bremen: menos de 1,5 goles** (Goles equipo): 74.9% · cuota justa 1.33; procedencia Poisson de goles; estado MODELO_NO_CALIBRADO
+
+### Comparación de modelos y fuentes
+- XGBoost para este encuentro: sin predicción reciente y verificada
+- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+
+### Qué falta o conviene vigilar
+- xG auténtico no integrado en las probabilidades
+- Lesiones y alineaciones no incorporadas al predictor
+- No se ha demostrado ventaja frente a cuotas reales
+
+*No es una recomendación de apuesta ni demuestra rentabilidad.*
+
+
+---
+
 ## Cagliari – Genoa
 
 **Serie A · 2027-01-02T11:30:00+00:00 · modelo poisson70-elo30-0.2**
@@ -3415,7 +3459,7 @@
 
 ### Comparación de modelos y fuentes
 - XGBoost experimental: 38.0% / 27.2% / 34.8%. No sustituye al modelo principal.
-- Cuotas ofrecidas y referencias específicas: no disponibles en este informe
+- Mercado: Referencia de mercado sin margen, no cuota ofrecida (InferSports (keyless), fecha 2027-01-01T12:50:03+00:00)
 
 ### Qué falta o conviene vigilar
 - xG auténtico no integrado en las probabilidades
