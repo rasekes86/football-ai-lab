@@ -1,22 +1,22 @@
 {
   "version": "value-watchlist-0.9",
-  "generado_utc": "2027-01-01T13:07:20.687168+00:00",
-  "registradas": 290,
+  "generado_utc": "2027-01-01T15:49:51.686735+00:00",
+  "registradas": 291,
   "finalizadas": 252,
-  "pendientes": 38,
+  "pendientes": 39,
   "resultados_no_disponibles": 0,
   "estadisticas_no_disponibles": 0,
   "excluidas": 0,
   "verificacion": {
     "resultados_verificados": 252,
-    "resultados_pendientes_o_sin_dato": 38,
-    "cuotas_api_observadas_antes_del_partido": 283,
+    "resultados_pendientes_o_sin_dato": 39,
+    "cuotas_api_observadas_antes_del_partido": 284,
     "cuotas_indicativas_no_acreditadas": 5,
     "cuotas_api_sin_prueba_temporal": 2,
     "nota": "El marcador y la liquidación pueden estar verificados aunque la cuota sea una referencia no acreditada. Terminar el partido no demuestra retroactivamente el precio ofrecido."
   },
   "global": {
-    "registradas": 290,
+    "registradas": 291,
     "evaluadas": 252,
     "aciertos": 127,
     "acierto_pct": 50.4,
@@ -37,7 +37,7 @@
       "advertencia": "Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."
     },
     "OFRECIDA_API_REGISTRADA": {
-      "registradas": 285,
+      "registradas": 286,
       "evaluadas": 247,
       "aciertos": 124,
       "acierto_pct": 50.2,
@@ -49,7 +49,7 @@
   },
   "por_mercado": {
     "Total goles": {
-      "registradas": 235,
+      "registradas": 236,
       "evaluadas": 203,
       "aciertos": 104,
       "acierto_pct": 51.23,
@@ -141,7 +141,7 @@
       "advertencia": "Retorno HIPOTÉTICO de 1 unidad por selección, no dinero apostado, no beneficio real ni ventaja financiera demostrada."
     },
     "Serie A": {
-      "registradas": 56,
+      "registradas": 57,
       "evaluadas": 45,
       "aciertos": 19,
       "acierto_pct": 42.22,
@@ -164,22 +164,22 @@
   "nota": "Las referencias sin fecha ni oferta contrastada se liquidan solo como escenario hipotético; jamás como rentabilidad o cuota real. Las selecciones quedan congeladas antes del encuentro.",
   "seleccion_automatica": {
     "estado": "EVALUADO",
-    "comparaciones_recibidas": 110,
-    "partidos_con_comparaciones": 8,
-    "partidos_con_opcion_valida": 2,
-    "nuevas_automaticas": 0,
+    "comparaciones_recibidas": 212,
+    "partidos_con_comparaciones": 16,
+    "partidos_con_opcion_valida": 5,
+    "nuevas_automaticas": 1,
     "partidos_ya_archivados": 290,
-    "partidos_con_adicional_archivada": 290,
-    "abstenciones_sin_opcion_valida": 19,
-    "partidos_no_evaluados_sin_api": 56,
+    "partidos_con_adicional_archivada": 291,
+    "abstenciones_sin_opcion_valida": 20,
+    "partidos_no_evaluados_sin_api": 54,
     "abstenciones_ya_archivadas": 38,
     "sin_cuota_real_no_se_inventa": true,
     "por_liga": {
       "LaLiga": {
         "partidos_futuros": 16,
-        "partidos_con_comparaciones": 2,
-        "comparaciones_recibidas": 30,
-        "opciones_validas": 2,
+        "partidos_con_comparaciones": 4,
+        "comparaciones_recibidas": 60,
+        "opciones_validas": 4,
         "archivadas_automaticas": 0,
         "ya_archivadas": 7,
         "sin_opcion_valida": 1,
@@ -187,8 +187,8 @@
       },
       "Segunda División": {
         "partidos_futuros": 22,
-        "partidos_con_comparaciones": 1,
-        "comparaciones_recibidas": 13,
+        "partidos_con_comparaciones": 2,
+        "comparaciones_recibidas": 26,
         "opciones_validas": 0,
         "archivadas_automaticas": 0,
         "ya_archivadas": 7,
@@ -197,8 +197,8 @@
       },
       "Premier League": {
         "partidos_futuros": 20,
-        "partidos_con_comparaciones": 2,
-        "comparaciones_recibidas": 28,
+        "partidos_con_comparaciones": 4,
+        "comparaciones_recibidas": 44,
         "opciones_validas": 0,
         "archivadas_automaticas": 0,
         "ya_archivadas": 7,
@@ -217,18 +217,18 @@
       },
       "Serie A": {
         "partidos_futuros": 30,
-        "partidos_con_comparaciones": 2,
-        "comparaciones_recibidas": 26,
-        "opciones_validas": 0,
-        "archivadas_automaticas": 0,
+        "partidos_con_comparaciones": 4,
+        "comparaciones_recibidas": 56,
+        "opciones_validas": 1,
+        "archivadas_automaticas": 1,
         "ya_archivadas": 11,
-        "sin_opcion_valida": 3,
-        "no_evaluados_sin_api": 16
+        "sin_opcion_valida": 4,
+        "no_evaluados_sin_api": 14
       },
       "Ligue 1": {
         "partidos_futuros": 9,
-        "partidos_con_comparaciones": 1,
-        "comparaciones_recibidas": 13,
+        "partidos_con_comparaciones": 2,
+        "comparaciones_recibidas": 26,
         "opciones_validas": 0,
         "archivadas_automaticas": 0,
         "ya_archivadas": 6,
@@ -257,7 +257,7 @@
       "SP2|202701021515|girona|sabadell": "ARCHIVADA_INMUTABLE",
       "SP2|202701021730|valladolid|burgos": "ARCHIVADA_INMUTABLE",
       "SP2|202701022000|granada|almeria": "SIN_CUOTAS_COMPATIBLES",
-      "SP2|202701031300|cordoba|andorra": "SIN_CUOTAS_COMPATIBLES",
+      "SP2|202701031300|cordoba|andorra": "NO_SUPERA_FILTROS",
       "SP2|202701031515|cadiz|albacete": "ARCHIVADA_INMUTABLE",
       "SP2|202701031730|las palmas|tenerife": "ARCHIVADA_INMUTABLE",
       "SP2|202701031730|oviedo|castellon": "ARCHIVADA_INMUTABLE",
@@ -281,12 +281,12 @@
       "E0|202701021500|brentford|crystal palace": "NO_SUPERA_FILTROS",
       "E0|202701021500|liverpool|coventry": "ARCHIVADA_INMUTABLE",
       "E0|202701021500|nott m forest|fulham": "SIN_CUOTAS_COMPATIBLES",
-      "E0|202701021500|sunderland|hull": "SIN_CUOTAS_COMPATIBLES",
+      "E0|202701021500|sunderland|hull": "NO_SUPERA_FILTROS",
       "E0|202701021730|bournemouth|aston villa": "ARCHIVADA_INMUTABLE",
       "E0|202701031400|chelsea|newcastle": "ARCHIVADA_INMUTABLE",
       "E0|202701031630|man city|tottenham": "ARCHIVADA_INMUTABLE",
       "E0|202701051930|arsenal|brentford": "ARCHIVADA_INMUTABLE",
-      "E0|202701051930|brighton|bournemouth": "SIN_CUOTAS_COMPATIBLES",
+      "E0|202701051930|brighton|bournemouth": "NO_SUPERA_FILTROS",
       "E0|202701051930|everton|aston villa": "SIN_CUOTAS_COMPATIBLES",
       "E0|202701051930|nott m forest|hull": "SIN_CUOTAS_COMPATIBLES",
       "E0|202701052015|sunderland|liverpool": "SIN_CUOTAS_COMPATIBLES",
@@ -325,8 +325,8 @@
       "I1|202701051730|venezia|roma": "ARCHIVADA_INMUTABLE",
       "I1|202701051945|milan|fiorentina": "SIN_CUOTAS_COMPATIBLES",
       "I1|202701061130|juventus|torino": "NO_SUPERA_FILTROS",
-      "I1|202701061400|frosinone|bologna": "SIN_CONSULTAR",
-      "I1|202701061400|lecce|parma": "SIN_CONSULTAR",
+      "I1|202701061400|frosinone|bologna": "NO_SUPERA_FILTROS",
+      "I1|202701061400|lecce|parma": "ARCHIVADA_INMUTABLE",
       "I1|202701061700|atalanta|como": "SIN_CONSULTAR",
       "I1|202701061945|lazio|inter": "SIN_CONSULTAR",
       "I1|202701071730|sassuolo|udinese": "SIN_CONSULTAR",
@@ -346,23 +346,23 @@
       "F1|202701022000|lorient|auxerre": "ARCHIVADA_INMUTABLE",
       "F1|202701022000|toulouse|angers": "ARCHIVADA_INMUTABLE",
       "F1|202701022000|troyes|rennes": "ARCHIVADA_INMUTABLE",
-      "F1|202701031400|le mans|lyon": "SIN_CUOTAS_COMPATIBLES",
+      "F1|202701031400|le mans|lyon": "NO_SUPERA_FILTROS",
       "F1|202701031615|lille|strasbourg": "SIN_CUOTAS_COMPATIBLES",
       "F1|202701031615|paris fc|le havre": "ARCHIVADA_INMUTABLE",
       "F1|202701031945|lens|paris sg": "ARCHIVADA_INMUTABLE"
     },
     "por_estado_adicional": {
-      "ARCHIVADA_INMUTABLE": 38,
-      "SIN_CUOTAS_COMPATIBLES": 13,
-      "SIN_CONSULTAR": 56,
-      "NO_SUPERA_FILTROS": 6
+      "ARCHIVADA_INMUTABLE": 39,
+      "SIN_CUOTAS_COMPATIBLES": 9,
+      "SIN_CONSULTAR": 54,
+      "NO_SUPERA_FILTROS": 11
     },
     "por_partido_detalle": {
       "SP1|202701021300|vallecano|ath madrid": {
         "estado": "ARCHIVADA_INMUTABLE",
-        "ultima_consulta_utc": "2027-01-01T07:38:07.851435+00:00",
+        "ultima_consulta_utc": "2027-01-01T15:51:22.206888+00:00",
         "partido_consultado": true,
-        "comparaciones_ultima_ejecucion": 0
+        "comparaciones_ultima_ejecucion": 15
       },
       "SP1|202701021515|levante|valencia": {
         "estado": "ARCHIVADA_INMUTABLE",
@@ -390,9 +390,9 @@
       },
       "SP1|202701031515|real madrid|getafe": {
         "estado": "ARCHIVADA_INMUTABLE",
-        "ultima_consulta_utc": "2026-12-31T23:54:15.635125+00:00",
+        "ultima_consulta_utc": "2027-01-01T15:51:05.512963+00:00",
         "partido_consultado": true,
-        "comparaciones_ultima_ejecucion": 0
+        "comparaciones_ultima_ejecucion": 15
       },
       "SP1|202701031730|malaga|elche": {
         "estado": "ARCHIVADA_INMUTABLE",
@@ -402,7 +402,7 @@
       },
       "SP1|202701042000|betis|alaves": {
         "estado": "SIN_CUOTAS_COMPATIBLES",
-        "ultima_consulta_utc": "2027-01-01T07:38:04.620539+00:00",
+        "ultima_consulta_utc": "2027-01-01T15:51:02.335554+00:00",
         "partido_consultado": true,
         "comparaciones_ultima_ejecucion": 0
       },
@@ -479,10 +479,10 @@
         "comparaciones_ultima_ejecucion": 0
       },
       "SP2|202701031300|cordoba|andorra": {
-        "estado": "SIN_CUOTAS_COMPATIBLES",
-        "ultima_consulta_utc": "2026-12-31T18:09:30.780755+00:00",
+        "estado": "NO_SUPERA_FILTROS",
+        "ultima_consulta_utc": "2027-01-01T15:51:19.068651+00:00",
         "partido_consultado": true,
-        "comparaciones_ultima_ejecucion": 0
+        "comparaciones_ultima_ejecucion": 13
       },
       "SP2|202701031515|cadiz|albacete": {
         "estado": "ARCHIVADA_INMUTABLE",
@@ -618,15 +618,15 @@
       },
       "E0|202701021500|nott m forest|fulham": {
         "estado": "SIN_CUOTAS_COMPATIBLES",
-        "ultima_consulta_utc": "2027-01-01T07:38:04.620557+00:00",
+        "ultima_consulta_utc": "2027-01-01T15:51:02.335573+00:00",
         "partido_consultado": true,
         "comparaciones_ultima_ejecucion": 0
       },
       "E0|202701021500|sunderland|hull": {
-        "estado": "SIN_CUOTAS_COMPATIBLES",
-        "ultima_consulta_utc": "2026-12-31T18:09:37.174492+00:00",
+        "estado": "NO_SUPERA_FILTROS",
+        "ultima_consulta_utc": "2027-01-01T15:51:09.417444+00:00",
         "partido_consultado": true,
-        "comparaciones_ultima_ejecucion": 0
+        "comparaciones_ultima_ejecucion": 13
       },
       "E0|202701021730|bournemouth|aston villa": {
         "estado": "ARCHIVADA_INMUTABLE",
@@ -653,10 +653,10 @@
         "comparaciones_ultima_ejecucion": 0
       },
       "E0|202701051930|brighton|bournemouth": {
-        "estado": "SIN_CUOTAS_COMPATIBLES",
-        "ultima_consulta_utc": "2026-12-31T23:54:18.841201+00:00",
+        "estado": "NO_SUPERA_FILTROS",
+        "ultima_consulta_utc": "2027-01-01T15:51:24.706985+00:00",
         "partido_consultado": true,
-        "comparaciones_ultima_ejecucion": 0
+        "comparaciones_ultima_ejecucion": 3
       },
       "E0|202701051930|everton|aston villa": {
         "estado": "SIN_CUOTAS_COMPATIBLES",
@@ -666,7 +666,7 @@
       },
       "E0|202701051930|nott m forest|hull": {
         "estado": "SIN_CUOTAS_COMPATIBLES",
-        "ultima_consulta_utc": "2027-01-01T07:38:04.620561+00:00",
+        "ultima_consulta_utc": "2027-01-01T15:51:02.335577+00:00",
         "partido_consultado": true,
         "comparaciones_ultima_ejecucion": 0
       },
@@ -887,16 +887,16 @@
         "comparaciones_ultima_ejecucion": 13
       },
       "I1|202701061400|frosinone|bologna": {
-        "estado": "SIN_CONSULTAR",
-        "ultima_consulta_utc": null,
-        "partido_consultado": false,
-        "comparaciones_ultima_ejecucion": 0
+        "estado": "NO_SUPERA_FILTROS",
+        "ultima_consulta_utc": "2027-01-01T15:51:13.585945+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 15
       },
       "I1|202701061400|lecce|parma": {
-        "estado": "SIN_CONSULTAR",
-        "ultima_consulta_utc": null,
-        "partido_consultado": false,
-        "comparaciones_ultima_ejecucion": 0
+        "estado": "ARCHIVADA_INMUTABLE",
+        "ultima_consulta_utc": "2027-01-01T15:51:28.058987+00:00",
+        "partido_consultado": true,
+        "comparaciones_ultima_ejecucion": 15
       },
       "I1|202701061700|atalanta|como": {
         "estado": "SIN_CONSULTAR",
@@ -1013,10 +1013,10 @@
         "comparaciones_ultima_ejecucion": 0
       },
       "F1|202701031400|le mans|lyon": {
-        "estado": "SIN_CUOTAS_COMPATIBLES",
-        "ultima_consulta_utc": "2026-12-31T23:54:09.245111+00:00",
+        "estado": "NO_SUPERA_FILTROS",
+        "ultima_consulta_utc": "2027-01-01T15:51:15.207300+00:00",
         "partido_consultado": true,
-        "comparaciones_ultima_ejecucion": 0
+        "comparaciones_ultima_ejecucion": 13
       },
       "F1|202701031615|lille|strasbourg": {
         "estado": "SIN_CUOTAS_COMPATIBLES",

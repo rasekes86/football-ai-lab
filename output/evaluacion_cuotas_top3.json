@@ -1,13 +1,13 @@
 {
   "version": "top3-bookmaker-prices-1.0",
-  "calculado_utc": "2027-01-01T13:07:20.687168+00:00",
+  "calculado_utc": "2027-01-01T15:49:51.686735+00:00",
   "selecciones_originales": 1275,
-  "con_cuota_observada": 234,
-  "sin_cuota_observada": 1041,
-  "pendientes_con_cuota": 35,
+  "con_cuota_observada": 236,
+  "sin_cuota_observada": 1039,
+  "pendientes_con_cuota": 37,
   "solapadas_adicional": 9,
   "global": {
-    "cotizadas": 225,
+    "cotizadas": 227,
     "liquidadas": 190,
     "aciertos": 156,
     "fallos": 34,
@@ -62,7 +62,7 @@
       "roi_hipotetico_pct": -2.98
     },
     "Serie A": {
-      "cotizadas": 51,
+      "cotizadas": 53,
       "liquidadas": 37,
       "aciertos": 31,
       "fallos": 6,
@@ -73,7 +73,7 @@
   },
   "por_mercado": {
     "Total goles": {
-      "cotizadas": 234,
+      "cotizadas": 236,
       "liquidadas": 190,
       "aciertos": 156,
       "fallos": 34,
@@ -127,16 +127,16 @@
     },
     "Total goles": {
       "originales": 318,
-      "capturadas": 234,
+      "capturadas": 236,
       "no_equivalentes": 0,
-      "futuras_sin_captura": 50,
+      "futuras_sin_captura": 48,
       "sin_prueba_prepartido": 34
     }
   },
   "cobertura_nota": "Sin captura no confirma que se haya consultado; ningún mercado se sustituye por otro.",
   "por_dia": {
     "2027-01-06": {
-      "cotizadas": 1,
+      "cotizadas": 3,
       "liquidadas": 0,
       "aciertos": 0,
       "fallos": 0,
